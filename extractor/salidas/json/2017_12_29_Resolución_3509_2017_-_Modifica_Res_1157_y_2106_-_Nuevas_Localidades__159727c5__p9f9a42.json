@@ -1,0 +1,255 @@
+{
+ "archivo": "../Datos/04_2010_2011_Otros/01_ASIGDIR_2011/TIGO/2017 12 29 Resolución 3509 2017 - Modifica Res 1157 y 2106 - Nuevas Localidades.pdf",
+ "nombre_archivo": "2017 12 29 Resolución 3509 2017 - Modifica Res 1157 y 2106 - Nuevas Localidades.pdf",
+ "md5": "159727c55ec068464923756cea0c293a",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-11-24T10:51:02",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 86.4,
+  "tokens_entrada": 18286,
+  "tokens_salida": 2565,
+  "tokens_razonamiento": 3383,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0003509 DE 2017",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0003509",
+   "cita": "0003509 DE 2017",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2017-12-29",
+   "cita": "29 DIC 2017",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se definen nuevas localidades para que COLOMBIA MÓVIL S.A. E.S.P., identificada con Ni/ 830.114.921-1, cumpla con la instalación y operación de infraestructura para la expansión de cobertura de la red móvil, como pago parcial por el derecho al uso del espectro radioeléctrico, bajo el expediente con código 12301; en el marco de las Resoluciones 1157 y 2106 de 2011.",
+   "cita": "Por la cual se definen nuevas localidades para que COLOMBIA MÓVIL S.A. E.S.P., identificada con Ni/ 830.114.921-1, cumpla con la instalación y operación de infraestructura para la expansión de cobertura de la red móvil, como pago parcial por el derecho al uso del espectro radioeléctrico",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Se definen nuevas localidades para que COLOMBIA MÓVIL S.A. E.S.P., identificada con NIT 830.114.921-1, cumpla con la instalación y operación de infraestructura, para la expansión de cobertura de la red móvil",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Se definen nuevas localidades para que COLOMBIA MÓVIL S.A. E.S.P. ... cumpla con la instalación y operación de infraestructura, para la expansión de cobertura de la red móvil",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de su firmeza.",
+   "pagina": 6,
+   "ubicacion": "art. 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12301",
+     "cita": "expediente con código 12301",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "1157/2011",
+     "cita": "en el marco de las Resoluciones 1157 y 2106 de 2011",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "en el marco de las Resoluciones 1157 y 2106 de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2106",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "en el marco de las Resoluciones 1157 y 2106 de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3351",
+    "anio": "2017",
+    "relacion": "citado",
+    "cita": "reconocimientos parciales (en pesos corrientes) realizados mediante Resolución 3526 de 2015, Resolución 2919 de 2016 y Resolución 3351 de 2017",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "3526",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "reconocimientos parciales (en pesos corrientes) realizados mediante Resolución 3526 de 2015",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "2919",
+    "anio": "2016",
+    "relacion": "citado",
+    "cita": "reconocimientos parciales (en pesos corrientes) realizados mediante Resolución 3526 de 2015, Resolución 2919 de 2016",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Se definen nuevas localidades para que COLOMBIA MÓVIL S.A. E.S.P. ... cumpla con la instalación y operación de infraestructura, para la expansión de cobertura de la red móvil",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LOCALIDAD",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Instalación y operación de infraestructura para expansión de cobertura en 8 localidades: Rocha (Arjona), Correa (Maria la Baja), Flamenco (Maria la Baja), Pastoreros (Paipa), Quebrada Honda (Paipa), Belen (Buenavista), Via Cienaga de Oro- Sahagun (Cienaga de Oro) y Corregimiento Canutalito (Ovejas).",
+     "cita": "Se definen nuevas localidades para que COLOMBIA MÓVIL S.A. E.S.P. ... cumpla con la instalación y operación de infraestructura, para la expansión de cobertura de la red móvil",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "8",
+     "cita": "8",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LOCALIDAD",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 MESES",
+     "cita": "12 MESES",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La resolución define 8 nuevas localidades de cobertura para TIGO como pago de un saldo pendiente de la contraprestación del permiso de 1900 MHz (Res 1157/2011). No define valores económicos totales ni modifica el plazo del permiso. El plazo de ejecución es de 12 meses desde la firmeza.",
+  "dudas": [
+   "No se registra un valor COP total para este acto ya que se refiere a cubrir un 'saldo pendiente' estimado en mesas de trabajo pero no liquidado expresamente en una cifra única en la parte resolutiva.",
+   "La localidad 'VIA CIENAGA DE ORO- SAHAGUN' se registra como objeto Localidad por estar en esa columna, aunque describa un tramo vial."
+  ]
+ }
+}

@@ -1,0 +1,269 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 1793.7785851593094,
+            "y": 400.81780468244006
+          },
+          "nodeIndex": "Medidas",
+          "nodeLineageTag": "9a4b4d34-1612-5d69-8245-7d023f6b7455",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1188.11548389933,
+            "y": 348.39600806601334
+          },
+          "nodeIndex": "Actos",
+          "nodeLineageTag": "64a196de-dee5-5207-8803-5963da65cffe",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2077.7785851593094,
+            "y": 474.81780468244006
+          },
+          "nodeIndex": "Anios",
+          "nodeLineageTag": "1b2bfc12-e765-5b68-965a-b0ccf3c529db",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 619.27144009788685,
+            "y": 237.0546506215378
+          },
+          "nodeIndex": "BandaEspectro",
+          "nodeLineageTag": "ecf72eaa-3d71-5a68-8f59-cf0fd14d69af",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1261.6994819051301,
+            "y": 750.47714633366741
+          },
+          "nodeIndex": "Bandas",
+          "nodeLineageTag": "9c5a5332-b183-5d7d-9bf5-60b93256c220",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 903.52317589003849,
+            "y": 251.03960937185093
+          },
+          "nodeIndex": "BaseCalculada",
+          "nodeLineageTag": "4850a19a-bf72-5cd1-806d-f9bec0a9df16",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2361.7785851593094,
+            "y": 450.81780468244006
+          },
+          "nodeIndex": "BloqueadosV5",
+          "nodeLineageTag": "be533e7a-4fcc-541f-bb9b-e4e854fc6d20",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2645.7785851593094,
+            "y": 450.81780468244006
+          },
+          "nodeIndex": "Contraste",
+          "nodeLineageTag": "4b9e8428-d6a6-5dab-b0f3-40a3ad23af38",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2929.7785851593094,
+            "y": 474.81780468244006
+          },
+          "nodeIndex": "Cortes",
+          "nodeLineageTag": "d1ff9357-217c-5b10-a0c0-6b3794d9742c",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3213.7785851593094,
+            "y": 486.81780468244006
+          },
+          "nodeIndex": "EstadoCorte",
+          "nodeLineageTag": "bee00dcb-63ad-58d7-bfbd-62e4526a6f75",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3497.7785851593094,
+            "y": 438.81780468244006
+          },
+          "nodeIndex": "Extraccion05",
+          "nodeLineageTag": "2fd9ceb0-1d3e-5a40-9a7f-81d7583ebded",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 3781.7785851593094,
+            "y": 486.81780468244006
+          },
+          "nodeIndex": "Indicadores",
+          "nodeLineageTag": "03974f7a-72f3-546e-be01-08697e416659",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 319.09455099317847
+          },
+          "nodeIndex": "Ingreso",
+          "nodeLineageTag": "3b4619ab-137e-5e60-9be4-a6d54521c5c1",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1157.367000971632,
+            "y": -50
+          },
+          "nodeIndex": "Obligaciones",
+          "nodeLineageTag": "f655abe7-de11-5dfe-8bc4-ede2552569b5",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1486.2497251959007,
+            "y": 522.55748799014873
+          },
+          "nodeIndex": "Operadores",
+          "nodeLineageTag": "042c42ca-2cd1-5ed6-ba65-c5199954fd5c",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 335.05048106757408,
+            "y": 49.912124695484181
+          },
+          "nodeIndex": "Plan",
+          "nodeLineageTag": "a293826f-f2e2-5d21-af12-70ce1f6c4338",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4065.7785851593094,
+            "y": 474.81780468244006
+          },
+          "nodeIndex": "ReglasRevision",
+          "nodeLineageTag": "44372027-db87-5d02-9ca5-22d7d299ea0f",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 4349.7785851593089,
+            "y": 400.81780468244006
+          },
+          "nodeIndex": "ReglasTopes",
+          "nodeLineageTag": "9758e60c-3339-595f-8076-694b2e07307a",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1559.7785851593094,
+            "y": 751.63560936488
+          },
+          "nodeIndex": "Subastas",
+          "nodeLineageTag": "9c072496-a10e-5e90-9657-4e599b952c0d",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}

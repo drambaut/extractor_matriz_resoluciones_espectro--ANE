@@ -1,0 +1,325 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Modificatorias/Resolución 158 de 03 de febrero de 2011.pdf",
+ "nombre_archivo": "Resolución 158 de 03 de febrero de 2011.pdf",
+ "md5": "fe599c43ff14160a007ad694877f2493",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:47:50",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 34.5,
+  "tokens_entrada": 15274,
+  "tokens_salida": 3524,
+  "tokens_razonamiento": 5073,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000158 DE 2011",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000158",
+   "cita": "RESOLUCIÓN NÚMERO 000158 DE 2011",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2011-02-03",
+   "cita": "3 FEB. 2011",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se modifican las Resoluciones Nos. 3081 de 2009, 140 del 5 de febrero de 2010 y 983 del 18 de junio de 2010",
+   "cita": "Por medio de la cual se modifican las Resoluciones Nos. 3081 de 2009, 140 del 5 de febrero de 2010 y 983 del 18 de junio de 2010",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por medio de la cual se modifican las Resoluciones Nos. 3081 de 2009, 140 del 5 de febrero de 2010 y 983 del 18 de junio de 2010",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "AMPLIAR el plazo establecido en el artículo primero de la Resolución 983 de 2010, para la ejecución de la obligación de hacer",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de su ejecutoria",
+   "pagina": 4,
+   "ubicacion": "art. 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT No. 800.153.993-7",
+     "pagina": 5,
+     "ubicacion": "constancia de notificación"
+    },
+    "acto_relacionado": {
+     "valor": "3081/2009",
+     "cita": "Resolución No. 3081 del 24 de diciembre de 2009",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2011-09-16",
+     "cita": "quedo en firme el dia 16/09/2011 respecto al concesionario COMUNICACIÓN CELULAR S.A. COMGEL S.A.",
+     "pagina": 6,
+     "ubicacion": "constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3081",
+    "anio": "2009",
+    "relacion": "modifica",
+    "cita": "modifican las Resoluciones Nos. 3081 de 2009",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "140",
+    "anio": "2010",
+    "relacion": "modifica",
+    "cita": "140 del 5 de febrero de 2010",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "983",
+    "anio": "2010",
+    "relacion": "modifica",
+    "cita": "983 del 18 de junio de 2010",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "puesta en funcionamiento de las estaciones base Corralito y Santa Bárbara en el departamento del Casanare y La Gabarra de Norte de Santander",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "estaciones base Corralito y Santa Bárbara en el departamento del Casanare y La Gabarra de Norte de Santander",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ampliación en treinta (30) días calendario para la puesta en funcionamiento de las estaciones base Corralito y Santa Bárbara (Casanare) y La Gabarra (Norte de Santander).",
+     "cita": "AMPLIAR el plazo establecido en el artículo primero de la Resolución 983 de 2010, para la ejecución de la obligación de hacer que tiene la empresa COMUNICACIÓN CELULAR S.A. - COMCEL:S.A., en treinta (30) días calendario, para la puesta en funcionamiento de las estaciones base Corralito y Santa Bárbara en el departamento del Casanare y La Gabarra de Norte de Santander",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "3",
+     "cita": "estaciones base Corralito y Santa Bárbara en el departamento del Casanare y La Gabarra de Norte de Santander",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "estaciones base",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "treinta (30) días calendario",
+     "cita": "en treinta (30) días calendario",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "entregar en funcionamiento las estaciones base La Unión Peneya, Remolinos del Caguán y Santa Fé en Caquetá y Cachirrí - Suratá, en el departamento de Santander",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "estaciones base La Unión Peneya, Remolinos del Caguán y Santa Fé en Caquetá y Cachirrí - Suratá, en el departamento de Santander",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Término adicional de nueve (9) meses (hasta el 5 de septiembre de 2011) para entregar en funcionamiento las estaciones base La Unión Peneya, Remolinos del Caguán y Santa Fé en Caquetá y Cachirrí - Suratá en Santander, en sustitución de las localidades mencionadas en la parte motiva.",
+     "cita": "OTORGAR a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A., un término adicional de nueve (9) meses, para entregar en funcionamiento las estaciones base La Unión Peneya, Remolinos del Caguán y Santa Fé en Caquetá y Cachirrí - Suratá, en el departamento de Santander, segunda fase, el cual debe entenderse hasta el cinco (05) de septiembre de 2011, en sustitución de las localidades mencionadas en la parte motiva de esta resolución.",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "4",
+     "cita": "estaciones base La Unión Peneya, Remolinos del Caguán y Santa Fé en Caquetá y Cachirrí - Suratá, en el departamento de Santander",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "estaciones base",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "nueve (9) meses, el cual debe entenderse hasta el cinco (05) de septiembre de 2011",
+     "cita": "un término adicional de nueve (9) meses... el cual debe entenderse hasta el cinco (05) de septiembre de 2011",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "presentará un informe de cumplimiento para fase I y II de las localidades que no han sufrido modificación",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "presentará un informe de cumplimiento para fase I y II de las localidades que no han sufrido modificación",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Presentación de informe de cumplimiento para fase I y II de las localidades que no han sufrido modificación.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A, dentro de los treinta (30) días siguientes a la fecha de ejecutoria de la presente Resolución. presentará un informe de cumplimiento para fase I y II de las localidades que no han sufrido modificación",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "un informe de cumplimiento",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "un informe de cumplimiento",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "treinta (30) días siguientes a la fecha de ejecutoria de la presente Resolución",
+     "cita": "dentro de los treinta (30) días siguientes a la fecha de ejecutoria de la presente Resolución",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 000158 de 2011 modifica las Resoluciones 3081/2009, 140/2010 y 983/2010 ampliando plazos (30 días y 9 meses) y sustituyendo localidades para la puesta en funcionamiento de estaciones base de cobertura por parte de COMCEL S.A. No asigna ni modifica rangos de frecuencias. El acto quedó en firme el 16/09/2011 tras el desistimiento del recurso de reposición interpuso el operador.",
+  "dudas": []
+ }
+}

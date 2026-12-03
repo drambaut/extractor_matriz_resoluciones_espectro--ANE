@@ -1,0 +1,409 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/03_REN_2016/TIGO/Res 2080 de 30 de Junio 2018 Modifica 2106 de 2011 837 de 2016.pdf",
+ "nombre_archivo": "Res 2080 de 30 de Junio 2018 Modifica 2106 de 2011 837 de 2016.pdf",
+ "md5": "1d73c4e92ffc50f899e15d64bdac5220",
+ "paginas": 12,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:40:37",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 60.1,
+  "tokens_entrada": 22006,
+  "tokens_salida": 4321,
+  "tokens_razonamiento": 6736,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0002080 DE 2018",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0002080",
+   "cita": "RESOLUCIÓN NÚMERO 0002080 DE 2018",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-07-30",
+   "cita": "30 JUL 2018",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se MODIFICAN las Resoluciones 2106 de 2011 y 837 de 2016 mediante las cuales se otorgó y renovó un permiso para uso de espectro radioeléctrico de COLOMBIA MÓVIL S.A. E.S.P., identificada con NIT 830.114.921-1 (expedientes con código 12.301 y 12.337)",
+   "cita": "Por la cual se MODIFICAN las Resoluciones 2106 de 2011 y 837 de 2016 mediante las cuales se otorgó y renovó un permiso para uso de espectro radioeléctrico de COLOMBIA MÓVIL S.A. E.S.P., identificada con NIT 830.114.921-1 (expedientes con código 12.301 y 12.337)",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por la cual se MODIFICAN las Resoluciones 2106 de 2011 y 837 de 2016",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Frecuencias",
+   "cita": "se encuentra procedente acceder a la solicitud de modificar las frecuencias asignadas a COLOMBIA MÓVIL S.A. E.S.P., para permitir la reorganización de la banda de frecuencias de 1900 MHz",
+   "pagina": 7,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": "2018-07-01",
+   "cita": "La modificación de los artículos primero de la Resolución 2106 de 2011 y primero de la Resolución 837 de 2016 rige a partir del 1 de julio de 2018 para todos los efectos.",
+   "pagina": 9,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12301",
+     "cita": "(expedientes con código 12.301 y 12.337)",
+     "pagina": 3,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 3,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 3,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 3,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "2106/2011",
+     "cita": "MODIFÍCASE el articulo primero de la Resolución 2106 del 15 de septiembre de 2011",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2021-10-19",
+     "cita": "hasta el 19 de octubre de 2021.",
+     "pagina": 4,
+     "ubicacion": "considerandos"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "reorganización de la banda de 1900 MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "De 1887,5 MHz a 1890,0 MHz y de 1967,5 MHz a 1970,0 MHz.",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1887.5",
+       "cita": "De 1887,5 MHz a 1890,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1890.0",
+       "cita": "De 1887,5 MHz a 1890,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1967.5",
+       "cita": "y de 1967,5 MHz a 1970,0 MHz.",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1970.0",
+       "cita": "y de 1967,5 MHz a 1970,0 MHz.",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "cinco (5) MHz de espectro radioeléctrico",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   },
+   {
+    "expediente": {
+     "valor": "12337",
+     "cita": "(expedientes con código 12.301 y 12.337)",
+     "pagina": 3,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 3,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 3,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 3,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "837/2016",
+     "cita": "MODIFICASE el artículo primero de la, Resolución 837 del 19 de mayo de 2016",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2019-05-20",
+     "cita": "hasta el 20 de mayo de 2019 (inclusive).",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "reorganización de la banda de 1900 MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "de 1882,5 MHz a 1887,5 MHz y de 1962,5 MHz a 1967,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "1882.5",
+       "cita": "de 1882,5 MHz a 1887,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "1887.5",
+       "cita": "de 1882,5 MHz a 1887,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "1962.5",
+       "cita": "y de 1962,5 MHz a 1967,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "1967.5",
+       "cita": "y de 1962,5 MHz a 1967,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2106",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "MODIFÍCASE el articulo primero de la Resolución 2106 del 15 de septiembre de 2011",
+    "pagina": 9
+   },
+   {
+    "numero_acto": "837",
+    "anio": "2016",
+    "relacion": "modifica",
+    "cita": "MODIFICASE el artículo primero de la, Resolución 837 del 19 de mayo de 2016",
+    "pagina": 9
+   },
+   {
+    "numero_acto": "1403",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "mediante Resolución 1403 del 27 de junio de 2014 se inició una actuación administrativa tendiente a analizar las posibles alternativas que permitan el óptimo aprovechamiento del espectro radioeléctrico específicamente en la citada banda.",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "2068",
+    "anio": "2018",
+    "relacion": "citado",
+    "cita": "mediante Resolución 2068 del 30 de julio de 2018, el Ministerio de Tecnologías de la Información y las Comunicaciones, determinó dar por finalizada la actuación administrativa iniciada mediante Resolución 1403 de 2014",
+    "pagina": 6
+   },
+   {
+    "numero_acto": "598",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "asignados a COMUNICACIÓN CELULAR S.A. - COMCEL S.A. mediante la Resolución 598 de 2014",
+    "pagina": 7
+   },
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "asignados a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. mediante la Resolución 2105 de 2011",
+    "pagina": 7
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "ARTÍCULO QUINTO. GARANTÍAS.",
+     "pagina": 9,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "allegar el respectivo anexo modificatorio de la garantía correspondiente",
+     "pagina": 9,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Informar al garante sobre la expedición del acto administrativo y allegar el anexo modificatorio de la garantía dentro de los 30 días siguientes a la firmeza",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P. deberá informar al garante, sobre la expedición del presente acto administrativo y deberá allegar el respectivo anexo modificatorio de la garantía correspondiente dentro de los treinta (30) días siguientes a la firmeza del presente acto.",
+     "pagina": 9,
+     "ubicacion": "art. 5"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "dentro de los treinta (30) días siguientes a la firmeza del presente acto",
+     "cita": "dentro de los treinta (30) días siguientes a la firmeza del presente acto.",
+     "pagina": 9,
+     "ubicacion": "art. 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 0002080 de 2018 modifica los rangos de frecuencia asignados a Colombia Móvil S.A. E.S.P. en los permisos de los expedientes 12301 y 12337 (Resoluciones 2106 de 2011 y 837 de 2016) para viabilizar la reorganización voluntaria de la banda de 1900 MHz. Las modificaciones rigen a partir del 1 de julio de 2018 para todos los efectos. No modifica el plazo de vigencia de los permisos ni establece valores de contraprestación.",
+  "dudas": []
+ }
+}

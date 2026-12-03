@@ -1,0 +1,323 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/TIGO/10_Res_1934 de 5 de agosto de 2019.pdf",
+ "nombre_archivo": "10_Res_1934 de 5 de agosto de 2019.pdf",
+ "md5": "1719d6721970c0a9768d0f6b63cbc0c6",
+ "paginas": 46,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:36:57",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 23.4,
+  "tokens_entrada": 51059,
+  "tokens_salida": 3246,
+  "tokens_razonamiento": 2246,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.8,
+  "completas": [
+   1,
+   2,
+   42,
+   43,
+   44,
+   45,
+   46
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 001934 DE 2019",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "001934",
+   "cita": "001934",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-08-05",
+   "cita": "5 AGO 2019",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MOVIL S.A. ESP, NIT 830.114.921-1, contra la Resolución 1226 del 20 de mayo de 2019",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MOVIL S.A. ESP, NIT 830.114.921-1, contra la Resolución 1226 del 20 de mayo de 2019",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "ARTÍCULO PRIMERO. Admitir el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP, con NIT. 830114921-1, contra de la Resolución 1226 del 20 de mayo de 2019",
+   "pagina": 42,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Varios cambios del permiso",
+   "cita": "que se MODIFIQUE parcialmente la Resolución, específicamente en sus artículos segundo, tercero quinto séptimo y los Anexos 1 y 2",
+   "pagina": 17,
+   "ubicacion": "Considerandos, p. 17"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO SÉPTIMO - La presente Resolución rige a partir de, la fecha de su firmeza.",
+   "pagina": 46,
+   "ubicacion": "art. 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "valor total de la contraprestación económica fijado en dólares americanos, para efecto de poder convertirlos en pesos colombianos",
+   "pagina": 29,
+   "ubicacion": "Considerandos, p. 29"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "Como mínimo, el setenta por ciento (70%) del valor total de la contraprestación económica, será pagado a favor del Fondo de Tecnologías de la Información y las Comunicaciones",
+   "pagina": 42,
+   "ubicacion": "art. 2, numeral 2.1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": "Hasta el treinta por ciento (30%) del valor total de la contraprestación económica, será pagado mediante el cumplimiento de obligaciones de hacer",
+   "pagina": 42,
+   "ubicacion": "art. 3, numeral 2.2"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12337",
+     "cita": "Fe de Erratas: Para todos los efectos, se corrige el número del Expediente, cuyo Código quedará así: 12337.",
+     "pagina": 46,
+     "ubicacion": "Fe de Erratas"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MOVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MOVIL S.A. ESP",
+     "cita": "COLOMBIA MOVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "1226/2019",
+     "cita": "contra la Resolución 1226 del 20 de mayo de 2019",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2019-05-21",
+     "cita": "desde el 21 de mayo de 2019 hasta el 20 de mayo de 2029 (inclusive)",
+     "pagina": 2,
+     "ubicacion": "Considerandos, p. 2"
+    },
+    "fin_permiso": {
+     "valor": "2029-05-20",
+     "cita": "desde el 21 de mayo de 2019 hasta el 20 de mayo de 2029 (inclusive)",
+     "pagina": 2,
+     "ubicacion": "Considerandos, p. 2"
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "renovar por el término de diez (10) años el permiso otorgado a COLOMBIA MOVIL S.A. ESP",
+     "pagina": 2,
+     "ubicacion": "Considerandos, p. 2"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en las bandas de frecuencia 1882,5 MHz a 1887,5 y 1962,5 a 1967, 5 MHz, destinadas a la prestación del servicio móvil terrestre IMT",
+       "pagina": 2,
+       "ubicacion": "Considerandos, p. 2"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Frecuencias solicitadas: 1882,5 a 1887,5 MHz pareados con 1962,5 a 1967,5 MHz",
+       "pagina": 26,
+       "ubicacion": "Considerandos, p. 26"
+      },
+      "inferior_1_mhz": {
+       "valor": "1882.5",
+       "cita": "1882,5 a 1887,5 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos, p. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "1887.5",
+       "cita": "1882,5 a 1887,5 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos, p. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "1962.5",
+       "cita": "1962,5 a 1967, 5 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos, p. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "1967.5",
+       "cita": "1962,5 a 1967, 5 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos, p. 2"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "diez (10) MHZ.",
+       "pagina": 26,
+       "ubicacion": "Considerandos, p. 26"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1226",
+    "anio": "2019",
+    "relacion": "resuelve recurso contra",
+    "cita": "contra la Resolución 1226 del 20 de mayo de 2019",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "443",
+    "anio": "2010",
+    "relacion": "permiso original",
+    "cita": "mediante la Resolución 443 del 16 de abril de 2010",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2080",
+    "anio": "2018",
+    "relacion": "citado",
+    "cita": "establece la Resolución 2080 del 30 de julio de 2018",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT en las localidades seleccionadas",
+     "pagina": 42,
+     "ubicacion": "art. 3, numeral 2.2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en las localidades seleccionadas por COLOMBIA MÓVIL S.A ESP del listado del ANEXO No. 1",
+     "pagina": 42,
+     "ubicacion": "art. 3, numeral 2.2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1226/2019] Cobertura en 45 localidades seleccionadas del Anexo 1. Se reconoce un valor de hasta $1.616.079.631 por localidad.",
+     "cita": "Las localidades seleccionadas por COLOMBIA MOVIL S.A ESP deberán contemplar al menos una localidad por departamento, completando mínimo cuarenta y cinco (45) localidades",
+     "pagina": 42,
+     "ubicacion": "art. 3, numeral 2.2"
+    },
+    "cantidad_comprometida": {
+     "valor": "45",
+     "cita": "completando mínimo cuarenta y cinco (45) localidades",
+     "pagina": 42,
+     "ubicacion": "art. 3, numeral 2.2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "cuarenta y cinco (45) localidades",
+     "pagina": 42,
+     "ubicacion": "art. 3, numeral 2.2"
+    },
+    "plazo_segun_acto": {
+     "valor": "20 meses",
+     "cita": "deberá darse dentro de los veinte (20) meses contados a partir de la firmeza del presente acto administrativo",
+     "pagina": 43,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "será hasta de MIL SEISCIENTOS DIECISÉIS MILLONES SETENTA Y NUEVE MIL SEISCIENTOS TREINTA Y UN PESOS M/CTE ($ 1.616.079.631.00)",
+     "pagina": 43,
+     "ubicacion": "art. 3, parágrafo 1"
+    },
+    "paginas_tabla": "44-46"
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición de Tigo contra la renovación de 1900 MHz (Res. 1226/2019). Modifica el esquema de pagos pecuniarios ampliando el plazo a 10 cuotas anuales y ajusta el cronograma de obligaciones de hacer para 45 localidades, fijando un valor máximo de $1.616 millones por localidad. Mantiene el permiso por 10 años (2019-2029) y confirma el expediente 12337 en fe de erratas.",
+  "dudas": [
+   "No se especifica el valor total de la contraprestación en COP, ya que se fijó originalmente en dólares.",
+   "La fecha de ejecutoria no consta en el documento y depende de la firmeza posterior."
+  ]
+ }
+}

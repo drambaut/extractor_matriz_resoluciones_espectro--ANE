@@ -1,0 +1,111 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/RESOLUCIÓN GENERAL/818 - 2013.pdf",
+ "nombre_archivo": "818 - 2013.pdf",
+ "md5": "d5cefc0258c5bd72f4e8f71b4643cd3b",
+ "paginas": 3,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:44:12",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 13.0,
+  "tokens_entrada": 12762,
+  "tokens_salida": 1067,
+  "tokens_razonamiento": 1588,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": true,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000818 DE 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000818",
+   "cita": "000818",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-04-12",
+   "cita": "12 ABR 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución 449 de 2013, mediante la cual se establecen los requisitos y el procedimiento para otorgar permisos para el uso de hasta 225 MHz de espectro radioeléctrico en las bandas de 1.850 MHz a 1.990 MHz, 1.710 MHz a 1.755 MHz pareada con 2.110 MHz a 2.155 MHz y 2.500 MHz a 2.690 MHz para la operación y prestación del servicio móvil terrestre",
+   "cita": "Por la cual se modifica la Resolución 449 de 2013, mediante la cual se establecen los requisitos y el procedimiento para otorgar permisos para el uso de hasta 225 MHz de espectro radioeléctrico en las bandas de 1.850 MHz a 1.990 MHz, 1.710 MHz a 1.755 MHz pareada con 2.110 MHz a 2.155 MHz y 2.500 MHz a 2.690 MHz para la operación y prestación del servicio móvil terrestre",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "La presente Resolución tiene por objeto modificar el coronograma previsto en el artículo 20 de la Resolución 449 de 2013",
+   "pagina": 1,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ampliando el plazo para presentación de solicitudes de participación.",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de su publicación en el Diario Oficial.",
+   "pagina": 3,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [],
+  "actos_relacionados": [
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "La presente Resolución tiene por objeto modificar el coronograma previsto en el artículo 20 de la Resolución 449 de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Acto de carácter general que modifica el cronograma del proceso de subasta de espectro de 2013 (Resolución 449/2013). Amplía la fecha de presentación de solicitudes al 06/05/2013. No asigna permisos individuales ni frecuencias a operadores en este acto.",
+  "dudas": []
+ }
+}

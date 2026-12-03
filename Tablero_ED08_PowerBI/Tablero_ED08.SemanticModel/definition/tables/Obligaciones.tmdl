@@ -1,0 +1,77 @@
+table Obligaciones
+	lineageTag: f655abe7-de11-5dfe-8bc4-ede2552569b5
+
+	column id_obligacion
+		dataType: string
+		lineageTag: 748a0506-8b16-5edb-b8e4-70fb5e108225
+		summarizeBy: none
+		sourceColumn: id_obligacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_acto
+		dataType: string
+		lineageTag: 9efd94ec-eeb9-580d-8919-656048dc037b
+		summarizeBy: none
+		sourceColumn: id_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_obligacion
+		dataType: string
+		lineageTag: 2f8b21f3-0027-5b6f-909c-28a31606b1c9
+		summarizeBy: none
+		sourceColumn: tipo_obligacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column objeto_obligacion
+		dataType: string
+		lineageTag: 721e1c6f-488c-5901-b616-22a4311ff3cc
+		summarizeBy: none
+		sourceColumn: objeto_obligacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column cantidad_comprometida
+		dataType: double
+		formatString: #,0
+		lineageTag: f820ec7a-61e3-5704-85c3-5ba28b30a447
+		summarizeBy: none
+		sourceColumn: cantidad_comprometida
+
+		annotation SummarizationSetBy = Automatic
+
+	column unidad
+		dataType: string
+		lineageTag: 532dc110-547b-5064-b2fb-360dd7c8948b
+		summarizeBy: none
+		sourceColumn: unidad
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_obligacion_cop
+		dataType: double
+		formatString: #,0
+		lineageTag: c69646a2-aada-5a7e-9ca9-71fa807a410d
+		summarizeBy: none
+		sourceColumn: valor_obligacion_cop
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Obligaciones = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents(RutaMatriz), true, true),
+				    Hoja = Origen{[Item="02_Obligaciones_Hacer",Kind="Sheet"]}[Data],
+				    Columnas = Table.SelectColumns(Hoja, {"id_obligacion","id_acto","tipo_obligacion","objeto_obligacion","cantidad_comprometida","unidad","valor_obligacion_cop"}, MissingField.UseNull),
+				    Vacios = Table.ReplaceValue(Columnas, "", null, Replacer.ReplaceValue, Table.ColumnNames(Columnas)),
+				    ConDatos = Table.SelectRows(Vacios, each [id_obligacion] <> null),
+				    Tipos = Table.TransformColumnTypes(ConDatos, {{"id_obligacion", type text}, {"id_acto", type text}, {"tipo_obligacion", type text}, {"objeto_obligacion", type text}, {"cantidad_comprometida", type number}, {"unidad", type text}, {"valor_obligacion_cop", type number}}, "en-US"),
+				    Limpio = Table.TransformColumns(Tipos, {{"id_acto", Text.Trim, type text}})
+				in
+				    Limpio
+
+	annotation PBI_ResultType = Table
+

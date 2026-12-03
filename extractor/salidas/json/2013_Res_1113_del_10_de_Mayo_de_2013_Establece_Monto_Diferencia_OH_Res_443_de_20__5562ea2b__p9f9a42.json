@@ -1,0 +1,267 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/02_ASIGDIR_2010/TIGO/2013 Res 1113 del 10 de Mayo de 2013 Establece Monto Diferencia OH Res 443 de 2010.pdf",
+ "nombre_archivo": "2013 Res 1113 del 10 de Mayo de 2013 Establece Monto Diferencia OH Res 443 de 2010.pdf",
+ "md5": "5562ea2b5a4f6ab4a118432482d9554c",
+ "paginas": 44,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:39:46",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 49.8,
+  "tokens_entrada": 24248,
+  "tokens_salida": 1751,
+  "tokens_razonamiento": 6617,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.538,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   23
+  ],
+  "extracto": [],
+  "omitidas": [
+   6,
+   22,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NúMERo 1113 DE",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "1113",
+   "cita": "RESOLUCIÓN NúMERo 1113 DE",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-05-10",
+   "cita": "10 MAY 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se establece el monto de la diferencia por concepto de obligaciones de dar y de hacer en el marco de la Resolución 443 de 2010",
+   "cita": "Por medio de la cual se establece el monto de la diferencia por concepto de obligaciones de dar y de hacer en el marco de la Resolución 443 de 2010",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Establecer el monto de la diferencia por concepto de obligaciones de dar y de hacer en el marco de la Resolución 443 de 2010. en la suma de SEIS MIL NOVECIENTOS OCHENTA Y TRES MILLONES DOSCIENTOS DIEZ MIL TRESCIENTOS OCHENTA Y CUATRO PESOS M/CTE ($6.983.210.384)",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "Establecer el monto de la diferencia por concepto de obligaciones de dar y de hacer en el marco de la Resolución 443 de 2010. en la suma de SEIS MIL NOVECIENTOS OCHENTA Y TRES MILLONES DOSCIENTOS DIEZ MIL TRESCIENTOS OCHENTA Y CUATRO PESOS M/CTE ($6.983.210.384)",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2013-05-10",
+   "cita": "ARTICULO TERCERO. VIGENCIA. La presente Resolución rige a partir de la fecha de su expedición.",
+   "pagina": 4,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "6983210384",
+   "cita": "Establecer el monto de la diferencia por concepto de obligaciones de dar y de hacer en el marco de la Resolución 443 de 2010. en la suma de SEIS MIL NOVECIENTOS OCHENTA Y TRES MILLONES DOSCIENTOS DIEZ MIL TRESCIENTOS OCHENTA Y CUATRO PESOS M/CTE ($6.983.210.384)",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "6983210384",
+   "cita": "los cuales deberá pagar COLOMBIA MÓVIL S.A. ESP al Fondo de Tecnologias de la Información y las Comunicaciones dentro de los tres (3) días hábiles siguientes a la notificación de la",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11079",
+     "cita": "Expediente 11079",
+     "pagina": 4,
+     "ubicacion": "al final"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT. No. 830.114.921-1",
+     "pagina": 5,
+     "ubicacion": "constancia de notificación"
+    },
+    "acto_relacionado": {
+     "valor": "443/2010",
+     "cita": "Resolución 443 de 2010",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "443",
+    "anio": "2010",
+    "relacion": "modifica",
+    "cita": "Resolución 443 del 16 de abril de 2010",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "511",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "Resolución 511 de 2010",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "objeto_obligacion": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "descripcion_obligacion": {
+     "valor": "Pago en dinero al FONTIC del saldo no ejecutado de la obligación de hacer de la Resolución 443 de 2010, indexado con tasa TES promedio (5,22% EA).",
+     "cita": "los cuales deberá pagar COLOMBIA MÓVIL S.A. ESP al Fondo de Tecnologias de la Información y las Comunicaciones dentro de los tres (3) días hábiles siguientes a la notificación de la presente Resolución.",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "dentro de los tres (3) días hábiles siguientes a la notificación de la presente Resolución",
+     "cita": "dentro de los tres (3) días hábiles siguientes a la notificación de la presente Resolución.",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": "6983210384",
+     "cita": "SEIS MIL NOVECIENTOS OCHENTA Y TRES MILLONES DOSCIENTOS DIEZ MIL TRESCIENTOS OCHENTA Y CUATRO PESOS M/CTE ($6.983.210.384)",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 1113 de 2013 establece el saldo pendiente por concepto de la contraprestación del permiso de espectro otorgado mediante la Resolución 443 de 2010 a Colombia Móvil S.A. ESP. Determina que el valor no invertido en obligaciones de hacer ($6.087.833.348 COP) debe indexarse con la tasa promedio de TES (5,22% EA) alcanzando un total a pagar en dinero de $6.983.210.384 COP al FONTIC dentro de los 3 días hábiles siguientes a la notificación. No modifica frecuencias ni plazos del permiso.",
+  "dudas": [
+   "No se adjunta constancia de firmeza propia de este acto administrativo, únicamente consta la notificación personal realizada el 14 de mayo de 2013."
+  ]
+ }
+}

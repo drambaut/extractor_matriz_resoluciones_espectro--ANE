@@ -1,0 +1,557 @@
+{
+ "archivo": "../Datos/09_2023_Subasta_5G/SUB2023/UT TIGO_MOVISTAR/Resolución 00497 de 2024 - UT 3500.pdf",
+ "nombre_archivo": "Resolución 00497 de 2024 - UT 3500.pdf",
+ "md5": "31df5ad43d4e01c119ed7b2a8237a6c6",
+ "paginas": 115,
+ "escaneado": false,
+ "procesado": "2026-11-24T09:04:38",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 38.8,
+  "tokens_entrada": 61586,
+  "tokens_salida": 5422,
+  "tokens_razonamiento": 2921,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.47,
+  "completas": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   43,
+   44,
+   45,
+   46,
+   47
+  ],
+  "extracto": [
+   3,
+   4,
+   5
+  ],
+  "omitidas": [
+   42,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00497 DEL 23 DE FEBRERO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "00497",
+   "cita": "RESOLUCIÓN NÚMERO 00497 DEL 23 DE FEBRERO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-02-23",
+   "cita": "Dada en Bogotá D.C., a los veintitrés (23) días de febrero de 2024",
+   "pagina": 30,
+   "ubicacion": "pie de firma"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga un permiso para uso del espectro radioeléctrico a UNIÓN TEMPORAL COLOMBIA MÓVIL S.A. ESP – COLOMBIA TELECOMUNICACIONES S.A. ESP BIC con NIT 901.787.737-5",
+   "cita": "“Por medio de la cual se otorga un permiso para uso del espectro radioeléctrico a UNIÓN TEMPORAL COLOMBIA \r\nMÓVIL S.A. ESP – COLOMBIA TELECOMUNICACIONES S.A. ESP BIC con \r\nNIT 901.787.737-5”",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "Otorgar permiso de uso del espectro a nivel nacional a la UNIÓN TEMPORAL COLOMBIA MÓVIL S.A. ESP – COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar permiso de uso del espectro a nivel nacional a la UNIÓN TEMPORAL COLOMBIA MÓVIL S.A. ESP – COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "El presente acto administrativo entra en vigencia a partir de su firmeza",
+   "pagina": 30,
+   "ubicacion": "art. 25"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28282 del 21/02/2024",
+   "cita": "Cuadro de Características Técnicas de la Red – CCTR No. 28282 de 21 de febrero \r\nde 2024",
+   "pagina": 6,
+   "ubicacion": "art. 1 parágrafo"
+  },
+  "contraprestacion_total_cop": {
+   "valor": "318306000000",
+   "cita": "equivale a la suma de TRESCIENTOS DIECIOCHO MIL TRESCIENTOS SEIS MILLONES DE \r\nPESOS M/CTE. ($318,306,000,000.00)",
+   "pagina": 8,
+   "ubicacion": "art. 3"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "249178306604.47",
+   "cita": "La suma de DOSCIENTOS CUARENTA Y NUEVE MIL CIENTO SETENTA Y \r\nOCHO MILLONES TRESCIENTOS SEIS MIL SEISCIENTOS CUATRO PESOS CON CUARENTA Y \r\nSIETE CENTAVOS M/CTE. ($249,178,306,604.47) será pagado como contraprestación pecuniaria.",
+   "pagina": 8,
+   "ubicacion": "art. 3.1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "69127693395.53",
+   "cita": "corresponderá al valor de SESENTA Y NUEVE \r\nMIL CIENTO VEINTISIETE MILLONES SEISCIENTOS NOVENTA Y TRES MIL TRESCIENTOS NOVENTA Y \r\nCINCO PESOS CON CINCUENTA Y TRES CENTAVOS M/CTE. ($69,127,693,395.53)",
+   "pagina": 9,
+   "ubicacion": "art. 3.2"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "91000001",
+     "cita": "asignándole el expediente con código 91000001",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "UT TIGO-MOVISTAR",
+     "cita": "UNIÓN TEMPORAL COLOMBIA MÓVIL S.A. ESP – COLOMBIA \r\nTELECOMUNICACIONES S.A. ESP BIC (en adelante, UNIÓN TEMPORAL TIGO – MOVISTAR)",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "UNIÓN TEMPORAL COLOMBIA MÓVIL S.A. ESP – COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "cita": "UNIÓN TEMPORAL COLOMBIA MÓVIL S.A. ESP – COLOMBIA \r\nTELECOMUNICACIONES S.A. ESP BIC",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "901.787.737-5",
+     "cita": "identificada con NIT 901.787.737-5",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "3947/2023",
+     "cita": "reglado por la Resolución MinTIC 3947 de 2023 modificada por las Resoluciones 4138, 4185 y 4806 del mismo año, y que después de \r\nparticipar en el proceso de subasta mencionado resultó asignatario",
+     "pagina": 6,
+     "ubicacion": "antecedentes"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "contados a partir de la firmeza del presente acto \r\nadministrativo",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": "por el término de veinte (20) años, contados a partir de la firmeza",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "veinte (20) años",
+     "cita": "por el término de veinte (20) años, contados a partir de la firmeza del presente acto \r\nadministrativo",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "3500 MHz",
+       "cita": "en la banda de 3500 MHz",
+       "pagina": 2,
+       "ubicacion": "antecedentes"
+      },
+      "duplexacion": {
+       "valor": "TDD",
+       "cita": "solo podrá emplear la técnica de comunicación de espectro \r\nno pareado (TDD - Duplexación por División de Tiempo) en la banda de 3500 MHz.",
+       "pagina": 15,
+       "ubicacion": "art. 9.a"
+      },
+      "inferior_1_mhz": {
+       "valor": "3540",
+       "cita": "en el rango de frecuencias 3540 MHz a 3620 MHz.",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "3620",
+       "cita": "en el rango de frecuencias 3540 MHz a 3620 MHz.",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": "80",
+       "cita": "un (1) \r\nbloque de ochenta (80) MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "Otorgar permiso de uso del espectro a nivel nacional",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Todo el territorio nacional",
+       "cita": "a nivel nacional",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3947",
+    "anio": "2023",
+    "relacion": "permiso original",
+    "cita": "Resolución MinTIC 3947 de 2023, modificada por las Resoluciones 4138, 4185 y 4806 del mismo año, “Por la cual se declara la apertura... para participar en el proceso de selección objetiva mediante el mecanismo de subasta",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "4138",
+    "anio": "2023",
+    "relacion": "modifica",
+    "cita": "Resoluciones 4138, 4185 y 4806 del mismo año",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "4185",
+    "anio": "2023",
+    "relacion": "modifica",
+    "cita": "Resoluciones 4138, 4185 y 4806 del mismo año",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "4806",
+    "anio": "2023",
+    "relacion": "modifica",
+    "cita": "Resoluciones 4138, 4185 y 4806 del mismo año",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "Obligaciones de hacer en carreteras primarias",
+     "pagina": 31,
+     "ubicacion": "Anexo I, Tabla 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera primaria",
+     "cita": "carreteras primarias del bloque base uno (1) banda de 3500 MHz",
+     "pagina": 31,
+     "ubicacion": "Anexo I, Tabla 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue de estaciones base (aprox. 16 EB) en 6 sectores de carreteras primarias para tecnología 4G o superior.",
+     "cita": "deberá prestar cobertura del servicio móvil terrestre IMT en tecnología 4G o superior en las carreteras asignadas",
+     "pagina": 10,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "6",
+     "cita": "6 / 16",
+     "pagina": 32,
+     "ubicacion": "Anexo I, Tabla 3"
+    },
+    "unidad": {
+     "valor": "Secciones de carretera",
+     "cita": "secciones hace referencia a los segmentos de carretera que se van a intervenir",
+     "pagina": 32,
+     "ubicacion": "Anexo I, Tabla 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "Dieciocho (18) meses",
+     "cita": "Dieciocho (18) meses contado a partir de la firmeza del acto \r\nadministrativo",
+     "pagina": 32,
+     "ubicacion": "Anexo I, Tabla 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": "16951430256",
+     "cita": "Suma de los valores en la columna 'Valor a reconocer ($)' de la Tabla 1 del Anexo I",
+     "pagina": 31,
+     "ubicacion": "Anexo I, Tabla 1"
+    },
+    "paginas_tabla": "31"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "Obligaciones de hacer en carreteras secundarias",
+     "pagina": 31,
+     "ubicacion": "Anexo I, Tabla 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera secundaria",
+     "cita": "carreteras secundarias del bloque base uno (1) banda de 3500 MHz",
+     "pagina": 31,
+     "ubicacion": "Anexo I, Tabla 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue de estaciones base (aprox. 16 EB) en 8 sectores de carreteras secundarias para tecnología 4G o superior.",
+     "cita": "deberá prestar cobertura del servicio móvil terrestre IMT en tecnología 4G o superior en las carreteras asignadas",
+     "pagina": 10,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "8",
+     "cita": "8 / 16",
+     "pagina": 32,
+     "ubicacion": "Anexo I, Tabla 3"
+    },
+    "unidad": {
+     "valor": "Secciones de carretera",
+     "cita": "secciones hace referencia a los segmentos de carretera que se van a intervenir",
+     "pagina": 32,
+     "ubicacion": "Anexo I, Tabla 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "Dieciocho (18) meses",
+     "cita": "Dieciocho (18) meses contado a partir de la firmeza del acto \r\nadministrativo",
+     "pagina": 32,
+     "ubicacion": "Anexo I, Tabla 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": "17903258207",
+     "cita": "Suma de los valores en la columna 'Valor a reconocer ($)' de la Tabla 2 del Anexo I",
+     "pagina": 31,
+     "ubicacion": "Anexo I, Tabla 2"
+    },
+    "paginas_tabla": "31"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "prestación del servicio de acceso a Internet a doscientas diecisiete (217) \r\nInstituciones Educativas.",
+     "pagina": 2,
+     "ubicacion": "antecedentes"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "en las sedes de las Instituciones Educativas listadas en el archivo de Excel \r\n“Obligaciones_hacer_Subasta5G_Bloque1_3500MHz”",
+     "pagina": 11,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue de fibra óptica y prestación de servicio de acceso a internet por 20 años a 217 sedes educativas.",
+     "cita": "deberá prestar el servicio de acceso a Internet conectado por medio de \r\nfibra óptica en las sedes de las Instituciones Educativas",
+     "pagina": 11,
+     "ubicacion": "art. 5"
+    },
+    "cantidad_comprometida": {
+     "valor": "217",
+     "cita": "prestación del servicio de acceso a Internet a doscientas diecisiete (217) \r\nInstituciones Educativas.",
+     "pagina": 2,
+     "ubicacion": "antecedentes"
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "en las sedes de las Instituciones Educativas",
+     "pagina": 11,
+     "ubicacion": "art. 5"
+    },
+    "plazo_segun_acto": {
+     "valor": "Meta 3: mes 24",
+     "cita": "Meta 3: 40% en el \r\nmes 24 a partir de la \r\nfirmeza",
+     "pagina": 45,
+     "ubicacion": "Anexo II, Cronograma"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "Los valores se encuentran en el archivo de Excel “Obligaciones_hacer_Subasta5G_Bloque1_3500MHz”",
+     "pagina": 12,
+     "ubicacion": "art. 5"
+    },
+    "paginas_tabla": "41-43"
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Mitigación de interferencias",
+     "cita": "obligaciones de protección al servicio fijo satelital",
+     "pagina": 4,
+     "ubicacion": "antecedentes"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "estaciones terrenas satelitales",
+     "pagina": 16,
+     "ubicacion": "art. 9.g"
+    },
+    "descripcion_obligacion": {
+     "valor": "Suministro de filtros RF para proteger estaciones terrenas satelitales.",
+     "cita": "asegurar la provisión, por \r\nuna única vez, de un filtro RF externo al LNB",
+     "pagina": 16,
+     "ubicacion": "art. 9.g"
+    },
+    "cantidad_comprometida": {
+     "valor": "282",
+     "cita": "TOTAL FILTROS 282",
+     "pagina": 16,
+     "ubicacion": "art. 9.g table"
+    },
+    "unidad": {
+     "valor": "Filtros",
+     "cita": "TIPO DE FILTRO",
+     "pagina": 16,
+     "ubicacion": "art. 9.g table"
+    },
+    "plazo_segun_acto": {
+     "valor": "2024-04-30",
+     "cita": "a más tardar el 30 de abril de 2024",
+     "pagina": 16,
+     "ubicacion": "art. 9.g"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto otorga un permiso nacional en la banda de 3500 MHz a la UT TIGO-MOVISTAR tras la subasta 5G. Asigna un bloque de 80 MHz (3540-3620 MHz) por 20 años desde su firmeza. La contraprestación total de $318 mil millones se divide en un 78% pecuniario y un 22% en obligaciones de hacer (carreteras y escuelas). No establece fecha de firmeza ni vencimiento exacto, ya que dependen de la ejecutoria.",
+  "dudas": [
+   "La fecha de ejecutoria no consta en el documento, por lo que las fechas de inicio y fin del permiso no se pueden calcular.",
+   "El valor discriminado de las obligaciones de hacer para las sedes educativas remite a un archivo Excel externo no adjunto en su totalidad.",
+   "Las tablas del Anexo II solo listan ramales y valores parciales; la suma total de OH ($69.127.693.395,53) debe verificarse contra el anexo completo."
+  ]
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 208 2024-01-25 Claro.pdf",
+ "nombre_archivo": "Res 208 2024-01-25 Claro.pdf",
+ "md5": "ea958bd41a0e0280b4be70a4e573c1c4",
+ "paginas": 15,
+ "escaneado": false,
+ "procesado": "2026-11-19T16:29:12",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 22.3,
+  "tokens_entrada": 29498,
+  "tokens_salida": 2798,
+  "tokens_razonamiento": 2914,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.879,
+  "completas": [
+   1,
+   2,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "omitidas": [
+   15
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00208 DEL 25 DE ENERO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "00208",
+   "cita": "RESOLUCIÓN NÚMERO 00208 DEL 25 DE ENERO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-01-25",
+   "cita": "Dada en Bogotá, D. C., a los 25 días de enero de 2024.",
+   "pagina": 13,
+   "ubicacion": "Firma"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de COMUNICACIÓN CELULAR S.A. COMCEL S.A., con NIT 800.153.993-7 asignadas mediante la Resolución Número 331 del 20 de febrero de 2020",
+   "cita": "“Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de COMUNICACIÓN CELULAR S.A. COMCEL S.A., con NIT 800.153.993-7 asignadas mediante la Resolución Número 331 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "reconocen unas obligaciones de ampliación de cobertura a cargo de COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "reconoce el cumplimiento por parte de COMUNICACIÓN CELULAR S.A. COMCEL S.A., con NIT 800.153.993-7, de las siguientes obligaciones de ampliación de cobertura",
+   "pagina": 9,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "46373833131",
+   "cita": "el valor reconocido por cumplimiento de las obligaciones de ampliación de cobertura a la fecha corresponde al monto de CUARENTA Y SEIS MIL TRESCIENTOS SETENTA Y TRES MILLONES OCHOCIENTOS TREINTA Y TRES MIL CIENTO TREINTA Y UN PESOS ($ 46.373.833.131 COP).",
+   "pagina": 13,
+   "ubicacion": "art. 1"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente: 99000004",
+     "pagina": 13,
+     "ubicacion": "Notificación"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "331/2020",
+     "cita": "asignadas mediante la Resolución Número 331 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2020-05-29",
+     "cita": "la fecha inicial de vigencia del permiso concedido se contabiliza a partir de los veintinueve (29) días del mes de mayo del año (2020)",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "veinte (20) años",
+     "cita": "por un término de veinte (20) años, contados desde la aprobación de las garantías de cumplimiento y de responsabilidad civil extracontractual, y el pago inicial",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "en la banda de 700 MHz",
+       "pagina": 8,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "en el rango de frecuencias de 733 MHz a 743 MHz pareada con 788 MHz a 798 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "733",
+       "cita": "733 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "743",
+       "cita": "743 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "788",
+       "cita": "788 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "798",
+       "cita": "798 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "un (1) bloque de veinte (20) MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "asignadas mediante la Resolución Número 331 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de ampliación de cobertura",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "ampliación de cobertura en ciento treinta y ocho (138) localidades",
+     "pagina": 4,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento del cumplimiento de 138 localidades de ampliación de cobertura correspondientes a los años 1, 2 y 3 del despliegue asignado en la subasta de 700 MHz.",
+     "cita": "se han ejecutado y verificado un total de ciento treinta y ocho (138) localidades distribuidas de la siguiente manera: [...] reconoce el cumplimiento por parte de COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "138",
+     "cita": "total de ciento treinta y ocho (138) localidades",
+     "pagina": 4,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 4,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "46373833131",
+     "cita": "monto de CUARENTA Y SEIS MIL TRESCIENTOS SETENTA Y TRES MILLONES OCHOCIENTOS TREINTA Y TRES MIL CIENTO TREINTA Y UN PESOS ($ 46.373.833.131 COP).",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": "9-12"
+   }
+  ],
+  "observaciones": "El acto reconoce el cumplimiento de 138 localidades de ampliación de cobertura del permiso de 700 MHz de CLARO (Resolución 331 de 2020). El monto total reconocido es de $46.373.833.131 COP, sumando CAPEX ($36.750.741.523) y OPEX ($9.623.091.608). No modifica frecuencias ni el plazo del permiso original.",
+  "dudas": [
+   "No se encontró mención expresa a un Cuadro de Características Técnicas de Red (CCTR) propio de este acto."
+  ]
+ }
+}

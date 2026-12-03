@@ -1,0 +1,271 @@
+{
+ "archivo": "../Datos/10_2024_2025_Otros/01_REN_2024/MOVISTAR AWS/Resolución número 05070 de 2024.pdf",
+ "nombre_archivo": "Resolución número 05070 de 2024.pdf",
+ "md5": "854a53603aa597223078da1addb68809",
+ "paginas": 24,
+ "escaneado": false,
+ "procesado": "2026-11-12T15:28:56",
+ "version_instrucciones": "3524ee",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 23.0,
+  "tokens_entrada": 33602,
+  "tokens_salida": 2876,
+  "tokens_razonamiento": 2870,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 05070 DEL 05 DE DICIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "05070",
+   "cita": "RESOLUCIÓN NÚMERO 05070",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-12-05",
+   "cita": "05 DE DICIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve una solicitud de ampliación de plazos y modificación de condiciones para el cumplimiento de obligaciones a cargo de COLOMBIA TELECOMUNICACIONES S.A. ESP BIC con NIT 830.122.566-1, derivadas de la Resolución MinTIC 1053 de 2024, modificada por la Resolución MinTIC 3046 de 2024",
+   "cita": "“Por la cual se resuelve una solicitud de ampliación de plazos y modificación de condiciones para el cumplimiento de obligaciones a cargo de COLOMBIA TELECOMUNICACIONES S.A. ESP BIC con NIT 830.122.566-1, derivadas de la Resolución MinTIC 1053 de 2024, modificada por la Resolución MinTIC 3046 de 2024”",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "se resuelve una solicitud de ampliación de plazos y modificación de condiciones para el cumplimiento de obligaciones",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "se excluyen del listado de obligaciones de actualización tecnológica. En consecuencia, se retiran estas tres Estaciones Base, reduciendo el total de obligaciones de actualización tecnológica para la renovación del permiso en la banda AWS a 38 Estaciones Base.",
+   "pagina": 8,
+   "ubicacion": "considerando 2.3"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente: 12318",
+     "pagina": 22,
+     "ubicacion": "pie de firma"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC (en adelante TELEFÓNICA)",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC con NIT 830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "1053/2024",
+     "cita": "derivadas de la Resolución MinTIC 1053 de 2024",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2023-12-03",
+     "cita": "que se contarán desde el 3 de diciembre de 2023",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "fin_permiso": {
+     "valor": "2025-12-03",
+     "cita": "hasta el 3 de diciembre de 2025.",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "duracion_permiso": {
+     "valor": "dos (2) años",
+     "cita": "por el término de dos (2) años",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "en las bandas de frecuencia de 1725 MHz a 1740 MHz pareado con 2125 MHz a 2140 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1725.0",
+       "cita": "1725 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "superior_1_mhz": {
+       "valor": "1740.0",
+       "cita": "1740 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2125.0",
+       "cita": "2125 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "superior_2_mhz": {
+       "valor": "2140.0",
+       "cita": "2140 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "mhz_declarados": {
+       "valor": "30.0",
+       "cita": "explotación de 30 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1053",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "derivadas de la Resolución MinTIC 1053 de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3046",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "modificada por la Resolución MinTIC 3046 de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2625",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "renovó el permiso otorgado a COLOMBIA TELECOMUNICACIONES S.A. E.S.P BIC... mediante la Resolución MinTIC 2625 del 26 de julio de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "dentro de la Resolución MinTIC 1157 de 2011",
+    "pagina": 7
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de actualización tecnológica",
+     "pagina": 3,
+     "ubicacion": "considerando 2.1"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "en unas estaciones base especificadas en el Anexo III",
+     "pagina": 3,
+     "ubicacion": "considerando 2.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Actualización tecnológica a 4G LTE en 38 estaciones base y sus localidades/tramos asociados según Anexo II.",
+     "cita": "El PRST deberá implementar mínimo tecnología 4G LTE para la actualización tecnológica. Para el cumplimiento de lo dispuesto en el presente anexo el PRST podrá elegir cualquier banda de frecuencia",
+     "pagina": 16,
+     "ubicacion": "anexo I, numeral 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "38",
+     "cita": "reduciendo el total de obligaciones de actualización tecnológica para la renovación del permiso en la banda AWS a 38 Estaciones Base.",
+     "pagina": 8,
+     "ubicacion": "considerando 2.3"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "a 38 Estaciones Base.",
+     "pagina": 8,
+     "ubicacion": "considerando 2.3"
+    },
+    "plazo_segun_acto": {
+     "valor": "2025-05-28",
+     "cita": "plazo hasta el 28 de mayo de 2025 para el cumplimiento de las obligaciones de actualización tecnológica",
+     "pagina": 16,
+     "ubicacion": "artículo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "18-21"
+   }
+  ],
+  "observaciones": "Resolución que modifica plazos y condiciones de la renovación de AWS (Resol. 1053 de 2024). Amplía el plazo de ejecución de la actualización tecnológica al 28/05/2025 y posterga el primer pago de la contraprestación al 01/03/2025. Elimina 3 estaciones base del plan de actualización por ser compromisos previos de la subasta 2011 y ajusta objetivos de cobertura en otras localidades por inviabilidad técnica.",
+  "dudas": []
+ }
+}

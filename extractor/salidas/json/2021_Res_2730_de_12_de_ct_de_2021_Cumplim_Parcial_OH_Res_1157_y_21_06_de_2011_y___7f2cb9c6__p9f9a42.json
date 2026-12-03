@@ -1,0 +1,264 @@
+{
+ "archivo": "../Datos/04_2010_2011_Otros/01_ASIGDIR_2011/TIGO/2021 Res 2730 de 12 de ct de 2021 Cumplim Parcial OH Res 1157 y 21 06 de 2011 y 3509 de 2017.pdf",
+ "nombre_archivo": "2021 Res 2730 de 12 de ct de 2021 Cumplim Parcial OH Res 1157 y 21 06 de 2011 y 3509 de 2017.pdf",
+ "md5": "7f2cb9c668e5bbf71dad1cc41820e3ee",
+ "paginas": 21,
+ "escaneado": false,
+ "procesado": "2026-11-24T11:07:32",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 25.7,
+  "tokens_entrada": 29923,
+  "tokens_salida": 2099,
+  "tokens_razonamiento": 4242,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.874,
+  "completas": [
+   1,
+   2,
+   4,
+   12,
+   13,
+   17,
+   18,
+   19,
+   20
+  ],
+  "extracto": [
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   14,
+   15,
+   16
+  ],
+  "omitidas": [
+   21
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 2730 DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "2730",
+   "cita": "RESOLUCIÓN NÚMERO 2730 DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-10-12",
+   "cita": "Dada en Bogotá D. C., a los doce (12) días del mes de octubre de 2021.",
+   "pagina": 19,
+   "ubicacion": "cierre"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se reconoce el cumplimiento parcial de obligaciones de hacer para el pago parcial de la contraprestación económica por la renovación del permiso para uso del espectro radioeléctrico por parte de COLOMBIA MÓVIL S.A. E.S.P., identificada con el NIT 830.114.921-1, para el periodo de 2019 y 2020 respecto del CAPEX de ocho (8) localidades en el marco de las Resoluciones MINTIC 1157, 2106 de 2011 y 3509 de 2017",
+   "cita": "Por la cual se reconoce el cumplimiento parcial de obligaciones de hacer para el pago parcial de la contraprestación económica por la renovación del permiso para uso del espectro radioeléctrico por parte de COLOMBIA MÓVIL S.A. E.S.P., identificada con el NIT 830.114.921-1, para el periodo de 2019 y 2020 respecto del CAPEX de ocho (8) localidades en el marco de las Resoluciones MINTIC 1157, 2106 de 2011 y 3509 de 2017",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Por la cual se reconoce el cumplimiento parcial de obligaciones de hacer para el pago parcial de la contraprestación económica",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "relacionada con la expansión de cobertura de la red móvil mediante en ocho (8) localidades",
+   "pagina": 17,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2021-10-12",
+   "cita": "ARTÍCULO 5. La presente resolución rige a partir de su expedición.",
+   "pagina": 18,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12301",
+     "cita": "Expediente con código: 12301",
+     "pagina": 19,
+     "ubicacion": "firmas"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "2106/2011",
+     "cita": "Mediante la Resolución 2106 del 15 de septiembre de 2011, el Ministerio TIC otorgó a COLOMBIA MÓVIL S.A. E.S.P. un permiso para el acceso, uso y explotación de cinco (5) MHz de espectro radioeléctrico",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Mediante Resolución 1157 del 15 de junio de 2011, el Ministerio de Tecnologías de la Información y las Comunicaciones (en adelante el Ministerio TIC) estableció las condiciones",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2106",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "Mediante la Resolución 2106 del 15 de septiembre de 2011, el Ministerio TIC otorgó a COLOMBIA MÓVIL S.A. E.S.P. un permiso para el acceso, uso y explotación de cinco (5) MHz de espectro radioeléctrico",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3509",
+    "anio": "2017",
+    "relacion": "modifica",
+    "cita": "mediante Resolución 3509 del 29 de diciembre de 2017, COLOMBIA MÓVIL S.A. E.S.P. se obligó a brindar cobertura con servicios móviles terrestres a ocho (8) localidades",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "793",
+    "anio": "2019",
+    "relacion": "modifica",
+    "cita": "mediante Resolución 793 del 9 de abril de 2019 el Ministerio TIC modificó el artículo 1 de la Resolución 3509 de 2017",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "822",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "mediante la Resolución 822 del 11 de mayo de 2020, modificó la Resolución 793 del 9 de abril de 2019",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "relacionada con la expansión de cobertura de la red móvil mediante en ocho (8) localidades",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "relacionada con la expansión de cobertura de la red móvil mediante en ocho (8) localidades",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento parcial de inversiones CAPEX soportadas para la instalación de infraestructura de cobertura móvil en 8 localidades (Canutalito, Pastoreros, Quebradahonda, Santa Bárbara, Santo Domingo, Valles, Papayal y Potosí) en el marco de las Resoluciones 1157 y 2106 de 2011 y 3509 de 2017.",
+     "cita": "ARTÍCULO 1. Reconocer parcialmente a COLOMBIA MÓVIL S.A. ESP, identificada con NIT. 830.114.921-1, la suma de CINCO MIL CUATROCIENTOS OCHENTA MILLONES TRESCIENTOS OCHO MIL SEISCIENTOS PESOS MCTE. ($5.480.308.600), correspondiente a las inversiones Capex soportadas para dar cumplimiento a la obligación de hacer establecida en la Resolución 3509 de 2017",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "8",
+     "cita": "ocho (8) localidades",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "ocho (8) localidades",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "5480308600",
+     "cita": "$5.480.308.600",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 2730 de 2021 reconoce parcialmente a Colombia Móvil S.A. E.S.P. la suma de COP 5.480.308.600 por concepto de inversiones CAPEX soportadas en la instalación de infraestructura para la expansión de cobertura móvil en 8 localidades (6 estaciones base), correspondientes al periodo 2019-2020. Constituye un acto preparatorio de pago parcial de contraprestación y no modifica vigencia ni frecuencias del permiso (expediente 12301).",
+  "dudas": []
+ }
+}

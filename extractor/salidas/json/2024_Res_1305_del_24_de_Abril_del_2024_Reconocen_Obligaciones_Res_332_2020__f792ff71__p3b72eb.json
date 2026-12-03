@@ -1,0 +1,228 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 332/2024 Res 1305 del 24 de Abril del 2024 Reconocen Obligaciones Res 332 2020.pdf",
+ "nombre_archivo": "2024 Res 1305 del 24 de Abril del 2024 Reconocen Obligaciones Res 332 2020.pdf",
+ "md5": "f792ff71cfbc3cefec9f5a6be721a0bd",
+ "paginas": 13,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:24:20",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 365.5,
+  "tokens_entrada": 21366,
+  "tokens_salida": 2359,
+  "tokens_razonamiento": 5094,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.892,
+  "completas": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [
+   3
+  ],
+  "omitidas": [
+   10,
+   11,
+   12,
+   13
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01305  DEL 24 DE ABRIL DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01305",
+   "cita": "RESOLUCIÓN NÚMERO 01305  DEL 24 DE ABRIL DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-04-24",
+   "cita": "DEL 24 DE ABRIL DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de COLOMBIA MÓVIL S.A. E.S.P., asignadas mediante la Resolución número 332 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+   "cita": "Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de \nCOLOMBIA MÓVIL S.A. E.S.P., asignadas mediante la Resolución número 332 del 20 de febrero de \n2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+   "pagina": 1,
+   "ubicacion": "epígrafe"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "ARTÍCULO 1. Reconocimiento del cumplimiento de unas obligaciones de ampliación de \ncobertura.",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ARTÍCULO 1. Reconocimiento del cumplimiento de unas obligaciones de ampliación de \ncobertura.",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO 5 Vigencia La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 7,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000001",
+     "cita": "Expediente: 99000001",
+     "pagina": 8,
+     "ubicacion": "notificación"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "epígrafe"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "epígrafe"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "identificada con NIT \n830.114.921-1",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "332/2020",
+     "cita": "asignadas mediante la Resolución número 332 del 20 de febrero de \n2020",
+     "pagina": 1,
+     "ubicacion": "epígrafe"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "332",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "asignadas mediante la Resolución número 332 del 20 de febrero de \n2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de ampliación de cobertura",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "cumplimiento de cuarenta y siete (47) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento del cumplimiento de obligaciones de ampliación de cobertura en 47 localidades asignadas mediante la Resolución 332 de 2020, por un valor de $16.291.080.784,83 COP (CAPEX de $12.128.562.067,83 y OPEX de $4.162.518.717,01).",
+     "cita": "Reconocer la suma de DIECISÉIS MIL DOSCIENTOS NOVENTA Y UN MILLONES \nOCHENTA MIL SETECIENTOS OCHENTA Y CUATRO PESOS CON OCHENTA Y TRES \nCENTAVOS ($16.291.080.784,83) M/CTE a COLOMBIA MÓVIL S.A. E.S.P., identificada con NIT \n830.114.921-1, por concepto de cumplimiento de cuarenta y siete (47) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "47",
+     "cita": "cuarenta y siete (47) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "cuarenta y siete (47) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "16291080784.83",
+     "cita": "DIECISÉIS MIL DOSCIENTOS NOVENTA Y UN MILLONES \nOCHENTA MIL SETECIENTOS OCHENTA Y CUATRO PESOS CON OCHENTA Y TRES \nCENTAVOS ($16.291.080.784,83)",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": "5-7"
+   }
+  ],
+  "observaciones": "Reconoce el cumplimiento de obligaciones de ampliación de cobertura en 47 localidades (44 del año 2 y 3 del año 3) a cargo de Colombia Móvil S.A. E.S.P., derivadas de la Resolución 332 de 2020, por un valor total de $16.291.080.784,83 COP ($12.128.562.067,83 CAPEX y $4.162.518.717,01 OPEX). El acto no otorga espectro ni modifica frecuencias, vigencia ni contraprestación global del permiso. Firmeza pendiente de acreditación.",
+  "dudas": []
+ }
+}

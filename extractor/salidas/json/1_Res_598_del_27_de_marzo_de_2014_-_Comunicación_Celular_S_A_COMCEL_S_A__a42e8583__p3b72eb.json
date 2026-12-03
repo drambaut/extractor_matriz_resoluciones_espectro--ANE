@@ -1,0 +1,530 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/01_REN_2014/CLARO/1_Res 598 del 27 de marzo de 2014 - Comunicación Celular S.A. COMCEL S.A..pdf",
+ "nombre_archivo": "1_Res 598 del 27 de marzo de 2014 - Comunicación Celular S.A. COMCEL S.A..pdf",
+ "md5": "a42e85830dee6d0672018ff16f82b657",
+ "paginas": 22,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:05:10",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 71.4,
+  "tokens_entrada": 35597,
+  "tokens_salida": 5973,
+  "tokens_razonamiento": 5485,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.987,
+  "completas": [
+   1,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "extracto": [
+   4,
+   5
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000598 DE 2014",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0598",
+   "cita": "000598",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-03-27",
+   "cita": "127 MAR 2014",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se renueva un permiso para uso del espectro radioeléctrico a Comunicación Celular S.A. Comcel S.A. en las bandas de 824.040 MHz a 825.000 MHz, 825.030 MHz a 834.990 MHz, 845.010 MHz a 846.480 MHz, 869.040 MHz a 870.000 MHz, 870.030 MHz a 879.990 MHz, 890.010 MHz a 891.480 MHz, 1877,5 MHz a 1885 MHz y de 1957,5 MHz a 1965 MHz.",
+   "cita": "Por medio de la cual se renueva un permiso para uso del espectro radioeléctrico a Comunicación Celular S.A. Comcel S.A. en las bandas de 824.040 MHz a 825.000 MHz, 825.030 MHz a 834.990 MHz, 845.010 MHz a 846.480 MHz, 869.040 MHz a 870.000 MHz, 870.030 MHz a 879.990 MHz, 890.010 MHz a 891.480 MHz, 1877,5 MHz a 1885 MHz y de 1957,5 MHz a 1965 MHz.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar el permiso para uso del espectro radioeléctrico otorgado a Comcel S.A., con NIT 800153993-7",
+   "pagina": 7,
+   "ubicacion": "Título I, Artículo Segundo"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "desde el 29 de marzo de 2014 hasta el 28 de marzo de 2024, de conformidad con lo dispuesto en el artículo 12 de la Ley 1341 de 2009.",
+   "pagina": 7,
+   "ubicacion": "Artículo Segundo"
+  },
+  "fecha_efectos": {
+   "valor": "2014-03-27",
+   "cita": "La presente Resolución rige a partir de la fecha de su expedición.",
+   "pagina": 22,
+   "ubicacion": "Artículo Trigésimo"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "286609760000",
+   "cita": "Doscientos ochenta y seis mil seiscientos nueve millones setecientos sesenta mil pesos ($286.609.760.000)",
+   "pagina": 7,
+   "ubicacion": "Artículo Cuarto"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "150000000000",
+   "cita": "ciento cincuenta mil millones de pesos ($150.000.000.000) se pagarán dentro de los treinta (30) días calendario siguientes a la ejecutoria de la presente Resolución",
+   "pagina": 8,
+   "ubicacion": "Artículo Quinto, numeral 5.1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "136609760000",
+   "cita": "y el valor restante mediante las obligaciones de hacer, de que trata el artículo siguiente",
+   "pagina": 8,
+   "ubicacion": "Artículo Quinto, numeral 5.1"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": "No se identifica código de expediente MINTIC específico, solo contratos originales 004, 005 y 006 de 1994."
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "Comunicación Celular S.A. Comcel S.A.",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800153993-7",
+     "cita": "NIT 800153993-7",
+     "pagina": 7,
+     "ubicacion": "Artículo Segundo"
+    },
+    "acto_relacionado": {
+     "valor": "Contratos 004, 005 y 006 de 1994",
+     "cita": "celebró los Contratos de Concesión N° 004, 005 y 006 del 28 de marzo 1994 con Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2014-03-29",
+     "cita": "desde el 29 de marzo de 2014",
+     "pagina": 7,
+     "ubicacion": "Artículo Segundo"
+    },
+    "fin_permiso": {
+     "valor": "2024-03-28",
+     "cita": "hasta el 28 de marzo de 2024",
+     "pagina": 7,
+     "ubicacion": "Artículo Segundo"
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "renovará dicho permiso por un plazo igual al inicial de conformidad con lo previsto en el artículo 12 de la Ley 1341 de 2009",
+     "pagina": 6,
+     "ubicacion": "Considerandos"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "824.040 MHz a 825.000 MHz... y 869.040 MHz a 870.000 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "824.040 MHz a 825.000 MHz... para transmisión desde la estación móvil hacia la estación base y de 869.040 MHz a 870.000 MHz... desde la estación base hacia la estación móvil",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "824.04",
+       "cita": "824.040 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "superior_1_mhz": {
+       "valor": "825",
+       "cita": "825.000 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "inferior_2_mhz": {
+       "valor": "869.04",
+       "cita": "869.040 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "superior_2_mhz": {
+       "valor": "870",
+       "cita": "870.000 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "mhz_declarados": {
+       "valor": "1.92",
+       "cita": "en las bandas de frecuencia de 824.040 MHz a 825.000 MHz... 869.040 MHz a 870.000 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "825.030 MHz a 834.990 MHz... y 870.030 MHz a 879.990 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "825.030 MHz a 834.990 MHz... hacia la estación base y de 870.030 MHz a 879.990 MHz... hacia la estación móvil",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "825.03",
+       "cita": "825.030 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "superior_1_mhz": {
+       "valor": "834.99",
+       "cita": "834.990 MHZ",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "inferior_2_mhz": {
+       "valor": "870.03",
+       "cita": "870.030 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "superior_2_mhz": {
+       "valor": "879.99",
+       "cita": "879.990 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "mhz_declarados": {
+       "valor": "19.92",
+       "cita": "825.030 MHz a 834.990 MHZ... 870.030 MHz a 879.990 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "845.010 MHz a 846.480 MHz... y 890.010 MHz a 891.480 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "845.010 MHz a 846.480 MHz... hacia la estación base y de 890.010 MHz a 891.480 MHz... hacia la estación móvil",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "845.01",
+       "cita": "845.010 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "superior_1_mhz": {
+       "valor": "846.48",
+       "cita": "846.480 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "inferior_2_mhz": {
+       "valor": "890.01",
+       "cita": "890.010 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "superior_2_mhz": {
+       "valor": "891.48",
+       "cita": "891.480 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "mhz_declarados": {
+       "valor": "2.94",
+       "cita": "845.010 MHz a 846.480 MHz... 890.010 MHz a 891.480 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "1877,5 MHz a 1885 MHz y de 1957,5 MHz a 1965 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "asignó las bandas de frecuencia 1877,5 a 1885 MHz y de 1957,5 a 1965 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1877.5",
+       "cita": "1877,5 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "superior_1_mhz": {
+       "valor": "1885",
+       "cita": "1885 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "inferior_2_mhz": {
+       "valor": "1957.5",
+       "cita": "1957,5 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "superior_2_mhz": {
+       "valor": "1965",
+       "cita": "1965 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      },
+      "mhz_declarados": {
+       "valor": "15",
+       "cita": "1877,5 MHz a 1885 MHz y de 1957,5 MHz a 1965 MHz",
+       "pagina": 7,
+       "ubicacion": "Artículo Segundo"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "004",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "Contratos de Concesión N° 004... del 28 de marzo 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "005",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "Contratos de Concesión N° 005... del 28 de marzo 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "006",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "Contratos de Concesión N° 006... del 28 de marzo 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2720",
+    "anio": "2004",
+    "relacion": "citado",
+    "cita": "La Resolución 2720 del 30 de diciembre de 2004, entre otras disposiciones, asignó las bandas de frecuencia 1877,5 a 1885 MHz y de 1957,5 a 1965 MHz",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "el valor restante mediante las obligaciones de hacer",
+     "pagina": 8,
+     "ubicacion": "Artículo Quinto, numeral 5.1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "obligaciones de hacer, de que trata el artículo siguiente",
+     "pagina": 8,
+     "ubicacion": "Artículo Quinto, numeral 5.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Saldo de la contraprestación económica por renovación a ser cubierto mediante proyectos de obligaciones de hacer.",
+     "cita": "el valor restante mediante las obligaciones de hacer, de que trata el artículo siguiente, indexado a la fecha en que se cumpla dicha obligación.",
+     "pagina": 8,
+     "ubicacion": "Artículo Quinto, numeral 5.1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Durante la vigencia del permiso (2014-2024)",
+     "cita": "Este pago deberá realizarse durante todo el término de vigencia del permiso que se renueva",
+     "pagina": 8,
+     "ubicacion": "Artículo Quinto, numeral 5.2"
+    },
+    "valor_obligacion_cop": {
+     "valor": "136609760000",
+     "cita": "Doscientos ochenta y seis mil seiscientos nueve millones setecientos sesenta mil pesos ($286.609.760.000) [menos $150.000.000.000]",
+     "pagina": 8,
+     "ubicacion": "Artículos Cuarto y Quinto"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "BLOQUEO DE SEÑALES RADIOELÉCTRICAS EN ESTABLECIMIENTOS PENITENCIARIOS Y CARCELARIOS",
+     "pagina": 8,
+     "ubicacion": "Artículo Sexto, literal b"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "establecimientos penitenciarios y carcelarios",
+     "pagina": 8,
+     "ubicacion": "Artículo Sexto, literal b"
+    },
+    "descripcion_obligacion": {
+     "valor": "Pago para el proyecto de bloqueo de señales radioeléctricas en cárceles.",
+     "cita": "deberá pagar hasta siete mil quinientos millones de pesos (7.500.000.000) para el proyecto de bloqueo de señales radioeléctricas en establecimientos penitenciarios y carcelarios.",
+     "pagina": 9,
+     "ubicacion": "Artículo Sexto, literal b"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "el proyecto de bloqueo de señales radioeléctricas",
+     "pagina": 9,
+     "ubicacion": "Artículo Sexto, literal b"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "proyecto",
+     "pagina": 9,
+     "ubicacion": "Artículo Sexto, literal b"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "7500000000",
+     "cita": "hasta siete mil quinientos millones de pesos (7.500.000.000)",
+     "pagina": 8,
+     "ubicacion": "Artículo Sexto, literal b"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "IMPLEMENTACIÓN DEL ENVÍO DE MENSAJES DE TEXTO DE ALERTA TEMPRANA",
+     "pagina": 9,
+     "ubicacion": "Artículo Sexto, literal g"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "mensajes de texto en situaciones de emergencia",
+     "pagina": 9,
+     "ubicacion": "Artículo Sexto, literal g"
+    },
+    "descripcion_obligacion": {
+     "valor": "Implementación de una solución para el envío masivo de mensajes de texto en situaciones de emergencia.",
+     "cita": "deberá implementar en el término de un (1) año contado a partir de la expedición de la presente Resolución... una solución para el envío masivo de mensajes de texto en situaciones de emergencia",
+     "pagina": 9,
+     "ubicacion": "Artículo Sexto, literal g"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "una solución",
+     "pagina": 9,
+     "ubicacion": "Artículo Sexto, literal g"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "solución",
+     "pagina": 9,
+     "ubicacion": "Artículo Sexto, literal g"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 año",
+     "cita": "en el término de un (1) año contado a partir de la expedición de la presente Resolución",
+     "pagina": 9,
+     "ubicacion": "Artículo Sexto, literal g"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución que renueva por 10 años (2014-2024) el permiso de Comcel (Claro) en las bandas de 850 MHz y 1900 MHz. Fija una contraprestación de $286.609.760.000 más el 0.7% de ingresos brutos móviles. El pago se divide en $150.000 millones pecuniarios y el saldo en obligaciones de hacer a ser aprobadas.",
+  "dudas": []
+ }
+}

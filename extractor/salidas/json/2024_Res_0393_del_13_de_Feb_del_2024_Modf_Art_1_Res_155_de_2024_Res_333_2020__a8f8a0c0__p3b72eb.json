@@ -1,0 +1,229 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 333/2024 Res 0393 del 13 de Feb del 2024 Modf Art 1 Res 155 de 2024 Res 333 2020.pdf",
+ "nombre_archivo": "2024 Res 0393 del 13 de Feb del 2024 Modf Art 1 Res 155 de 2024 Res 333 2020.pdf",
+ "md5": "a8f8a0c085413c883e0f916ee61f20a3",
+ "paginas": 9,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:59:09",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 58.0,
+  "tokens_entrada": 23773,
+  "tokens_salida": 2393,
+  "tokens_razonamiento": 3995,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00393 DEL 13 DE FEBRERO DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "00393",
+   "cita": "RESOLUCIÓN NÚMERO 00393 DEL 13 DE FEBRERO DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-02-13",
+   "cita": "13 DE FEBRERO DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se aclara y se modifica el artículo 1 de la Resolución No. 00155 de 2024 de que reconocen unas obligaciones de ampliación de cobertura a cargo de COLOMBIA MÓVIL S.A. E.S.P., asignadas mediante la Resolución Número 333 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+   "cita": "Por medio de la cual se aclara y se modifica el artículo 1 de la Resolución No. 00155 de 2024 de que reconocen unas obligaciones de ampliación de cobertura a cargo de COLOMBIA MÓVIL S.A. E.S.P., asignadas mediante la Resolución Número 333 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Por medio de la cual se aclara y se modifica el artículo 1 de la Resolución No. 00155 de 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "reconocen unas obligaciones de ampliación de cobertura a cargo de COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000002",
+     "cita": "Expediente: 99000002",
+     "pagina": 7,
+     "ubicacion": "final"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "acto_relacionado": {
+     "valor": "00155/2024",
+     "cita": "Modificar el artículo 1 de la Resolución No. 00155 de 2024",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "00155",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "Modificar el artículo 1 de la Resolución No. 00155 de 2024",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "333",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "asignadas mediante la Resolución Número 333 del 20 de febrero de 2020",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reconocimiento de Ciento Cuarenta y Seis (146) localidades",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 00155/2024] Reconocimiento indexado del cumplimiento de obligaciones de ampliación de cobertura a cargo de COLOMBIA MÓVIL S.A. E.S.P. en 146 localidades (24 del Año 2 y 122 del Año 3) asignadas mediante la Resolución 333 de 2020.",
+     "cita": "reconoce el cumplimiento por parte de COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, de las siguientes obligaciones de ampliación de cobertura, de conformidad con lo establecido en los anexos I y II de la Resolución 333 de 2020",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "146",
+     "cita": "CIENTO CUARENTA Y SEIS (146) localidades",
+     "pagina": 2,
+     "ubicacion": "antecedentes"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "CIENTO CUARENTA Y SEIS (146) localidades",
+     "pagina": 2,
+     "ubicacion": "antecedentes"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "48427407278",
+     "cita": "el valor reconocido por cumplimiento de las obligaciones de ampliación de cobertura a la fecha corresponde al monto de CUARENTA Y OCHO MIL CUATROCIENTOS VEINTISIETE MILLONES CUATROCIENTOS SIETE MIL DOSCIENTOS SETENTA Y OCHO PESOS ($ 48.427.407.278 COP).",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": "3-6"
+   }
+  ],
+  "observaciones": "La Resolución 00393 de 2024 aclara y modifica el artículo 1 de la Resolución 00155 de 2024, corrigiendo un error de digitación en los porcentajes de OPEX e indexando los valores de CAPEX y OPEX para el reconocimiento de cumplimiento de obligaciones de cobertura en 146 localidades (Res. 333 de 2020) a cargo de COLOMBIA MÓVIL S.A. E.S.P. El monto total reconocido asciende a $48.427.407.278 COP. No altera las condiciones de espectro ni otorga un nuevo permiso.",
+  "dudas": []
+ }
+}

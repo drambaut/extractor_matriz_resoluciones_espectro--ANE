@@ -1,0 +1,338 @@
+{
+ "archivo": "../Datos/04_2010_2011_Otros/02_TEMP_2011/CLARO/Res_2261_2011_3129955.pdf",
+ "nombre_archivo": "Res_2261_2011_3129955.pdf",
+ "md5": "f0ebcc6862049effba3c5a162b51606b",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-24T11:10:52",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 76.7,
+  "tokens_entrada": 15579,
+  "tokens_salida": 3408,
+  "tokens_razonamiento": 6070,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002261 DE 3 - OCT. 2011",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002261",
+   "cita": "002261",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2011-10-03",
+   "cita": "3 - OCT. 2011",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga directamente permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A., para la operación y prestación del servicio móvil terrestre",
+   "cita": "\"Por medio de la cual se otorga directamente permiso temporal para el uso de unas bandas defięcuencias del espectro radineléctrico a la empresa CÓMUNICACIÓN CELULAR S.A.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "se otorga directamente permiso temporal para el uso de unas bandas",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "se otorga directamente permiso temporal para el uso de unas bandas",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente 11083",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2012-05-31",
+     "cita": "31 de mayo de 2012",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "comprendido entre la ejecutoria de la presente Resolución y el 31 de mayo de 2012",
+     "cita": "periodo comprendido entre la ejecutoria de la presente Resolución y el 31 de mayo de 2012",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "banda de 1900 MHz",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "2 x 2.5 MHz",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1865",
+       "cita": "1865 a 1867,5",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "1865 a 1867,5",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1945",
+       "cita": "1945 a 1947,5MHz",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "1945 a 1947,5MHz",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "5MHz de espectro radioeléctrico",
+       "pagina": 4,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional con exclusiones",
+       "cita": "a nivel nacional, excepto en el departamento de Antioquia y en los municipios que a continuación se enuncian",
+       "pagina": 4,
+       "ubicacion": "art. 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Colombia",
+       "cita": "a nivel nacional",
+       "pagina": 4,
+       "ubicacion": "art. 1"
+      },
+      "territorios_excluidos": {
+       "valor": "Antioquia; Bogotá D.C.; Cali; Chía; Yumbo; Sopo; Jamundí; Cajica; Dagua; La Cumbre; La Calera; Cota; El Cerrito; Tenjo; Tabio; Palmira; Candelaria; Funza; Mosquera; Puerto Tejada; Soacha; Sibaté; Pasca; San Bernardo; Arbeláez; Cabrera; Gutiérrez; Une; Chipaque; Ubaque; Choachí",
+       "cita": "departamento de Antioquia y en los municipios que a continuación se enuncian",
+       "pagina": 4,
+       "ubicacion": "art. 1"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "banda de 1900 MHz",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "2 x 2.5 MHz",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1865",
+       "cita": "1865 a 1867,5",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "1865 a 1867,5",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1945",
+       "cita": "1945 a 1947,5MHz",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "1945 a 1947,5MHz",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "5MHz de espectro radioeléctrico en el rango de frecuencias comprendido entre 1865 a 1867,5 y 1945 a 1947,5MHz en el departamento de Antioquia",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      },
+      "ambito_geografico": {
+       "valor": "Departamental",
+       "cita": "en el departamento de Antioquia",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Antioquia",
+       "cita": "en el departamento de Antioquia",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      },
+      "territorios_excluidos": {
+       "valor": "No aplica: autorización limitada a Antioquia",
+       "cita": "en el departamento de Antioquia",
+       "pagina": 4,
+       "ubicacion": "art. 1 parágrafo 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "obligación de devolución de dicho espectro",
+     "pagina": 5,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "declarar de manera expresa e inequívoca que ha cumplido con la obligación de devolución de dicho espectro",
+     "pagina": 5,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Radicar comunicación ante el MINTIC el 31 de mayo de 2012 declarando de manera expresa e inequívoca el cumplimiento de la obligación de devolución del espectro asignado temporalmente.",
+     "cita": "deberá radicar ante el Ministerio de Tecnologías de Información y Comunicaciones, el Treinta y uno (31) de mayo de 2012, una comunicación en donde su representante legal declare de manera expresa e inequívoca que ha cumplido con la obligación de devolución de dicho espectro",
+     "pagina": 5,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "una comunicación",
+     "pagina": 5,
+     "ubicacion": "art. 4"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "una comunicación",
+     "pagina": 5,
+     "ubicacion": "art. 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "31 de mayo de 2012",
+     "cita": "el Treinta y uno (31) de mayo de 2012",
+     "pagina": 5,
+     "ubicacion": "art. 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Otorgamiento de permiso temporal de uso de espectro a COMCEL S.A. para 5 MHz (2x2.5 MHz) en la banda de 1900 MHz (1865-1867,5 MHz y 1945-1947,5 MHz) bajo el expediente 11083 con vigencia hasta el 31 de mayo de 2012. El otorgamiento comprende cobertura nacional exceptuando Antioquia y 31 municipios específicos, y en el parágrafo 1 del artículo 1 se otorga de forma separada para el departamento de Antioquia. Las tarifas económicas están estructuradas en USD/MHz/año y valores mensuales zonales, por lo cual no se establece un monto definitivo en COP.",
+  "dudas": []
+ }
+}

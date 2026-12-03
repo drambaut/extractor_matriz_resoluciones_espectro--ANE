@@ -1,0 +1,346 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/MOVISTAR/Res_3283_2014_3543743.pdf",
+ "nombre_archivo": "Res_3283_2014_3543743.pdf",
+ "md5": "90d5d58676725502d48706ebd8c4ef8b",
+ "paginas": 50,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:30:02",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 23.6,
+  "tokens_entrada": 25633,
+  "tokens_salida": 3033,
+  "tokens_razonamiento": 3341,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.468,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   9,
+   10,
+   11,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "extracto": [],
+  "omitidas": [
+   7,
+   8,
+   12,
+   13,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCION NUMERO•.09( 3283 DE 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "03283",
+   "cita": "3283",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-11-14",
+   "cita": "14 NOV 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolucion N 423 del 5 de marzo de 2014 modificatoria de la Resolucior 2625 del 26 de julio de 2013",
+   "cita": "Por la cual se modifica la Resolucion N 423 del 5 de marzo de 2014 modificatoria de la Resolucior 2625 del 26 de julio de 2013",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTICULO PRIMERO - Modificar el ANEXO 7 - OBLIGACIONES DE MIGRACION POLICIA NACIONAL DE COLOMBIA de la Resolucion N 423 del 5 de marzo de 2014",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "solicito la modificacion de los sitios contemplados en la Tabla del Numeral 3 - Descripcion de las actividades a realizar y en la Tabla del Numeral 4 - Ubicacion y clasificacion de los sitios",
+   "pagina": 1,
+   "ubicacion": "Considerandos"
+  },
+  "fecha_efectos": {
+   "valor": "2014-11-14",
+   "cita": "ARTICULO TERCERO VIGENCIA- La presente Resolucion rige a partir de la fecha de su expedicion",
+   "pagina": 3,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "manifesto que los ajustes solicitados por COLOMBIA TELECOMUNICACIONES SA ES P y la UNIÓN TEMPORAL COLOMBIA MOVIL - ETB son viables ya que no impactan el cumplimiento del cronograma aprobado y que no afectan los costos de la migracion de las redes de la Policia",
+   "pagina": 2,
+   "ubicacion": "Considerandos"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente N 12318",
+     "pagina": 3,
+     "ubicacion": "pie de página 3"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "Colombia Telecomunicaciones S A E S P",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "Colombia Telecomunicaciones S.A. E.S.P.",
+     "cita": "Colombia Telecomunicaciones S A E S P",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2625/2013",
+     "cita": "Resolucion N° 2625 del 26 de julio de 2013 mediante la cual se otorgo a Colombia Telecomunicaciones S A E S P un permiso",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   },
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente N 12318",
+     "pagina": 3,
+     "ubicacion": "pie de página 3"
+    },
+    "operador": {
+     "valor": "UT TIGO-ETB",
+     "cita": "Union Temporal Colombia Movil - ETB",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "Unión Temporal Colombia Móvil - ETB",
+     "cita": "Union Temporal Colombia Movil - ETB",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2625/2013",
+     "cita": "la obligacion de migrar las redes de la POLICIA NACIONAL DE COLOMBIA sera asumida en forma conjunta y solidaria por Colombia Telecomunicaciones SA ES P y la Union Temporal Colombia Movil - ETB",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "423",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "modifica la Resolucion N 423 del 5 de marzo de 2014",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2625",
+    "anio": "2013",
+    "relacion": "modificado por el que se modifica",
+    "cita": "modificatoria de la Resolucior 2625 del 26 de julio de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "Resolucion 449 del 1 fyde marzo de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1317",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "Resolucion 1317 de 2014 y",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "La Policia Nacional de Colombia requiere modificar y/o actualizar equipos de su red de comunicaciones estrategica, que se encuentra funcionando dentro del rango de frecuencias de 470 a 512 MHz para que funcione en la banda de 440 a 470 MHz",
+     "pagina": 4,
+     "ubicacion": "Anexo 7, numeral 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "los 256 sitios de repeticion proyectados para ser intervenidos cambian a 243",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 423/2014] Proyecto de migración de la red de radio convencional de la Policía Nacional. Incluye rebanding de repetidoras Quantar, suministro de bases APX2500, antenas y líneas de transmisión para operar en la banda 440-470 MHz.",
+     "cita": "Los Asignatarios deben realizar dicho proyecto de modificacion y/o actualizar de conformidad con el presente anexo El proyecto se encuentra limitado a realizar la adquisicion y/o re-sintonizacion instalacion adecuacion integracion, puesta en marcha capacitacion y dar las garantias asociadas",
+     "pagina": 4,
+     "ubicacion": "Anexo 7, numeral 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "243",
+     "cita": "los 256 sitios de repeticion proyectados para ser intervenidos cambian a 243",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "sitios de repeticion",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "doce (12) meses contados despues de la firma del contrato y/o acuerdo para la ejecucion del proyecto",
+     "cita": "El tiempo previsto para cumplir con la migracion es de doce (12) meses contados despues de la firma del contrato y/o acuerdo para la ejecucion del proyecto",
+     "pagina": 4,
+     "ubicacion": "Anexo 7, numeral 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "no afectan los costos de la migracion",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica el Anexo 7 de las obligaciones de migración de la red de la Policía Nacional para los asignatarios de la subasta de 2013 (Movistar y UT Tigo-ETB). El ajuste reduce la cantidad de sitios de repetición intervenidos de 256 a 243 y actualiza la topología de red sin afectar el costo total de la migración. El plazo de ejecución se mantiene en 12 meses desde la firma del contrato.",
+  "dudas": [
+   "No se encontró el NIT de los operadores en el texto.",
+   "El acto no especifica las fechas de inicio y fin del permiso de uso de espectro, solo se refiere al cumplimiento de obligaciones de migración como condición del permiso original.",
+   "Se asume que ambos operadores comparten el expediente 12318 para esta actuación solidaria."
+  ]
+ }
+}

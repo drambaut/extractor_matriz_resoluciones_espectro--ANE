@@ -1,0 +1,248 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/UT TIGO_ETB/Res_881_2015_3608776.pdf",
+ "nombre_archivo": "Res_881_2015_3608776.pdf",
+ "md5": "bf4ce75ea9c0bc10bb1ac7527c8df861",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-23T17:07:31",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 49.5,
+  "tokens_entrada": 14166,
+  "tokens_salida": 2217,
+  "tokens_razonamiento": 6905,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO: CCCC881",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "00881",
+   "cita": "RESOLUCIÓN NÚMERO: CCCC881",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-05-15",
+   "cita": "15 MAY 2015",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el literal e) del artículo décimo tercero de la Resolución 2623 de 2013",
+   "cita": "la cual se modica el litral e) del articulo décimo tercero de la Resolución 2623 de 2013.",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "considera pertinente efectuar la modificación solicitada",
+   "pagina": 1,
+   "ubicacion": "considerando 5"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "solicita la ampliación del plazo de cumplimiento de la obligación de cubrimiento",
+   "pagina": 1,
+   "ubicacion": "considerando 4"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12320",
+     "cita": "Expediente: 12320",
+     "pagina": 2,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "UT TIGO-ETB",
+     "cita": "Unión Temporal Colombia Móvil - ETB",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "razon_social": {
+     "valor": "Unión Temporal Colombia Móvil - ETB",
+     "cita": "Unión Temporal Colombia Móvil - ETB",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2623/2013",
+     "cita": "Resolución 2623 de 2013",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2623",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "modifica el literal e) del articulo décimo tercero de la Resolución 2623 de 2013",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "422",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Dicha norma fue modificada por las Resoluciones 422, 1400 y 2752 todas de 2014",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1400",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Dicha norma fue modificada por las Resoluciones 422, 1400 y 2752 todas de 2014",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2752",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Dicha norma fue modificada por las Resoluciones 422, 1400 y 2752 todas de 2014",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "otorgados en virtud de la Resolución 449 de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Meta de la obligación de penetración de Internet inalámbrico",
+     "pagina": 2,
+     "ubicacion": "artículo 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "67.396 nuevos usuarios del plan estructurado",
+     "pagina": 2,
+     "ubicacion": "artículo 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2623/2013] Meta de la obligación de penetración de Internet inalámbrico: garantizar un mínimo de 67.396 nuevos usuarios del plan estructurado. Modifica el plazo del 100% al 1 de octubre de 2015.",
+     "cita": "La Unión Temporal Colombia Móvil - ETB deberá garantizar un minimo de 67.396 nuevos usuarios del plan estructurado en cumplimiento de este articulo.",
+     "pagina": 2,
+     "ubicacion": "artículo 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "67396",
+     "cita": "minimo de 67.396 nuevos usuarios",
+     "pagina": 2,
+     "ubicacion": "artículo 1"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "67.396 nuevos usuarios",
+     "pagina": 2,
+     "ubicacion": "artículo 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "100% a 1 de octubre de 2015",
+     "cita": "100% a 1 de octubre de 2015.",
+     "pagina": 2,
+     "ubicacion": "artículo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 00881 de 2015 modifica el literal e) del artículo 13 de la Resolución 2623 de 2013 (expediente 12320), ampliando el plazo para el cumplimiento del 100% de la meta de penetración de Internet inalámbrico (67.396 nuevos usuarios) por parte de la Unión Temporal Colombia Móvil - ETB hasta el 1 de octubre de 2015. No modifica el ancho de banda ni la vigencia general del permiso. La ejecutoria y los valores económicos globales no constan expresamente en el texto del documento.",
+  "dudas": []
+ }
+}

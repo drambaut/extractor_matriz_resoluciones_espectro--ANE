@@ -1,0 +1,448 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/DIRECTV/Res 424 de 5 de marzo de 2014.pdf",
+ "nombre_archivo": "Res 424 de 5 de marzo de 2014.pdf",
+ "md5": "73d422dd496ff6a0600a572d6cb56d2f",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:25:31",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 22.4,
+  "tokens_entrada": 16173,
+  "tokens_salida": 4158,
+  "tokens_razonamiento": 2545,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00424 DE 2014",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "00424",
+   "cita": "00424",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-03-05",
+   "cita": "5 MAR 2014",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución 2626 del 26 de julio de 2013 y se dictan otras disposiciones.",
+   "cita": "Por la cual se modifica la Resolución 2626 del 26 de julio de 2013 y se dictan otras disposiciones.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "se modifica la Resolución 2626 del 26 de julio de 2013",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Varios cambios del permiso",
+   "cita": "modificar algunas condiciones relacionadas con dicha migración... establecer mecanismos que les permitan hacer uso de las bandas de AWS y 2500 MHz en las zonas donde actualmente se encuentran ocupadas... Corregir el literal b) del articulo duodécimo... Modificar el literal e)",
+   "pagina": 1,
+   "ubicacion": "Considerandos, art. 1, 4 y 5"
+  },
+  "fecha_efectos": {
+   "valor": "2014-03-05",
+   "cita": "La presente resolución rige a partir de su expedición. Dada en Bogotá, D.C. a los a 5 MAR 2014",
+   "pagina": 6,
+   "ubicacion": "art. 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "Expediente: 12327",
+     "pagina": 6,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "DIRECTV",
+     "cita": "otorgó a DirecTV Colombia LTDA un permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "DirecTV Colombia LTDA",
+     "cita": "DirecTV Colombia LTDA",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2626/2013",
+     "cita": "modifica la Resolución 2626 del 26 de julio de 2013",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "en el rango de 2.560 MHz a 2.615 MHz y de 2.675 MHz a 2.690 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "duplexacion": {
+       "valor": "TDD",
+       "cita": "2.500 MHz a 2.690 MHz para la operación y prestación de servicios móviles terrestres",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "2560",
+       "cita": "2.560 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "2615",
+       "cita": "2.615 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": "55",
+       "cita": "rango de 2.560 MHz a 2.615 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "ambito_geografico": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_incluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "en el rango de 2.560 MHz a 2.615 MHz y de 2.675 MHz a 2.690 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "duplexacion": {
+       "valor": "TDD",
+       "cita": "2.500 MHz a 2.690 MHz para la operación y prestación de servicios móviles terrestres",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "2675",
+       "cita": "2.675 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "2690",
+       "cita": "2.690 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": "15",
+       "cita": "2.675 MHz a 2.690 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "ambito_geografico": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_incluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2626",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "Por la cual se modifica la Resolución 2626 del 26 de julio de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "mediante Resolución 449 del 11 de marzo de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "obligación de penetración de internet inalámbrico... estructurar ofertas comerciales para estudiantes, directivos y docentes de básica y media en instituciones educativas públicas",
+     "pagina": 3,
+     "ubicacion": "Considerandos y art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "nuevos usuarios del plan estructurado",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Garantizar un mínimo de sesenta y siete mil trescientas noventa y seis (67.396) nuevos usuarios del plan estructurado.",
+     "cita": "Directv Colombia LTDA deberá garantizar un mínimo de sesenta y siete mil trescientas noventa y seis (67.396) nuevos usuarios del plan estructurado en cumplimiento de este articulo.",
+     "pagina": 6,
+     "ubicacion": "art. 5, literal e)"
+    },
+    "cantidad_comprometida": {
+     "valor": "67396",
+     "cita": "sesenta y siete mil trescientas noventa y seis (67.396)",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "plazo_segun_acto": {
+     "valor": "2014-07-31",
+     "cita": "garantizando la disponibilidad de los equipos terminales al treinta y uno (31) de julio de 2014.",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "OBLIGACIONES DE MIGRACIÓN: ARMADA NACIONAL DE COLOMBIA",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "redes de la ARMADA NACIONAL DE COLOMBIA",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Modificación de las condiciones técnicas de migración de las redes de la Armada Nacional según el nuevo Anexo 6.",
+     "cita": "Modificar el ANEXO 6 - OBLIGACIONES DE MIGRACIÓN: ARMADA NACIONAL DE COLOMBIA... el cual para todos los efectos quedará como se presenta en el Anexo de la presente Resolución.",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "migración de las redes del COMANDO GENERAL DE LAS FUERZAS MILITARES",
+     "pagina": 5,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "costo de la migración",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ajuste de la proporción del costo de migración de las redes del Comando General de las Fuerzas Militares. DirecTV Colombia LTDA asume el 19,392%.",
+     "cita": "DirecTV Colombia LTDA el restante 19,392%. Cualquiera de los anteriores asignatarios podra reclamar de los otros los gastos en que haya incurrido para el cumplimiento de esta obligación y que excedan su parte alicuota",
+     "pagina": 6,
+     "ubicacion": "art. 4, literal b)"
+    },
+    "cantidad_comprometida": {
+     "valor": "19.392",
+     "cita": "19,392%",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "porcentaje",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modifica la Resolución 2626/2013 (permiso de DirecTV) para ajustar las obligaciones de migración de la Fuerza Pública y la meta de penetración de Internet (67.396 usuarios). Autoriza el uso de frecuencias en zonas ocupadas por militares mediante soluciones temporales y define un mecanismo de indexación (IPC) para el pago de esos tramos. Ajusta las participaciones porcentuales de los operadores en el costo de migración del Comando General.",
+  "dudas": [
+   "La resolución rige a partir de su expedición (05/03/2014), pero no se cuenta con la fecha de ejecutoria/firmeza en este documento.",
+   "No se especifica el valor total de la contraprestación en COP, solo se mencionan fórmulas de indexación y porcentajes de costo de migración."
+  ]
+ }
+}

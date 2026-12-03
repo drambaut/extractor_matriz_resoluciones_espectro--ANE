@@ -1,0 +1,347 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Resolucion 3386_2019 - Comunicación Celular S.A. Comcel S.A..pdf",
+ "nombre_archivo": "Resolucion 3386_2019 - Comunicación Celular S.A. Comcel S.A..pdf",
+ "md5": "079af2a7f91de16bcb12fabeb8fcc45b",
+ "paginas": 10,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:36:12",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 31.0,
+  "tokens_entrada": 22025,
+  "tokens_salida": 3963,
+  "tokens_razonamiento": 4321,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 003386 DE 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "003386",
+   "cita": "003386",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-12-23",
+   "cita": "23 DIC 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se renueva el permiso de uso del espectro radioeléctrico otorgado a Comunicación Celular S.A. - COMCEL S.A. mediante la Resolución 3081 del 24 de diciembre de 2009",
+   "cita": "Por la cual se renueva el permiso de uso del espectro radioeléctrico otorgado a Comunicación Celular S.A. - COMCEL S.A. mediante la Resolución 3081 del 24 de diciembre de 2009",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar el permiso otorgado a COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, mediante la Resolución 3081 del 24 de diciembre de 2009",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "por el término de veinte (20) años que se contarán desde el 24 de diciembre de 2019 hasta el 23 de diciembre de 2039 (inclusive)",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2019-12-23",
+   "cita": "La presente Resolución rige a partir de la fecha de su expedición. ... Dada en Bogotá, D. C., a los 23 DIC 2019",
+   "pagina": 10,
+   "ubicacion": "art. 9"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "El valor total de la contraprestacion economica por la utlización del espectro radioeléctrico de que trata la presente Resolución equivale a la suma de CIENTO CUARENTA Y UN MILLONES DOSCIENTOS CUARENTA Y OCHO MIL NOVESCIENTOS OCHENTA Y DOS DOLARES AMERICANOS (USD 141.248.982)",
+   "pagina": 5,
+   "ubicacion": "art. 2"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "El ochenta por ciento (80%) del valor total de la contraprestación económica, es decir CIENTO DOCE MILLONES NOVECIENTOS NOVENTA Y NUEVE MIL CIENTO OCHENTA Y SEIS DÓLARES AMERICANOS (USD 112.999.186), será pagado a favor del Fondo Único de Tecnologías de la Información y las Comunicaciones",
+   "pagina": 5,
+   "ubicacion": "num. 2.1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": "El veinte por ciento (20%) del valor total de la contraprestación económica, es decir VEINTIOCHO MILLONES DOSCIENTOS CUARENTA Y NUEVE MIL SETECIENTOS NOVENTA Y SEIS DÓLARES AMERICANOS (USD 28.249.796), será pagado por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. mediante el cumplimiento de obligaciones de hacer",
+   "pagina": 6,
+   "ubicacion": "num. 2.2"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente con Código 11083",
+     "pagina": 10,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "3081/2009",
+     "cita": "mediante la Resolución 3081 del 24 de diciembre de 2009",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2019-12-24",
+     "cita": "se contarán desde el 24 de diciembre de 2019",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2039-12-23",
+     "cita": "hasta el 23 de diciembre de 2039 (inclusive)",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "banda de 1900MHz",
+       "pagina": 3,
+       "ubicacion": "considerandos (concepto ANE)"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "en las bandas de frecuencia de 1860 a 1865 MHz y de 1940 a 1945 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1860",
+       "cita": "1860 a 1865 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1865",
+       "cita": "1860 a 1865 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1940",
+       "cita": "1940 a 1945 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1945",
+       "cita": "1940 a 1945 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "uso de los 10 MHz en la banda de 1900",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3081",
+    "anio": "2009",
+    "relacion": "renueva",
+    "cita": "renueva el permiso de uso del espectro radioeléctrico otorgado a Comunicación Celular S.A. - COMCEL S.A. mediante la Resolución 3081 del 24 de diciembre de 2009",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "130",
+    "anio": "2010",
+    "relacion": "aclara",
+    "cita": "aclarada mediante la Resolución 130 del 9 de enero de 2010",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "140",
+    "anio": "2010",
+    "relacion": "modifica",
+    "cita": "modificada por las Resoluciones 140 del 5 de febrero de 2010",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "4039",
+    "anio": "2013",
+    "relacion": "establece monto",
+    "cita": "Mediante la Resolución 4039 del 15 de octubre de 2013, se estableció el monto de la diferencia por concepto de obligaciones de dar y de hacer en el marco de la Resolución 3081 de 2009",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "917",
+    "anio": "2015",
+    "relacion": "garantías",
+    "cita": "de conformidad con lo dispuesto en la Resolución 917 de 2015",
+    "pagina": 6
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "modalidad_sujeta_a_aprobacion",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT, en las localidades en las cuales se han identificado dificultades para la penetración del mercado móvil.",
+     "pagina": 6,
+     "ubicacion": "num. 2.2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en las localidades en las cuales se han identificado dificultades para la penetración del mercado móvil.",
+     "pagina": 6,
+     "ubicacion": "num. 2.2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Puesta en funcionamiento del servicio móvil terrestre IMT en localidades con baja penetración. Las obligaciones específicas (plazos y condiciones) serán establecidas mediante acto administrativo posterior.",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT, en las localidades en las cuales se han identificado dificultades para la penetración del mercado móvil. Estas obligaciones de hacer serán establecidas por el Ministerio ... mediante acto administrativo junto con sus plazos y condiciones",
+     "pagina": 6,
+     "ubicacion": "num. 2.2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "establecidas mediante acto administrativo posterior dentro de los 30 días hábiles siguientes a la firmeza",
+     "cita": "serán establecidas por el Ministerio de Tecnologías de la Información y las Comunicaciones mediante acto administrativo junto con sus plazos y condiciones, dentro de los treinta (30) días hábiles siguientes a la fecha de firmeza de la presente resolución.",
+     "pagina": 6,
+     "ubicacion": "num. 2.2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "USD 28.249.796",
+     "pagina": 6,
+     "ubicacion": "num. 2.2"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A. reducirá la cobertura del servicio con la que cuenta a la fecha de firmeza de la presente Resolución ni la que desarrolle durante la vigencia del permiso renovado",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "reducirá la cobertura del servicio con la que cuenta a la fecha de firmeza",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Permanencia y mantenimiento de la cobertura actual y futura durante la vigencia del permiso.",
+     "cita": "PERMANENCIA Y MANTENIMIENTO DE LA COBERTURA ACTUAL. En ninguna circunstancia, COMUNICACIÓN CELULAR S.A. - COMCEL S.A. reducirá la cobertura del servicio con la que cuenta a la fecha de firmeza de la presente Resolución ni la que desarrolle durante la vigencia del permiso renovado",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "la cobertura del servicio con la que cuenta",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "cobertura del servicio",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "durante la vigencia del permiso renovado",
+     "cita": "durante la vigencia del permiso renovado mediante la misma",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Renovación del permiso de COMCEL S.A. en la banda de 1900 MHz (10 MHz FDD) por 20 años hasta 2039. La contraprestación total se fija en USD 141.248.982, pagaderos 80% en dinero (en COP indexado por TES B) y 20% mediante obligaciones de hacer en localidades con baja penetración. Las obligaciones de hacer específicas quedan pendientes de definir mediante un acto administrativo posterior.",
+  "dudas": [
+   "No se registra valor en COP para la contraprestación porque el acto la define en USD para ser convertida y pagada según TRM y TES B.",
+   "La fecha de ejecutoria no consta en el documento.",
+   "Las obligaciones de hacer no tienen cantidades ni localidades específicas en este acto; se remiten a un acto futuro."
+  ]
+ }
+}

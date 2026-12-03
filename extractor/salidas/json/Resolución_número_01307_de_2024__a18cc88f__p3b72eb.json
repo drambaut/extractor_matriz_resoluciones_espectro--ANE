@@ -1,0 +1,227 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/PARTNERS/Reconocimientos OH/Resolución número 01307 de 2024.pdf",
+ "nombre_archivo": "Resolución número 01307 de 2024.pdf",
+ "md5": "a18cc88fc5eba943b959f09bf4252014",
+ "paginas": 11,
+ "escaneado": false,
+ "procesado": "2026-11-19T13:07:44",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 840.9,
+  "tokens_entrada": 21450,
+  "tokens_salida": 2606,
+  "tokens_razonamiento": 2985,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01307",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01307",
+   "cita": "01307",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-04-24",
+   "cita": "24 DE ABRIL DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de PARTNERS TELECOM COLOMBIA S.A.S., asignadas mediante la Resolución número 330 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+   "cita": "“Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de PARTNERS TELECOM COLOMBIA S.A.S., asignadas mediante la Resolución número 330 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Reconocer la suma de DOCE MIL CIENTO SETENTA Y SEIS MILLONES CUATROCIENTOS CINCUENTA Y OCHO MIL SEISCIENTOS TRECE PESOS Y NOVENTA Y CUATRO CENTAVOS ($12.176.458.613,94) M/CTE a PARTNERS TELECOM COLOMBIA S.A.S.",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "por concepto de cumplimiento de treinta y siete (37) localidades obligaciones de ampliación de cobertura",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 7,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "12176458613.94",
+   "cita": "Reconocer la suma de DOCE MIL CIENTO SETENTA Y SEIS MILLONES CUATROCIENTOS CINCUENTA Y OCHO MIL SEISCIENTOS TRECE PESOS Y NOVENTA Y CUATRO CENTAVOS ($12.176.458.613,94) M/CTE",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "12176458613.94",
+   "cita": "Reconocer la suma de DOCE MIL CIENTO SETENTA Y SEIS MILLONES CUATROCIENTOS CINCUENTA Y OCHO MIL SEISCIENTOS TRECE PESOS Y NOVENTA Y CUATRO CENTAVOS ($12.176.458.613,94) M/CTE",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000003",
+     "cita": "Expediente: 99000003",
+     "pagina": 8,
+     "ubicacion": "Notificación"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "NIT 901.354.361-1",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "330/2020",
+     "cita": "asignadas mediante la Resolución número 330 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2020-06-12",
+     "cita": "fecha inicial de vigencia del permiso concedido se contabiliza a partir de los doce (12) días del mes de junio del año (2020)",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "veinte (20) años",
+     "cita": "por un término de veinte (20) años, contados desde la aprobación de las garantías de cumplimiento",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "330",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "asignadas mediante la Resolución número 330 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "por concepto de cumplimiento de treinta y siete (37) localidades obligaciones de ampliación de cobertura",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento del cumplimiento de 37 localidades de ampliación de cobertura asociadas al Año 1 de la Resolución 330 de 2020, desglosado en CAPEX ($9.383.886.720) y OPEX ($2.792.571.894).",
+     "cita": "Reconocer la suma de DOCE MIL CIENTO SETENTA Y SEIS MILLONES CUATROCIENTOS CINCUENTA Y OCHO MIL SEISCIENTOS TRECE PESOS Y NOVENTA Y CUATRO CENTAVOS ($12.176.458.613,94) M/CTE a PARTNERS TELECOM COLOMBIA S.A.S., identificado con NIT 901.354.361-1, por concepto de cumplimiento de treinta y siete (37) localidades",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "37",
+     "cita": "cumplimiento de treinta y siete (37) localidades",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "treinta y siete (37) localidades",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": "periodo comprendido entre la fecha de instalación o el plazo máximo para instalar y la fecha de verificación técnica",
+     "pagina": 5,
+     "ubicacion": "Considerandos"
+    },
+    "valor_obligacion_cop": {
+     "valor": "12176458613.94",
+     "cita": "DOCE MIL CIENTO SETENTA Y SEIS MILLONES CUATROCIENTOS CINCUENTA Y OCHO MIL SEISCIENTOS TRECE PESOS Y NOVENTA Y CUATRO CENTAVOS ($12.176.458.613,94)",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": "6-7"
+   }
+  ],
+  "observaciones": "El acto reconoce el cumplimiento de 37 localidades de ampliación de cobertura (Año 1) ejecutadas por WOM como pago de contraprestación de la Resolución 330 de 2020. El monto total reconocido asciende a $12.176.458.613,94, compuesto por $9.383.886.720 en CAPEX y $2.792.571.894 en OPEX. Este reconocimiento permite la reducción proporcional de las garantías asociadas.",
+  "dudas": [
+   "No se encontró constancia de firmeza para determinar la fecha de ejecutoria.",
+   "El acto cita la fecha de inicio del permiso original (12/06/2020), pero no su fecha de vencimiento exacta."
+  ]
+ }
+}

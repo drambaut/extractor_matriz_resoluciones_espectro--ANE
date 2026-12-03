@@ -1,0 +1,337 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Recursos/Res 2543 2021-09-29 Claro.pdf",
+ "nombre_archivo": "Res 2543 2021-09-29 Claro.pdf",
+ "md5": "135069a0a852eae2412497954295f261",
+ "paginas": 11,
+ "escaneado": false,
+ "procesado": "2026-11-20T03:31:42",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 25.4,
+  "tokens_entrada": 20607,
+  "tokens_salida": 3201,
+  "tokens_razonamiento": 3142,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02543 DEL 29 DE SEPTIEMBRE DEL 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "02543",
+   "cita": "02543",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-09-29",
+   "cita": "29 DE SEPTIEMBRE DEL 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 1726 del 15 de julio de 2021",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 1726 del 15 de julio de 2021”.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve el recurso de reposición",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Artículo 2. Negación. Negar las pretensiones y solicitudes de conformidad con la parte considerativa de la presente resolución y, en consecuencia, confirmar la Resolución 1726 del 15 de julio de 2021.",
+   "pagina": 8,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de su firmeza",
+   "pagina": 9,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente con Código 11083",
+     "pagina": 9,
+     "ubicacion": "Pie de firma"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "1726/2021",
+     "cita": "en contra de la Resolución No. 1726 del 15 de julio de 2021",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1726",
+    "anio": "2021",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución No. 1726 del 15 de julio de 2021",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "212",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "estableció las obligaciones de hacer señaladas en el artículo 2 de la Resolución 3386 de 20191, consistentes en la puesta en funcionamiento del servicio móvil terrestre IMT en las localidades establecidas en el ANEXO No. 1",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3386",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "el Ministerio de Tecnologías de la Información y las Comunicaciones - MinTIC expidió la Resolución 3386 de 2019, por la cual se renovó el permiso otorgado a COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2304",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "A través de Resolución 2304 del 13 de noviembre de 2020, MinTIC modificó el ANEXO No. 1 – OBLIGACIONES DE HACER de la Resolución 212 del 12 de febrero de 2020",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT en las localidades establecidas en el ANEXO No. 1",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "C.C. DE LA CUENCA DEL RIO MAYORQUIN /C.POBLADO PAPAYAL, BOCAS DE MAYORQUIN",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Instalación y puesta en funcionamiento de servicio móvil IMT en Buenaventura (Papayal)",
+     "cita": "VALLE DEL CAUCA BUENAVENTURA C.C. DE LA CUENCA DEL RIO MAYORQUIN /C.POBLADO PAPAYAL, BOCAS DE MAYORQUIN 6 meses",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "C.C. DE LA CUENCA DEL RIO MAYORQUIN /C.POBLADO PAPAYAL, BOCAS DE MAYORQUIN",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades establecidas en el ANEXO No. 1",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "6 meses a partir de la firmeza de la presente resolución",
+     "cita": "6 meses",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LA COMBIA",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Instalación y puesta en funcionamiento de servicio móvil IMT en Palmira (La Combia)",
+     "cita": "VALLE DEL CAUCA PALMIRA LA COMBIA 6 meses",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "LA COMBIA",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "6 meses a partir de la firmeza de la presente resolución",
+     "cita": "6 meses",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "RESGUARDO INDIGENA SAN LORENZO",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Instalación y puesta en funcionamiento de servicio móvil IMT en Riosucio (San Lorenzo)",
+     "cita": "CALDAS RIOSUCIO RESGUARDO INDIGENA SAN LORENZO 4 meses",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "RESGUARDO INDIGENA SAN LORENZO",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "4 meses a partir de la firmeza de la presente resolución",
+     "cita": "4 meses",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición interpuesto por COMCEL contra la Resolución 1726 de 2021. El Ministerio niega todas las pretensiones de ampliación de plazos solicitadas por el operador y confirma en todas sus partes la resolución recurrida. No se modifican las frecuencias ni el plazo del permiso original, el cual fue renovado por la Resolución 3386 de 2019.",
+  "dudas": []
+ }
+}

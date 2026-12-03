@@ -1,0 +1,56 @@
+table Operadores
+	lineageTag: 042c42ca-2cd1-5ed6-ba65-c5199954fd5c
+
+	column operador
+		dataType: string
+		lineageTag: 8e2121bc-b8e7-5f6a-a18e-3be15a301b7f
+		summarizeBy: none
+		sourceColumn: operador
+
+		annotation SummarizationSetBy = Automatic
+
+	column grupo
+		dataType: string
+		lineageTag: 6c6f0f02-a408-5e03-8915-f109ec4815cb
+		summarizeBy: none
+		sourceColumn: grupo
+		sortByColumn: orden_grupo
+
+		annotation SummarizationSetBy = Automatic
+
+	column orden_grupo
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 51f5b909-3bc1-52b4-970a-26f581d37cfa
+		summarizeBy: none
+		sourceColumn: orden_grupo
+
+		annotation SummarizationSetBy = Automatic
+
+	column color
+		dataType: string
+		isHidden
+		lineageTag: 0deb69b7-d2f2-5bcf-bd97-2212f153e859
+		summarizeBy: none
+		sourceColumn: color
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Operadores = m
+		mode: import
+		source =
+				let
+				    Lista = List.Distinct(List.RemoveNulls(List.Combine({Ingreso[operador], Subastas[operador]})), Comparer.OrdinalIgnoreCase),
+				    Tabla = Table.FromList(Lista, Splitter.SplitByNothing(), {"operador"}),
+				    Grupos = {"CLARO", "TIGO", "MOVISTAR", "WOM", "UT TIGO-MOVISTAR"},
+				    Colores = {"#0083a3", "#c98a00", "#3366cc", "#d4572a", "#13a3a3"},
+				    ConGrupo = Table.AddColumn(Tabla, "grupo", each if List.Contains(Grupos, [operador]) then [operador] else "Otros", type text),
+				    ConOrden = Table.AddColumn(ConGrupo, "orden_grupo", each let i = List.PositionOf(Grupos, [operador]) in if i < 0 then 6 else i + 1, Int64.Type),
+				    ConColor = Table.AddColumn(ConOrden, "color", each let i = List.PositionOf(Grupos, [operador]) in if i < 0 then "#9aa5b1" else Colores{i}, type text),
+				    Tipos = Table.TransformColumnTypes(ConColor, {{"operador", type text}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

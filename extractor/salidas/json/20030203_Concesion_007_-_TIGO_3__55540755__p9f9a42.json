@@ -1,0 +1,424 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20030203 Concesion 007 - TIGO 3.pdf",
+ "nombre_archivo": "20030203 Concesion 007 - TIGO 3.pdf",
+ "md5": "555407556fbfce7090fa71e507ac7376",
+ "paginas": 38,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:43:02",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 49.9,
+  "tokens_entrada": 37006,
+  "tokens_salida": 4357,
+  "tokens_razonamiento": 4443,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "007",
+   "cita": "CONTRATO 007 DE 2003",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2003-02-03",
+   "cita": "a los 3 días del mes de febrero de 2003.",
+   "pagina": 37,
+   "ubicacion": "Cierre"
+  },
+  "titulo_acto": {
+   "valor": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS ÁREA ORIENTAL CONTRATO 007 DE 2003",
+   "cita": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS ÁREA ORIENTAL CONTRATO 007 DE 2003",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "El objeto del presente Contrato es el otorgamiento, por parte del Ministerio y a favor del Concesionario, de la concesión para ia prestación, operación, explotación, organización y gestión de los Servicios PCS",
+   "pagina": 3,
+   "ubicacion": "Cláusula primera"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "El objeto del presente Contrato es el otorgamiento, por parte del Ministerio y a favor del Concesionario, de la concesión para ia prestación, operación, explotación, organización y gestión de los Servicios PCS",
+   "pagina": 3,
+   "ubicacion": "Cláusula primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MOVIL S.A., una sociedad anónima comercial colombiana",
+     "pagina": 2,
+     "ubicacion": "Comparecientes"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MOVIL S.A.",
+     "cita": "COLOMBIA MOVIL S.A.",
+     "pagina": 2,
+     "ubicacion": "Comparecientes"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "034/2003",
+     "cita": "adjudicado el Contrato por el Ministerio mediante la resolución N° 034 del 20 de enero de 2003",
+     "pagina": 3,
+     "ubicacion": "Considerando (h)"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años contados a partir de la fecha en la cual se perfeccione el presente Contrato",
+     "cita": "El término de duración de la Concesión de que trata la cláusula anterior es de diez (10) años contados a partir de la fecha en la cual se perfeccione el presente Contrato.",
+     "pagina": 4,
+     "ubicacion": "Cláusula segunda"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "1895,00 MHz. - 1910,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Recepción de Estación Base\n1895,00 MHz. - 1910,00 MHz.\n• Transmisión de Estación Base\n1975,00 MHz. - 1990,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "1895",
+       "cita": "1895,00 MHz. - 1910,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula primera"
+      },
+      "superior_1_mhz": {
+       "valor": "1910",
+       "cita": "1895,00 MHz. - 1910,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "1975",
+       "cita": "1975,00 MHz. - 1990,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula primera"
+      },
+      "superior_2_mhz": {
+       "valor": "1990",
+       "cita": "1975,00 MHz. - 1990,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula primera"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": "Departamental",
+       "cita": "Área Oriental que está integrada por las regiones y territorios de los Departamentos de Amazonas, Arauca, Archipiélago de San Andrés Providencia y Santa Catalina, Boyacá, Caquetá, Casanare, Cundinamarca, Guainia, Guaviare, Huila, Meta, Norte de Santander, Putumayo, Santander, Tolima, Vaupés y Vichada y el Distrito Capital de Bogotá",
+       "pagina": 4,
+       "ubicacion": "Cláusula primera"
+      },
+      "territorios_incluidos": {
+       "valor": "Amazonas; Arauca; Archipiélago de San Andrés Providencia y Santa Catalina; Boyacá; Caquetá; Casanare; Cundinamarca; Guainía; Guaviare; Huila; Meta; Norte de Santander; Putumayo; Santander; Tolima; Vaupés; Vichada; Bogotá D.C.",
+       "cita": "Área Oriental que está integrada por las regiones y territorios de los Departamentos de Amazonas, Arauca, Archipiélago de San Andrés Providencia y Santa Catalina, Boyacá, Caquetá, Casanare, Cundinamarca, Guainia, Guaviare, Huila, Meta, Norte de Santander, Putumayo, Santander, Tolima, Vaupés y Vichada y el Distrito Capital de Bogotá",
+       "pagina": 4,
+       "ubicacion": "Cláusula primera"
+      },
+      "territorios_excluidos": {
+       "valor": "No aplica: autorización limitada al Área Oriental",
+       "cita": "Área Oriental que está integrada por las regiones y territorios de los Departamentos de Amazonas, Arauca, Archipiélago de San Andrés Providencia y Santa Catalina, Boyacá, Caquetá, Casanare, Cundinamarca, Guainia, Guaviare, Huila, Meta, Norte de Santander, Putumayo, Santander, Tolima, Vaupés y Vichada y el Distrito Capital de Bogotá",
+       "pagina": 4,
+       "ubicacion": "Cláusula primera"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "034",
+    "anio": "2003",
+    "relacion": "permiso original",
+    "cita": "adjudicado el Contrato por el Ministerio mediante la resolución N° 034 del 20 de enero de 2003",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "1512",
+    "anio": "2001",
+    "relacion": "citado",
+    "cita": "mediante Resolución No. 1512 del 12 de octubre de 2001, atribuyó las siguientes bandas de frecuencias radioeléctricas",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "857",
+    "anio": "2002",
+    "relacion": "citado",
+    "cita": "a través de la Resolución N° 857 del 3 de julio de 2002, procedió a abrir la licitación pública N° 002 de 2002",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "Desarrollar el Plan de Expansión de acuerdo con lo dispuesto por el Anexo No. 3.",
+     "pagina": 8,
+     "ubicacion": "art. 4.4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Desarrollar el Plan de Expansión de acuerdo con lo dispuesto por el Anexo No. 3.",
+     "pagina": 8,
+     "ubicacion": "art. 4.4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Desarrollar el Plan de Expansión de acuerdo con lo dispuesto por el Anexo No. 3.",
+     "cita": "Desarrollar el Plan de Expansión de acuerdo con lo dispuesto por el Anexo No. 3.",
+     "pagina": 8,
+     "ubicacion": "art. 4.4"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Invertir, anualmente, en programas para la transferencia de tecnología, la investigación y desarrollo de tecnología en el país y la generación de valor agregado interno",
+     "pagina": 13,
+     "ubicacion": "art. 4.24"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "programas para la transferencia de tecnología, la investigación y desarrollo de tecnología en el país",
+     "pagina": 13,
+     "ubicacion": "art. 4.24"
+    },
+    "descripcion_obligacion": {
+     "valor": "Invertir anualmente en programas para la transferencia de tecnología e investigación cuando menos el 1% del valor inicial total del contrato.",
+     "cita": "Invertir, anualmente, en programas para la transferencia de tecnología, la investigación y desarrollo de tecnología en el país y la generación de valor agregado interno en distintas formas (como la utilización de talento nacional), el aporte de conocimiento a los centros de investigación, la producción y ensamblaje de piezas, entre otras, cuando menos el uno por ciento (1%) del valor inicial total de que trata el numeral 3.1 de este Contrato.",
+     "pagina": 13,
+     "ubicacion": "art. 4.24"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Anualmente, a más tardar tres (3) meses después del inicio de vigencia del Contrato o del aniversario",
+     "cita": "La suma indicada deberá ser depositada, cada año de la vigencia inicial del Contrato a más tardar tres (3) meses después del inicio de vigencia del Contrato o del aniversario de vigencia del Contrato",
+     "pagina": 14,
+     "ubicacion": "art. 4.24"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Adelantar a su cargo, durante cada año de la Concesión, tres (3) foros en Colombia sobre los adelantos tecnológicos referentes a la tecnología que el Concesionario esté utilizando",
+     "pagina": 14,
+     "ubicacion": "art. 4.24"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "tres (3) foros en Colombia sobre los adelantos tecnológicos",
+     "pagina": 14,
+     "ubicacion": "art. 4.24"
+    },
+    "descripcion_obligacion": {
+     "valor": "Adelantar durante cada año de la Concesión 3 foros en Colombia sobre adelantos tecnológicos.",
+     "cita": "Adelantar a su cargo, durante cada año de la Concesión, tres (3) foros en Colombia sobre los adelantos tecnológicos referentes a la tecnología que el Concesionario esté utilizando en el momento del foro o cualquier otra que acuerde con el Ministerio.",
+     "pagina": 14,
+     "ubicacion": "art. 4.24"
+    },
+    "cantidad_comprometida": {
+     "valor": "3",
+     "cita": "tres (3) foros en Colombia sobre los adelantos tecnológicos",
+     "pagina": 14,
+     "ubicacion": "art. 4.24"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "tres (3) foros",
+     "pagina": 14,
+     "ubicacion": "art. 4.24"
+    },
+    "plazo_segun_acto": {
+     "valor": "durante cada año de la Concesión",
+     "cita": "durante cada año de la Concesión",
+     "pagina": 14,
+     "ubicacion": "art. 4.24"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Contrato Estatal de Concesión 007 de 2003 mediante el cual el Ministerio de Comunicaciones otorga a Colombia Móvil S.A. (TIGO) la concesión para la prestación de servicios PCS en el Área Oriental por un plazo de 10 años. Se asignan 30 MHz en la banda de 1900 MHz (1895-1910 MHz / 1975-1990 MHz). Las condiciones económicas fijan un pago inicial de US$ 25.278.000, un pago condicionado administrado mediante fiducia por US$ 20.682.000 y pagos periódicos trimestrales del 5% de los ingresos brutos; no se determinan montos totales en COP en el texto del contrato.",
+  "dudas": [
+   "No se menciona número de expediente administrativo en el texto del contrato.",
+   "Los valores económicos están pactados en USD y porcentaje sobre ingresos brutos, por lo cual los campos en COP se dejaron en null."
+  ]
+ }
+}

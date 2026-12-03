@@ -1,0 +1,350 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/MOVISTAR/Res_462_2015_3607315.pdf",
+ "nombre_archivo": "Res_462_2015_3607315.pdf",
+ "md5": "f1df4daffbf37ca990f68aef462afdb0",
+ "paginas": 10,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:42:57",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 20.8,
+  "tokens_entrada": 17244,
+  "tokens_salida": 3407,
+  "tokens_razonamiento": 2249,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERD 0000462 DE 2015",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0000462",
+   "cita": "RESOLUCIÓN NÚMERD 0000462",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-03-27",
+   "cita": "27 MAR 2015",
+   "pagina": 1,
+   "ubicacion": "sello de fecha"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución 3283 del 14 de noviembre de 2014",
+   "cita": "Por la cual se modifica la Resolución 3283 del 14 de noviembre de 2014",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTÍCULO PRIMERO.- Modificar el ANEXO 7 - OBLIGACIONES DE MIGRACIÓN: POLICIA NACIONAL DE COLOMBIA\" de la Resolución N° 3283 del 14 de noviembre de 2014",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "con el fin de realizar el ingreso a los inventarios de la institución, de los equipos de comunicación y accesorios suministrados por los PRST.",
+   "pagina": 1,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": "2015-03-27",
+   "cita": "ARTÍCULO TERCERO. VIGENCIA- La presente Resolución rige a partir de la fecha de su expedición.",
+   "pagina": 10,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente N° 12318",
+     "pagina": 10,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "otorgó a Colombia Telecomunicaciones, S.A. ,E.S.P. un permiso para el uso de unas bandas de frecuencia",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "Colombia Telecomunicaciones S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "3283/2014",
+     "cita": "Resolución N° 3283 del 14 de noviembre de 2014",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": "contra ésta no procede recurso alguno.",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   },
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente N° 12318",
+     "pagina": 10,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "UT TIGO-ETB",
+     "cita": "la obligación de migrar las redes de la POLICIA NACIONAL DE COLOMBIA será asumida en forma conjunta y solidaria por Colombia Telecomunicaciones S.A. E.S.P. y la Unión Temporal Colombia Móvil - ETB.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "Unión Temporal Colombia Móvil - ETB",
+     "cita": "Unión Temporal Colombia Móvil - ETB",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "3283/2014",
+     "cita": "Resolución N° 3283 del 14 de noviembre de 2014",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": "contra ésta no procede recurso alguno.",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3283",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Por la cual se modifica la Resolución 3283 del 14 de noviembre de 2014",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2625",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "otorgó a Colombia Telecomunicaciones, S.A. ,E.S.P. un permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico ál interior de la banda de 1.710 MHz a 1.755 MHz pareada con 2.110 MHz a 2.155 MHz",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "423",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "el articulo primero de la Resolución N° 423 del,5 de marzo de 2014 modifico el ANEXO 7",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "POLICIA NACIONAL DE COLOMBIA y 8 - OBLIGACIONES DE MIGRACION: COMANDO GENERAL DE LAS FUERZAS MILITARES de la Resolución 449 de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "con el fin de realizar el ingreso a los inventarios de la institución, de los equipos de comunicación y accesorios suministrados por los PRST.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "en los 243 sitios de repetición del proyecto.",
+     "pagina": 4,
+     "ubicacion": "art. 1, numeral 5.5"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Modificación técnica de inventario de migración de la Policía Nacional] Ajuste de especificaciones técnicas para protectores de transientes, cables Heliax, cables de programación, combinadores y multiacopladores.",
+     "cita": "Modificar el ANEXO 7 - OBLIGACIONES DE MIGRACIÓN: POLICIA NACIONAL DE COLOMBIA\" de la Resolución N° 3283 del 14 de noviembre de 2014",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "243",
+     "cita": "Se deben entregar doscientos cuarenta y tres (243) protectores de transientes",
+     "pagina": 3,
+     "ubicacion": "art. 1, numeral 5.4"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "protectores de transientes",
+     "pagina": 3,
+     "ubicacion": "art. 1, numeral 5.4"
+    },
+    "plazo_segun_acto": {
+     "valor": "Sin cambio",
+     "cita": "esta no afecta el cronograma previsto de la migración de la red de la Policía Nacional de Colombia.",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "el cambio no generará un aumento de costos o precios, ni en las prestaciones contractuales",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "suministrará cable Heliax 7/8, para un total de 16.200 metros",
+     "pagina": 3,
+     "ubicacion": "art. 1, numeral 5.5"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "cable Heliax 7/8",
+     "pagina": 3,
+     "ubicacion": "art. 1, numeral 5.5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Suministro de cable Heliax 7/8 para los sitios de repetición del proyecto de migración.",
+     "cita": "suministrará cable Heliax 7/8, para un total de 16.200 metros a consumir en los 243 sitios de repetición del proyecto.",
+     "pagina": 4,
+     "ubicacion": "art. 1, numeral 5.5"
+    },
+    "cantidad_comprometida": {
+     "valor": "16200",
+     "cita": "total de 16.200 metros",
+     "pagina": 4,
+     "ubicacion": "art. 1, numeral 5.5"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "metros",
+     "pagina": 4,
+     "ubicacion": "art. 1, numeral 5.5"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica especificaciones técnicas y cantidades de equipos (protectores, cables, combinadores, software) del Anexo 7 de la Resolución 3283 de 2014, referente a la migración de la red de la Policía Nacional. La obligación es solidaria entre Movistar y la UT Tigo-ETB. No se altera el valor total de la contraprestación ni los plazos del permiso original.",
+  "dudas": [
+   "No se especifica el valor en pesos de las obligaciones modificadas, solo se menciona que no se altera el costo del proyecto.",
+   "No se menciona una fecha de firmeza específica en el documento, aunque se indica que no proceden recursos."
+  ]
+ }
+}

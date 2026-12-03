@@ -1,0 +1,181 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Res 0143 del 31 de enero de 2020.pdf",
+ "nombre_archivo": "Res 0143 del 31 de enero de 2020.pdf",
+ "md5": "b84b5df435dbea5cc857fc56d750fa58",
+ "paginas": 8,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:32:52",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 17.6,
+  "tokens_entrada": 15466,
+  "tokens_salida": 1639,
+  "tokens_razonamiento": 2799,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000143",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000143",
+   "cita": "000143",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-01-31",
+   "cita": "31 ENE 2020",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se corrige un error simplemente formal de la Resolución 003386 del 23 de diciembre de 2019.",
+   "cita": "Por la cual se corrige un error simplemente formal de la Resolución 003386 del 23 de diciembre de 2019.",
+   "pagina": 3,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "se corrige un error simplemente formal de digitación contenidos en los actos administrativos, siempre que no impliquen cambios en el sentido material de la decisión.",
+   "pagina": 4,
+   "ubicacion": "Consideraciones"
+  },
+  "aspecto_afectado": {
+   "valor": "Garantías",
+   "cita": "En el artículo 5 de la mencionada Resolución 003386 el 23 de diciembre de 2019, respecto de las Garantías y Seguros",
+   "pagina": 3,
+   "ubicacion": "Consideraciones"
+  },
+  "fecha_efectos": {
+   "valor": "2020-01-31",
+   "cita": "La presente Resolución rige a partir de su expedición",
+   "pagina": 5,
+   "ubicacion": "Art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente: 11083",
+     "pagina": 1,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "Consideraciones"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "Consideraciones"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 3,
+     "ubicacion": "Consideraciones"
+    },
+    "acto_relacionado": {
+     "valor": "003386/2019",
+     "cita": "Resolución 003386 del 23 de diciembre de 2019",
+     "pagina": 3,
+     "ubicacion": "Consideraciones"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2020-02-20",
+     "cita": "quedando en firme el día 20/02/2020",
+     "pagina": 8,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": "2019-12-24",
+     "cita": "desde el 24 de diciembre de 2019",
+     "pagina": 3,
+     "ubicacion": "Consideraciones"
+    },
+    "fin_permiso": {
+     "valor": "2039-12-23",
+     "cita": "hasta el 23 de diciembre de 2039 (inclusive)",
+     "pagina": 3,
+     "ubicacion": "Consideraciones"
+    },
+    "duracion_permiso": {
+     "valor": "veinte (20) años",
+     "cita": "por el término de veinte (20) años",
+     "pagina": 3,
+     "ubicacion": "Consideraciones"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "003386",
+    "anio": "2019",
+    "relacion": "modifica",
+    "cita": "se corrige un error simplemente formal de la Resolución 003386 del 23 de diciembre de 2019.",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "3081",
+    "anio": "2009",
+    "relacion": "permiso original",
+    "cita": "permiso otorgado a COMUNICACIÓN CELULAR S.A. - CONCEL S.A... mediante la Resolución 3081 del 24 de diciembre de 2009",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resolución que corrige un error formal de digitación en el artículo 5 de la Resolución 003386 de 2019. Específicamente ajusta la cifra expresada en letras del valor a asegurar para que coincida con USD 112.999.186 (80% de la contraprestación). No modifica frecuencias ni plazos de vigencia del permiso.",
+  "dudas": []
+ }
+}

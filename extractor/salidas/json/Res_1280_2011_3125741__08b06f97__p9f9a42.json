@@ -1,0 +1,233 @@
+{
+ "archivo": "../Datos/02_2010_Subasta_2500/SUB2010/Res_1280_2011_3125741.pdf",
+ "nombre_archivo": "Res_1280_2011_3125741.pdf",
+ "md5": "08b06f97ab1707efc5914b298093b7ce",
+ "paginas": 3,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:44:05",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 35.7,
+  "tokens_entrada": 12942,
+  "tokens_salida": 2099,
+  "tokens_razonamiento": 4260,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 001280",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "001280",
+   "cita": "001280",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2011-06-24",
+   "cita": "24 JUN. 2011",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se modifica la Resolución 1177 de julio 2010",
+   "cita": "\"Por medio de la cual se modifica la Resolución 1177 de julio 2010\"",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el inciso segundo del artículo primero de la Resolución Numero 1177 de 9 de julio de 2010",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "ARTÍCULO TERCERO.- TÉRMINO DE DURACIÓN DEL PERMISO. El término de duración del permiso será de diez (10) años a partir del 30 de septiembre de 2011",
+   "pagina": 2,
+   "ubicacion": "art. 3"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "UNE",
+     "cita": "UNE EPM TELECOMUNICACIONES S.A",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "UNE EPM TELECOMUNICACIONES S.A.",
+     "cita": "UNE EPM TELECOMUNICACIONES S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": "900092385-9",
+     "cita": "900092385-9",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "1177/2010",
+     "cita": "Resolución 1177 de 9 de julio de 2010",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2011-09-30",
+     "cita": "El término de duración del permiso será de diez (10) años a partir del 30 de septiembre de 2011",
+     "pagina": 2,
+     "ubicacion": "art. 3"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "diez (10) años a partir del 30 de septiembre de 2011",
+     "pagina": 2,
+     "ubicacion": "art. 3"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1177",
+    "anio": "2010",
+    "relacion": "modifica",
+    "cita": "modifica la Resolución 1177 de julio 2010",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1888",
+    "anio": "2010",
+    "relacion": "modifica",
+    "cita": "Resolución Número 1888 de 21 de septiembre de 2010",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "909",
+    "anio": "2009",
+    "relacion": "citado",
+    "cita": "Resolución Número 909 de 2009",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "cumplimiento del plan minimo de expansión",
+     "pagina": 3,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "requisitos de cumplimiento del plan mínimo de expansión",
+     "pagina": 3,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Los plazos para cumplir con los requisitos de cumplimiento del plan mínimo de expansión, comenzarán a contarse a partir del 30 de septiembre de 2011.",
+     "cita": "Los plazos para cumplir con los requisitos de cumplimiento del plan mínimo de expansión, comenzarán a contarse a partir del 30 de septiembre de 2011.",
+     "pagina": 3,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "a partir del 30 de septiembre de 2011",
+     "cita": "comenzarán a contarse a partir del 30 de septiembre de 2011.",
+     "pagina": 3,
+     "ubicacion": "art. 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 001280 de 2011 modifica los plazos del permiso asignado a UNE EPM TELECOMUNICACIONES S.A. mediante la Resolución 1177 de 2010. Fija el 30 de septiembre de 2011 como fecha de inicio efectivo del uso del espectro, fecha de inicio del término de duración de 10 años del permiso, inicio para el cómputo de plazos del plan mínimo de expansión, y establece que el pago de la contraprestación pecuniaria se realizará dentro de los 30 días siguientes a dicha fecha.",
+  "dudas": [
+   "No se menciona el código del expediente administrativo en el texto del documento.",
+   "El acto no incluye constancia de firmeza o ejecutoria propia."
+  ]
+ }
+}

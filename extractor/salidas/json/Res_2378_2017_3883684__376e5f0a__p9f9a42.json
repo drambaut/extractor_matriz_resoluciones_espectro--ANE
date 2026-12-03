@@ -1,0 +1,237 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_2378_2017_3883684.pdf",
+ "nombre_archivo": "Res_2378_2017_3883684.pdf",
+ "md5": "376e5f0a2446802ac91871bcb80c1f72",
+ "paginas": 64,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:01:37",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 34.8,
+  "tokens_entrada": 73394,
+  "tokens_salida": 1530,
+  "tokens_razonamiento": 3856,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0002378",
+   "cita": "0002378",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2017-08-31",
+   "cita": "31 AGO 2017",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se RESUELVE un RECURSO DE APELACIÓN contra la Resolución N° 1386 del 29 de julio de 2016",
+   "cita": "Por la cual se RESUELVE un RECURSO DE APELACIÓN contra la Resolución\nN° 1386 del 29 de julio de 2016",
+   "pagina": 4,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se RESUELVE un RECURSO DE APELACIÓN contra la Resolución\nN° 1386 del 29 de julio de 2016",
+   "pagina": 4,
+   "ubicacion": "Encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Por la cual se RESUELVE un RECURSO DE APELACIÓN contra la Resolución\nN° 1386 del 29 de julio de 2016",
+   "pagina": 4,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "96000896",
+     "cita": "código de expediente No. 96000896",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT. 830.122.566-1",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "1386/2016",
+     "cita": "Resolución N° 1386 del 29 de julio de 2016",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1386",
+    "anio": "2016",
+    "relacion": "resuelve recurso contra",
+    "cita": "Resolución N° 1386 del 29 de julio de 2016",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "535",
+    "anio": "2017",
+    "relacion": "citado",
+    "cita": "Resolución No. 535 del 14 de marzo de 2017",
+    "pagina": 10
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resolución 0002378 de 31 de agosto de 2017 resuelve el recurso de apelación interpuesto por Colombia Telecomunicaciones S.A. E.S.P. contra la Resolución 1386 de 2016. Archiva los cargos 1 y 2 y modifica la multa impuesta a 2.083,5 SMLMV por incumplimiento de indicadores de calidad del servicio en 2013. No otorga, modifica ni cancela permisos de uso de espectro.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20060203 Concesion 007 - Modificatorio 3 TIGO 1.pdf",
+ "nombre_archivo": "20060203 Concesion 007 - Modificatorio 3 TIGO 1.pdf",
+ "md5": "89552c53c96260c4eaf7918e066bb5a6",
+ "paginas": 4,
+ "escaneado": true,
+ "procesado": "2026-11-24T20:17:17",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 29.3,
+  "tokens_entrada": 12917,
+  "tokens_salida": 2044,
+  "tokens_razonamiento": 2423,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN NÚMERO 03 DEL CONTRATO DE CONCESIÓN No. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "03",
+   "cita": "MODIFICACIÓN NÚMERO 03 DEL CONTRATO DE CONCESIÓN No. 0007",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2006-02-03",
+   "cita": "3 FEB 2006",
+   "pagina": 4,
+   "ubicacion": "pie de firma"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN NÚMERO 03 DEL CONTRATO DE CONCESIÓN No. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "cita": "MODIFICACIÓN NÚMERO 03 DEL CONTRATO DE CONCESIÓN No. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Hemos convenido modificar el contrato de concesión para la prestación del Servicio Público de Comunicación Personal -PCS- suscrito el día 3 de febrero de 2003",
+   "pagina": 1,
+   "ubicacion": "cláusulas introductorias"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ampliar la fecha de cumplimiento del plazo para la iniciación de la Prestación se los servicios -PCS- en el Municipio de Mocoa, a partir del 3 de mayo de 2006.",
+   "pagina": 2,
+   "ubicacion": "considerando d"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "comparecencia"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P. Sociedad anónima comercial, colombiana, debidamente constituida como Empresa de Servicios Públicos Domiciliarios",
+     "pagina": 1,
+     "ubicacion": "comparecencia"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "número de identificación tributario (NIT) 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "comparecencia"
+    },
+    "acto_relacionado": {
+     "valor": "0007/2003",
+     "cita": "contrato de concesión No. 0007 del 3 de febrero de 2003",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "0007",
+    "anio": "2003",
+    "relacion": "modifica",
+    "cita": "contrato de concesión No. 0007 del 3 de febrero de 2003",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Plazo Máximo para la iniciación de la prestación de los Servicios de Comunicación Personal -PCS.",
+     "pagina": 2,
+     "ubicacion": "cláusula primera, tabla 2.3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Municipio: Mocoa",
+     "pagina": 3,
+     "ubicacion": "cláusula primera, tabla 2.3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Iniciación de la prestación de servicios PCS en el municipio de Mocoa, Putumayo.",
+     "cita": "iniciación de la Prestación se los servicios -PCS- en el Municipio de Mocoa, a partir del 3 de mayo de 2006.",
+     "pagina": 2,
+     "ubicacion": "considerando d"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Mocoa",
+     "pagina": 3,
+     "ubicacion": "cláusula primera, tabla 2.3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Municipio",
+     "pagina": 2,
+     "ubicacion": "cláusula primera, tabla 2.3"
+    },
+    "plazo_segun_acto": {
+     "valor": "3 años, 3 meses",
+     "cita": "3 años, 3 meses",
+     "pagina": 3,
+     "ubicacion": "cláusula primera, tabla 2.3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica el Plan Mínimo de Expansión del Contrato de Concesión 0007 de 2003. Específicamente, amplía el plazo para la iniciación del servicio en el municipio de Mocoa (Putumayo) de 3 años a 3 años y 3 meses, fijando como fecha límite el 3 de mayo de 2006 debido a problemas de orden público.",
+  "dudas": []
+ }
+}

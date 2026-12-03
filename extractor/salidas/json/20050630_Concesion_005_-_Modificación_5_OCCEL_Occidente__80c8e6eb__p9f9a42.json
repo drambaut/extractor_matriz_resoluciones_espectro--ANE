@@ -1,0 +1,169 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/CLARO Concesion 1994-2005/20050630 Concesion 005 - Modificación 5 OCCEL Occidente.pdf",
+ "nombre_archivo": "20050630 Concesion 005 - Modificación 5 OCCEL Occidente.pdf",
+ "md5": "80c8e6ebff7f7e7c2605ccd8d135d39c",
+ "paginas": 3,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:51:59",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 24.5,
+  "tokens_entrada": 13270,
+  "tokens_salida": 1617,
+  "tokens_razonamiento": 4215,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000005 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000005",
+   "cita": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000005",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2005-06-30",
+   "cita": "30 JUN. 2005",
+   "pagina": 3,
+   "ubicacion": "firmas"
+  },
+  "titulo_acto": {
+   "valor": "Modificación del Contrato de Concesión Número 000005 para la prestación del Servicio de Telefonía Móvil Celular, en el sentido de reconocer la Fusión en virtud de la cual la Sociedad COMUNICACIÓN CELULAR COMCEL S.A. ha absorbido a la sociedad OCCIDENTE Y CARIBE CELULAR S.A. OCCEL S.A.",
+   "cita": "Modificación del Contrato de Concesión Número 000005 para la prestación del Servicio de Telefonía Móvil Celular, en el sentido de reconocer la Fusión en virtud de la cual la Sociedad COMUNICACIÓN CELULAR COMCEL S.A. ha absorbido a la sociedad OCCIDENTE Y CARIBE CELULAR S.A. OCCEL S.A.",
+   "pagina": 1,
+   "ubicacion": "OBJETO"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificación del Contrato de Concesión Número 000005 para la prestación del Servicio de Telefonía Móvil Celular, en el sentido de reconocer la Fusión en virtud de la cual la Sociedad COMUNICACIÓN CELULAR COMCEL S.A. ha absorbido a la sociedad OCCIDENTE Y CARIBE CELULAR S.A. OCCEL S.A.",
+   "pagina": 1,
+   "ubicacion": "OBJETO"
+  },
+  "aspecto_afectado": {
+   "valor": "Titular",
+   "cita": "el CONCESIONARIO de ahora en adelante se denominará COMCEL S.A.",
+   "pagina": 2,
+   "ubicacion": "CLÁUSULA PRIMERA"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "CONCESIONARIO"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "CONCESIONARIO"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000005/1994",
+     "cita": "contrato de concesión No. 000005 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "considerando C"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000005",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "contrato de concesión No. 000005 del 28 de marzo de 1994",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto modifica el Contrato de Concesión 000005 de 1994 para la prestación del servicio de Telefonía Móvil Celular en el Área Occidental (Red A), con el objeto de reconocer la fusión por absorción en virtud de la cual COMUNICACIÓN CELULAR S.A. COMCEL S.A. absorbió a OCCIDENTE Y CARIBE CELULAR S.A. OCCEL S.A., figurando COMCEL S.A. como el nuevo concesionario titular. No modifica las frecuencias asignadas ni los plazos del permiso, ni establece montos de contraprestación u obligaciones de hacer.",
+  "dudas": []
+ }
+}

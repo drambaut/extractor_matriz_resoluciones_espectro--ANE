@@ -1,0 +1,234 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 333/2024 Res 4330 del 6 de Nov 2024 Modif Anex 1 Res 333 de 2020.pdf",
+ "nombre_archivo": "2024 Res 4330 del 6 de Nov 2024 Modif Anex 1 Res 333 de 2020.pdf",
+ "md5": "e78094c6a7f63a361c636905ac228ade",
+ "paginas": 7,
+ "escaneado": false,
+ "procesado": "2026-11-19T15:01:37",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 69.0,
+  "tokens_entrada": 15227,
+  "tokens_salida": 2147,
+  "tokens_razonamiento": 4414,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 04330 DEL 06 DE NOVIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "04330",
+   "cita": "RESOLUCIÓN NÚMERO 04330 DEL 06 DE NOVIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-11-06",
+   "cita": "Dada en Bogotá, D.C., a los seis (06) días del mes de noviembre de 2024",
+   "pagina": 5,
+   "ubicacion": "firmas"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo I de la Resolución 333 del 20 de febrero de 2020",
+   "cita": "“Por la cual se modifica el Anexo I de la Resolución 333 del 20 de febrero de 2020”",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el Anexo I de la Resolución 333 del 20 de febrero de 2020",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "corregir el municipio donde se encuentra ubicada la siguiente localidad de la obligación de ampliación de cobertura:",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000002",
+     "cita": "Expediente: 99000002",
+     "pagina": 5,
+     "ubicacion": "notificación"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "acto_relacionado": {
+     "valor": "333/2020",
+     "cita": "Resolución 333 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años.",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "333",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 333 del 20 de febrero de 2020",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "612",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "Resolución 612",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Resolución 3078 de 2019",
+    "pagina": 4
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 2383 (Rocky Point)",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ajuste de la ubicación de la localidad 2383 (Rocky Point) en el Anexo I de la Res. 333 de 2020, corrigiendo el municipio a Providencia y Santa Catalina en el departamento Archipiélago de San Andrés, Providencia y Santa Catalina, y otorgando un plazo de despliegue.",
+     "cita": "Modificar el Anexo I de la Resolución 333 del 20 de febrero de 2020, en el sentido de corregir el municipio donde se encuentra ubicada la siguiente localidad de la obligación de ampliación de cobertura: Localidad 2383 (Rocky Point)",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Localidad 2383 (Rocky Point)",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad 2383 (Rocky Point)",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses desde la firmeza de esta Resolución",
+     "cita": "12 meses desde la firmeza de esta Resolución",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modifica el Anexo I de la Resolución 333 de 2020 otorgada a Colombia Móvil (Tigo) en el expediente 99000002, corrigiendo la ubicación de la localidad 2383 (Rocky Point) del municipio de San Andrés al de Providencia y Santa Catalina, y concediendo un plazo de 12 meses contados desde la firmeza del acto para llevar a cabo el despliegue. No modifica anchos de banda, frecuencias asignadas ni valores económicos del permiso.",
+  "dudas": []
+ }
+}

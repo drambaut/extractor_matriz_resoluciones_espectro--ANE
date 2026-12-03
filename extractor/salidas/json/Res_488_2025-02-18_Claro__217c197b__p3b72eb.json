@@ -1,0 +1,293 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 488 2025-02-18 Claro.pdf",
+ "nombre_archivo": "Res 488 2025-02-18 Claro.pdf",
+ "md5": "217c197b22ed52ac21c7ba1d650bbe11",
+ "paginas": 18,
+ "escaneado": false,
+ "procesado": "2026-11-19T16:30:55",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 17.5,
+  "tokens_entrada": 23269,
+  "tokens_salida": 2752,
+  "tokens_razonamiento": 1606,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.916,
+  "completas": [
+   1,
+   2,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17
+  ],
+  "extracto": [
+   3,
+   4
+  ],
+  "omitidas": [
+   18
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00488 DEL 18 FEBRERO DEL 2025",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "00488",
+   "cita": "RESOLUCIÓN NÚMERO 00488",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2025-02-18",
+   "cita": "18 FEBRERO DEL 2025",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A., en contra de la Resolución MinTIC 3407 del 11 de septiembre de 2024",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A., en contra de la Resolución MinTIC 3407 del 11 de septiembre de 2024”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Artículo 1. Admisión del recurso de reposición. Admitir el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A.-... en contra de la Resolución MinTIC 3407 del 11 de septiembre de 2024.",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Artículo 2. Decisión. Modificar el artículo 1º de la Resolución 3407 del 11 de septiembre de 2024... reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+   "pagina": 7,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "Artículo 7. Vigencia. La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 16,
+   "ubicacion": "art. 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente: 99000004",
+     "pagina": 16,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerando I"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerando I"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Considerando I"
+    },
+    "acto_relacionado": {
+     "valor": "3407/2024",
+     "cita": "en contra de la Resolución MinTIC 3407 del 11 de septiembre de 2024",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "un (1) bloque de veinte (20) MHz de espectro radioeléctrico para la operación del servicio móvil terrestre IMT... en el rango de frecuencias 733 MHz a 743 MHz pareado con 788 MHz a 798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando I"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 1,
+       "ubicacion": "Considerando I"
+      },
+      "inferior_1_mhz": {
+       "valor": "733.0",
+       "cita": "733 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando I"
+      },
+      "superior_1_mhz": {
+       "valor": "743.0",
+       "cita": "743 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando I"
+      },
+      "inferior_2_mhz": {
+       "valor": "788.0",
+       "cita": "788 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando I"
+      },
+      "superior_2_mhz": {
+       "valor": "798.0",
+       "cita": "798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando I"
+      },
+      "mhz_declarados": {
+       "valor": "20.0",
+       "cita": "un (1) bloque de veinte (20) MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando I"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3407",
+    "anio": "2024",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución MinTIC 3407 del 11 de septiembre de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Mediante la Resolución 331 del 20 de febrero de 2020, el Ministerio... otorgó a la sociedad COMUNICACIÓN CELULAR S.A. - COMCEL S.A.-... permiso para el acceso, uso y explotación",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1212",
+    "anio": "2024",
+    "relacion": "citado",
+    "cita": "las localidades que fueron objeto de reemplazo de otras localidades ya habían sido asignadas a través de la Resolución MinTIC 1212 de 2024",
+    "pagina": 5
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de 24 localidades asignadas en la Resolución 3407 de 2024 por duplicidad con otras resoluciones (1212/2024) o errores de ubicación. Se listan nuevas localidades como San Francisco Javier (Tibú), Bombón (Barbacoas), La Pascuala (Magangué), entre otras.",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: [Lista de 24 localidades en tablas]",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "24",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades: 1. Localidad 673... 24. Localidad 4520",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses desde la firmeza de esta Resolución",
+     "cita": "12 meses desde la firmeza de esta Resolución",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve el recurso de reposición de Claro contra la Res 3407/2024. Se aceptan los cambios de 24 localidades de cobertura (OH) por superposición con la Res 1212/2024 o errores técnicos. No modifica la vigencia del permiso original (331/2020) ni las frecuencias asignadas.",
+  "dudas": []
+ }
+}

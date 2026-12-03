@@ -1,0 +1,328 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/04_CES_2025/Resolución MinTIC 03016 del 2025.pdf",
+ "nombre_archivo": "Resolución MinTIC 03016 del 2025.pdf",
+ "md5": "bca00419cec3f687c42587e073fdc16d",
+ "paginas": 22,
+ "escaneado": false,
+ "procesado": "2026-10-20T09:00:02",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.7-flash",
+  "segundos": 102.0,
+  "tokens_entrada": 30809,
+  "tokens_salida": 3831,
+  "tokens_razonamiento": 2534,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 03016 DEL 23 de JULIO DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "03016",
+   "cita": "RESOLUCIÓN NÚMERO 03016 DEL 23 de JULIO DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2025-07-23",
+   "cita": "23 de JULIO DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve la solicitud de autorización de cesión parcial del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC mediante Resolución MinTIC 2657 del 22 de julio de 2024 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+   "cita": "Por la cual se resuelve la solicitud de autorización de cesión parcial del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC mediante Resolución MinTIC 2657 del 22 de julio de 2024 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Cede",
+   "cita": "AUTORIZAR la CESIÓN del permiso para el acceso, uso y explotación de un bloque de 5 MHz de espectro radioeléctrico",
+   "pagina": 17,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Titular",
+   "cita": "AUTORIZAR la CESIÓN del permiso para el acceso, uso y explotación de un bloque de 5 MHz de espectro radioeléctrico para la operación de servicios de radiocomunicaciones móviles terrestres en el territorio nacional y en el rango de frecuencias de 1875 MHz a 1877,5 MHz pareado con 1955 MHz a 1957,5 MHz",
+   "pagina": 17,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "desde la firmeza del presente acto administrativo y hasta el 28 de septiembre de 2025",
+   "pagina": 17,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28806 del 21/05/2025",
+   "cita": "Cuadro de Características Técnicas de la Red – CCTR No. 28806 del 21 de mayo de 2025",
+   "pagina": 18,
+   "ubicacion": "art. 1 parágrafo 1"
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000010",
+     "cita": "a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES identificada con NIT 901.844.241-9, expediente con código 99000010",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "UT TIGO-MOVISTAR",
+     "cita": "a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES",
+     "cita": "UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "901.844.241-9",
+     "cita": "901.844.241-9",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "2657/2024",
+     "cita": "mediante la Resolución MinTIC 2657 del 22 de julio de 2024",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "desde la firmeza del presente acto administrativo y hasta el 28 de septiembre de 2025",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2025-09-28",
+     "cita": "hasta el 28 de septiembre de 2025",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en la banda de 1900 MHz",
+       "pagina": 17,
+       "ubicacion": "considerando 2.1.16"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado con",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1875",
+       "cita": "1875 MHz a 1877,5 MHz",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1877.5",
+       "cita": "1875 MHz a 1877,5 MHz",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1955",
+       "cita": "1955 MHz a 1957,5 MHz",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1957.5",
+       "cita": "1955 MHz a 1957,5 MHz",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "un bloque de 5 MHz de espectro radioeléctrico",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   },
+   {
+    "expediente": {
+     "valor": "12326",
+     "cita": "expediente con código 12326",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "2657/2024",
+     "cita": "Resolución MinTIC 2657 del 22 de julio de 2024",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2025-09-28",
+     "cita": "hasta el 28 de septiembre de 2025",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en la banda de 1900 MHz",
+       "pagina": 17,
+       "ubicacion": "parte motiva"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado con",
+       "pagina": 18,
+       "ubicacion": "art. 1 parágrafo 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "1870",
+       "cita": "1870 MHz a 1875 MHz",
+       "pagina": 18,
+       "ubicacion": "art. 1 parágrafo 2"
+      },
+      "superior_1_mhz": {
+       "valor": "1875",
+       "cita": "1870 MHz a 1875 MHz",
+       "pagina": 18,
+       "ubicacion": "art. 1 parágrafo 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "1950",
+       "cita": "1950 MHz a 1955 MHz",
+       "pagina": 18,
+       "ubicacion": "art. 1 parágrafo 2"
+      },
+      "superior_2_mhz": {
+       "valor": "1955",
+       "cita": "1950 MHz a 1955 MHz",
+       "pagina": 18,
+       "ubicacion": "art. 1 parágrafo 2"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "bloque de 10 MHz de espectro radioeléctrico",
+       "pagina": 18,
+       "ubicacion": "art. 1 parágrafo 2"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2657",
+    "anio": "2024",
+    "relacion": "cede permiso otorgado por",
+    "cita": "permiso de uso del espectro radioeléctrico otorgado a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC mediante Resolución MinTIC 2657 del 22 de julio de 2024 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "5297",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "modificada por las Resoluciones MinTIC 5297 del 20 de diciembre de 2024 y 1921 del 7 de mayo de 2025",
+    "pagina": 17
+   },
+   {
+    "numero_acto": "1921",
+    "anio": "2025",
+    "relacion": "modifica",
+    "cita": "modificada por las Resoluciones MinTIC 5297 del 20 de diciembre de 2024 y 1921 del 7 de mayo de 2025",
+    "pagina": 17
+   },
+   {
+    "numero_acto": "1336",
+    "anio": "2025",
+    "relacion": "citado",
+    "cita": "facilidad de pago, otorgada por este Ministerio mediante la Resolución MinTIC 1336 del 31 de marzo del 2025",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "La Resolución 03016 de 2025 autoriza la cesión parcial de 5 MHz FDD (1875-1877,5 MHz / 1955-1957,5 MHz) en la banda de 1900 MHz del permiso expediente 12326 (renovado mediante Resolución 2657 de 2024) de Colombia Telecomunicaciones a favor de la Unión Temporal Colombia Móvil – Colombia Telecomunicaciones (expediente 99000010, CCTR 28806 del 21/05/2025). Colombia Telecomunicaciones conserva 10 MHz FDD (1870-1875 MHz / 1950-1955 MHz) bajo el expediente 12326 (CCTR 28811 del 29/05/2025). La vigencia de la cesión rige a partir de la firmeza y va hasta el 28 de septiembre de 2025. Ambas partes responden solidariamente por las obligaciones y garantías del permiso original.",
+  "dudas": []
+ }
+}

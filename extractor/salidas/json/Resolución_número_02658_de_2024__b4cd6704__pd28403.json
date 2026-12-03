@@ -1,0 +1,217 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/PARTNERS AWS/Resolución número 02658 de 2024.pdf",
+ "nombre_archivo": "Resolución número 02658 de 2024.pdf",
+ "md5": "b4cd670411ecf57b834175efc96dcf53",
+ "paginas": 46,
+ "escaneado": false,
+ "procesado": "2026-10-19T17:07:18",
+ "version_instrucciones": "d28403",
+ "soportes": [
+  {
+   "archivo": "Constancia Ejecutoria Acto administrativo número 02658 de 2024.pdf",
+   "tipo": "constancia de firmeza"
+  }
+ ],
+ "etiquetas_paginas": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "constancia de firmeza: Constancia Ejecutoria Acto administrativo número 02658 de 2024.pdf, p. 1",
+  "constancia de firmeza: Constancia Ejecutoria Acto administrativo número 02658 de 2024.pdf, p. 2",
+  "constancia de firmeza: Constancia Ejecutoria Acto administrativo número 02658 de 2024.pdf, p. 3"
+ ],
+ "llm": {
+  "modelo": "gemini-flash-lite-latest",
+  "segundos": 5.8,
+  "tokens_entrada": 50142,
+  "tokens_salida": 1981,
+  "tokens_razonamiento": null,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02658 DEL 22 DE JULIO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "02658",
+   "cita": "RESOLUCIÓN NÚMERO 02658 DEL 22 DE JULIO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-07-22",
+   "cita": "RESOLUCIÓN NÚMERO 02658 DEL 22 DE JULIO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S., con NIT 901.354.361-1, en contra de la Resolución MinTIC 1056 del 3 de abril de 2024",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S., \ncon NIT 901.354.361-1, en contra de la Resolución MinTIC 1056 del 3 de abril de 2024",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "ARTÍCULO 1. Admisión del recurso. ADMITIR el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S. en contra de la Resolución MinTIC 1056 del 3 de abril de 2024.",
+   "pagina": 39,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO 7. Vigencia. La presente resolución rige a partir de su firmeza. En lo que concierne a lo no modificado o corregido en la presente Resolución, se confirma en todas sus partes lo dispuesto Resolución MinTIC 1056 del 3 de abril de 2024.",
+   "pagina": 41,
+   "ubicacion": "art. 7"
+  },
+  "fecha_efectos": {
+   "valor": "2024-08-02",
+   "cita": "Que, el acto administrativo Resolución Nº 02658 del 23/07/2024 emitido por el Ministerio de Tecnologías de la Información y las Comunicaciones, \"Por la cual se resuelve el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S. con NIT 901.354.361-1, en contra de la Resolución MinTIC 01056 del 3 de abril de 2024\", fue notificado por aviso el día 01/08/2024, quedando en firme el día 02/08/2024",
+   "pagina": 44,
+   "ubicacion": "Constancia de ejecutoria"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12321",
+     "cita": "Expediente: 12321",
+     "pagina": 41,
+     "ubicacion": "Cierre"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "NIT 901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "1056/2024",
+     "cita": "en contra de la Resolución MinTIC 1056 del 3 de abril de 2024",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2024-08-02",
+     "cita": "Que, el acto administrativo Resolución Nº 02658 del 23/07/2024 emitido por el Ministerio de Tecnologías de la Información y las Comunicaciones, \"Por la cual se resuelve el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S. con NIT 901.354.361-1, en contra de la Resolución MinTIC 01056 del 3 de abril de 2024\", fue notificado por aviso el día 01/08/2024, quedando en firme el día 02/08/2024",
+     "pagina": 44,
+     "ubicacion": "Constancia de ejecutoria"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1056",
+    "anio": "2024",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución MinTIC 1056 del 3 de abril de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2627",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "solicitó la renovación del permiso para el uso del espectro radioeléctrico de que trata la Resolución MinTIC 2627 del 26 de julio de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "La resolución resuelve el recurso de reposición interpuesto por Partners Telecom Colombia S.A.S. contra la Resolución MinTIC 1056 de 2024, modificando parcialmente las obligaciones generales para incluir la compartición de espectro (Ley 2294 de 2023) y precisando la redacción del artículo sobre permanencia y mantenimiento de cobertura. Se confirma en lo demás la resolución recurrida.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/MOVISTAR Concesion 1994-2005/19970130 Concesion 001 - Modificación 2 CELUMOVIL Oriente.pdf",
+ "nombre_archivo": "19970130 Concesion 001 - Modificación 2 CELUMOVIL Oriente.pdf",
+ "md5": "daa52400096e93aed091b50386f1df85",
+ "paginas": 2,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:57:23",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 43.6,
+  "tokens_entrada": 13001,
+  "tokens_salida": 1828,
+  "tokens_razonamiento": 3435,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000001 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000001",
+   "cita": "CONTRATO DE MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000001 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "1997-01-30",
+   "cita": "a los 30 días del mes de enero de 1997.",
+   "pagina": 2,
+   "ubicacion": "Cierre del contrato"
+  },
+  "titulo_acto": {
+   "valor": "CONTRATO DE MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000001 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y LA UNIÓN TEMPORAL CELULAR MÓVIL DE COLOMBIA S.A. CELUMOVIL S.A. Y CELUMOVIL DE LA COSTA S.A.",
+   "cita": "CONTRATO DE MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000001 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y LA UNIÓN TEMPORAL CELULAR MÓVIL DE COLOMBIA S.A. CELUMOVIL S.A. Y CELUMOVIL DE LA COSTA S.A.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "hemos convenido modificar el contrato de concesión para la prestación del Servicio de Telefonía Móvil Celular No. 000001 del 28 de marzo de 1994",
+   "pagina": 1,
+   "ubicacion": "Considerando"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "CLÁUSULA SEGUNDA.- DURACIÓN.- El término inicial de duración de la concesión objeto de este contrato es de diez (10) años",
+   "pagina": 1,
+   "ubicacion": "Cláusula Primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "UNIÓN TEMPORAL conformada por CELULAR MÓVIL DE COLOMBIA S.A.. CELUMOVIL S.A. y CELUMOVIL DE LA COSTA S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "UNIÓN TEMPORAL conformada por CELULAR MÓVIL DE COLOMBIA S.A.. CELUMOVIL S.A. y CELUMOVIL DE LA COSTA S.A.",
+     "cita": "UNIÓN TEMPORAL conformada por CELULAR MÓVIL DE COLOMBIA S.A.. CELUMOVIL S.A. y CELUMOVIL DE LA COSTA S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000001/1994",
+     "cita": "contrato de concesión para la prestación del Servicio de Telefonía Móvil Celular No. 000001 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años, contados a partir de la fecha del perfeccionamiento del mismo",
+     "cita": "El término inicial de duración de la concesión objeto de este contrato es de diez (10) años, contados a partir de la fecha del perfeccionamiento del mismo.",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000001",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "contrato de concesión para la prestación del Servicio de Telefonía Móvil Celular No. 000001 del 28 de marzo de 1994",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El contrato modifica las Cláusulas Segunda y Décima Novena del Contrato de Concesión No. 000001 de 1994 suscrito con la Unión Temporal Celumóvil. Establece las condiciones para la prórroga automática de 10 años (2004-2014) previo pago de US$ 38'853.000 en 1997 y regula los cambios en la composición accionaria del concesionario tras el tercer año. No contiene especificación de bandas de frecuencia ni número de expediente.",
+  "dudas": [
+   "El número de expediente no se menciona en el documento.",
+   "Las cifras de la prórroga se pactan en USD (US$ 38'853.000) convertibles a COP según la TRM de la fecha del primer pago, por lo que no se registra una contraprestación fija en COP en esta matriz."
+  ]
+ }
+}

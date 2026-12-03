@@ -1,0 +1,239 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Recurso/Res 04091 del 21 de noviembre de 2022.pdf",
+ "nombre_archivo": "Res 04091 del 21 de noviembre de 2022.pdf",
+ "md5": "d426f044a30d90bda760860f49da9eac",
+ "paginas": 12,
+ "escaneado": true,
+ "procesado": "2026-11-19T16:40:41",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 82.1,
+  "tokens_entrada": 21106,
+  "tokens_salida": 2282,
+  "tokens_razonamiento": 9192,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 04091 DEL 21 DE NOVIEMBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "04091",
+   "cita": "RESOLUCIÓN NÚMERO 04091 DEL 21 DE NOVIEMBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-11-21",
+   "cita": "21 DE NOVIEMBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A.- con NIT 800.153.993-7, en contra de la Resolución 2911 del 12 de agosto de 2022",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. -\nCOMCEL S.A.- con NIT 800.153.993-7, en contra de la Resolución 2911 del 12 de agosto de 2022",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. -",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+   "pagina": 9,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente: 99000004",
+     "pagina": 10,
+     "ubicacion": "pág. 10"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.-",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "2911/2022",
+     "cita": "en contra de la Resolución 2911 del 12 de agosto de 2022",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2911",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "Modificar el artículo 1° de la Resolución 2911 del 12 de agosto de 2022",
+    "pagina": 8
+   },
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo / de la Resolución 331 del 20 de febrero de 2020",
+    "pagina": 9
+   },
+   {
+    "numero_acto": "487",
+    "anio": "2022",
+    "relacion": "citado",
+    "cita": "a través de la Resolución 487 del 18 de febrero de 2022 se otorgó plazo de cuatro (4) meses",
+    "pagina": 5
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2911/2022] Ampliación del plazo para dar cumplimiento a la obligación de ampliación de cobertura en 11 localidades (Brisas, Quebrada Oscura, Resguardo Ñukanchipa/C. Poblado Puerto Ospina, Altamira, Santa Rosa, San Miguel, La Mana, El Guamo, Vuelta Larga, Las Pilas y Huisito), fijando fechas límite entre diciembre de 2022 y abril de 2023.",
+     "cita": "Modificar el Anexo / de la Resolución 331 del 20 de febrero de 2020, en el sentido de ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta el 13/12/2022, 03/01/2023, 13/01/2023, 13/02/2023 o 13/04/2023 según localidad",
+     "cita": "Hasta el\n03/01/2023",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve el recurso de reposición interpuesto por COMCEL contra la Resolución 2911 de 2022, modificando su artículo 1° para ampliar los plazos de puesta en funcionamiento del servicio móvil terrestre IMT en 11 localidades del Anexo I de la Resolución 331 de 2020. No modifica frecuencias, ancho de banda ni plazo del permiso de uso del espectro. Firmeza pendiente de acreditación.",
+  "dudas": []
+ }
+}

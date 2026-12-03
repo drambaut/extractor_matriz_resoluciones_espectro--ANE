@@ -1,0 +1,244 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/MOVISTAR/Res_883_2015_3608778.pdf",
+ "nombre_archivo": "Res_883_2015_3608778.pdf",
+ "md5": "73a8093922eeca3b6ba5852288e0a6ba",
+ "paginas": 8,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:43:11",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 13.2,
+  "tokens_entrada": 14501,
+  "tokens_salida": 2103,
+  "tokens_razonamiento": 1747,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 7600883,",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000883",
+   "cita": "RESOLUCIÓN NÚMERO 7600883,",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-05-15",
+   "cita": "15 MAY 2015",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el literal e) del artículo décimo tercero de la Resolución 2625 de 2013.",
+   "cita": "Por la cual se modifica el literal e) del artículo décimo tercero de la Resolución 2625 de 2013.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el literal e) del artículo décimo tercero de la Resolución 2625",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ampliar los plazos de cumplimiento de la meta de penetración de Internet (tabletas)",
+   "pagina": 8,
+   "ubicacion": "Resumen del documento"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de su firmeza.",
+   "pagina": 3,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente: 12318",
+     "pagina": 3,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "Colombia Telecomunicaciones S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "Colombia Telecomunicaciones S.A. ESP.",
+     "cita": "Colombia Telecomunicaciones S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2625/2013",
+     "cita": "mediante la Resolución 2625 de 2013 se otorgó permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2625",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "Modificar el literal e) del artículo décimo tercero de la Resolución 2625",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "0423",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "modificado por el artículo séptimo de la Resolución 423 de 2014",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1399",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "por el articulo primero de la Resolución 1399 de 2014",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2750",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "por el artículo primero de la Resolución 2750 de 2014",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Meta de la obligación de penetración de Internet inalámbrico",
+     "pagina": 2,
+     "ubicacion": "art. 1, literal e"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "nuevos usuarios del plan estructurado",
+     "pagina": 2,
+     "ubicacion": "art. 1, literal e"
+    },
+    "descripcion_obligacion": {
+     "valor": "Garantizar un mínimo de 119.263 nuevos usuarios del plan estructurado con cronograma de cumplimiento gradual.",
+     "cita": "Colombia Telecomunicaciones S.A. ESP. deberá garantizar un minimo de 119.263 nuevos usuarios del plan estructurado en cumplimiento de este artículo.",
+     "pagina": 2,
+     "ubicacion": "art. 1, literal e"
+    },
+    "cantidad_comprometida": {
+     "valor": "119263",
+     "cita": "119.263",
+     "pagina": 2,
+     "ubicacion": "art. 1, literal e"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios",
+     "pagina": 2,
+     "ubicacion": "art. 1, literal e"
+    },
+    "plazo_segun_acto": {
+     "valor": "2015-10-01",
+     "cita": "100% a 1 de octubre de 2015.",
+     "pagina": 2,
+     "ubicacion": "art. 1, literal e, numeral II"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto amplía el plazo final para el cumplimiento de la meta de penetración de internet inalámbrico (119.263 usuarios) hasta el 1 de octubre de 2015, debido a retrasos causados por un paro de maestros que afectó a las instituciones educativas beneficiarias. No se modifican las frecuencias ni la vigencia del permiso otorgado por la Resolución 2625 de 2013.",
+  "dudas": [
+   "El número de la resolución presenta un prefijo '7600' en el encabezado mecanografiado, pero se identifica como 883 en los anexos y sellos."
+  ]
+ }
+}

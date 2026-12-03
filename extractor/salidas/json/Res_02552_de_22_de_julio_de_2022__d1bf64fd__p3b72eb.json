@@ -1,0 +1,424 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Recurso/Res 02552 de 22 de julio de 2022.pdf",
+ "nombre_archivo": "Res 02552 de 22 de julio de 2022.pdf",
+ "md5": "d1bf64fd99db3c1f110bd65ab9c5e126",
+ "paginas": 15,
+ "escaneado": true,
+ "procesado": "2026-11-19T16:34:22",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 25.1,
+  "tokens_entrada": 20237,
+  "tokens_salida": 4082,
+  "tokens_razonamiento": 2556,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.782,
+  "completas": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "extracto": [
+   3,
+   4,
+   5
+  ],
+  "omitidas": [
+   14,
+   15
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02552 DE 22 DE JULIO DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "02552",
+   "cita": "RESOLUCIÓN NÚMERO 02552 DE 22 DE JULIO DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-07-22",
+   "cita": "22 DE JULIO DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-, con 800.153.993-7, en contra de la Resolución 1568 del 12 de mayo de 2022",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-, con 800.153.993-7, en contra de la Resolución 1568 del 12 de mayo de 2022",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "ARTICULO 1. Admisión del recurso. Admitir el recurso de reposición interpuesto por COMUNICACION CELULAR S.A. COMCEL S.A. en contra de la Resolución n.° 1568 del 12 de mayo de 2022.",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ARTÍCULO 2. Decisión. Modificar el artículo 1º de la Resolución 1568 del 12 de mayo de 2022... Artículo 1. Modificación. Modificar el Anexo 1 de la Resolución 331 del 20 de febrero de 2020, en el sentido de modificar el municipio de la obligación de ampliación de cobertura",
+   "pagina": 6,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO 7. Vigencia. La presente Resolución rige a partir de la fecha de su firmeza y contra la misma no procede recurso alguno.",
+   "pagina": 12,
+   "ubicacion": "art. 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código 99000004",
+     "pagina": 12,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "1568/2022",
+     "cita": "en contra de la Resolución 1568 del 12 de mayo de 2022",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "rango de frecuencias 733 MHz a 743 MHz pareado con 788 MHz a 798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "733 MHz a 743 MHz pareado con 788 MHz a 798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "inferior_1_mhz": {
+       "valor": "733",
+       "cita": "733 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "superior_1_mhz": {
+       "valor": "743",
+       "cita": "743 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "inferior_2_mhz": {
+       "valor": "788",
+       "cita": "788 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "superior_2_mhz": {
+       "valor": "798",
+       "cita": "798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "veinte (20) MHz de espectro radioeléctrico",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1568",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución 1568 del 12 de mayo de 2022",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "mediante la Resolución 331 del 20 de febrero de 2020... otorgó a COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "modificar el municipio de la obligación de ampliación de cobertura",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 968 PARAMILLO 1",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Se ajusta el municipio de la obligación quedando de la siguiente manera: SANTANDER DE QUILICHAO, CAUCA",
+     "cita": "Se ajusta el municipio de la obligación quedando de la siguiente manera: SANTANDER DE QUILICHAO",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Localidad 968",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 1",
+     "cita": "Año 1",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "modificar el municipio de la obligación de ampliación de cobertura",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 2147 GINGARABA",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Se ajusta el municipio y departamento de la obligación quedando de la siguiente manera: TADÓ, CHOCÓ",
+     "cita": "Se ajusta el municipio y departamento de la obligación quedando de la siguiente manera: TADÓ CHOCÓ",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Localidad 2147",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 4",
+     "cita": "Año 4",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "modificar el Anexo / de la Resolución 331 de 2020, en el sentido de ampliar el plazo de las siguientes localidades",
+     "pagina": 7,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 3673 OVEJAS",
+     "pagina": 10,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de la localidad 2125 (Cabildo Indígena Puerto Pitalito) por 3673 (Ovejas) en San Vicente, Antioquia",
+     "cita": "La anterior localidad será reemplazada por la localidad: 3673 OVEJAS SAN VICENTE ANTIOQUIA",
+     "pagina": 10,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Localidad 3673",
+     "pagina": 10,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 10,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "2022-09-13",
+     "cita": "Hasta el 13/09/2022",
+     "pagina": 10,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "modificar el Anexo / de la Resolución 331 de 2020",
+     "pagina": 7,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 3688 PEDREGAL",
+     "pagina": 11,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de la localidad 361 (Florida) por 3688 (Pedregal) en Teorama, Norte de Santander",
+     "cita": "La anterior localidad será reemplazada por la localidad: 3688 PEDREGAL TEORAMA NORTE DE SANTANDER",
+     "pagina": 11,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Localidad 3688",
+     "pagina": 11,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 11,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "2022-08-13",
+     "cita": "Hasta el 13/08/2022",
+     "pagina": 11,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve un recurso de reposición interpuesto por CLARO contra la Resolución 1568/2022. Se corrigen errores en la ubicación de varias localidades y se formaliza el reemplazo de 16 localidades de cobertura del permiso original (Res 331/2020), ajustando plazos específicos para su cumplimiento. No se modifica la vigencia del permiso ni el espectro asignado.",
+  "dudas": [
+   "No se menciona el valor económico individual de cada nueva localidad.",
+   "La fecha de ejecutoria no consta en el documento y depende de la firmeza según el art. 7."
+  ]
+ }
+}

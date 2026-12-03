@@ -1,0 +1,341 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Resolución 4039 del 15 de octubre de 2013.pdf",
+ "nombre_archivo": "Resolución 4039 del 15 de octubre de 2013.pdf",
+ "md5": "f81b99ce80109e3ca68ba0901f4af2a3",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:36:33",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 21.1,
+  "tokens_entrada": 15477,
+  "tokens_salida": 3595,
+  "tokens_razonamiento": 1813,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "4039",
+   "cita": "RESOLUCIÓN NÚMERO 4039",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-10-15",
+   "cita": "15 OCT 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se establece el monto de la diferencia por concepto de obligaciones de dar y de hacer en el marco de la Resolución 3081 de 2009",
+   "cita": "Pormedio de la cual se establece el monto de la dilerencia por concepto de abligaciones de dar y de hacer en el marco de la Resolución 3081 de 2009",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "el Ministerio puede variar la forma de pago. mas aun teniendo en cuenta que lo que se está varando no es la forma de pago de la obligacion (de hacer) inicial",
+   "pagina": 4,
+   "ubicacion": "considerandos"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "se establece el monto de la diferencia por concepto de obligaciones de dar y de hacer",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "fecha_efectos": {
+   "valor": "2013-10-15",
+   "cita": "ARTÍCULO TERCERO. VIGENCIA La presente Resolución rige a partir de la fecha de su expedición.",
+   "pagina": 4,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "1008684944",
+   "cita": "Establecer elmonto de la diferencia por concepto de obligaciones de dar v de hacer el el marco de la Resolución 3081 de 2009 en la suma de MIL OCHO MILLONES SEISCIENTOS OCHENTA Y CUATRO MIL NOVECIENTOS CUARENTA Y CUATRO PESOS MICTE ($1.008.684.944)",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente: 11083",
+     "pagina": 4,
+     "ubicacion": "pie de firma"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "Comcel S.A",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "COMCEL S.A.",
+     "cita": "COMUNICACION CELULAR S A COMCEL SA",
+     "pagina": 5,
+     "ubicacion": "notificación"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT. 800.153.993-7",
+     "pagina": 6,
+     "ubicacion": "anexo guía de entrega"
+    },
+    "acto_relacionado": {
+     "valor": "3081/2009",
+     "cita": "en el marco de la Resolución 3081 de 2009",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en las bandas de frecuencia 1939.9 Miz a 1944.9 MZ y 1859,9 a 1864.9 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1939.9 Miz a 1944.9 MZ y 1859,9 a 1864.9 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1860",
+       "cita": "las bandas de frecuencias en las cuales se otorga el permiso eran de 1940 a 1045 MHz y 1860 a 1865 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1865",
+       "cita": "1860 a 1865 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1940",
+       "cita": "1940 a 1045 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1945",
+       "cita": "1940 a 1045 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "en dicha resolución se estableció la suma de US306.000 por MHZ por año como valor del espectro radioeléctrico, para un total por los 10 años de US3O 600.000",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3081",
+    "anio": "2009",
+    "relacion": "modifica",
+    "cita": "establece el monto de la diferencia por concepto de obligaciones de dar y de hacer en el marco de la Resolución 3081 de 2009",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "130",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "Resolución 130 del 9 de enero de 2010 se aclaró el arlieulo 1 de la Resolución 3081 de 2009",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "140",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "Resolución 140 del 5 de febrero de 2010 se modificaron algunas áreas del Anexo N\" 1 de la Resolución 3081 de 2009",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "983",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "Resolución 983 del 18 de junio de 2010 se aplió en 41 dias calendano el termino establecido para la ejecución de la obligación de hacer",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "158",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Resolucion 158 del 3 de febrero de 2011 se amplio en 30 dias calendario el término",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "brindar cobertura con el servicio móvil terrestre a varias áreas del país",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "cobertura con el servicio móvil terrestre a varias áreas del país",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento de la inversión verificada por concepto de obligaciones de hacer del permiso de 1900 MHz (Res 3081/2009)",
+     "cita": "la inversión verticada por el estudio asciende a la suma de $61.671.901.929",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "áreas del país",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "Histórico",
+     "cita": "inversión verticada por el estudio",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "valor_obligacion_cop": {
+     "valor": "61671901929",
+     "cita": "La inversión verticada por el estudio asciende a la suma de $61.671.901.929",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "obligaciones de dar",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "monto de la diferencia",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Pago del saldo pendiente e indexado del permiso de 1900 MHz (diferencia entre valor espectro e inversión OH)",
+     "cita": "Establecer elmonto de la diferencia por concepto de obligaciones de dar v de hacer el el marco de la Resolución 3081 de 2009 en la suma de MIL OCHO MILLONES SEISCIENTOS OCHENTA Y CUATRO MIL NOVECIENTOS CUARENTA Y CUATRO PESOS MICTE ($1.008.684.944)",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "el monto de la diferencia",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "monto",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "3 días hábiles tras notificación",
+     "cita": "deberá pagar COMCEL S.ALal Fondo de Tecnologias de la tulonnación y as Comunicaciones dentro de los tres (J) dias hábiles siguientes a la notilicación",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1008684944",
+     "cita": "suma de MIL OCHO MILLONES SEISCIENTOS OCHENTA Y CUATRO MIL NOVECIENTOS CUARENTA Y CUATRO PESOS MICTE ($1.008.684.944)",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto establece el cobro de un saldo pendiente de $1.008.684.944 por concepto de contraprestación de espectro en 1900 MHz (asignado en 2009). Esta cifra resulta de comparar el valor total del espectro ($62.579.142.000) contra la inversión OH verificada ($61.671.901.929), e indexar la diferencia. Modifica la forma de pago original de OH a pecuniaria para este saldo.",
+  "dudas": [
+   "El número de la resolución en el encabezado de la página 1 está en blanco, pero el pie de página de las hojas siguientes y el aviso de notificación confirman que es la 4039."
+  ]
+ }
+}

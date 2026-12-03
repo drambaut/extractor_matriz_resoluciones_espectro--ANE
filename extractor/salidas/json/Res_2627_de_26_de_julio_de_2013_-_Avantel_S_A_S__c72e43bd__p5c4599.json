@@ -1,0 +1,377 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/AVANTEL/Res 2627 de 26 de julio de 2013  - Avantel S.A.S.PDF",
+ "nombre_archivo": "Res 2627 de 26 de julio de 2013  - Avantel S.A.S.PDF",
+ "md5": "c72e43bd36d088464edb3ff19aed455a",
+ "paginas": 16,
+ "escaneado": true,
+ "procesado": "2026-11-23T14:26:13",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 135.3,
+  "tokens_entrada": 24442,
+  "tokens_salida": 4126,
+  "tokens_razonamiento": 4782,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002627 DE 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002627",
+   "cita": "RESOLUCIÓN NÚMERO 002627 DE 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-07-26",
+   "cita": "26 JUL 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga un permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico al interior de la banda de 1.710 MHz a 1.755 MHz pareada con 2.110 MHz a 2.155 MHz para la operación y prestación de servicios móviles terrestres a Avantel S.A.S.",
+   "cita": "Por medio de la cual se otorga un permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico al interior de la banda de 1.710 MHz a 1.755 MHz pareada con 2.110 MHz a 2.155 MHz para la operación y prestación de servicios móviles terrestres a Avantel S.A.S.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTÍCULO PRIMERO.- Otorgar a Avantel S.A.S., con NIT 830.016.046-1, permiso para el acceso, uso y explotación de 30 MHz de espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "ARTÍCULO PRIMERO.- Otorgar a Avantel S.A.S., con NIT 830.016.046-1, permiso para el acceso, uso y explotación de 30 MHz de espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2013-07-26",
+   "cita": "ARTÍCULO DÉCIMO SEXTO.- La presente resolución rige a partir de su expedición.",
+   "pagina": 15,
+   "ubicacion": "art. 16"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "107464140000",
+   "cita": "ARTÍCULO QUINTO.- VALOR.- El valor del espectro radioeléctrico asignado mediante la presente Resolución a Avantel S.A.S. es de CIENTO SIETE MIL CUATROCIENTOS SESENTA Y CUATRO MILLONES CIENTO CUARENTA MIL PESOS M/CTE ($107.464.140.000).",
+   "pagina": 3,
+   "ubicacion": "art. 5"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "107464140000",
+   "cita": "ARTÍCULO QUINTO.- VALOR.- El valor del espectro radioeléctrico asignado mediante la presente Resolución a Avantel S.A.S. es de CIENTO SIETE MIL CUATROCIENTOS SESENTA Y CUATRO MILLONES CIENTO CUARENTA MIL PESOS M/CTE ($107.464.140.000).",
+   "pagina": 3,
+   "ubicacion": "art. 5"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12321",
+     "cita": "Expediente: 12321",
+     "pagina": 15,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "AVANTEL",
+     "cita": "Otorgar a Avantel S.A.S., con NIT 830.016.046-1",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "Avantel S.A.S.",
+     "cita": "Otorgar a Avantel S.A.S., con NIT 830.016.046-1",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "830.016.046-1",
+     "cita": "Otorgar a Avantel S.A.S., con NIT 830.016.046-1",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "449/2013",
+     "cita": "términos y condiciones establecidos en el proceso de selección objetiva contenidos en la Resolución 449 de 2013",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "ARTÍCULO SEGUNDO.- TÉRMINO DE DURACIÓN DEL PERMISO.- El término de duración del permiso será de diez (10) años, contados desde el momento en que se efectúe el pago de la contraprestación económica por el derecho al uso del espectro asignado y se apruebe la garantía de cumplimiento.",
+     "pagina": 2,
+     "ubicacion": "art. 2"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "rango de frecuencias 1.710 MHz a 1.725 MHz pareada con 2.110 MHz a 2.125 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1.710 MHz a 1.725 MHz pareada con 2.110 MHz a 2.125 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1710",
+       "cita": "1.710 MHz a 1.725 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1725",
+       "cita": "1.710 MHz a 1.725 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2110",
+       "cita": "2.110 MHz a 2.125 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2125",
+       "cita": "2.110 MHz a 2.125 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "30 MHz de espectro radioeléctrico",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Resolución 449 del 11 de marzo de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1103",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Resolución 1103 del 9 de mayo de 2013",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "ARTÍCULO DÉCIMO.- OBLIGACIÓN DE DESPLIEGUE DE RED.- Avantel S.A.S.. deberá demostrar que tiene red de acceso instalada",
+     "pagina": 7,
+     "ubicacion": "art. 10"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "poner en operación el servicio en todas las cabeceras municipales asignadas en este artículo",
+     "pagina": 7,
+     "ubicacion": "art. 10"
+    },
+    "descripcion_obligacion": {
+     "valor": "Demostrar red de acceso instalada y poner en operación el servicio en 57 cabeceras municipales",
+     "cita": "poner en operación el servicio en todas las cabeceras municipales asignadas en este artículo, antes del quinto (5) año",
+     "pagina": 7,
+     "ubicacion": "art. 10"
+    },
+    "cantidad_comprometida": {
+     "valor": "57",
+     "cita": "Las cabeceras municipales en que Avantel S.A.S. deberá cumplir con la condición de despliegue de red serán las siguientes:",
+     "pagina": 7,
+     "ubicacion": "art. 10"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "cabeceras municipales",
+     "pagina": 7,
+     "ubicacion": "art. 10"
+    },
+    "plazo_segun_acto": {
+     "valor": "antes del quinto (5) año, contado a partir de la ejecutoria de la presente Resolución",
+     "cita": "antes del quinto (5) año, contado a partir de la ejecutoria de la presente Resolución.",
+     "pagina": 7,
+     "ubicacion": "art. 10"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "7-8"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "ARTÍCULO UNDÉCIMO.- OBLIGACIÓN PENETRACIÓN DE INTERNET INALÁMBRICO",
+     "pagina": 9,
+     "ubicacion": "art. 11"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "para estudiantes, directivos o docentes de educación básica y media en instituciones educativas públicas del territorio nacional",
+     "pagina": 9,
+     "ubicacion": "art. 11"
+    },
+    "descripcion_obligacion": {
+     "valor": "Garantizar un mínimo de 30.000 nuevos usuarios de un plan comercial especial con terminal y conectividad durante 36 meses para la comunidad educativa pública",
+     "cita": "Avantel S.A.S. deberá garantizar un mínimo de treinta mil (30.000) nuevos usuarios del plan estructurado en cumplimiento de este artículo.",
+     "pagina": 10,
+     "ubicacion": "art. 11"
+    },
+    "cantidad_comprometida": {
+     "valor": "30000",
+     "cita": "mínimo de treinta mil (30.000) nuevos usuarios",
+     "pagina": 10,
+     "ubicacion": "art. 11"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios",
+     "pagina": 10,
+     "ubicacion": "art. 11"
+    },
+    "plazo_segun_acto": {
+     "valor": "a más tardar el 31 de julio de 2014",
+     "cita": "Avantel S.A.S. deberá cumplir esta obligación a más tardar el 31 de julio de 2014.",
+     "pagina": 10,
+     "ubicacion": "art. 11"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Mitigación de interferencias",
+     "cita": "ARTÍCULO DUODÉCIMO.- CONDICIONES DE MIGRACIÓN",
+     "pagina": 11,
+     "ubicacion": "art. 12"
+    },
+    "objeto_obligacion": {
+     "valor": "Enlace de conectividad",
+     "cita": "redes de la COMANDO GENERAL DE LAS FUERZAS MILITARES",
+     "pagina": 11,
+     "ubicacion": "art. 12"
+    },
+    "descripcion_obligacion": {
+     "valor": "Asumir en forma conjunta y solidaria la migración de las redes del Comando General de las Fuerzas Militares, correspondiendo a Avantel S.A.S. el 13,95% del costo",
+     "cita": "Avantel S.A.S. el 13,95%",
+     "pagina": 11,
+     "ubicacion": "art. 12"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto otorga a Avantel S.A.S. un permiso por 10 años para el uso de 30 MHz en la banda AWS (1710-1725 / 2110-2125 MHz) adjudicados en subasta por $107.464.140.000. Establece obligaciones de despliegue en 57 cabeceras municipales, un mínimo de 30.000 usuarios en programa educativo y el 13,95% de la migración de las Fuerzas Militares. Las fechas de inicio y fin del permiso quedan pendientes de la certificación de pago y aprobación de garantías.",
+  "dudas": []
+ }
+}

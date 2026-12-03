@@ -1,0 +1,209 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_1367_2018_4023612.pdf",
+ "nombre_archivo": "Res_1367_2018_4023612.pdf",
+ "md5": "ae1a59a705a00f97ded982932420ea66",
+ "paginas": 12,
+ "escaneado": true,
+ "procesado": "2026-11-24T11:51:09",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 82.7,
+  "tokens_entrada": 20897,
+  "tokens_salida": 2083,
+  "tokens_razonamiento": 2740,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0001367",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0001367",
+   "cita": "0001367",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-05-21",
+   "cita": "21 MAY 2018",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P., NIT 830.122.566-1, contra la Resolución 3511 del 29 de diciembre de 2017, expediente con código: 12300",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P., NIT 830.122.566-1, contra la Resolución 3511 del 29 de diciembre de 2017, expediente con código: 12300",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Confirmar en todas sus partes el contenido de la Resolución 3511 del 27 de diciembre de 2017",
+   "pagina": 7,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 8,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "expediente con código: 12300",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "3511/2017",
+     "cita": "contra la Resolución 3511 del 29 de diciembre de 2017",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2011-10-20",
+     "cita": "por el término de diez (10) años, contados a partir del 20 de octubre de 20,11.",
+     "pagina": 2,
+     "ubicacion": "Antecedentes"
+    },
+    "fin_permiso": {
+     "valor": "2021-10-19",
+     "cita": "por el término de diez (10) años, contados a partir del 20 de octubre de 20,11.",
+     "pagina": 2,
+     "ubicacion": "Antecedentes"
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "por el término de diez (10) años",
+     "pagina": 2,
+     "ubicacion": "Antecedentes"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3511",
+    "anio": "2017",
+    "relacion": "resuelve recurso contra",
+    "cita": "contra la Resolución 3511 del 29 de diciembre de 2017",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "Mediante Resolución 2105 del 15 de septiembre de 2011, el Ministerio de Tecnologías de la Información y las Comunicaciones, otorgó a TELEFÓNICA MÓVILES COLOMBIA S.A., hoy COLOMBIA TELECOMUNICACIONES S.A. E.S.P., permiso",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3525",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "Mediante Resolución 3525 de 2015, se reconoció parcialmente el cumplimiento a 30 de noviembre de 2015",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "2921",
+    "anio": "2016",
+    "relacion": "citado",
+    "cita": "Mediante la Resolución 2921 de 2016, se reconoció parcialmente el cumplimiento de obligaciones de hacer",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "3352",
+    "anio": "2017",
+    "relacion": "citado",
+    "cita": "Mediante la Resolución 3352 de 2017, se reconoció parcialmente a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., como valores validados",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resolución que resuelve el recurso de reposición de Movistar contra la Res. 3511/2017. El Ministerio confirma en todas sus partes el acto recurrido, el cual definió nuevas localidades para el cumplimiento de obligaciones de hacer como pago parcial por el uso del espectro en 1900 MHz. No se modifican las frecuencias ni el plazo del permiso original otorgado por la Res. 2105/2011.",
+  "dudas": [
+   "La fecha de ejecutoria no consta en el documento, solo se indica que rige a partir de su firmeza.",
+   "Existe una discrepancia en la fecha de la Res. 3511 de 2017: en el encabezado dice 29 de diciembre y en el Art. 2 dice 27 de diciembre."
+  ]
+ }
+}

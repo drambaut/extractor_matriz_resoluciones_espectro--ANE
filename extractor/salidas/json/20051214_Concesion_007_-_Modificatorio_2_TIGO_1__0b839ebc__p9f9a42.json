@@ -1,0 +1,220 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20051214 Concesion 007 - Modificatorio 2 TIGO 1.pdf",
+ "nombre_archivo": "20051214 Concesion 007 - Modificatorio 2 TIGO 1.pdf",
+ "md5": "0b839ebcfdfd3c40f2c142b6922cfcc7",
+ "paginas": 4,
+ "escaneado": true,
+ "procesado": "2026-11-24T20:15:23",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 16.2,
+  "tokens_entrada": 12931,
+  "tokens_salida": 2183,
+  "tokens_razonamiento": 2106,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Otro",
+   "cita": "MODIFICACIÓN NUMERO 02 DEL CONTRATO DE CONCESIÓN No. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "02",
+   "cita": "MODIFICACIÓN NUMERO 02 DEL CONTRATO DE CONCESIÓN No. 0007",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2005-12-14",
+   "cita": "14 DIC 2005",
+   "pagina": 4,
+   "ubicacion": "Sello de firma"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN NUMERO 02 DEL CONTRATO DE CONCESIÓN No. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "cita": "MODIFICACIÓN NUMERO 02 DEL CONTRATO DE CONCESIÓN No. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Hemos convenido modificar el contrato de concesión para la prestación del Servicio Público de Comunicación Personal -PCS- suscrito el día 3 de febrero de 2003",
+   "pagina": 1,
+   "ubicacion": "Antecedentes"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "se justifica modificar las metas para la formulación del Plan de instalación enunciadas en el numeral 4.5. del Anexo 3.",
+   "pagina": 2,
+   "ubicacion": "Consideración 5"
+  },
+  "fecha_efectos": {
+   "valor": "2006-05-03",
+   "cita": "fecha de cumplimiento de la fase III del plan de expansión en condiciones especiales a partir del 3 de mayo de 2006.",
+   "pagina": 2,
+   "ubicacion": "Consideración 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "0007",
+     "cita": "CONTRATO DE CONCESIÓN No. 0007",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P. Sociedad anónima comercial, colombiana, debidamente constituida como Empresa de Servicios Públicos Domiciliarios",
+     "pagina": 1,
+     "ubicacion": "Identificación de las partes"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "número de identificación tributario (NIT) 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Identificación de las partes"
+    },
+    "acto_relacionado": {
+     "valor": "0007/2003",
+     "cita": "contrato de concesión No. 00007 del 3 de febrero de 2003",
+     "pagina": 4,
+     "ubicacion": "Cierre"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2003-02-03",
+     "cita": "contrato de concesión No. 00007 del 3 de febrero de 2003",
+     "pagina": 4,
+     "ubicacion": "Cierre"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "0007",
+    "anio": "2003",
+    "relacion": "permiso original",
+    "cita": "contrato de concesión No. 00007 del 3 de febrero de 2003",
+    "pagina": 4
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Plan de Expansión en Condiciones Especiales",
+     "pagina": 2,
+     "ubicacion": "Consideración 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidades del Plan de Expansión en Condiciones Especiales cubiertas con servicio telefónico en funcionamiento",
+     "pagina": 3,
+     "ubicacion": "Cláusula Primera, numeral 4.5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Metas de iniciación de la prestación del servicio telefónico en desarrollo del Plan de Expansión en Condiciones Especiales, con despliegue progresivo por trimestre.",
+     "cita": "Se ha definido una meta relacionada con el número mínimo de localidades que deben ser cubiertas cada trimestre, la cual está orientada a garantizar que el despliegue de la infraestructura por parte del concesionario se adelante en forma progresiva",
+     "pagina": 3,
+     "ubicacion": "Cláusula Primera, numeral 4.5"
+    },
+    "cantidad_comprometida": {
+     "valor": "100",
+     "cita": "100%",
+     "pagina": 3,
+     "ubicacion": "Cuadro de metas"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "% Mínimo de localidades",
+     "pagina": 3,
+     "ubicacion": "Cuadro de metas"
+    },
+    "plazo_segun_acto": {
+     "valor": "60 meses",
+     "cita": "60 meses",
+     "pagina": 3,
+     "ubicacion": "Cuadro de metas"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica el cronograma de metas del Plan de Expansión en Condiciones Especiales del contrato PCS 0007 de 2003. Se ajustan los porcentajes de cobertura trimestral de localidades debido a imprevistos técnicos y solapamiento con otros programas. No modifica frecuencias ni plazos totales del permiso.",
+  "dudas": [
+   "La fecha de expedición se toma del sello de firma (14 de diciembre de 2005) aunque el texto mencione Noviembre.",
+   "El expediente específico de la ANE no aparece, se utiliza el número de contrato 0007 como referencia de expediente."
+  ]
+ }
+}

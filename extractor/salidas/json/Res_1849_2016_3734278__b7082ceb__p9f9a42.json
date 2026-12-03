@@ -1,0 +1,182 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_1849_2016_3734278.pdf",
+ "nombre_archivo": "Res_1849_2016_3734278.pdf",
+ "md5": "b7082ceb301751945da265c08b7ee2a2",
+ "paginas": 9,
+ "escaneado": true,
+ "procesado": "2026-11-24T13:48:43",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 26.6,
+  "tokens_entrada": 18647,
+  "tokens_salida": 1434,
+  "tokens_razonamiento": 1962,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00/ 1849 DE 30 SEP 2016",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "001849",
+   "cita": "RESOLUCIÓN NÚMERO 00/ 1849 DE 30 SEP 2016",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2016-09-30",
+   "cita": "30 SEP 2016",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se Resuelve una Investigación Administrativa",
+   "cita": "\"Por la cual se Resuelve una Investigación Administrativa\"",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "ARTÍCULO SEGUNDO: Ordenar la terminación y, en consecuencia, disponer el archivo definitivo de la investigación administrativa número 2015000728",
+   "pagina": 8,
+   "ubicacion": "art. 2"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO PRIMERO: No sancionar a la empresa COLOMBIA TELECOMUNICACIONES S.A. ESP",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Código de Expediente 12300",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "830122566-1",
+     "cita": "830122566-1",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2015000894",
+    "anio": "2015",
+    "relacion": "modifica",
+    "cita": "elevó Pliego de Cargos mediante Auto No. 2015000894 del 24 de Agosto de 2015",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "01",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "mediante los Contratos de Concesión Nos. 01, 02 y 03 de fecha 28 de marzo de 1994, otorgó concesión",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resolución de investigación administrativa No. 2015000728 incoada por denuncia de Comcel S.A. El MinTIC resuelve no sancionar a Colombia Telecomunicaciones S.A. E.S.P. y ordenar el archivo definitivo de la investigación. No modifica frecuencias, vigencias ni condiciones económicas del permiso.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/CLARO 850_1900 MHz/Modificatoria/Res 0884 del 15 de mayo de 2015.pdf",
+ "nombre_archivo": "Res 0884 del 15 de mayo de 2015.pdf",
+ "md5": "b98d5289e6a2329c9def31ebbf77d494",
+ "paginas": 8,
+ "escaneado": true,
+ "procesado": "2026-10-19T22:25:01",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 152.2,
+  "tokens_entrada": 13872,
+  "tokens_salida": 1557,
+  "tokens_razonamiento": 2303,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO CSC0884 DE 2015",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0884",
+   "cita": "RESOLUCIÓN NÚMERO CSC0884 DE 2015",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-05-15",
+   "cita": "15 MAY 2015",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se modifica la Resolución 598 de 2014.",
+   "cita": "Por medio de la cual se modifica la Resolución 598 de 2014.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTÍCULO PRIMERO. Modificar el articulo 5 de la Resolución N° 598 de 2014",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "aclarando las fechas de pago de la contraprestación económica por parte de Comunicación Celular S.A. Comcel S.A., en el caso en que no presente proyectos de pago mediante obligaciones de hacer, no se aprueben obligaciones de hacer por parte del Ministerio o el Proveedor de Redes y Servicios de Telecomun",
+   "pagina": 3,
+   "ubicacion": "Considerando 12"
+  },
+  "fecha_efectos": {
+   "valor": "2015-05-25",
+   "cita": "ARTÍCULO CUARTO.- La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 6,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "Código: 12327",
+     "pagina": 8,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerando 1"
+    },
+    "razon_social": {
+     "valor": "Comunicación Celular S.A. Comcel S.A.",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerando 1"
+    },
+    "nit": {
+     "valor": "800153993",
+     "cita": "Nit: 800153993",
+     "pagina": 8,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "acto_relacionado": {
+     "valor": "598/2014",
+     "cita": "Por medio de la cual se modifica la Resolución 598 de 2014.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2015-05-25",
+     "cita": "quedando en firme el día 25/05/2015",
+     "pagina": 8,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "598",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Por medio de la cual se modifica la Resolución 598 de 2014.",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Modifica el artículo 5 y el parágrafo primero del artículo 6 de la Resolución 598 de 2014 (renovación del permiso de Claro en 850 MHz y 1900 MHz). Establece el mecanismo de pago del saldo de $136.609.760.000 (de un total base de $286.609.760.000 más 0.7% periódico) en cuotas trimestrales de $3.794.715.556 indexadas con TES en caso de no presentar o no aprobarse proyectos de obligaciones de hacer. Amplía en un año desde la firmeza el plazo para definir los criterios de obligaciones de hacer. No altera las frecuencias, la vigencia del permiso ni genera nuevo estado de espectro.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Recursos/Res 1066 2021-05-06 Claro.pdf",
+ "nombre_archivo": "Res 1066 2021-05-06 Claro.pdf",
+ "md5": "b6e4482c7e26a398d22cf34f3d15e830",
+ "paginas": 6,
+ "escaneado": false,
+ "procesado": "2026-11-20T03:30:27",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 16.8,
+  "tokens_entrada": 14147,
+  "tokens_salida": 2389,
+  "tokens_razonamiento": 1777,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01066 DEL 6 DE MAYO DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01066",
+   "cita": "RESOLUCIÓN NÚMERO 01066",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-05-06",
+   "cita": "6 DE MAYO DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 002431 del 27 de noviembre de 2020",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 002431 del 27 de noviembre de 2020”.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Confirmar la Resolución 02431 del 27 de noviembre de 2020",
+   "pagina": 3,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de su firmeza",
+   "pagina": 3,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente con Código: 11083",
+     "pagina": 3,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "002431/2020",
+     "cita": "Resolución No. 002431 del 27 de noviembre de 2020",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "002431",
+    "anio": "2020",
+    "relacion": "resuelve recurso contra",
+    "cita": "recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 002431 del 27 de noviembre de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "001576",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Mediante la Resolución 001576 del 28 de junio de 2019, el Ministerio de Tecnologías de la Información y las Comunicaciones – MinTIC -, renovó por seis (6) meses el permiso temporal",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000441",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "Mediante la Resolución 000441 del 2 de marzo de 2020, el MinTIC modificó el artículo 3 y el ANEXO de la Resolución 001576",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cumplimiento de la obligación de cobertura para las localidades allí establecidas",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad de Monte Tarra, municipio de Hacarí, departamento de Norte de Santander",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Poner en funcionamiento el servicio móvil terrestre IMT en la localidad Monte Tarra. El recurrente solicitaba 7 meses de plazo, pero el Ministerio confirma el plazo de 6 meses otorgado previamente.",
+     "cita": "busca que este Despacho modifique, específicamente, el plazo concedido para poner en funcionamiento el servicio móvil terrestre IMT en la la localidad Monte Tarra... en el sentido de conceder siete (7) meses... el Ministerio... consideró otorgar un plazo amplio, suficiente y adicional de seis (6) meses",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "para la localidad de Monte Tarra",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad de Monte Tarra",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "Seis (6) meses contados a partir de la ejecutoria de la Resolución 02431 de 2020",
+     "cita": "el plazo adicional otorgado fue de seis (6) meses contados a partir de la firmeza de la Resolución 2431 de 2020.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición contra la Resolución 02431/2020, confirmándola en todas sus partes. No modifica las condiciones de espectro ni el plazo del permiso original, manteniendo la obligación de cobertura en la localidad de Monte Tarra con un plazo de 6 meses desde la firmeza del acto recurrido. No se acredita fecha de ejecutoria de este acto en el documento.",
+  "dudas": [
+   "No se especifica si el permiso renovado por la Resolución 001576 de 2019 fue extendido nuevamente, dado que el acto trata sobre obligaciones de cobertura de un permiso que inicialmente vencía el 31 de diciembre de 2019."
+  ]
+ }
+}

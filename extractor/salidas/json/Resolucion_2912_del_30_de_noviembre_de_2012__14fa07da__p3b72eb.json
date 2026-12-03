@@ -1,0 +1,291 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Prorrogas/Resolucion 2912 del 30 de noviembre de 2012.pdf",
+ "nombre_archivo": "Resolucion 2912 del 30 de noviembre de 2012.pdf",
+ "md5": "14fa07dac608597ed12bf6b54a0ec78e",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:51:45",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 48.8,
+  "tokens_entrada": 17709,
+  "tokens_salida": 3169,
+  "tokens_razonamiento": 7937,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMER@02912DE 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "02912",
+   "cita": "RESOLUCIÓN NÚMER@02912DE 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2012-11-30",
+   "cita": "3 0 NOV 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se prorroga y adiciona el permiso remporal para eluso de amas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A.- para la operación y prestación del servicio móvil",
+   "cita": "Por medio de la cual se prorroga y adiciona el permiso remporal para eluso de amas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A.- para la operación y prestación del servicio móvil",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "PRORROGAR el perniso temporal para el uso del espectro radioeléctrico otorgado mediante Resolución N° 002261 del 3 de octubre de 2011",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Varios cambios del permiso",
+   "cita": "Por medio de la cual se prorroga y adiciona el permiso remporal para eluso de amas bandas de frecuencias del espectro radioeléctrico",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": "2012-12-11",
+   "cita": "La presente resolución rige a partir de su ejecutoria.",
+   "pagina": 7,
+   "ubicacion": "art. 9"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "expediente código 11083",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT. No. 800.153.993-7",
+     "pagina": 8,
+     "ubicacion": "notificación"
+    },
+    "acto_relacionado": {
+     "valor": "2261/2011",
+     "cita": "Resolución N° 002261 del 3 de octubre de 2011",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2012-12-11",
+     "cita": "quedo en firme el día 11/12/2012 respecto a concesionario COMUNICACION CELULAR S A COMCEL S A",
+     "pagina": 9,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "periodo comprendido entre el 16 de diciembre de 2012 y el 28 de febrero de 2013 o hasta la fecha que defina el Ministerio de Tecnologías de la Información y las Comunicaciones en la resolución de asignación del espectro a subastar para las bandas de 1.850 MHz a 1.990 MHz, lo que ocurra primero",
+     "cita": "periodo comprendido entre el 16 de diciembre de 2012 y el 28 de febrero de 2013 o hasta la fecha que defina el Ministerio de Tecnologías de la Información y las Comunicaciones en la resolución de asignación del espectro a subastar para las bandas de 1.850 MHz a 1.990 MHz, lo que ocurra primero",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "banda de 1900MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Enlace Ascendente: 1865-1867.5 MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1865",
+       "cita": "Enlace Ascendente: 1865-1867.5 MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "Enlace Ascendente: 1865-1867.5 MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1945",
+       "cita": "bandas de 1865 a 1867,5 MHz y de 1945 a 1947,5 MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "bandas de 1865 a 1867,5 MHz y de 1945 a 1947,5 MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "asignar 2 x 2.5 MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "002261",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "Resolución N° 002261 del 3 de octubre de 2011",
+    "pagina": 5
+   },
+   {
+    "numero_acto": "001204",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "prorrogado por medio de las Resoluciones 001204 y 001939 de 2012",
+    "pagina": 5
+   },
+   {
+    "numero_acto": "001939",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "prorrogado por medio de las Resoluciones 001204 y 001939 de 2012",
+    "pagina": 5
+   },
+   {
+    "numero_acto": "1438",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "mediante Resolución N° 1438 del 2 de agosto de 2010, el Ministerio de Tecnologías de la Información y las Comunicaciones atribuyó, a titulo primario",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "cumplimiento de esta obligación",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "obligación de devolución de dicho espectro",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Devolver el espectro cuyo uso temporal se prorrogó una vez finalizado el término y radicar ante el Ministerio una comunicación del representante legal declarando el cumplimiento de dicha devolución",
+     "cita": "devolverá el espectro cuya prórroga para su uso temporal se permite mediante la presente resolución, una vez finalizado el término referido en los articulos primero y segundo de la misma o a la fecha que detina el Ministerio",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "una vez finalizado el término referido en los artículos primero y segundo de la misma o a la fecha que defina el Ministerio",
+     "cita": "una vez finalizado el término referido en los articulos primero y segundo de la misma o a la fecha que detina el Ministerio",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Mediante la Resolución 02912 de 2012, el MinTIC prorroga el permiso temporal de uso del espectro en 1900 MHz otorgado inicialmente por la Res. 002261/2011 a COMCEL S.A. (expediente 11083) a nivel nacional (excepto 10 municipios del Valle del Cauca/Cauca) del 16-dic-2012 al 28-feb-2013 por $546.930.034 COP, y adiciona el uso de 2x2.5 MHz (1865-1867.5 / 1945-1947.5 MHz) en Bogotá del 30-nov-2012 al 28-feb-2013 por $139.275.520 COP. Los valores económicos no se presentan sumados en una cifra consolidada única en la resolución. Consta ejecutoria del 11 de diciembre de 2012.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20030203 Concesion 007 - TIGO 2.pdf",
+ "nombre_archivo": "20030203 Concesion 007 - TIGO 2.pdf",
+ "md5": "1cfaa036f71c80e6398be0cc5c51be56",
+ "paginas": 39,
+ "escaneado": false,
+ "procesado": "2026-11-24T16:42:12",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 43.1,
+  "tokens_entrada": 41056,
+  "tokens_salida": 3480,
+  "tokens_razonamiento": 4631,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE CONCESiÓN PARA LA PRESTACiÓN' DE SERVICIOS pes AREA·ORIENTAL CONTRATO 007 DE 2:0:03",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "007",
+   "cita": "CONTRATO 007 DE 2:0:03",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2003-02-03",
+   "cita": "a los 3 días del mes de febrero de 2003.",
+   "pagina": 37,
+   "ubicacion": "Página de firmas"
+  },
+  "titulo_acto": {
+   "valor": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS AREA ORIENTAL CONTRATO 007 DE 2003",
+   "cita": "CONTRATO DE CONCESiÓN PARA LA PRESTACiÓN' DE SERVICIOS pes AREA·ORIENTAL CONTRATO 007 DE 2:0:03",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "El objeto del presente Contrato es el otorgamiento, por parte del Ministerio ya favor del Concesionario, de la concesióll paré. ia prestación, operación, explotación, organización y gestión Qe los Servicios pes JI el es:ablecimiento de la red asociada a la prestación de los Servicios PCS en el Área Oriental",
+   "pagina": 3,
+   "ubicacion": "Cláusula Primera"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "El objeto del presente Contrato es el otorgamiento, por parte del Ministerio ya favor del Concesionario, de la concesióll paré. ia prestación, operación, explotación, organización y gestión Qe los Servicios pes",
+   "pagina": 3,
+   "ubicacion": "Cláusula Primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MOVIL S.A., una socleoaa anonlma comercial colombiana debidamente constituida, domiciliada en la ciüdad de Bogotá",
+     "pagina": 2,
+     "ubicacion": "Comparecencia"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MOVIL S.A.",
+     "cita": "COLOMBIA MOVIL S.A., una socleoaa anonlma comercial colombiana",
+     "pagina": 2,
+     "ubicacion": "Comparecencia"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "034/2003",
+     "cita": "al Concesionario le fue adjudicado el Contrato por el Ministerio mediante la resolución N° 034 de! 20 de enero de 2003 para los Servicios PCS en el Área Oriental.",
+     "pagina": 3,
+     "ubicacion": "Considerando (h)"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "El término de duración de la Concesión de que trata la cláusula anterior es de diez (10) años contados a partir de la fecha en la cual se perfeccione el presente Contrato.",
+     "pagina": 4,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "1895,00 MHz. ~1 91 0,00 MHz. o Transmisión de Estación Base 1975,00 MHz. -1990,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula Primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "o Recepción de Estación Base 1895,00 MHz. ~1 91 0,00 MHz. o Transmisión de Estación Base 1975,00 MHz. -1990,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "1895",
+       "cita": "1895,00 MHz. ~1 91 0,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_1_mhz": {
+       "valor": "1910",
+       "cita": "1895,00 MHz. ~1 91 0,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "1975",
+       "cita": "1975,00 MHz. -1990,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_2_mhz": {
+       "valor": "1990",
+       "cita": "1975,00 MHz. -1990,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula Primera"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "1895,00 MHz. ~1 91 0,00 MHz. o Transmisión de Estación Base 1975,00 MHz. -1990,00 MHz.",
+       "pagina": 4,
+       "ubicacion": "Cláusula Primera"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional con exclusiones",
+       "cita": "Área Oriental que está integrada por las regiones y territorios de los Departamentos de Amazonas, Arauca, Archipiélago de San Andrés Providencia y Santa Catalina, Boyacá, Caquetá, Casanare, Cundinamarca, Guainía, Guaviare, Huila, Meta, Norte de Santander, Putumayo, Santander, Tolima, Vaupés y Vichada y el Distrito Capital de Bogotá",
+       "pagina": 4,
+       "ubicacion": "Cláusula Primera"
+      },
+      "territorios_incluidos": {
+       "valor": "Amazonas; Arauca; Archipiélago de San Andrés Providencia y Santa Catalina; Boyacá; Caquetá; Casanare; Cundinamarca; Guainía; Guaviare; Huila; Meta; Norte de Santander; Putumayo; Santander; Tolima; Vaupés; Vichada; Bogotá D.C.",
+       "cita": "Departamentos de Amazonas, Arauca, Archipiélago de San Andrés Providencia y Santa Catalina, Boyacá, Caquetá, Casanare, Cundinamarca, Guainía, Guaviare, Huila, Meta, Norte de Santander, Putumayo, Santander, Tolima, Vaupés y Vichada y el Distrito Capital de Bogotá",
+       "pagina": 4,
+       "ubicacion": "Cláusula Primera"
+      },
+      "territorios_excluidos": {
+       "valor": "No aplica: autorización limitada al Área Oriental",
+       "cita": "Área Oriental que está integrada por las regiones y territorios de los Departamentos de Amazonas, Arauca, Archipiélago de San Andrés Providencia y Santa Catalina, Boyacá, Caquetá, Casanare, Cundinamarca, Guainía, Guaviare, Huila, Meta, Norte de Santander, Putumayo, Santander, Tolima, Vaupés y Vichada y el Distrito Capital de Bogotá",
+       "pagina": 4,
+       "ubicacion": "Cláusula Primera"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "034",
+    "anio": "2003",
+    "relacion": "otorgó permiso que se formaliza en contrato",
+    "cita": "mediante la resolución N° 034 de! 20 de enero de 2003 para los Servicios PCS en el Área Oriental.",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "1512",
+    "anio": "2001",
+    "relacion": "citado",
+    "cita": "mediante Resolución No. 1512 del 12 de octubre de 2001, atribuyó las siguientes bandas de frecuencias radioeléctricas que por este Contrato se le asignan al Concesionario",
+    "pagina": 4
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Adelantar a su cargo, durante cada año de la Concesión, tres (3) foros en Colombia sobre los adelantos tecnológicos referentes a la tecnología que el Concesionario esté utilizando",
+     "pagina": 14,
+     "ubicacion": "numeral 4.24(a)"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "tres (3) foros en Colombia sobre los adelantos tecnológicos referentes a la tecnología que el Concesionario esté utilizando en el mal nento deí foro o cualquier otra que acuerde con el Ministerio.",
+     "pagina": 14,
+     "ubicacion": "numeral 4.24(a)"
+    },
+    "descripcion_obligacion": {
+     "valor": "Adelantar tres (3) foros anuales en Colombia sobre adelantos tecnológicos dirigidos a servidores públicos, universidades y organismos de seguridad",
+     "cita": "Adelantar a su cargo, durante cada año de la Concesión, tres (3) foros en Colombia sobre los adelantos tecnológicos referentes a la tecnología que el Concesionario esté utilizando en el mal nento deí foro o cualquier otra que acuerde con el Ministerio.",
+     "pagina": 14,
+     "ubicacion": "numeral 4.24(a)"
+    },
+    "cantidad_comprometida": {
+     "valor": "3",
+     "cita": "tres (3) foros en Colombia",
+     "pagina": 14,
+     "ubicacion": "numeral 4.24(a)"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "tres (3) foros en Colombia",
+     "pagina": 14,
+     "ubicacion": "numeral 4.24(a)"
+    },
+    "plazo_segun_acto": {
+     "valor": "Anual durante cada año de la Concesión",
+     "cita": "durante cada año de la Concesión, tres (3) foros en Colombia",
+     "pagina": 14,
+     "ubicacion": "numeral 4.24(a)"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Contrato de Concesión 007 de 2003 mediante el cual el Ministerio de Comunicaciones otorga a Colombia Móvil S.A. (TIGO) la concesión para prestar Servicios PCS en el Área Oriental por 10 años desde su perfeccionamiento. Se asigna un bloque de 30 MHz (1895-1910 MHz / 1975-1990 MHz) en la banda de 1900 MHz FDD. La contraprestación incluye un pago inicial de USD 25.278.000, un pago condicionado de USD 20.682.000 y pagos periódicos del 5% de los ingresos brutos trimestrales; no se registran valores fijos en COP. Las fechas de inicio y fin quedan pendientes del perfeccionamiento del contrato.",
+  "dudas": [
+   "No se menciona el número de expediente administrativo de la concesión en el texto del contrato.",
+   "No se incluye NIT de Colombia Móvil S.A. en el cuerpo del texto."
+  ]
+ }
+}

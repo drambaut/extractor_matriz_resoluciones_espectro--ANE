@@ -1,0 +1,243 @@
+{
+ "archivo": "../Datos/02_2010_Subasta_2500/SUB2010/Res_1888_2010_3000858.pdf",
+ "nombre_archivo": "Res_1888_2010_3000858.pdf",
+ "md5": "e8f1412f13368d62c937c08d3667f5e3",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:46:01",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 51.7,
+  "tokens_entrada": 15263,
+  "tokens_salida": 2265,
+  "tokens_razonamiento": 2171,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 001888",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "001888",
+   "cita": "001888",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2010-09-21",
+   "cita": "21 SET. 2010",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve un recurso de reposición contra la Resolución Número 001177 de 9 de julio de 2010",
+   "cita": "\"Por la cual se resuelve un recurso de reposición contra la Resolución Número 001177 de 9 de julio de 2010\"",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve un recurso de reposición contra la Resolución Número 001177 de 9 de julio de 2010",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "Modificar el artículo tercero de la Resolución 001177 de 9 de julio 2010 en lo que se refiere al término de duración del permiso",
+   "pagina": 4,
+   "ubicacion": "Art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su notificación.",
+   "pagina": 5,
+   "ubicacion": "Art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "UNE",
+     "cita": "UNE EPM TELECOMUNICACIONES S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerando 1"
+    },
+    "razon_social": {
+     "valor": "UNE EPM TELECOMUNICACIONES S.A.",
+     "cita": "UNE EPM TELECOMUNICACIONES S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerando 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "001177/2010",
+     "cita": "Resolución Número 001177 de 9 de julio de 2010",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "contados a partir del vencimiento de los ocho (8) meses siguientes a la fecha de ejecutoria de la resolución 001177 de 2010",
+     "pagina": 4,
+     "ubicacion": "Art. 1"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años, contados a partir del vencimiento de los ocho (8) meses siguientes a la fecha de ejecutoria de la resolución 001177 de 2010",
+     "cita": "término de duración del permiso será por diez (10) años, contados a partir del vencimiento de los ocho (8) meses siguientes a la fecha de ejecutoria de la resolución 001177 de 2010",
+     "pagina": 4,
+     "ubicacion": "Art. 1"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "001177",
+    "anio": "2010",
+    "relacion": "resuelve recurso contra",
+    "cita": "se resuelve un recurso de reposición contra la Resolución Número 001177 de 9 de julio de 2010",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "001177",
+    "anio": "2010",
+    "relacion": "modifica",
+    "cita": "Modificar el artículo tercero de la Resolución 001177 de 9 de julio 2010",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "250",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "contenido del articulo artículo 9 de la Resolución 250 de 2010",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "469",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "de conformidad con lo dispuesto en el articulo segundo de la resolución 469 de 2010",
+    "pagina": 4
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cumplimiento del plan mínimo de expansión",
+     "pagina": 5,
+     "ubicacion": "Art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "plan mínimo de expansión",
+     "pagina": 5,
+     "ubicacion": "Art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ajuste del plazo para el cumplimiento del plan mínimo de expansión.",
+     "cita": "Los plazos para cumplir con los requisitos de cumplimiento del plan mínimo de expansión, comenzarán a contarse a partir del octavo (8) mes siguiente a la fecha de ejecutoria de la resolución 001177 de 2010",
+     "pagina": 5,
+     "ubicacion": "Art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "a partir del octavo (8) mes siguiente a la fecha de ejecutoria de la resolución 001177 de 2010",
+     "cita": "comenzarán a contarse a partir del octavo (8) mes siguiente a la fecha de ejecutoria de la resolución 001177 de 2010",
+     "pagina": 5,
+     "ubicacion": "Art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución que resuelve recurso de reposición de UNE contra la Res 1177/2010. Modifica la forma de contar el plazo del permiso (10 años desde 8 meses tras la ejecutoria de la 1177) y el inicio de las obligaciones de cobertura (plan de expansión) bajo el mismo criterio temporal. No cambia frecuencias.",
+  "dudas": [
+   "No se menciona el número de expediente administrativo.",
+   "No se registra el NIT del operador en el texto del acto.",
+   "La fecha de ejecutoria de este acto no consta en el documento."
+  ]
+ }
+}

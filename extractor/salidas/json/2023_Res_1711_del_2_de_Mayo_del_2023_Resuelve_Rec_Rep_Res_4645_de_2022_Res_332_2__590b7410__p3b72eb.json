@@ -1,0 +1,238 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 332/2023 Res 1711 del 2 de Mayo del 2023 Resuelve Rec Rep Res 4645 de 2022 Res 332 2020.pdf",
+ "nombre_archivo": "2023 Res 1711 del 2 de Mayo del 2023 Resuelve Rec Rep Res 4645 de 2022 Res 332 2020.pdf",
+ "md5": "590b7410587b3ce0b07fd5e2b23f0eaa",
+ "paginas": 14,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:10:58",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 262.2,
+  "tokens_entrada": 23426,
+  "tokens_salida": 2504,
+  "tokens_razonamiento": 1166,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.855,
+  "completas": [
+   1,
+   2,
+   8,
+   9,
+   11,
+   12,
+   13
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   10
+  ],
+  "omitidas": [
+   14
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01711 DE DIA 02 DE MAYO DE 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01711",
+   "cita": "RESOLUCIÓN NÚMERO 01711 DE DIA 02 DE MAYO DE 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2023-05-02",
+   "cita": "02 DE MAYO DE 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, en contra de la Resolución 4645 del 29 de diciembre de 2022",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, en contra de la Resolución 4645 del 29 de diciembre de 2022",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Artículo 1. Admisión del Recurso de Reposición. Admitir el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P., en contra de la Resolución 4645 del 29 de diciembre de 2022",
+   "pagina": 11,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Dado lo anterior, la nueva fecha de plazo para el cumplimiento de la obligación de ampliación de cobertura en la localidad asignada, 3722 (Mayasquer). por la Resolución 4645 de 2022 es el 3 de diciembre de 2023",
+   "pagina": 11,
+   "ubicacion": "considerando 3.2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000001",
+     "cita": "Expediente: 99000001",
+     "pagina": 12,
+     "ubicacion": "pie de página y firmas"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "4645/2022",
+     "cita": "en contra de la Resolución 4645 del 29 de diciembre de 2022",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "4645",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución 4645 del 29 de diciembre de 2022",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "332",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Que mediante la Resolución 332 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones (en adelante el Ministerio), otorgó a la sociedad COLOMBIA MÓVIL S.A. E.S.P.",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 11,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: \n \nCódigo Localidad Municipio Departamento Latitud (DEC) Longitud (DEC) Tiempo Años Plazo \n3722 MAYASQUER CUMBAL NARIÑO 0,829 -77,9644 Año 3 Hasta el 3/12/2023",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 4645/2022] Sustitución de la localidad 861 (El Cedro, Ovejas, Sucre) por la localidad 3722 (Mayasquer, Cumbal, Nariño) fijando nueva fecha de cumplimiento.",
+     "cita": "Artículo 2. Decisión. Modificar el artículo 1º de la Resolución 4645 del 29 de diciembre de 2022, el cual quedará de la siguiente manera: (…) 1. Localidad 861 (El Cedro) (…) La anterior localidad será reemplazada por la siguiente localidad: (…) 3722 MAYASQUER CUMBAL NARIÑO (…) Hasta el 3/12/2023",
+     "pagina": 11,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: \n \nCódigo Localidad Municipio Departamento Latitud (DEC) Longitud (DEC) Tiempo Años Plazo \n3722 MAYASQUER CUMBAL NARIÑO",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta el 3/12/2023",
+     "cita": "Hasta el \n3/12/2023",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición interpuesto por Colombia Móvil contra la Resolución 4645 de 2022. Modifica el artículo 1 de dicha resolución para ajustar el plazo de ampliación de cobertura en la localidad 3722 (Mayasquer), fijando como fecha límite el 3 de diciembre de 2023. No genera nuevo estado de espectro ni modifica frecuencias ni vigencia del permiso.",
+  "dudas": [
+   "En el artículo 2, el texto que transcribe la modificación de la Resolución 4645 dice por error 'Modificar el Anexo I de la Resolución 333 del 20 de febrero de 2020', cuando el permiso original y los antecedentes refieren a la Resolución 332 de 2020 (la cual además es ratificada en el artículo 3)."
+  ]
+ }
+}

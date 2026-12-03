@@ -1,0 +1,442 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Modificatorias/Res 1801 del 29 de junio de 2018.pdf",
+ "nombre_archivo": "Res 1801 del 29 de junio de 2018.pdf",
+ "md5": "4811edfada8a7623153e4895b4f76c77",
+ "paginas": 23,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:43:46",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 86.4,
+  "tokens_entrada": 28988,
+  "tokens_salida": 4957,
+  "tokens_razonamiento": 6582,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.913,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23
+  ],
+  "extracto": [
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0001801 DE 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0001801",
+   "cita": "RESOLUCIÓN NÚMERO 0001801 DE 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-06-29",
+   "cita": "29 JUN 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se MODIFICA y RENUEVA un permiso para uso temporal de espectro radioeléctrico, para la operación y prestación del servicio móvil terrestre, otorgado mediante la Resolución 1608 de 2017, a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., identificada con NIT. 800.153.993-7(Expediente con Código 11083'",
+   "cita": "Por la cual se MODIFICA y RENUEVA un permiso para uso temporal de espectro radioeléctrico, para la operación y prestación del servicio móvil terrestre, otorgado mediante la Resolución 1608 de 2017, a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., identificada con NIT. 800.153.993-7(Expediente con Código 11083'",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "MODIFICA y RENUEVA un permiso para uso temporal de espectro radioeléctrico",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "ARTÍCULO CUARTO. RENOVAR a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., identificada con NIT. 800153993-7, el permiso temporal para el uso del espectro radioeléctrico dado mediante la Resolución 1608 de 28 de junio de 2017",
+   "pagina": 16,
+   "ubicacion": "art. 4"
+  },
+  "fecha_efectos": {
+   "valor": "2018-07-01",
+   "cita": "por el periodo comprendido entre el 1º de julio de 2018 al 30 de junio de 2019.",
+   "pagina": 16,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente con Código 11083",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "1608/2017",
+     "cita": "otorgado mediante la Resolución 1608 de 2017",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2018-07-24",
+     "cita": "quedando en firme el día 24/07/2018",
+     "pagina": 23,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": "2018-07-01",
+     "cita": "por el periodo comprendido entre el 1º de julio de 2018 al 30 de junio de 2019.",
+     "pagina": 16,
+     "ubicacion": "art. 4"
+    },
+    "fin_permiso": {
+     "valor": "2019-06-30",
+     "cita": "por el periodo comprendido entre el 1º de julio de 2018 al 30 de junio de 2019.",
+     "pagina": 16,
+     "ubicacion": "art. 4"
+    },
+    "duracion_permiso": {
+     "valor": "1 año",
+     "cita": "por el periodo comprendido entre el 1º de julio de 2018 al 30 de junio de 2019.",
+     "pagina": 16,
+     "ubicacion": "art. 4"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "entre 1865 MHz a 1867.5 MHz y 1945 MHz a 1947.5 MHz",
+       "pagina": 16,
+       "ubicacion": "art. 4"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "entre 1865 MHz a 1867.5 MHz y 1945 MHz a 1947.5 MHz",
+       "pagina": 16,
+       "ubicacion": "art. 4"
+      },
+      "inferior_1_mhz": {
+       "valor": "1865",
+       "cita": "1865 MHz a 1867.5 MHz",
+       "pagina": 16,
+       "ubicacion": "art. 4"
+      },
+      "superior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "1865 MHz a 1867.5 MHz",
+       "pagina": 16,
+       "ubicacion": "art. 4"
+      },
+      "inferior_2_mhz": {
+       "valor": "1945",
+       "cita": "1945 MHz a 1947.5 MHz",
+       "pagina": 16,
+       "ubicacion": "art. 4"
+      },
+      "superior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "1945 MHz a 1947.5 MHz",
+       "pagina": 16,
+       "ubicacion": "art. 4"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "el valor de 5 MHz por año",
+       "pagina": 13,
+       "ubicacion": "considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1608",
+    "anio": "2017",
+    "relacion": "renueva",
+    "cita": "otorgado mediante la Resolución 1608 de 2017",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1187",
+    "anio": "2016",
+    "relacion": "modifica",
+    "cita": "MODIFÍQUESE el artículo tercero y el Anexo 1 de la Resolución 1187 del 28 de junio de 2016",
+    "pagina": 14
+   },
+   {
+    "numero_acto": "1716",
+    "anio": "2016",
+    "relacion": "citado",
+    "cita": "Resolución 1716 de 14 de septiembre de 2016",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2261",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "permiso temporal de uso de espectro radioeléctrico otorgado mediante Resolución 2261 de 2011",
+    "pagina": 9
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura de su servicio en la localidad Resguardo Indigena San José",
+     "pagina": 14,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Resguardo Indigena San José",
+     "pagina": 15,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Modificación Res 1187/2016] Nuevo plazo para la ampliación de cobertura en la localidad Resguardo Indígena San José, municipio de Paz de Ariporo, departamento de Casanare.",
+     "cita": "MODIFÍQUESE el artículo tercero y el Anexo 1 de la Resolución 1187 del 28 de junio de 2016, en el sentido de otorgar a COMUNICACIÓN CELULAR S.A. -COMCEL S.A., un nuevo plazo para la ampliación de cobertura de su servicio en la localidad Resguardo Indigena San José",
+     "pagina": 14,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Resguardo Indigena San José",
+     "pagina": 15,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad Resguardo Indigena San José",
+     "pagina": 14,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Seis meses a partir de la firmeza de la presente resolución.",
+     "cita": "Seis meses a partir de la firmeza de la presente resolución.",
+     "pagina": 15,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliando el término de la obligación de cobertura para las siguientes localidades",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Corregimlento San Juan (Veredas San José - Granada)",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Modificación Res 1608/2017] Ampliación del término de la obligación de cobertura en Corregimiento San Juan (Veredas San José - Granada), Localidad 20 (Sumapaz), Bogotá D.C.",
+     "cita": "MODIFÍQUESE el artículo tercero y el Anexo de la Resolución 1608 del 28 de junio de 2017, ampliando el término de la obligación de cobertura para las siguientes localidades: Corregimlento San Juan (Veredas San José - Granada)",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Corregimlento San Juan (Veredas San José - Granada)",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "ampliando el término de la obligación de cobertura para las siguientes localidades",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 año a partir de 18 de julio de 2018.",
+     "cita": "1 año a partir de 18 de julio de 2018.",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliando el término de la obligación de cobertura para las siguientes localidades",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Coregimiento Nazareth (Veredas Taquesitos - Santa Rosa)",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Modificación Res 1608/2017] Ampliación del término de la obligación de cobertura en Corregimiento Nazareth (Veredas Taquesitos - Santa Rosa), Localidad 20 (Sumapaz), Bogotá D.C.",
+     "cita": "MODIFÍQUESE el artículo tercero y el Anexo de la Resolución 1608 del 28 de junio de 2017, ampliando el término de la obligación de cobertura para las siguientes localidades: Coregimiento Nazareth (Veredas Taquesitos - Santa Rosa)",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Coregimiento Nazareth (Veredas Taquesitos - Santa Rosa)",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "ampliando el término de la obligación de cobertura para las siguientes localidades",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 año a partir de 18 de julio de 2018.",
+     "cita": "1 año a partir de 18 de julio de 2018.",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "OBLIGACIONES DE COBERTURA. COMUNICACIÓN CELULAR S.A. - COMCEL S.A., deberá adecuar su infraestructura para la ampliación de cobertura de su servicio en las localidades",
+     "pagina": 17,
+     "ubicacion": "art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 20,
+     "ubicacion": "Anexo"
+    },
+    "descripcion_obligacion": {
+     "valor": "Adecuación de infraestructura para la ampliación de cobertura del servicio en 20 localidades descritas en el Anexo de la resolución.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A., deberá adecuar su infraestructura para la ampliación de cobertura de su servicio en las localidades en las cuales se han identificado dificultades para la penetración de mercado móvil y que no cuentan con cobertura del servicio móvil terrestre descritas en el ANEXO de la presente resolución",
+     "pagina": 17,
+     "ubicacion": "art. 6"
+    },
+    "cantidad_comprometida": {
+     "valor": "20",
+     "cita": "LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 20,
+     "ubicacion": "Anexo"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 20,
+     "ubicacion": "Anexo"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 año a partir de la firmeza de la presente resolución.",
+     "cita": "1 año a partir de la firmeza de la presente resolución",
+     "pagina": 20,
+     "ubicacion": "Anexo"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 0001801 del 29 de junio de 2018 renueva por un (1) año, del 1 de julio de 2018 al 30 de junio de 2019, el permiso temporal de uso de espectro radioeléctrico en la banda de 1900 MHz (5 MHz: 1865–1867.5 MHz / 1945–1947.5 MHz) otorgado a COMCEL S.A. en el expediente 11083. Además, modifica los plazos de cobertura previamente fijados en la Res. 1187/2016 y Res. 1608/2017 e impone la obligación de cubrir 20 localidades listadas en su Anexo. El valor fijado por el espectro es de USD $3.144.877 pagadero al TRM del 30 de junio de 2018 (no se incluye en COP al no figurar el total definitivo en COP). Quedó en firme el 24 de julio de 2018.",
+  "dudas": []
+ }
+}

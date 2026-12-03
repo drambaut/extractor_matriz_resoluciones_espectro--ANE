@@ -1,0 +1,905 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20090310 Concesiones 007 008 y 009 - Modificatorio 6.pdf",
+ "nombre_archivo": "20090310 Concesiones 007 008 y 009 - Modificatorio 6.pdf",
+ "md5": "35adcf31920e21cc16fc4dcb3e982f46",
+ "paginas": 157,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:20:05",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 74.4,
+  "tokens_entrada": 142109,
+  "tokens_salida": 8607,
+  "tokens_razonamiento": 3817,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   129,
+   130,
+   131,
+   132,
+   133,
+   134,
+   135,
+   136,
+   137,
+   138,
+   139,
+   140,
+   141,
+   142,
+   143,
+   144,
+   145,
+   146,
+   147,
+   148,
+   149,
+   150,
+   151,
+   152,
+   153,
+   154,
+   155,
+   156,
+   157
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN NÚMERO 6 A LOS CONTRATOS DE CONCESIÓN N° 000007, 000008 Y 000009",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "6",
+   "cita": "MODIFICACIÓN NÚMERO 6 A LOS CONTRATOS DE CONCESIÓN N° 000007, 000008 Y 000009",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2009-03-10",
+   "cita": "10 MAR. 2009",
+   "pagina": 5,
+   "ubicacion": "Firma"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN NÚMERO 6 A LOS CONTRATOS DE CONCESIÓN N° 000007, 000008 Y 000009 SUSCRITOS EL 3 DE FEBRERO DE 2003 ENTRE LA NACIÓN - MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. ESP",
+   "cita": "MODIFICACIÓN NÚMERO 6 A LOS CONTRATOS DE CONCESIÓN N° 000007, 000008 Y 000009 SUSCRITOS EL 3 DE FEBRERO DE 2003 ENTRE LA NACIÓN - MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. ESP",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "celebrar la presente modificación N° 6 a los Contratos Estatales de concesión N° 000007, 000008 y 000009",
+   "pagina": 1,
+   "ubicacion": "Consideraciones"
+  },
+  "aspecto_afectado": {
+   "valor": "Varios cambios del permiso",
+   "cita": "ampliar el espectro asignado para la prestación del servicio en las bandas de frecuencias de 1890 MHz a 1895 MHz y de 1970 MHz a 1975 MHz",
+   "pagina": 2,
+   "ubicacion": "Consideración (f)"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "22118661841.64",
+   "cita": "corresponde en pesos a la suma de VEINTIDOS MIL CIENTO DIECIOCHO MILLONES SEISCIENTOS SESENTA Y UN MIL OCHOCIENTOS CUARENTA Y UN PESOS CON SESENTA Y CUATRO CENTAVOS ($ 22.118'661.841,64)",
+   "pagina": 2,
+   "ubicacion": "Cláusula Cuarta"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "0",
+   "cita": "será pagada por EL CONCESIONARIO mediante el cumplimiento de obligaciones de hacer y de dar en los términos y condiciones establecidas en el Anexo Técnico",
+   "pagina": 3,
+   "ubicacion": "Cláusula Quinta"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "22118661841.64",
+   "cita": "será pagada por EL CONCESIONARIO mediante el cumplimiento de obligaciones de hacer y de dar en los términos y condiciones establecidas en el Anexo Técnico",
+   "pagina": 3,
+   "ubicacion": "Cláusula Quinta"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "000007",
+     "cita": "Contratos de Concesión N° 000007, 000008 Y 000009",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Partes"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Partes"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000007/2003",
+     "cita": "CONTRATOS DE CONCESIÓN N° 000007... SUSCRITOS EL 3 DE FEBRERO DE 2003",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "hasta la fecha de terminación de los contratos de concesión 000007, 000008 y 000009 del 3 de febrero de 2003",
+     "cita": "hasta la fecha de terminación de los contratos de concesión 000007, 000008 y 000009 del 3 de febrero de 2003",
+     "pagina": 2,
+     "ubicacion": "Consideración (e)"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Recepción de Estación Base 1895,00 MHz - 1910,00 MHz y 1890,00 - 1895,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Recepción de Estación Base 1895,00 MHz - 1910,00 MHz... Transmisión de Estación Base 1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "1890.00",
+       "cita": "1890,00 - 1895,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_1_mhz": {
+       "valor": "1895.00",
+       "cita": "1890,00 - 1895,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "1970.00",
+       "cita": "1970,00 - 1975,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_2_mhz": {
+       "valor": "1975.00",
+       "cita": "1970,00 - 1975,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "diez (10) MHz de ancho de banda",
+       "pagina": 2,
+       "ubicacion": "Consideración (d)"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Recepción de Estación Base 1895,00 MHz - 1910,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Recepción de Estación Base 1895,00 MHz - 1910,00 MHz... Transmisión de Estación Base 1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "1895.00",
+       "cita": "1895,00 MHz - 1910,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_1_mhz": {
+       "valor": "1910.00",
+       "cita": "1895,00 MHz - 1910,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "1975.00",
+       "cita": "1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_2_mhz": {
+       "valor": "1990.00",
+       "cita": "1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "Recepción de Estación Base 1895,00 MHz - 1910,00 MHz... Transmisión de Estación Base 1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   },
+   {
+    "expediente": {
+     "valor": "000008",
+     "cita": "Contratos de Concesión N° 000007, 000008 Y 000009",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Partes"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Partes"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000008/2003",
+     "cita": "CONTRATOS DE CONCESIÓN N° 000008... SUSCRITOS EL 3 DE FEBRERO DE 2003",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "hasta la fecha de terminación de los contratos de concesión 000007, 000008 y 000009 del 3 de febrero de 2003",
+     "cita": "hasta la fecha de terminación de los contratos de concesión 000007, 000008 y 000009 del 3 de febrero de 2003",
+     "pagina": 2,
+     "ubicacion": "Consideración (e)"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Recepción de Estación Base 1890,00 - 1895,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Recepción de Estación Base 1890,00 - 1895,00 MHz... Transmisión de Estación Base 1970,00 - 1975,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "1890.00",
+       "cita": "1890,00 - 1895,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_1_mhz": {
+       "valor": "1895.00",
+       "cita": "1890,00 - 1895,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "1970.00",
+       "cita": "1970,00 - 1975,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_2_mhz": {
+       "valor": "1975.00",
+       "cita": "1970,00 - 1975,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "diez (10) MHz de ancho de banda",
+       "pagina": 2,
+       "ubicacion": "Consideración (d)"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Recepción de Estación Base 1895,00 MHz - 1910,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Recepción de Estación Base 1895,00 MHz - 1910,00 MHz... Transmisión de Estación Base 1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "1895.00",
+       "cita": "1895,00 MHz - 1910,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_1_mhz": {
+       "valor": "1910.00",
+       "cita": "1895,00 MHz - 1910,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "1975.00",
+       "cita": "1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_2_mhz": {
+       "valor": "1990.00",
+       "cita": "1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "Recepción de Estación Base 1895,00 MHz - 1910,00 MHz... Transmisión de Estación Base 1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   },
+   {
+    "expediente": {
+     "valor": "000009",
+     "cita": "Contratos de Concesión N° 000007, 000008 Y 000009",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Partes"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Partes"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000009/2003",
+     "cita": "CONTRATOS DE CONCESIÓN N° 000009... SUSCRITOS EL 3 DE FEBRERO DE 2003",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "hasta la fecha de terminación de los contratos de concesión 000007, 000008 y 000009 del 3 de febrero de 2003",
+     "cita": "hasta la fecha de terminación de los contratos de concesión 000007, 000008 y 000009 del 3 de febrero de 2003",
+     "pagina": 2,
+     "ubicacion": "Consideración (e)"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Recepción de Estación Base 1890,00 - 1895,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Recepción de Estación Base 1890,00 - 1895,00 MHz... Transmisión de Estación Base 1970,00 - 1975,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "1890.00",
+       "cita": "1890,00 - 1895,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_1_mhz": {
+       "valor": "1895.00",
+       "cita": "1890,00 - 1895,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "1970.00",
+       "cita": "1970,00 - 1975,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_2_mhz": {
+       "valor": "1975.00",
+       "cita": "1970,00 - 1975,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "diez (10) MHz de ancho de banda",
+       "pagina": 2,
+       "ubicacion": "Consideración (d)"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Recepción de Estación Base 1895,00 MHz - 1910,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Recepción de Estación Base 1895,00 MHz - 1910,00 MHz... Transmisión de Estación Base 1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "1895.00",
+       "cita": "1895,00 MHz - 1910,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_1_mhz": {
+       "valor": "1910.00",
+       "cita": "1895,00 MHz - 1910,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "1975.00",
+       "cita": "1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "superior_2_mhz": {
+       "valor": "1990.00",
+       "cita": "1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "Recepción de Estación Base 1895,00 MHz - 1910,00 MHz... Transmisión de Estación Base 1975,00 MHz - 1990,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000007",
+    "anio": "2003",
+    "relacion": "modifica",
+    "cita": "Modificación Número 6 a los Contratos de Concesión N° 000007, 000008 y 000009 suscritos el 3 de febrero de 2003",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000008",
+    "anio": "2003",
+    "relacion": "modifica",
+    "cita": "Modificación Número 6 a los Contratos de Concesión N° 000007, 000008 y 000009 suscritos el 3 de febrero de 2003",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000009",
+    "anio": "2003",
+    "relacion": "modifica",
+    "cita": "Modificación Número 6 a los Contratos de Concesión N° 000007, 000008 y 000009 suscritos el 3 de febrero de 2003",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1512",
+    "anio": "2001",
+    "relacion": "citado",
+    "cita": "Resoluciones 1512 del 2 de octubre de 2001",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1757",
+    "anio": "2008",
+    "relacion": "citado",
+    "cita": "Resolución 1757 del 15 de agosto de 2008 otorgo el permiso a la Empresa COLOMBIA MÓVIL S.A. ESP para el uso de las bandas de frecuencia",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "0595",
+    "anio": "2009",
+    "relacion": "citado",
+    "cita": "determinado en la Resolución 0595 del 10 de marzo de 2009 para los Contratos 000007 000008 y 000009",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "Construcción y dotación de salas de cómputos de las Instituciones Educativas seleccionadas",
+     "pagina": 3,
+     "ubicacion": "Cláusula Quinta (i)"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "salas de cómputos de las Instituciones Educativas seleccionadas de aquellas listadas en el Anexo No. 1",
+     "pagina": 3,
+     "ubicacion": "Cláusula Quinta (i)"
+    },
+    "descripcion_obligacion": {
+     "valor": "Construcción y dotación de salas de cómputos en Instituciones Educativas listadas en Anexo 1",
+     "cita": "Construcción y dotación de salas de cómputos de las Instituciones Educativas seleccionadas de aquellas listadas en el Anexo No. 1 de la presente modificación.",
+     "pagina": 3,
+     "ubicacion": "Cláusula Quinta (i)"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": "Cláusula Quinta (i)"
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "Instituciones Educativas seleccionadas",
+     "pagina": 3,
+     "ubicacion": "Cláusula Quinta (i)"
+    },
+    "plazo_segun_acto": {
+     "valor": "16 meses",
+     "cita": "en ningún caso deberá sobrepasar el término de 16 meses contados a partir del momento de la suscripción de la presente modificación.",
+     "pagina": 3,
+     "ubicacion": "Cláusula Quinta"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": "Cláusula Quinta"
+    },
+    "paginas_tabla": "44-92"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "Conectividad a Internet Banda Ancha móvil a cada aula, durante dos (2) años",
+     "pagina": 3,
+     "ubicacion": "Cláusula Quinta (ii)"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "Conectividad a Internet Banda Ancha móvil a cada aula... para las Instituciones Educativas elegidas",
+     "pagina": 3,
+     "ubicacion": "Cláusula Quinta (ii)"
+    },
+    "descripcion_obligacion": {
+     "valor": "Conectividad a Internet Banda Ancha móvil por dos años",
+     "cita": "Conectividad a Internet Banda Ancha móvil a cada aula, durante dos (2) años a partir de la entrega a satisfacción de cada aula",
+     "pagina": 3,
+     "ubicacion": "Cláusula Quinta (ii)"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": "Cláusula Quinta (ii)"
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "Instituciones Educativas elegidas",
+     "pagina": 3,
+     "ubicacion": "Cláusula Quinta (ii)"
+    },
+    "plazo_segun_acto": {
+     "valor": "2 años",
+     "cita": "durante dos (2) años a partir de la entrega a satisfacción de cada aula",
+     "pagina": 3,
+     "ubicacion": "Cláusula Quinta (ii)"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": "Cláusula Quinta"
+    },
+    "paginas_tabla": "44-92"
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "PLAN DE EXPANSIÓN - Colombia Móvil deberá ofrecer: dentro de los plazos previstos en el Anexo No. 3 cobertura 3G en los municipios en éste relacionados",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "cobertura 3G en los municipios en éste relacionados",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "descripcion_obligacion": {
+     "valor": "Plan de expansión de cobertura 3G según Anexo 3",
+     "cita": "Colombia Móvil deberá ofrecer: dentro de los plazos previstos en el Anexo No. 3 cobertura 3G en los municipios en éste relacionados",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "municipios en éste relacionados",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "plazo_segun_acto": {
+     "valor": "según Anexo 3",
+     "cita": "dentro de los plazos previstos en el Anexo No. 3",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "paginas_tabla": "137-139"
+   }
+  ],
+  "observaciones": "El contrato modifica las concesiones 007, 008 y 009 de TIGO (Colombia Móvil) para asignar 10 MHz adicionales en la banda de 1900 MHz (FDD). El valor de la contraprestación de $22.118.661.841,64 se paga en un 100% mediante obligaciones de hacer consistentes en infraestructura escolar y conectividad (Anexo 1). El acto también actualiza los indicadores de calidad de servicio (Anexo 4) y establece un plan de expansión 3G (Anexo 3).",
+  "dudas": [
+   "No se menciona el NIT completo con dígito de verificación en el texto.",
+   "El acto identifica los permisos por número de contrato (007, 008, 009) y no por expedientes de 5 dígitos."
+  ]
+ }
+}

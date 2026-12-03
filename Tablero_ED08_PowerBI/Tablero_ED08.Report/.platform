@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Tablero_ED08"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "129b5210-83ed-5f48-af61-9f17d1aee80d"
+  }
+}

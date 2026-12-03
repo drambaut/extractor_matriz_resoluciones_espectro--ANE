@@ -1,0 +1,308 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/PARTNERS/RESOLUCIÓN NÚMERO 00328 DEL 20 DE FEBRERO DE 2020.pdf",
+ "nombre_archivo": "RESOLUCIÓN NÚMERO 00328 DEL 20 DE FEBRERO DE 2020.pdf",
+ "md5": "c84c99988041af1df54de6bdb83fafa8",
+ "paginas": 11,
+ "escaneado": false,
+ "procesado": "2026-11-19T11:31:57",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 213.8,
+  "tokens_entrada": 23867,
+  "tokens_salida": 3496,
+  "tokens_razonamiento": 2015,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000328 DE 2020",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000328",
+   "cita": "000328 DE 2020",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-02-20",
+   "cita": "20 FEB 2020",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se OTORGA un permiso para el uso del espectro radioeléctrico a PARTNERS TELECOM COLOMBIA S.A.S. con NIT 901.354.361-1",
+   "cita": "Por la cual se OTORGA un permiso para el uso del espectro radioeléctrico a PARTNERS TELECOM COLOMBIA S.A.S. con NIT 901.354.361-1.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "Otorgar permiso de uso del espectro radioeléctrico a nivel nacional a PARTNERS TELECOM COLOMBIA S.A.S.",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar permiso de uso del espectro radioeléctrico a nivel nacional",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2020-02-20",
+   "cita": "La presente resolución rige a partir de la fecha de su expedición.",
+   "pagina": 11,
+   "ubicacion": "art. Vigencia"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "293156536648",
+   "cita": "DOSCIENTOS NOVENTA Y TRES MIL CIENTO CINCUENTA Y SEIS MILLONES QUINIENTOS TREINTA Y SEIS MIL SEISCIENTOS CUARENTA Y OCHO PESOS (293.156.536.648,00 COP)",
+   "pagina": 4,
+   "ubicacion": "art. 3"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "293156536648",
+   "cita": "El valor total de la contraprestación pecuniaria por el derecho de uso del espectro radioeléctrico equivale a la suma de DOSCIENTOS NOVENTA Y TRES MIL CIENTO CINCUENTA Y SEIS MILLONES QUINIENTOS TREINTA Y SEIS MIL SEISCIENTOS CUARENTA Y OCHO PESOS (293.156.536.648,00 COP)",
+   "pagina": 4,
+   "ubicacion": "art. 3"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "0",
+   "cita": "El valor total de la contraprestación pecuniaria por el derecho de uso del espectro radioeléctrico equivale a la suma de DOSCIENTOS NOVENTA Y TRES MIL CIENTO CINCUENTA Y SEIS MILLONES QUINIENTOS TREINTA Y SEIS MIL SEISCIENTOS CUARENTA Y OCHO PESOS (293.156.536.648,00 COP)",
+   "pagina": 4,
+   "ubicacion": "art. 3"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000005",
+     "cita": "asignándole el expediente con código 99000005",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "NIT 901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "3078/2019",
+     "cita": "en virtud del procedimiento reglado en la Resolución 3078 de 2019 modificada por la Resolución 3121 de 2019",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "contados a partir de la firmeza del presente acto administrativo",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": "por el término de veinte (20) años, contados a partir de la firmeza",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "veinte (20) años, contados a partir de la firmeza",
+     "cita": "por el término de veinte (20) años, contados a partir de la firmeza del presente acto administrativo",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "en la banda de 2500 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerando"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "rango de frecuencias 2515 MHz a 2520 MHz pareado con 2635 MHz a 2640 MHz.",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "2515",
+       "cita": "2515 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "2520",
+       "cita": "2520 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2635",
+       "cita": "2635 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2640",
+       "cita": "2640 MHz.",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "un (1) bloque de diez (10) MHz de espectro radioeléctrico",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "permiso original",
+    "cita": "procedimiento reglado en la Resolución 3078 de 2019",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "3121",
+    "anio": "2019",
+    "relacion": "modifica",
+    "cita": "Resolución 3078 de 2019 modificada por la Resolución 3121 de 2019",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Contraprestación pecuniaria",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "derecho de uso del espectro radioeléctrico",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Pago total del valor ofertado en subasta mediante un cronograma de cuotas anuales indexadas.",
+     "cita": "El valor total de la contraprestación pecuniaria... deberá pagar de la siguiente forma: Un primer pago en dinero equivalente al 10 %... el pago del valor restante... se realizará [en 12 cuotas anuales]",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Un primer pago",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "pago",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "10% en 30 días tras firmeza; 5% anual años 6-11; 10% anual años 12-17.",
+     "cita": "Un primer pago... dentro de los treinta (30) días calendario siguientes a la firmeza... Al sexto año... 5%... Al décimo segundo año... 10 %",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": "293156536648",
+     "cita": "DOSCIENTOS NOVENTA Y TRES MIL CIENTO CINCUENTA Y SEIS MILLONES QUINIENTOS TREINTA Y SEIS MIL SEISCIENTOS CUARENTA Y OCHO PESOS (293.156.536.648,00 COP)",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Obligaciones generales",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Calidad, interconexión, información, resintonización.",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cumplimiento de normas técnicas, prestación continua, interconexión, no interferencia y resintonización si es requerida.",
+     "cita": "Prestar los servicios por su cuenta y riesgo, en forma continua... Garantizar el funcionamiento, interconexión y acceso de su red... Realizar la resintonización... en razón a la reorganización del espectro",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Durante la vigencia del permiso",
+     "cita": "en su calidad de asignatario de permiso de uso del espectro radioeléctrico",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Otorga permiso inicial a Partners (WOM) tras la subasta 2019 para un bloque de 10 MHz en 2500 MHz. La contraprestación es 100% pecuniaria (293 mil millones COP) pagaderos en 17 años. El permiso dura 20 años desde la firmeza, la cual no consta en este documento.",
+  "dudas": [
+   "No se indica la fecha de firmeza ni el inicio/fin exacto del permiso, ya que dependen de un hito futuro (la firmeza).",
+   "Se asume duplexación FDD por el término 'pareado' y la separación de los tramos asignados."
+  ]
+ }
+}

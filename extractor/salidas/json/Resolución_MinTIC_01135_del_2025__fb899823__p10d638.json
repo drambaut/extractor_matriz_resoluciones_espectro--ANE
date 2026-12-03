@@ -1,0 +1,195 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/TIGO AWS/Resolución MinTIC 01135 del 2025.pdf",
+ "nombre_archivo": "Resolución MinTIC 01135 del 2025.pdf",
+ "md5": "fb899823eed790a906d809ddd4d6bd30",
+ "paginas": 30,
+ "escaneado": false,
+ "procesado": "2026-10-20T08:47:51",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 179.7,
+  "tokens_entrada": 37027,
+  "tokens_salida": 2398,
+  "tokens_razonamiento": 10957,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01135 DE 17 DE MARZO DE 2025",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01135",
+   "cita": "RESOLUCIÓN NÚMERO 01135 DE 17 DE MARZO DE 2025",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2025-03-17",
+   "cita": "RESOLUCIÓN NÚMERO 01135 DE 17 DE MARZO DE 2025",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P., con NIT 830.114.921-1, en contra de la Resolución MinTIC 5572 del 26 de diciembre de 2024",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P., con NIT 830.114.921-1, en contra de la Resolución MinTIC 5572 del 26 de diciembre de 2024",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P., con NIT 830.114.921-1, en contra de la Resolución MinTIC 5572 del 26 de diciembre de 2024",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar la descripción del ítem 5 de la tabla 1 del Anexo II “ESTACIONES BASE SUJETAS DE ACTUALIZACIÓN TECNOLÓGICA” de la Resolución MinTIC 5572 de 2024",
+   "pagina": 27,
+   "ubicacion": "art. 3"
+  },
+  "fecha_efectos": {
+   "valor": "2025-03-17",
+   "cita": "La presente Resolución rige a partir de la fecha de su expedición.",
+   "pagina": 30,
+   "ubicacion": "art. 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12320",
+     "cita": "Expediente: 12320",
+     "pagina": 30,
+     "ubicacion": "Firma y datos de trámite"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P., con NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P., con NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "5572/2024",
+     "cita": "en contra de la Resolución MinTIC 5572 del 26 de diciembre de 2024",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "5572",
+    "anio": "2024",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución MinTIC 5572 del 26 de diciembre de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2623",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "Mediante la Resolución MinTIC 2623 del 26 de julio de 2013, modificada por la Resolución MinTIC 3806 del 27 de septiembre de 2013, el MinTIC le otorgó a la UNIÓN TEMPORAL COLOMBIA MÓVIL - ETB, con NIT 900.634.221-7 permiso para el acceso, uso y explotación de 30 MHz",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3806",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "modificada por la Resolución MinTIC 3806 del 27 de septiembre de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "010",
+    "anio": "2022",
+    "relacion": "cede permiso otorgado por",
+    "cita": "Por medio de la Resolución MinTIC 010 del 3 de enero de 2022, el Ministerio autorizó la cesión del permiso de uso del espectro radioeléctrico otorgado a la UNIÓN TEMPORAL COLOMBIA MÓVIL – ETB mediante la Resolución MinTIC 2623 del 26 de julio de 2013 a favor de COLOMBIA MÓVIL S.A. E.S.P.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1055",
+    "anio": "2024",
+    "relacion": "renueva",
+    "cita": "Mediante la Resolución MinTIC 1055 del 3 de abril de 2024, confirmada por la Resolución MinTIC 2200 del 19 de junio de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2200",
+    "anio": "2024",
+    "relacion": "resuelve recurso contra",
+    "cita": "confirmada por la Resolución MinTIC 2200 del 19 de junio de 2024",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resuelve el recurso de reposición interpuesto por Colombia Móvil S.A. E.S.P. contra la Resolución 5572 de 2024. Modifica la descripción del ítem 5 (sitio COR0230) de la Tabla 1 del Anexo II de la Resolución 5572 de 2024, limitando el objetivo de cobertura de actualización tecnológica exclusivamente al centro poblado Paso de las Flores (eliminando Abrojal). Niega las demás pretensiones referidas al recálculo de la contraprestación económica, resintonización, modificaciones técnicas y descuento del valor de la actualización tecnológica. No genera nuevo estado de espectro ni modifica frecuencias, plazos del permiso ni valores económicos.",
+  "dudas": [
+   "No se incluye fila de obligación de hacer en la lista de obligaciones debido a que el Ministerio aclara en la parte considerativa que la actualización tecnológica responde a condiciones de renovación fijadas en virtud del artículo 12 de la Ley 1341 de 2009 y no a obligaciones de hacer descontables del artículo 13 de dicha ley; asimismo, este acto solo modifica la descripción del objetivo de cobertura del sitio COR0230 sin fijar ni alterar plazos, cantidades globales ni valores monetarios."
+  ]
+ }
+}

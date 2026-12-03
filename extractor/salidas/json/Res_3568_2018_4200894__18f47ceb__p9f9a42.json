@@ -1,0 +1,326 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_3568_2018_4200894.pdf",
+ "nombre_archivo": "Res_3568_2018_4200894.pdf",
+ "md5": "18f47cebabaabd002d4e43a816498ff9",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:20:56",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 46.5,
+  "tokens_entrada": 19499,
+  "tokens_salida": 3095,
+  "tokens_razonamiento": 5097,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0003568",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0003568",
+   "cita": "RESOLUCIÓN NÚMERO 0003568",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-12-28",
+   "cita": "2 8 .DIC. 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se reconoce el cumplimiento parcial de obligaciones de hacer a cargo de COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830.122.566-1, bajo el expediente con código 12300; en el marco de las Resoluciones MINTIC 1157 y 2105 de 2011",
+   "cita": "Por la cual se reconoce el cumplimiento parcial de obligaciones de hacer a cargo de COLOMBIA\nTELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830.122.566-1, bajo el expediente con\ncódigo 12300; en el marco de las Resoluciones MINTIC 1157 y 2105 de 2011",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "reconoce el cumplimiento parcial de obligaciones de hacer",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "reconoce el cumplimiento parcial de obligaciones de hacer",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": "2018-12-28",
+   "cita": "ARTÍCULO OCTAVO. - La presente resolución rige a partir de su expedición.",
+   "pagina": 7,
+   "ubicacion": "art. 8"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "expediente con código 12300",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "2105/2011",
+     "cita": "Resolución 2105",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "Resolución MINTIC 2105 de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Resolución 1157 del 15 de junio de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3352",
+    "anio": "2017",
+    "relacion": "modifica",
+    "cita": "Resolucion MINTIC 0003352 de 21 de diciembre de 2017",
+    "pagina": 6
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "cumplimiento parcial de obligaciones de hacer",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "inversiones del año 2016",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento parcial del mayor valor hallado como soportado sobre las inversiones del año 2016, respecto al reconocimiento parcial dado por la Resolución MINTIC 0003352 de 2017.",
+     "cita": "correspondientes al mayor valor hallado como soportado sobre las inversiones del año 2016, respecto al reconocimiento parcial dado por la Resolucion MINTIC 0003352 de 21 de diciembre de 2017",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "117234516",
+     "cita": "$117.234.516",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "cumplimiento parcial de obligaciones de hacer",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "inversiones soportadas del año 2016 pagadas en el año 2017",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento parcial correspondiente a las inversiones soportadas del año 2016 pagadas en el año 2017.",
+     "cita": "correspondientes a las inversiones soportadas del año 2016 pagadas en el año 2017",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "15280427",
+     "cita": "$15.280.427",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "cumplimiento parcial de obligaciones de hacer",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "verificación para el año 2017, de las inversiones soportadas",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento parcial correspondiente a la verificación para el año 2017, de las inversiones soportadas.",
+     "cita": "correspondientes a la verificación para el año 2017, de las inversiones soportadas",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "858454957",
+     "cita": "$858.454.957",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 0003568 de 2018 reconoce parcialmente a Colombia Telecomunicaciones S.A. E.S.P. (expediente 12300) el cumplimiento de obligaciones de hacer por un total acumulado de COP 990.969.900 a corte de 31 de diciembre de 2017. Este monto está integrado por COP 117.234.516 por ajuste a las inversiones del año 2016, COP 15.280.427 por inversiones de 2016 pagadas en 2017, y COP 858.454.957 por la verificación de inversiones del año 2017. El acto es de carácter preparatorio y no afecta ni altera la asignación de frecuencias, vigencia o titularidad del permiso.",
+  "dudas": []
+ }
+}

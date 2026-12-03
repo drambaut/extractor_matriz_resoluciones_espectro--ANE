@@ -1,0 +1,139 @@
+table ReglasTopes
+	lineageTag: 9758e60c-3339-595f-8076-694b2e07307a
+
+	column id_regla
+		dataType: string
+		lineageTag: c7b16304-cd9a-5700-98a9-b9f7c9c03b89
+		summarizeBy: none
+		sourceColumn: id_regla
+
+		annotation SummarizationSetBy = Automatic
+
+	column acto_fuente
+		dataType: string
+		lineageTag: 0b64aa4a-828d-522d-a172-346648dba4fd
+		summarizeBy: none
+		sourceColumn: acto_fuente
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_acto
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 360876c7-1d38-5ddc-9cf0-4a570ff6490d
+		summarizeBy: none
+		sourceColumn: fecha_acto
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column categoria_historica
+		dataType: string
+		lineageTag: 42f98f9d-ab3a-5493-89d2-d06b205673ba
+		summarizeBy: none
+		sourceColumn: categoria_historica
+
+		annotation SummarizationSetBy = Automatic
+
+	column tope_MHz
+		dataType: double
+		formatString: #,0
+		lineageTag: 75b230f5-80c2-53a0-8e56-27912fcab1d1
+		summarizeBy: none
+		sourceColumn: tope_MHz
+
+		annotation SummarizationSetBy = Automatic
+
+	column frecuencia_min_MHz
+		dataType: double
+		formatString: #,0
+		lineageTag: 3cb6f644-da34-5d34-9d24-c9c29d55e1b6
+		summarizeBy: none
+		sourceColumn: frecuencia_min_MHz
+
+		annotation SummarizationSetBy = Automatic
+
+	column frecuencia_max_MHz
+		dataType: double
+		formatString: #,0
+		lineageTag: 1fccd247-fbbf-5f49-b662-a441c9cc997b
+		summarizeBy: none
+		sourceColumn: frecuencia_max_MHz
+
+		annotation SummarizationSetBy = Automatic
+
+	column inicio_aplicacion
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 65a783db-76f0-550b-b218-28f2d130a11c
+		summarizeBy: none
+		sourceColumn: inicio_aplicacion
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fin_aplicacion_exclusiva
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: c04777e5-8b8d-5487-8fe6-76601d71be1d
+		summarizeBy: none
+		sourceColumn: fin_aplicacion_exclusiva
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column estado_revision
+		dataType: string
+		lineageTag: 0f1c342e-33ad-5c05-91f0-8473b19b30c1
+		summarizeBy: none
+		sourceColumn: estado_revision
+
+		annotation SummarizationSetBy = Automatic
+
+	column control_regla
+		dataType: string
+		lineageTag: 693025a5-1e6d-5d2f-aace-d5e912711fc9
+		summarizeBy: none
+		sourceColumn: control_regla
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_vigencia
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: d091fa97-6239-512d-8ff0-299e26f79df2
+		summarizeBy: none
+		sourceColumn: fecha_vigencia
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ranura
+		dataType: int64
+		formatString: 0
+		lineageTag: 039c24b1-7eb3-5a8d-ad25-5db86211d3d0
+		summarizeBy: none
+		sourceColumn: ranura
+
+		annotation SummarizationSetBy = Automatic
+
+	partition ReglasTopes = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents(RutaMatriz), true, true),
+				    Hoja = Origen{[Item="09_Reglas_Topes",Kind="Sheet"]}[Data],
+				    Columnas = Table.SelectColumns(Hoja, {"id_regla","acto_fuente","fecha_acto","categoria_historica","tope_MHz","frecuencia_min_MHz","frecuencia_max_MHz","inicio_aplicacion","fin_aplicacion_exclusiva","estado_revision","control_regla"}, MissingField.UseNull),
+				    ConDatos = Table.SelectRows(Columnas, each [id_regla] <> null and Text.StartsWith(Text.From([id_regla]), "TOPE")),
+				    Tipos = Table.TransformColumnTypes(ConDatos, {{"id_regla", type text}, {"acto_fuente", type text}, {"fecha_acto", type date}, {"categoria_historica", type text}, {"tope_MHz", type number}, {"frecuencia_min_MHz", type number}, {"frecuencia_max_MHz", type number}, {"inicio_aplicacion", type date}, {"fin_aplicacion_exclusiva", type date}, {"estado_revision", type text}, {"control_regla", type text}}, "en-US"),
+				    Vigencia = Table.AddColumn(Tipos, "fecha_vigencia", each if [inicio_aplicacion] <> null then [inicio_aplicacion] else [fecha_acto], type date),
+				    Ranura = Table.AddColumn(Vigencia, "ranura", each let c = Text.Trim([categoria_historica]), d = Text.Start(c, 1) in if List.Contains({"1", "2", "3"}, d) then Number.From(d) else 0, Int64.Type)
+				in
+				    Ranura
+
+	annotation PBI_ResultType = Table
+

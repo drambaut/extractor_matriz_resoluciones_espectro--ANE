@@ -1,0 +1,315 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/PARTNERS/Modificaciones/RESOLUCIÓN NÚMERO 01042 DEL 4 DE MAYO DE 2021.pdf",
+ "nombre_archivo": "RESOLUCIÓN NÚMERO 01042 DEL 4 DE MAYO DE 2021.pdf",
+ "md5": "15ac8ea94b8a11eea8799d21993e39ab",
+ "paginas": 16,
+ "escaneado": false,
+ "procesado": "2026-11-19T11:27:56",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 773.4,
+  "tokens_entrada": 38817,
+  "tokens_salida": 3093,
+  "tokens_razonamiento": 1960,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01042 DEL 4 DE MAYO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01042",
+   "cita": "RESOLUCIÓN NÚMERO 01042",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-05-04",
+   "cita": "4 DE MAYO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo I de la Resolución 000330 del 20 de febrero de 2020",
+   "cita": "“Por la cual se modifica el Anexo I de la Resolución 000330 del 20 de febrero de 2020”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el Anexo I de la Resolución 000330 de 2020, en el sentido de ampliar el plazo en lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ampliar el plazo en lo concerniente a la obligación de ampliación de cobertura",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 13,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000003",
+     "cita": "Expediente con Código 99000003",
+     "pagina": 13,
+     "ubicacion": "Pie de firma"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "000330/2020",
+     "cita": "Resolución 000330 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "rango de frecuencias 723 MHz a 733 MHz pareado con 778 MHz a 788 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "723",
+       "cita": "723 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "733",
+       "cita": "733 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "778",
+       "cita": "778 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "788",
+       "cita": "788 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "un (1) bloque de veinte (20) MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000330",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "se modifica el Anexo I de la Resolución 000330 del 20 de febrero de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000732",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "recurso de reposición contra la Resolución 000330 de 2020, el cual fue resuelto a través de la Resolución 000732 del 30 de abril de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "artículo 13 de la Resolución 3078 de 2019",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidades anteriormente enunciadas",
+     "pagina": 8,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ampliación del plazo por 2 meses para la puesta en funcionamiento del servicio móvil terrestre IMT en 26 localidades afectadas por problemas de orden público.",
+     "cita": "para las localidades afectadas por problemas de orden público, el plazo adicional corresponderá al tiempo durante el cual PARTNERS TELECOM COLOMBIA S.A.S. no ha podido llevar a cabo las diferentes actividades... [2 meses en tabla de Art. 1]",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "26",
+     "cita": "cambio de las 26 localidades de la tabla 3... [plazo de 2 meses en art. 1]",
+     "pagina": 4,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 4,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "2 meses adicionales",
+     "cita": "Meses ampliación plazo: 2",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "8-11"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidades",
+     "pagina": 3,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ampliación del plazo por 6 meses para la puesta en funcionamiento en localidades con procesos de consulta previa o problemas de orden público prolongados.",
+     "cita": "para las localidades en las cuales aún no ha sido posible concluir el proceso de consulta previa, se otorgará un plazo adicional de 6 meses.",
+     "pagina": 8,
+     "ubicacion": "Considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": "163",
+     "cita": "90 localidades de la tabla 2... 66 localidades de la tabla 1... 7 localidades de la tabla 4",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "6 meses adicionales",
+     "cita": "Meses ampliación plazo: 6",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "8-13"
+   }
+  ],
+  "observaciones": "La Resolución 01042 de 2021 modifica el Anexo I de la Resolución 000330 de 2020 para ampliar los plazos de cumplimiento de las obligaciones de cobertura móvil de PARTNERS (WOM). Se otorgan prórrogas de 2 y 6 meses para un total aproximado de 189 localidades, fundamentado en hechos de fuerza mayor como problemas de orden público, trámites de consulta previa y demoras en permisos municipales. No se altera la vigencia del permiso ni los rangos de espectro asignados.",
+  "dudas": [
+   "No se encontró constancia de firmeza o ejecutoria en el documento para establecer la fecha efectiva exacta.",
+   "La cantidad total de localidades modificadas en el Art. 1 debe verificarse contra el listado exhaustivo de las páginas 8 a 13."
+  ]
+ }
+}

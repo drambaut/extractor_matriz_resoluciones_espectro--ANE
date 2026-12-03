@@ -1,0 +1,311 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Prorrogas/Resolucion 691 de 18 de abril de 2011.pdf",
+ "nombre_archivo": "Resolucion 691 de 18 de abril de 2011.pdf",
+ "md5": "11f8d4fa4b8f56dd3ae270a660e2408e",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:53:39",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 41.8,
+  "tokens_entrada": 15373,
+  "tokens_salida": 3193,
+  "tokens_razonamiento": 7949,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000691 DE 2011",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000691",
+   "cita": "000691",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2011-04-18",
+   "cita": "18 ABR. 2011",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se prorroga el permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A. otorgado mediante resolución 002573 del 17 de diciembre de 2010",
+   "cita": "Por medio de la cual se prorroga el permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A. otorgado mediante resolución 002573 del 17 de diciembre de 2010",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Prorrogar desde el 20 de Abril de 2011 al 19 de Agosto de 2011, el permiso temporal otorgado mediante resolución 002573 del 17 de diciembre de 2010",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "Prorrogar desde el 20 de Abril de 2011 al 19 de Agosto de 2011, el permiso temporal",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2011-04-20",
+   "cita": "Prorrogar desde el 20 de Abril de 2011 al 19 de Agosto de 2011",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "expediente código 11083",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": "800153993-7",
+     "cita": "NIT 800153993-7",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "002573/2010",
+     "cita": "resolución 002573 del 17 de diciembre de 2010",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2011-04-20",
+     "cita": "quedo en firme el dia 20/04/2011 respecto al concesionario COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 7,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": "2011-04-20",
+     "cita": "Prorrogar desde el 20 de Abril de 2011 al 19 de Agosto de 2011",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2011-08-19",
+     "cita": "Prorrogar desde el 20 de Abril de 2011 al 19 de Agosto de 2011",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "1865 a 1867,5 MHz y entre 1945 a 1947,5 MHz",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "5MHz (2,5MHz x 2)",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1865",
+       "cita": "1865 a 1867,5 MHz",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "1865 a 1867,5 MHz",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1945",
+       "cita": "1945 a 1947,5 MHz",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1967.5",
+       "cita": "1945 a 1947,5 MHz",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "5MHz (2,5MHz x 2)",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "1885 MHz a 1887,5 MHZ y de 1965 MHz a 1967,5 MHz",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "5MHz (2,5MHz x 2)",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1885",
+       "cita": "1885 MHz a 1887,5 MHZ",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1887.5",
+       "cita": "1885 MHz a 1887,5 MHZ",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1965",
+       "cita": "1965 MHz a 1967,5 MHz",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1967.5",
+       "cita": "1965 MHz a 1967,5 MHz",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "5MHz (2,5MHz x 2)",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "002573",
+    "anio": "2010",
+    "relacion": "renueva",
+    "cita": "otorgado mediante resolución 002573 del 17 de diciembre de 2010",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "devolverá el espectro cuyo uso se prorroga mediante la presente Resolución",
+     "pagina": 4,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "comunicación en donde su representante legal declare de manera expresa e inequívoca que ha cumplido con la obligación de devolución de dicho espectro",
+     "pagina": 5,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Radicar comunicación ante el Ministerio donde el representante legal declare expresamente el cumplimiento de la devolución del espectro temporal prorrogado.",
+     "cita": "al término de los cuatro meses, una comunicación en donde su representante legal declare de manera expresa e inequívoca que ha cumplido con la obligación de devolución de dicho espectro",
+     "pagina": 5,
+     "ubicacion": "art. 5"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "una comunicación en donde su representante legal declare de manera expresa e inequívoca",
+     "pagina": 5,
+     "ubicacion": "art. 5"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "una comunicación",
+     "pagina": 5,
+     "ubicacion": "art. 5"
+    },
+    "plazo_segun_acto": {
+     "valor": "al término de los cuatro meses",
+     "cita": "al término de los cuatro meses",
+     "pagina": 5,
+     "ubicacion": "art. 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 000691 de 2011 prorroga del 20 de abril de 2011 al 19 de agosto de 2011 el permiso temporal del espectro asignado a COMCEL S.A. mediante la Resolución 002573 de 2010 en la banda de 1900 MHz (5 MHz). La contraprestación fue establecida en USD 510.000 pagaderos en COP a la TRM del día de la ejecutoria (20/04/2011), por lo cual no consta un monto fijo en COP en el texto del acto.",
+  "dudas": []
+ }
+}

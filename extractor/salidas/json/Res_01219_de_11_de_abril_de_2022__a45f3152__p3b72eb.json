@@ -1,0 +1,190 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 01219 de 11 de abril de 2022.pdf",
+ "nombre_archivo": "Res 01219 de 11 de abril de 2022.pdf",
+ "md5": "a45f315261005041a418750e08859371",
+ "paginas": 10,
+ "escaneado": true,
+ "procesado": "2026-11-19T15:28:37",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 56.8,
+  "tokens_entrada": 19582,
+  "tokens_salida": 1900,
+  "tokens_razonamiento": 4002,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN-NÚMERO 01219 DE 11 DE ABRIL DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01219",
+   "cita": "RESOLUCIÓN-NÚMERO 01219 DE 11 DE ABRIL DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-04-11",
+   "cita": "Dada en Bogotá, D. C., a los 11 días del mes de abril de 2022",
+   "pagina": 8,
+   "ubicacion": "firmas"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve la solicitud de revocación directa parcial de las Resoluciones 3074 del 11 de noviembre de 2021 y 301 del 28 de enero de 2022, elevada por COMUNICACION CELULAR S.A. - COMCEL S.A.",
+   "cita": "Por la cual se resuelve la solicitud de revocación directa parcial de las Resoluciones 3074 del 11 de noviembre de 2021 y 301 del 28 de enero de 2022, elevada por COMUNICACION CELULAR S.A. - COMCEL S.A.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "ARTÍCULO 1. NO ACCEDER a la solicitud de revocatoria directa parcial de las Resoluciones 3074 del 11 de noviembre de 2021 y 302del 28 de enero de 2022",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO 1. NO ACCEDER a la solicitud de revocatoria directa parcial de las Resoluciones 3074 del 11 de noviembre de 2021 y 302del 28 de enero de 2022",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código 99000004",
+     "pagina": 8,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "consid. 1.1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "consid. 1.1"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A., identificada con NIT 800.153.993-7",
+     "pagina": 6,
+     "ubicacion": "nota al pie 4"
+    },
+    "acto_relacionado": {
+     "valor": "3074/2021",
+     "cita": "Resoluciones 3074 del 11 de noviembre de 2021",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3074",
+    "anio": "2021",
+    "relacion": "resuelve solicitud de revocación directa contra",
+    "cita": "Por la cual se resuelve la solicitud de revocación directa parcial de las Resoluciones 3074 del 11 de noviembre de 2021 y 301 del 28 de enero de 2022",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "301",
+    "anio": "2022",
+    "relacion": "resuelve solicitud de revocación directa contra",
+    "cita": "Por la cual se resuelve la solicitud de revocación directa parcial de las Resoluciones 3074 del 11 de noviembre de 2021 y 301 del 28 de enero de 2022",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Mediante la Resolución 331 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones, en adelante el Ministerio, otorgó a COMUNICACION CELULAR S.A. COMCEL S.A., en adelante COMCEL S.A., permiso para el acceso, uso y explotación de un (1) bloque de veinte (20) MHz",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "La Resolución 01219 de 2022 resuelve no acceder a la solicitud de revocación directa parcial presentada por COMCEL S.A. contra las Resoluciones 3074 de 2021 y 301 de 2022. Al negar la solicitud, se mantienen las condiciones y plazos de cobertura fijados en los actos recurridos. No modifica el permiso ni genera nuevo estado de espectro.",
+  "dudas": []
+ }
+}

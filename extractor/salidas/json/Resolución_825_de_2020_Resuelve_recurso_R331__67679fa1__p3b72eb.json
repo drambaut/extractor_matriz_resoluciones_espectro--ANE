@@ -1,0 +1,224 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Resolución 825 de 2020 – Resuelve recurso R331.pdf",
+ "nombre_archivo": "Resolución 825 de 2020 – Resuelve recurso R331.pdf",
+ "md5": "67679fa1fe2a602b3b42b4857d13f604",
+ "paginas": 9,
+ "escaneado": false,
+ "procesado": "2026-11-19T16:54:45",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 380.5,
+  "tokens_entrada": 19879,
+  "tokens_salida": 2261,
+  "tokens_razonamiento": 4504,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000825 DE 11 DE MAYO DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000825",
+   "cita": "RESOLUCIÓN NÚMERO 000825 DE 11 DE MAYO DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-05-11",
+   "cita": "RESOLUCIÓN NÚMERO 000825 DE 11 DE MAYO DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR COMCEL S.A. con NIT 800153997-7, en contra de la Resolución 331 de 20 de febrero de 2020",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR COMCEL S.A. con \nNIT 800153997-7, en contra de la Resolución 331 de 20 de febrero de 2020”.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR COMCEL S.A. con \nNIT 800153997-7, en contra de la Resolución 331 de 20 de febrero de 2020",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO 2. Negar las solicitudes respecto de los demás artículos de la Resolución 331 de 20 de febrero \nde 2020, los cuales no sufren modificación o aclaración alguna y continúan vigentes.",
+   "pagina": 9,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código: 99000004",
+     "pagina": 9,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "Otorgar permiso de \nuso del espectro radioeléctrico a nivel nacional a COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT. 800.153.993-7",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "331/2020",
+     "cita": "en contra de la Resolución 331 de 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años, contados a partir de la firmeza del presente \nacto administrativo",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "en la banda de 700 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado con",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "733",
+       "cita": "en el rango de frecuencias de 733 a 743 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "743",
+       "cita": "en el rango de frecuencias de 733 a 743 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "788",
+       "cita": "pareado con 788 MHz a 798 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "798",
+       "cita": "pareado con 788 MHz a 798 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "un (1) \nbloque de veinte (20) MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución 331 de 20 de febrero de 2020",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resuelve el recurso de reposición interpuesto por COMCEL contra la Resolución 331 de 2020 (que le otorgó 20 MHz en 700 MHz en la subasta de 2019). Solo aclara formalmente un yerro mecanográfico en el art. 1 para incluir el número '(1)' entre paréntesis y niega las demás pretensiones sustanciales sobre garantías, interferencias, condiciones resolutorias y RAN. No modifica condiciones esenciales, no genera nuevo estado de espectro y no altera los valores económicos fijados en la resolución de otorgamiento.",
+  "dudas": [
+   "En la página 9 se mencionan dos numeraciones de expediente: en el texto del artículo 1 aclarado dice 'expediente 999000004', mientras que en el pie de página de control del Ministerio dice 'Expediente con Código: 99000004'.",
+   "El NIT de COMCEL presenta discrepancias en el texto: en el título y art. 3 aparece como '800153997-7', mientras que en el art. 1 corregido se cita como '800.153.993-7'."
+  ]
+ }
+}

@@ -1,0 +1,232 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/04_CES_2025/Resolución MinTIC 04598 del 2025.pdf",
+ "nombre_archivo": "Resolución MinTIC 04598 del 2025.pdf",
+ "md5": "7b493ce5b6c2bc465d7fdfe39c1f5e13",
+ "paginas": 21,
+ "escaneado": false,
+ "procesado": "2026-10-20T09:11:11",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 42.5,
+  "tokens_entrada": 30194,
+  "tokens_salida": 2504,
+  "tokens_razonamiento": 4194,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 04598 DEL 29 de OCTUBRE DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "04598",
+   "cita": "RESOLUCIÓN NÚMERO 04598 DEL 29 de OCTUBRE DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2025-10-29",
+   "cita": "29 de OCTUBRE DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve la solicitud de autorización de cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC mediante Resolución MinTIC 1053 del 3 de abril de 2024 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+   "cita": "Por la cual se resuelve la solicitud de autorización de cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC mediante Resolución MinTIC 1053 del 3 de abril de 2024 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Cede",
+   "cita": "AUTORIZAR la CESIÓN del permiso para el acceso, uso y explotación de un bloque de 20 MHz de espectro radioeléctrico",
+   "pagina": 17,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Titular",
+   "cita": "a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES",
+   "pagina": 17,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 29019 del 24/10/2025",
+   "cita": "Cuadro de Características Técnicas de la Red (CCTR) número 29019 de fecha 24 de octubre de 2025",
+   "pagina": 17,
+   "ubicacion": "art. 1 parágrafo"
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "expediente con código 12318",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "UT TIGO-MOVISTAR",
+     "cita": "UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+     "cita": "UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "901.844.241-9",
+     "cita": "NIT 901.844.241-9",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "1053/2024",
+     "cita": "Resolución MinTIC 1053 del 3 de abril de 2024",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2025-12-03",
+     "cita": "hasta el 3 de diciembre de 2025",
+     "pagina": 17,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "banda de AWS el rango de frecuencias 1725 MHz a 1735 MHz pareado con 2125 MHz a 2135 MHz",
+       "pagina": 6,
+       "ubicacion": "numeral 2.1.5"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1725 MHz a 1735 MHz pareado con 2125 MHz a 2135 MHz",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1725",
+       "cita": "1725 MHz a 1735 MHz",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1735",
+       "cita": "1725 MHz a 1735 MHz",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2125",
+       "cita": "2125 MHz a 2135 MHz",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2135",
+       "cita": "2125 MHz a 2135 MHz",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "bloque de 20 MHz",
+       "pagina": 17,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1053",
+    "anio": "2024",
+    "relacion": "cede permiso otorgado por",
+    "cita": "Resolución MinTIC 1053 del 3 de abril de 2024",
+    "pagina": 17
+   },
+   {
+    "numero_acto": "3046",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "modificada por las Resoluciones MinTIC 3046 del 13 de agosto de 2024",
+    "pagina": 17
+   },
+   {
+    "numero_acto": "5070",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "5070 del 5 de diciembre de 2024",
+    "pagina": 17
+   },
+   {
+    "numero_acto": "5351",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "5351 del 20 de diciembre de 2024",
+    "pagina": 17
+   },
+   {
+    "numero_acto": "4366",
+    "anio": "2025",
+    "relacion": "devuelve espectro de",
+    "cita": "Resolución MinTIC 4366 del 20 de octubre de 2025",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto autoriza la cesión parcial del permiso en la banda AWS (20 MHz, 1725-1735 / 2125-2135 MHz) del expediente 12318 otorgado a Colombia Telecomunicaciones a favor de la UT Colombia Móvil - Colombia Telecomunicaciones desde su firmeza y hasta el 3 de diciembre de 2025. Previamente, mediante Resolución 4366 de 2025, se había autorizado la devolución de 10 MHz del bloque original de 30 MHz. No fija nuevos valores de contraprestación ni establece nuevas obligaciones cuantitativas de hacer en el resuelve.",
+  "dudas": []
+ }
+}

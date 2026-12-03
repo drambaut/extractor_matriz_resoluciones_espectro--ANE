@@ -1,0 +1,266 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_535_2017_3858002.pdf",
+ "nombre_archivo": "Res_535_2017_3858002.pdf",
+ "md5": "e32f4853ebe9e8dde0170a0e4ba2c9eb",
+ "paginas": 99,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:25:02",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 32.7,
+  "tokens_entrada": 69016,
+  "tokens_salida": 1541,
+  "tokens_razonamiento": 2703,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.581,
+  "completas": [
+   1,
+   2,
+   98,
+   99
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÜMER 000535 DE 2017",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000535",
+   "cita": "RESOLUCIÓN NÜMER 000535 DE 2017",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2017-03-14",
+   "cita": "14 MAR 2017",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve un recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P en contra de la Resolución No. 1386 del 29 de julio de 2016",
+   "cita": "\"Por la cual se resuelve un recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P en contra de la Resolución No. 1386 del 29 de julio de 2016\"",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve un recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P en contra de la Resolución No. 1386 del 29 de julio de 2016",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Por la cual se resuelve un recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P en contra de la Resolución No. 1386 del 29 de julio de 2016",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Código: 12300",
+     "pagina": 99,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830122166-1",
+     "cita": "NIT 830122166-1",
+     "pagina": 98,
+     "ubicacion": "art. 2"
+    },
+    "acto_relacionado": {
+     "valor": "1386/2016",
+     "cita": "Resolución No. 1386 del 29 de julio de 2016",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1386",
+    "anio": "2016",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución No. 1386 del 29 de julio de 2016",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resolución 000535 del 14 de marzo de 2017 resuelve el recurso de reposición interpuesto por Colombia Telecomunicaciones S.A. E.S.P. contra la Resolución 1386 del 29 de julio de 2016. Archiva las infracciones de los cargos 14 a 19 y modifica la multa acumulada impuesta por incumplimiento de indicadores de calidad en la prestación de servicios móviles durante el año 2013 a 4.228 SMLMV. No altera las condiciones de espectro ni concede o modifica permisos.",
+  "dudas": []
+ }
+}

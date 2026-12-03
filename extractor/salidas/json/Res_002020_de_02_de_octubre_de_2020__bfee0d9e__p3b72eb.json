@@ -1,0 +1,484 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 002020 de 02 de octubre de 2020.pdf",
+ "nombre_archivo": "Res 002020 de 02 de octubre de 2020.pdf",
+ "md5": "bfee0d9ec2dc2e03a01c20febe0bbe47",
+ "paginas": 4,
+ "escaneado": true,
+ "procesado": "2026-11-19T15:12:54",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 85.8,
+  "tokens_entrada": 13921,
+  "tokens_salida": 4689,
+  "tokens_razonamiento": 6910,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002020 DE 2 DE OCTUBRE DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002020",
+   "cita": "RESOLUCIÓN NÚMERO 002020 DE 2 DE OCTUBRE DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-10-02",
+   "cita": "2 DE OCTUBRE DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo / de la Resolución 000331 del 20 de febrero de 2020",
+   "cita": "\"Por la cual se modifica el Anexo / de la Resolución 000331 del 20 de febrero de 2020\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el Anexo I de la Resolución 000331 de 2020",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 000331 de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "000331/2020",
+     "cita": "Resolución 000331 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000331",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 000331 de 2020",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Anexo IV de la Resolución 3078 de 2019",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "3121",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "modificada por las Resoluciones 3121 de 2019",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "866",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "Resoluciones 3121 de 2019 y 866 de 2020",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "000825",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "Resolución 000825 del 11 de mayo de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "001198",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "Resolución 001198 del 08 de julio de 2020",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad Nueva Loma Larga",
+     "pagina": 2,
+     "ubicacion": "art. 1 num. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000331/2020] Reemplazo de la localidad San Jorge (Lloró, Chocó) por la localidad Nueva Loma Larga (código 1852, Cartagena del Chairá, Caquetá).",
+     "cita": "La anterior localidad será reemplazada por la localidad Nueva Loma Larga",
+     "pagina": 2,
+     "ubicacion": "art. 1 num. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "1. Localidad el San Jorge",
+     "pagina": 2,
+     "ubicacion": "art. 1 num. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad Nueva Loma Larga",
+     "pagina": 2,
+     "ubicacion": "art. 1 num. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 1",
+     "cita": "Año 1",
+     "pagina": 2,
+     "ubicacion": "art. 1 num. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad de El Manantial",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000331/2020] Reemplazo de la localidad San Bernardo (Timbiquí, Cauca) por la localidad El Manantial (código 1853, Cartagena del Chairá, Caquetá).",
+     "cita": "La anterior localidad será reemplazada por localidad de El Manantial",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "2. Localidad San Bernardo",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad de El Manantial",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 2",
+     "cita": "Año 2",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad de El Guamo",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000331/2020] Reemplazo de la localidad Las Hamacas (Cértegui, Chocó) por la localidad El Guamo (código 1855, Cartagena del Chairá, Caquetá).",
+     "cita": "La anterior localidad será reemplazada por la localidad de El Guamo",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "3. Localidad Las Hamacas",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad de El Guamo",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 1",
+     "cita": "Año 1",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad de Turriquitado",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000331/2020] Reemplazo de la localidad Cerro Azul (Trujillo, Valle del Cauca) por la localidad Turriquitado (código 1860, Carmen del Darién, Chocó).",
+     "cita": "La anterior localidad será reemplazada por la localidad de Turriquitado",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "4. Localidad Cerro Azul",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 4"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad de Turriquitado",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 1",
+     "cita": "Año 1",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad de Punta Piña",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000331/2020] Reemplazo de la localidad Zocabon (Timbiquí, Cauca) por la localidad Punta Piña (código 1861, Juradó, Chocó).",
+     "cita": "La anterior localidad será reemplazada por la localidad de Punta Piña",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 5"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "5. Localidad Zocabon",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 5"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad de Punta Piña",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 5"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 2",
+     "cita": "Año 2",
+     "pagina": 3,
+     "ubicacion": "art. 1 num. 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad El Café",
+     "pagina": 4,
+     "ubicacion": "art. 1 num. 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000331/2020] Reemplazo de la localidad El Chocho (Timbiquí, Cauca) por la localidad El Café (código 1862, Cartagena del Chairá, Caquetá).",
+     "cita": "La anterior localidad será reemplazada por la localidad El Café",
+     "pagina": 4,
+     "ubicacion": "art. 1 num. 6"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "6. Localidad El Chocho",
+     "pagina": 4,
+     "ubicacion": "art. 1 num. 6"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad El Café",
+     "pagina": 4,
+     "ubicacion": "art. 1 num. 6"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 3",
+     "cita": "Año 3",
+     "pagina": 4,
+     "ubicacion": "art. 1 num. 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 002020 del 02/10/2020 modifica el Anexo I de la Resolución 000331/2020 otorgada a COMCEL S.A. (CLARO), reemplazando 6 localidades de cobertura obligatoria por inconsistencias de ubicación o sobreposición de cobertura. No modifica las frecuencias, la vigencia del permiso ni los valores económicos acordados en la Resolución 000331/2020. No se indica expediente oficial en el texto de la resolución.",
+  "dudas": [
+   "No se menciona el número de expediente administrativo en el texto de la resolución."
+  ]
+ }
+}

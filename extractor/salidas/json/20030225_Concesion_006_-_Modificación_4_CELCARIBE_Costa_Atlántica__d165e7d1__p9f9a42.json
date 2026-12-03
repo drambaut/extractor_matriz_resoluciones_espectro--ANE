@@ -1,0 +1,243 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/CLARO Concesion 1994-2005/20030225 Concesion 006 - Modificación 4 CELCARIBE Costa Atlántica.pdf",
+ "nombre_archivo": "20030225 Concesion 006 - Modificación 4 CELCARIBE Costa Atlántica.pdf",
+ "md5": "d165e7d1939964983908d6fac9f78115",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:49:45",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 26.6,
+  "tokens_entrada": 14368,
+  "tokens_salida": 2346,
+  "tokens_razonamiento": 3558,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000006 DEL 28 DE MARZO DE 1,994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000006",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000006 DEL 28 DE MARZO DE 1,994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000006 DEL 28 DE MARZO DE 1,994, SUSCRITO ENTRE LA NACIÓN - MINISTERIO DE COMUNICACIONES Y LA EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000006 DEL 28 DE MARZO DE 1,994, SUSCRITO ENTRE LA NACIÓN - MINISTERIO DE COMUNICACIONES Y LA EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "hemos convenido modificar el contrato de concesión del servicio de telefonía móvil celular No. 000006 del 28 de marzo de 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "CONCESIONARIO podrá utilizar el estándar tecnológico de su elección, siempre y cuando cumpla con lo dispuesto en el Pilego de Condiciones",
+   "pagina": 3,
+   "ubicacion": "Cláusula Primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+     "cita": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000006/1994",
+     "cita": "modificar el contrato de concesión del servicio de telefonía móvil celular No. 000006 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000006",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "modificar el contrato de concesión del servicio de telefonía móvil celular No. 000006 del 28 de marzo de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "s/n",
+    "anio": "1994",
+    "relacion": "citado",
+    "cita": "el cual ha sido modificado mediante contratos suscritos el 13 de abril de 1994, el 28 de agosto de 1995 y el 30 de enero de 1997",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "s/n",
+    "anio": "1995",
+    "relacion": "citado",
+    "cita": "el cual ha sido modificado mediante contratos suscritos el 13 de abril de 1994, el 28 de agosto de 1995 y el 30 de enero de 1997",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "s/n",
+    "anio": "1997",
+    "relacion": "citado",
+    "cita": "el cual ha sido modificado mediante contratos suscritos el 13 de abril de 1994, el 28 de agosto de 1995 y el 30 de enero de 1997",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Para la prestación del servicio de telefonía móvil celular, el CONCESIONARIO podrá utilizar el estándar tecnológico de su elección",
+     "pagina": 3,
+     "ubicacion": "Cláusula Primera"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Mantener una capacidad de red disponible en el estándar TDMA, que sea suficiente para garantizar un nivel de servicio a suscriptores actuales o futuros",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal b"
+    },
+    "descripcion_obligacion": {
+     "valor": "Permite al concesionario utilizar el estándar tecnológico de su elección (implementación de red con tecnología GSM), manteniendo capacidad de red disponible en estándar TDMA para garantizar servicio a suscriptores existentes y facilidades para interceptación legal de comunicaciones.",
+     "cita": "Las nuevas tecnologías implementadas por los concesionarios tendrán la facilidad de hardware y software que permitan a las autoridades competentes adelantar la función de interceptación de llamadas telefónicas móviles.",
+     "pagina": 5,
+     "ubicacion": "Cláusula Primera, literal f"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modificación contractual al contrato de concesión No. 000006 de 1994 suscrito con Celcaribe S.A. que autoriza la adopción libre de tecnología digital (GSM) en la red celular manteniendo la continuidad de la tecnología TDMA e interceptación legal. No altera asignación de espectro, plazo del permiso ni valores económicos.",
+  "dudas": [
+   "No aparece escrita explícitamente la fecha completa de suscripción en el cuerpo transcrito de la página 7."
+  ]
+ }
+}

@@ -1,0 +1,390 @@
+table BaseCalculada
+	lineageTag: 4850a19a-bf72-5cd1-806d-f9bec0a9df16
+
+	column id_registro
+		dataType: string
+		lineageTag: 792a6482-c1af-55de-87ee-17516c1b5b1e
+		summarizeBy: none
+		sourceColumn: id_registro
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_acto
+		dataType: string
+		lineageTag: dac70d8a-c206-5261-a4c7-f8ef42488728
+		summarizeBy: none
+		sourceColumn: id_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_permiso
+		dataType: string
+		lineageTag: 6e0fd20a-cf3e-5098-a2f4-c959096f895b
+		summarizeBy: none
+		sourceColumn: id_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_segmento
+		dataType: string
+		lineageTag: dc88964c-11a2-5b24-a10a-97103d355cef
+		summarizeBy: none
+		sourceColumn: id_segmento
+
+		annotation SummarizationSetBy = Automatic
+
+	column numero_acto
+		dataType: string
+		lineageTag: ebd70e72-f321-5318-9a85-78619748e5fc
+		summarizeBy: none
+		sourceColumn: numero_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_acto
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 0ed2926e-2f2c-54b5-ba68-b9ad9b94de2c
+		summarizeBy: none
+		sourceColumn: fecha_acto
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column accion_acto
+		dataType: string
+		lineageTag: 91f9410a-7ff2-536e-bd15-a1bfd6fd8a16
+		summarizeBy: none
+		sourceColumn: accion_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column operador
+		dataType: string
+		lineageTag: 1f27d965-c651-5de1-8eb6-b33d24154a4b
+		summarizeBy: none
+		sourceColumn: operador
+
+		annotation SummarizationSetBy = Automatic
+
+	column banda
+		dataType: string
+		lineageTag: f33fbe2c-a168-5791-baef-a872e8833cbd
+		summarizeBy: none
+		sourceColumn: banda
+
+		annotation SummarizationSetBy = Automatic
+
+	column duplexacion
+		dataType: string
+		lineageTag: e952b916-a3f1-5895-941b-9da053441ffa
+		summarizeBy: none
+		sourceColumn: duplexacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column inferior_1_mhz
+		dataType: double
+		lineageTag: 6bd64866-5f67-5051-b9b1-cbc613ec4c5f
+		summarizeBy: none
+		sourceColumn: inferior_1_mhz
+
+		annotation SummarizationSetBy = Automatic
+
+	column superior_1_mhz
+		dataType: double
+		lineageTag: 85577c0e-b247-5e4f-be6e-86b16e911a1d
+		summarizeBy: none
+		sourceColumn: superior_1_mhz
+
+		annotation SummarizationSetBy = Automatic
+
+	column inferior_2_mhz
+		dataType: double
+		lineageTag: af561bdc-b778-5f66-b17a-5b65b992a234
+		summarizeBy: none
+		sourceColumn: inferior_2_mhz
+
+		annotation SummarizationSetBy = Automatic
+
+	column superior_2_mhz
+		dataType: double
+		lineageTag: ed2f46df-9375-5cea-b8c9-6b9cc9865ed4
+		summarizeBy: none
+		sourceColumn: superior_2_mhz
+
+		annotation SummarizationSetBy = Automatic
+
+	column inicio_permiso
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 926204e6-5696-558c-9d28-652693b8846e
+		summarizeBy: none
+		sourceColumn: inicio_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fin_permiso
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: cce79e14-7740-5a62-90b1-61cbae7bc42a
+		summarizeBy: none
+		sourceColumn: fin_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column inicio_estado
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 155c9f5a-516b-5429-8f93-d93414b8ec53
+		summarizeBy: none
+		sourceColumn: inicio_estado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column fin_efectivo_exclusivo
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: f6acf0b1-19ad-5e18-ac8b-e43f67c9ba68
+		summarizeBy: none
+		sourceColumn: fin_efectivo_exclusivo
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column archivo_pdf
+		dataType: string
+		lineageTag: 25710063-0391-58a5-b34e-a91ceeee08d0
+		summarizeBy: none
+		sourceColumn: archivo_pdf
+
+		annotation SummarizationSetBy = Automatic
+
+	column pagina_soporte
+		dataType: string
+		lineageTag: 996d984b-6221-53a9-ad58-411cda198a71
+		summarizeBy: none
+		sourceColumn: pagina_soporte
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado_revision
+		dataType: string
+		lineageTag: 275f35d4-5529-52ee-b273-85441e2a48cc
+		summarizeBy: none
+		sourceColumn: estado_revision
+
+		annotation SummarizationSetBy = Automatic
+
+	column aspecto_afectado
+		dataType: string
+		lineageTag: b73c3b04-2109-5cb4-b5f3-4ffbc4b788ca
+		summarizeBy: none
+		sourceColumn: aspecto_afectado
+
+		annotation SummarizationSetBy = Automatic
+
+	column tratamiento_permiso
+		dataType: string
+		lineageTag: b3713158-5b1f-5b22-9cc0-ffbd35ac20a4
+		summarizeBy: none
+		sourceColumn: tratamiento_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+	column control_registro
+		dataType: string
+		lineageTag: ac6a01fd-4dbb-5476-a9da-84b6060da8c3
+		summarizeBy: none
+		sourceColumn: control_registro
+
+		annotation SummarizationSetBy = Automatic
+
+	column vigente_consulta
+		dataType: string
+		lineageTag: 5534375e-d708-5bbf-a58c-4aa31cc3197e
+		summarizeBy: none
+		sourceColumn: vigente_consulta
+
+		annotation SummarizationSetBy = Automatic
+
+	column control_contraprestacion
+		dataType: string
+		lineageTag: c92dc051-611c-5a4d-9fba-009280945ae5
+		summarizeBy: none
+		sourceColumn: control_contraprestacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column mhz_segmento
+		dataType: double
+		formatString: #,0.0
+		lineageTag: f6d1084b-779f-5189-ac45-dae1ab22364e
+		summarizeBy: none
+		sourceColumn: mhz_segmento
+
+		annotation SummarizationSetBy = Automatic
+
+	column mhz_vigentes
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 9e1ffbd3-f20e-5069-bcb4-1af890c7ac20
+		summarizeBy: none
+		sourceColumn: mhz_vigentes
+
+		annotation SummarizationSetBy = Automatic
+
+	column ambito_geografico
+		dataType: string
+		lineageTag: 8cfaf017-4366-5004-8217-3bfb01c2817b
+		summarizeBy: none
+		sourceColumn: ambito_geografico
+
+		annotation SummarizationSetBy = Automatic
+
+	column territorios_incluidos
+		dataType: string
+		lineageTag: 011706e6-6f77-5169-bc86-6b44ea6f8716
+		summarizeBy: none
+		sourceColumn: territorios_incluidos
+
+		annotation SummarizationSetBy = Automatic
+
+	column territorios_excluidos
+		dataType: string
+		lineageTag: 9e5b5a25-f984-55eb-89c0-a27f7a020222
+		summarizeBy: none
+		sourceColumn: territorios_excluidos
+
+		annotation SummarizationSetBy = Automatic
+
+	column grupo
+		dataType: string
+		lineageTag: 32814ab3-3f4c-58e5-815d-e51502902408
+		summarizeBy: none
+		sourceColumn: grupo
+		sortByColumn: orden_grupo
+
+		annotation SummarizationSetBy = Automatic
+
+	column orden_grupo
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fc9b8d46-ed72-5e1d-a3e8-3b99341159c1
+		summarizeBy: none
+		sourceColumn: orden_grupo
+
+		annotation SummarizationSetBy = Automatic
+
+	column color
+		dataType: string
+		isHidden
+		lineageTag: 7aae885f-30ff-588b-908e-4cdbb9397d70
+		summarizeBy: none
+		sourceColumn: color
+
+		annotation SummarizationSetBy = Automatic
+
+	column frecuencias
+		dataType: string
+		lineageTag: 155b90db-ed37-5c93-bfa1-9e1e2b5fc1c8
+		summarizeBy: none
+		sourceColumn: frecuencias
+
+		annotation SummarizationSetBy = Automatic
+
+	column acto
+		dataType: string
+		lineageTag: 4d49f444-ecb1-5b4c-83f6-f57230a9e510
+		summarizeBy: none
+		sourceColumn: acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column fin_estado
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 8304042b-6ae7-5804-b188-4277d5c8a56b
+		summarizeBy: none
+		sourceColumn: fin_estado
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column razon_social
+		dataType: string
+		lineageTag: eeead27f-1626-5c29-b6be-b6dd0cdf88b0
+		summarizeBy: none
+		sourceColumn: razon_social
+
+		annotation SummarizationSetBy = Automatic
+
+	column expediente
+		dataType: string
+		lineageTag: 4b2d2781-1715-50b2-ae72-96605ec5d93e
+		summarizeBy: none
+		sourceColumn: expediente
+
+		annotation SummarizationSetBy = Automatic
+
+	column referencia_cctr
+		dataType: string
+		lineageTag: e0cd9403-c394-501e-b9bf-4497f8998bf8
+		summarizeBy: none
+		sourceColumn: referencia_cctr
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ejecutoria
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: adc30b10-338a-5655-b2df-a58200efc994
+		summarizeBy: none
+		sourceColumn: fecha_ejecutoria
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_acto_relacionado
+		dataType: string
+		lineageTag: 529ef858-4a95-50c7-bf01-1190137be455
+		summarizeBy: none
+		sourceColumn: id_acto_relacionado
+
+		annotation SummarizationSetBy = Automatic
+
+	partition BaseCalculada = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents(RutaMatriz), true, true),
+				    Hoja = Origen{[Item="03_Base_Calculada",Kind="Sheet"]}[Data],
+				    Columnas = Table.SelectColumns(Hoja, {"id_registro","id_acto","id_permiso","id_segmento","numero_acto","fecha_acto","accion_acto","operador","banda","duplexacion","inferior_1_mhz","superior_1_mhz","inferior_2_mhz","superior_2_mhz","inicio_permiso","fin_permiso","inicio_estado","fin_efectivo_exclusivo","archivo_pdf","pagina_soporte","estado_revision","aspecto_afectado","tratamiento_permiso","control_registro","vigente_consulta","control_contraprestacion","mhz_segmento","mhz_vigentes","ambito_geografico","territorios_incluidos","territorios_excluidos","razon_social","expediente","referencia_cctr","fecha_ejecutoria","id_acto_relacionado"}, MissingField.UseNull),
+				    Vacios = Table.ReplaceValue(Columnas, "", null, Replacer.ReplaceValue, Table.ColumnNames(Columnas)),
+				    ConDatos = Table.SelectRows(Vacios, each [id_registro] <> null),
+				    Tipos = Table.TransformColumnTypes(ConDatos, {{"id_registro", type text}, {"id_acto", type text}, {"id_permiso", type text}, {"id_segmento", type text}, {"numero_acto", type text}, {"fecha_acto", type date}, {"accion_acto", type text}, {"operador", type text}, {"banda", type text}, {"duplexacion", type text}, {"inferior_1_mhz", type number}, {"superior_1_mhz", type number}, {"inferior_2_mhz", type number}, {"superior_2_mhz", type number}, {"inicio_permiso", type date}, {"fin_permiso", type date}, {"inicio_estado", type date}, {"fin_efectivo_exclusivo", type date}, {"archivo_pdf", type text}, {"pagina_soporte", type text}, {"estado_revision", type text}, {"aspecto_afectado", type text}, {"tratamiento_permiso", type text}, {"control_registro", type text}, {"vigente_consulta", type text}, {"control_contraprestacion", type text}, {"mhz_segmento", type number}, {"mhz_vigentes", type number}, {"ambito_geografico", type text}, {"territorios_incluidos", type text}, {"territorios_excluidos", type text}, {"razon_social", type text}, {"expediente", type text}, {"referencia_cctr", type text}, {"fecha_ejecutoria", type date}, {"id_acto_relacionado", type text}}, "en-US"),
+				    Limpio = Table.TransformColumns(Tipos, {{"id_registro", Text.Trim, type text}, {"operador", each if _ = null then null else Text.Upper(Text.Trim(_)), type text}, {"banda", each if _ = null then null else (if Text.StartsWith(Text.Trim(_), "AWS") then "AWS" else Text.Trim(_)), type text}}),
+				    Grupos = {"CLARO", "TIGO", "MOVISTAR", "WOM", "UT TIGO-MOVISTAR"},
+				    Colores = {"#0083a3", "#c98a00", "#3366cc", "#d4572a", "#13a3a3"},
+				    ConGrupo = Table.AddColumn(Limpio, "grupo", each if List.Contains(Grupos, [operador]) then [operador] else "Otros", type text),
+				    ConOrden = Table.AddColumn(ConGrupo, "orden_grupo", each let i = List.PositionOf(Grupos, [operador]) in if i < 0 then 6 else i + 1, Int64.Type),
+				    ConColor = Table.AddColumn(ConOrden, "color", each let i = List.PositionOf(Grupos, [operador]) in if i < 0 then "#9aa5b1" else Colores{i}, type text),
+				    Num = (n) => if n = null then "" else Number.ToText(n, "0.###", "es-CO"),
+				    Frecuencias = Table.AddColumn(ConColor, "frecuencias", each if [inferior_1_mhz] = null then null else Num([inferior_1_mhz]) & "–" & Num([superior_1_mhz]) & (if [inferior_2_mhz] = null then "" else " / " & Num([inferior_2_mhz]) & "–" & Num([superior_2_mhz])), type text),
+				    Acto = Table.AddColumn(Frecuencias, "acto", each (if [numero_acto] = null then "s/n" else "Res. " & [numero_acto]) & (if [fecha_acto] = null then "" else "/" & Text.From(Date.Year([fecha_acto]))), type text),
+				    FinTexto = Table.AddColumn(Acto, "fin_estado", each if [fin_efectivo_exclusivo] = null or Date.Year([fin_efectivo_exclusivo]) >= 9999 then null else [fin_efectivo_exclusivo], type date)
+				in
+				    FinTexto
+
+	annotation PBI_ResultType = Exception
+

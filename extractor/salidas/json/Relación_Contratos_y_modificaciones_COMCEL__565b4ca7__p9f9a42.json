@@ -1,0 +1,332 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/CLARO Concesion 1994-2005/Relación Contratos y modificaciones COMCEL.pdf",
+ "nombre_archivo": "Relación Contratos y modificaciones COMCEL.pdf",
+ "md5": "565b4ca7b3c3c9fd4312b443b01c3296",
+ "paginas": 1,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:52:33",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 34.4,
+  "tokens_entrada": 11192,
+  "tokens_salida": 2519,
+  "tokens_razonamiento": 4589,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Otro",
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "numero_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "fecha_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "titulo_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "Comunicación celular / Comcel",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "razon_social": {
+     "valor": "Comunicación celular",
+     "cita": "Comunicación celular / Comcel",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "004/1994",
+     "cita": "Contrato 004 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "1994-03-28",
+     "cita": "Contrato 004 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   },
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "Occidental y Caribe Celular / Occel",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "razon_social": {
+     "valor": "Occidental y Caribe Celular",
+     "cita": "Occidental y Caribe Celular / Occel",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "005/1994",
+     "cita": "Contrato 005 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "1994-03-28",
+     "cita": "Contrato 005 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   },
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "Celcaribe",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "razon_social": {
+     "valor": "Celcaribe",
+     "cita": "Celcaribe",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "006/1994",
+     "cita": "Contrato 006 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "1994-03-28",
+     "cita": "Contrato 006 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Página 1"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "004",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "Contrato 004 del 28 de marzo de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1",
+    "anio": "1995",
+    "relacion": "modifica",
+    "cita": "Modificación No. 1",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2",
+    "anio": "1997",
+    "relacion": "modifica",
+    "cita": "Modificación No. 2",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3",
+    "anio": "2002",
+    "relacion": "modifica",
+    "cita": "Modificación No. 3",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "4",
+    "anio": "2004",
+    "relacion": "modifica",
+    "cita": "Modificación No. 4",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "005",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "Contrato 005 del 28 de marzo de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "5",
+    "anio": "2005",
+    "relacion": "modifica",
+    "cita": "Modificación No. 5",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "006",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "Contrato 006 del 28 de marzo de 1994",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El documento es una lista recapitulativa de contratos de telefonía celular (004, 005 y 006 de 1994) y sus modificaciones/prórrogas emitidos por el Ministerio de Comunicaciones. No constituye un acto administrativo individual ni contiene información sobre bandas de frecuencia, valores económicos o expedientes específicos.",
+  "dudas": [
+   "El documento es una relación/índice informativo de contratos y sus modificaciones, no una resolución ni contrato individual."
+  ]
+ }
+}

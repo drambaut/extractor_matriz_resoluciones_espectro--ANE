@@ -1,0 +1,282 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/MOVISTAR/Resolución 4121 del 25 de octubre de 2013 resuelve recurso.pdf",
+ "nombre_archivo": "Resolución 4121 del 25 de octubre de 2013 resuelve recurso.pdf",
+ "md5": "1bef7803fb6fa4bf96d8d0dce09ec68b",
+ "paginas": 13,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:43:29",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 18.0,
+  "tokens_entrada": 15550,
+  "tokens_salida": 2770,
+  "tokens_razonamiento": 2076,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NUMERO 004121 DE 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "004121",
+   "cita": "RESOLUCIÓN NUMERO 004121 DE 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-10-25",
+   "cita": "25 OCT 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se resuelve un recurso de roposicion y se corrge la Resolucio. N° 2625 de 2013",
+   "cita": "Por medio de la cual se resuelve un recurso de roposicion y se corrge la Resolucio. N° 2625 de 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve un recurso de roposicion y se corrge la Resolucio. N° 2625 de 2013",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Varios cambios del permiso",
+   "cita": "Corregir el articulo segundo de la Resolución 2625 del 26 de julio de 2013... Reponer el literal a del artículo duodécimo de la Resolución 2625 de 2013",
+   "pagina": 6,
+   "ubicacion": "Artículos 1 y 2"
+  },
+  "fecha_efectos": {
+   "valor": "2013-10-25",
+   "cita": "La presente resolución rige a partir de la fecha de su expedición.",
+   "pagina": 11,
+   "ubicacion": "Art. 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Identificado con NIT 830 122 566-1 - código 12318",
+     "pagina": 13,
+     "ubicacion": "Constancia de Firmeza"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A.E.S.P.",
+     "pagina": 12,
+     "ubicacion": "Notificación"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 12,
+     "ubicacion": "Notificación"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT. No 830 122 566-1",
+     "pagina": 12,
+     "ubicacion": "Notificación"
+    },
+    "acto_relacionado": {
+     "valor": "2625/2013",
+     "cita": "se corrige la Resolución 2625 del 26 de julio de 2013",
+     "pagina": 6,
+     "ubicacion": "Art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2013-11-15",
+     "cita": "quedando en firme el dia 15/11/2013",
+     "pagina": 13,
+     "ubicacion": "Constancia de Firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "El lermino de duración del permiso será de diez (10) años. contados desde el momento en que se efectue el pago de la contraprestación económica... y se apruebe la garantia de cumpimiento.",
+     "pagina": 6,
+     "ubicacion": "Art. 1"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2625",
+    "anio": "2013",
+    "relacion": "resuelve recurso contra",
+    "cita": "se resuelve un recurso de roposicion y se corrge la Resolucio. N° 2625 de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "mediante Resolución 449 de 2013 el Ministerio de TIC estableció los requisitos",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "Colombia Telecomunicaciones S.A. ESP deberá cumplir con la condición de desplegue de red serán las siguientes",
+     "pagina": 6,
+     "ubicacion": "Art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Las cabeceras municipales",
+     "pagina": 6,
+     "ubicacion": "Art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue de red en cabeceras municipales según lista de Art. 2, con cronograma de cumplimiento anual.",
+     "cita": "Demostrar el cumplimiento de minimo el veinticinco por ciento (25%) para el segundo año, cincuenta por ciento (50%) para el lercer año y setenta y cinco por ciento (75%) para el cuano año.",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "cabeceras municipales",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "4 años",
+     "cita": "veinticinco por ciento (25%) para el segundo año, cincuenta por ciento (50%) para el lercer año y setenta y cinco por ciento (75%) para el cuano año.",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "6-10"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "obligaciones de despliegue de red en las siguienles cabeceras municipales y capitales de departamento durante el primer año",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "cabeceras municipales y capitales de departamento",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue de red en cabeceras y capitales específicas durante el primer año de vigencia.",
+     "cita": "Colombia Telecomunicaciones S.A. E.S.P. deberá demosirar el cumplimiento de las obligaciones de despliegue de red en las siguienles cabeceras municipales y capitales de departamento durante el primer año a partir de la ejectioria de la Desente Resolucion",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "58",
+     "cita": "Vichada... 58",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "cabeceras municipales y capitales de departamento",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "primer año a partir de la ejecutoria",
+     "cita": "durante el primer año a partir de la ejectioria de la Desente Resolucion",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "10-11"
+   }
+  ],
+  "observaciones": "Resuelve recurso de reposición contra la Resolución 2625 de 2013 del expediente 12318 (MOVISTAR). Corrige el plazo del permiso a 10 años contados desde el pago de contraprestación y aprobación de garantía. Reemplaza íntegramente la lista y cronograma de obligaciones de despliegue de red en municipios.",
+  "dudas": [
+   "No se especifican rangos de frecuencia en este acto, ya que solo corrige artículos de la resolución original.",
+   "La fecha de inicio de los 10 años está condicionada al pago y aprobación de garantía, no se fija una fecha de calendario aquí."
+  ]
+ }
+}

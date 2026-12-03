@@ -1,0 +1,232 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Modificatorias/Res 879 del 15 de mayo de 2015.pdf",
+ "nombre_archivo": "Res 879 del 15 de mayo de 2015.pdf",
+ "md5": "7d63dc265913d22f17366b209d7bb874",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:46:22",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 27.7,
+  "tokens_entrada": 12846,
+  "tokens_salida": 2229,
+  "tokens_razonamiento": 3504,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMEROCCCC879",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "879",
+   "cita": "RESOLUCIÓN NÚMEROCCCC879",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-05-15",
+   "cita": "15 MAY 2015",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica y aclara la Resolución N° 4105 del 31 de diciembre de 2014",
+   "cita": "Por la cual se modifica y aclara la Resolución N° 4105 del 31 de diciembre de 2014",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por la cual se modifica y aclara la Resolución N° 4105 del 31 de diciembre de 2014",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ajustar el plazo de cumplimiento de la obligación de cobertura",
+   "pagina": 2,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": "2015-05-21",
+   "cita": "ARTÍCULO CUARTO.- La presente Resolución rige a partir de su firmeza.",
+   "pagina": 3,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Código: 11083",
+     "pagina": 5,
+     "ubicacion": "constancia de firmeza"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "Comunicación Celular S.A. Comcel S.A.",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "800.153.993",
+     "cita": "NIT. 800153993",
+     "pagina": 4,
+     "ubicacion": "notificación"
+    },
+    "acto_relacionado": {
+     "valor": "4105/2014",
+     "cita": "Resolución N° 4105 del 31 de diciembre de 2014",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2015-05-21",
+     "cita": "quedando en firme el día 21/05/2015",
+     "pagina": 5,
+     "ubicacion": "constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "4105",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Por la cual se modifica y aclara la Resolución N° 4105 del 31 de diciembre de 2014",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2261",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "mediante Resolución N° 2261 de 2011 el Ministerio de Técnologias de la Información y las Comunicaciones otorgó permiso temporal",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2624",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "siendo lo correcto la Resolución 2624 de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cumplimiento de la obligación de cobertura",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "las 15 localidades de que trata El artículo cuarto de la Resolución N° 4105 de 2014",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 4105/2014] Modificación del plazo para cumplir la totalidad de la obligación de cobertura en 15 localidades, fijándolo en seis meses contados desde que el Ministerio le indique las localidades.",
+     "cita": "Comunicación Celular S.A. Comcel S.A deberá cumplir la totalidad de la obligación de cobertura de que trata el presente articulo dentro de los seis meses siguientes, contados a partir de la fecha en que el Ministerio le indique las localidades en las cuales debe cumplirla",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "15",
+     "cita": "las 15 localidades de que trata El artículo cuarto de la Resolución N° 4105 de 2014",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "las 15 localidades de que trata El artículo cuarto de la Resolución N° 4105 de 2014",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "dentro de los seis meses siguientes, contados a partir de la fecha en que el Ministerio le indique las localidades en las cuales debe cumplirla",
+     "cita": "dentro de los seis meses siguientes, contados a partir de la fecha en que el Ministerio le indique las localidades en las cuales debe cumplirla",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 879 de 2015 modifica el artículo 4 de la Resolución 4105 de 2014, concediendo a Comcel un plazo de 6 meses (contados a partir de la notificación de localidades por parte del MinTIC) para cumplir con la obligación de cobertura en 15 localidades. Asimismo, aclara errores formales en los considerandos de la Resolución 4105 de 2014 referentes a localidades del municipio de Solano y la cita del concepto técnico de la ANE. No modifica plazos ni frecuencias del permiso de uso de espectro.",
+  "dudas": []
+ }
+}

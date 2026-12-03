@@ -1,0 +1,273 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 332/2022 Res 4671 del 30 de Dic 2022 Modif Anex 1 Res 332 de 2020.pdf",
+ "nombre_archivo": "2022 Res 4671 del 30 de Dic 2022 Modif Anex 1 Res 332 de 2020.pdf",
+ "md5": "998272c44feb7c548101bdee486f96bd",
+ "paginas": 7,
+ "escaneado": false,
+ "procesado": "2026-11-19T16:56:43",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 116.7,
+  "tokens_entrada": 15889,
+  "tokens_salida": 2914,
+  "tokens_razonamiento": 946,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 04671 DEL 30 DE DICIEMBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "04671",
+   "cita": "RESOLUCIÓN NÚMERO 04671 DEL 30 DE DICIEMBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-12-30",
+   "cita": "Dada en Bogotá, D.C., a los 30 días de diciembre de 2022",
+   "pagina": 5,
+   "ubicacion": "suscripción"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo I de la Resolución 332 del 20 de febrero de 2020",
+   "cita": "Por la cual se modifica el Anexo I de la Resolución 332 del 20 de febrero de 2020",
+   "pagina": 1,
+   "ubicacion": "epígrafe"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Artículo 1. Modificación. Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000001",
+     "cita": "Expediente: 99000001",
+     "pagina": 5,
+     "ubicacion": "final del documento"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "cons. 1.1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "cons. 1.1"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "cons. 1.1"
+    },
+    "acto_relacionado": {
+     "valor": "332/2020",
+     "cita": "Resolución 332 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "cons. 1.1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "332",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "listado de priorizado y ordenado de localidades restantes del Anexo IV de la Resolución 3078 de 2019",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: Código 3753 Localidad CUICAS RAMADA Municipio SAN MATEO Departamento BOYACÁ",
+     "pagina": 4,
+     "ubicacion": "art. 1, num. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Modificación Res. 332/2020] Obligación de cobertura en la localidad 3753 CUICAS RAMADA (San Mateo, Boyacá), Año 3, en reemplazo de la localidad 3584 (La Espantosa).",
+     "cita": "1. Localidad 3584 (La Espantosa): Código Localidad 3584 LA ESPANTOSA Municipio SAN JUAN NEPOMUCENO Departamento BOLÍVAR ... La anterior localidad será reemplazada por la siguiente localidad: Código Localidad 3753 CUICAS RAMADA Municipio SAN MATEO Departamento BOYACÁ Latitud (DEC) 6.4343 Longitud (DEC) -72.589 Tiempo Años Año 3 Plazo 12/11/2023",
+     "pagina": 4,
+     "ubicacion": "art. 1, num. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad",
+     "pagina": 4,
+     "ubicacion": "art. 1, num. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "siguiente localidad",
+     "pagina": 4,
+     "ubicacion": "art. 1, num. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "2023-11-12",
+     "cita": "12/11/2023",
+     "pagina": 4,
+     "ubicacion": "art. 1, num. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: Código 3755 Localidad EL SUSPIRO Municipio ALGECIRAS Departamento HUILA",
+     "pagina": 5,
+     "ubicacion": "art. 1, num. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Modificación Res. 332/2020] Obligación de cobertura en la localidad 3755 EL SUSPIRO (Algeciras, Huila), Año 3, en reemplazo de la localidad 977 (Bocacerrada).",
+     "cita": "2. Localidad 977 (Bocacerrada): Código Localidad 977 BOCACERRADA Municipio SAN ONOFRE Departamento SUCRE ... La anterior localidad será reemplazada por la siguiente localidad: Código Localidad 3755 EL SUSPIRO Municipio ALGECIRAS Departamento HUILA Latitud (DEC) 2.6196 Longitud (DEC) -75.1716 Tiempo Años Año 3 Plazo 05/11/2023",
+     "pagina": 5,
+     "ubicacion": "art. 1, num. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad",
+     "pagina": 5,
+     "ubicacion": "art. 1, num. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "siguiente localidad",
+     "pagina": 5,
+     "ubicacion": "art. 1, num. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "2023-11-05",
+     "cita": "05/11/2023",
+     "pagina": 5,
+     "ubicacion": "art. 1, num. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modifica el Anexo I de la Resolución 332 de 2020 de Colombia Móvil S.A. E.S.P. (TIGO), reemplazando dos localidades de ampliación de cobertura del Año 3: La Espantosa (3584) se sustituye por Cuicas Ramada (3753) con plazo al 12/11/2023, y Bocacerrada (977) se sustituye por El Suspiro (3755) con plazo al 05/11/2023. No modifica frecuencias ni espectro asignado, por lo que no genera nuevo estado de espectro. Firmeza pendiente de soporte.",
+  "dudas": []
+ }
+}

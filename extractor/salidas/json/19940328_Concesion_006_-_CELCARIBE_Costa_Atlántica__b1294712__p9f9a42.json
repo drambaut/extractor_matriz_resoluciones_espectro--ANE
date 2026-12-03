@@ -1,0 +1,417 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/CLARO Concesion 1994-2005/19940328 Concesion 006 - CELCARIBE Costa Atlántica.pdf",
+ "nombre_archivo": "19940328 Concesion 006 - CELCARIBE Costa Atlántica.pdf",
+ "md5": "b1294712c3a5b0ca09d89266e8ef6eb2",
+ "paginas": 12,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:47:40",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 36.1,
+  "tokens_entrada": 21401,
+  "tokens_salida": 4441,
+  "tokens_razonamiento": 3732,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE CONCESION",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000006",
+   "cita": "CONTRATO No. 000006.",
+   "pagina": 2,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "1994-03-28",
+   "cita": "a los vointiocho (28) dias del mos do marzo de mil noveciontos noventa y cuatro (1994).",
+   "pagina": 12,
+   "ubicacion": "Firma"
+  },
+  "titulo_acto": {
+   "valor": "Concesión para la prestación del servicio de Telefonía Móvil Celular.",
+   "cita": "Concesión para la prestación del servicio de Telefonia , Móvil Celular.",
+   "pagina": 2,
+   "ubicacion": "Objeto"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "adjudicó la Licitación No. 046 de 1.993 a la sociedad de economia mixta EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA, S.A. - CELCARIBE S.A.",
+   "pagina": 2,
+   "ubicacion": "Considerando B"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "EL objete duesto contrato es la prestación por cuenta y riesgo del CONCESIONARIO del servicio de tekfonía móvil culular en Colombia, mediante contrates de concosión",
+   "pagina": 2,
+   "ubicacion": "Cláusula Primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "91961000000",
+   "cita": "VALOR Noventa y un mil novecientos sesenta y un millones ($91.961.000.000.00) de pesos M/ele.",
+   "pagina": 2,
+   "ubicacion": "Encabezado"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "77260000000",
+   "cita": "setenta y siclo mil doscientos sesenta millones ($77.260.000.000.00) de pesos M/cto, por derechos de concesión",
+   "pagina": 4,
+   "ubicacion": "Cláusula Sexta, Parágrafo 1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "14701000000",
+   "cita": "caforce mil setecientos un millones ($14.701.000.000.00) de pesos M/clo, por la financiación del plan de expansión en condiciones especiales a los municipios con mayores índices de necesidades básicas insatisfechas.",
+   "pagina": 4,
+   "ubicacion": "Cláusula Sexta, Parágrafo 1"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA, S.A. - CELCARIBE S.A.-",
+     "pagina": 2,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA, S.A. - CELCARIBE S.A.",
+     "cita": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA, S.A. - CELCARIBE S.A.-",
+     "pagina": 2,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "La concesión objeto do solo contrato es de dicz (10) años contados a partir de la fecha del perfeccionamiento del mismo.",
+     "pagina": 3,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "824.040_ a 825.000 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "824.040_ a 825.000 MHz [...] para transmisión desde la estación móvil hacia la clación base, y de 869.040 a 870.000 MH% [...] para transmisión desde la estación base hacia la estación móvil",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "824.04",
+       "cita": "824.040_ a 825.000 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "superior_1_mhz": {
+       "valor": "825",
+       "cita": "824.040_ a 825.000 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "869.04",
+       "cita": "869.040 a 870.000 MH%",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "superior_2_mhz": {
+       "valor": "870",
+       "cita": "869.040 a 870.000 MH%",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": "Departamental",
+       "cita": "en chárca de la Costa Allántica",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Costa Atlántica",
+       "cita": "en chárca de la Costa Allántica",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "825.030 a 834.290 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "825.030 a 834.290 MHz [...] para transmisión desde la estación móvil hacia la clación base, y de [...] 870.030 a 879.990 MH%",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "825.03",
+       "cita": "825.030 a 834.290 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "superior_1_mhz": {
+       "valor": "834.29",
+       "cita": "825.030 a 834.290 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "870.03",
+       "cita": "870.030 a 879.990 MH%",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "superior_2_mhz": {
+       "valor": "879.99",
+       "cita": "870.030 a 879.990 MH%",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": "Departamental",
+       "cita": "en chárca de la Costa Allántica",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Costa Atlántica",
+       "cita": "en chárca de la Costa Allántica",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "845.010 a $46.480 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "845.010 a $46.480 MHz [...] para transmisión desde la estación móvil hacia la clación base, y de [...] 890.010 a 891.480 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "845.01",
+       "cita": "845.010 a $46.480 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "superior_1_mhz": {
+       "valor": "846.48",
+       "cita": "845.010 a $46.480 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "890.01",
+       "cita": "890.010 a 891.480 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "superior_2_mhz": {
+       "valor": "891.48",
+       "cita": "890.010 a 891.480 MHz",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": "Departamental",
+       "cita": "en chárca de la Costa Allántica",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Costa Atlántica",
+       "cita": "en chárca de la Costa Allántica",
+       "pagina": 3,
+       "ubicacion": "Cláusula Primera, Parágrafo 1"
+      },
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "046",
+    "anio": "1993",
+    "relacion": "citado",
+    "cita": "Licitación Pública No. 046 de 1993",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "3019",
+    "anio": "1993",
+    "relacion": "citado",
+    "cita": "Resolución No. 3019 de 1993",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "000282",
+    "anio": "1994",
+    "relacion": "citado",
+    "cita": "Resolución No. 000282 de 1994",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "financiación del plan de expansión en condiciones especiales a los municipios con mayores índices de necesidades básicas insatisfechas",
+     "pagina": 4,
+     "ubicacion": "Cláusula Sexta, Parágrafo 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "municipios con mayores índices de necesidades básicas insatisfechas",
+     "pagina": 4,
+     "ubicacion": "Cláusula Sexta, Parágrafo 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Financiación del plan de expansión en condiciones especiales a los municipios con mayores índices de necesidades básicas insatisfechas.",
+     "cita": "por la financiación del plan de expansión en condiciones especiales a los municipios con mayores índices de necesidades básicas insatisfechas.",
+     "pagina": 4,
+     "ubicacion": "Cláusula Sexta, Parágrafo 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "14701000000",
+     "cita": "caforce mil setecientos un millones ($14.701.000.000.00) de pesos M/clo",
+     "pagina": 4,
+     "ubicacion": "Cláusula Sexta, Parágrafo 1"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Contrato de Concesión No. 000006 de 1994 otorgado a Celcaribe S.A. para la prestación del servicio de Telefonía Móvil Celular en la Red A en el área de la Costa Atlántica. Establece un valor total de $91.961.000.000 COP, compuesto por $77.260.000.000 COP por derechos de concesión y $14.701.000.000 COP por financiación del plan de expansión en municipios con NBI. La vigencia otorgada es de 10 años contados a partir del perfeccionamiento del contrato.",
+  "dudas": [
+   "No se menciona el número de expediente administrativo.",
+   "El operador Celcaribe S.A. no se encuentra entre las siglas estándar del catálogo, por lo que se asignó OTRO."
+  ]
+ }
+}

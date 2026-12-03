@@ -1,0 +1,511 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Resolucion 2105 de 15sep2011 - Telefónica Móviles de Colombia S.A..pdf",
+ "nombre_archivo": "Resolucion 2105 de 15sep2011 - Telefónica Móviles de Colombia S.A..pdf",
+ "md5": "a58677c33a2959d10dba117d4cac3cd3",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:57:50",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 64.0,
+  "tokens_entrada": 16903,
+  "tokens_salida": 5546,
+  "tokens_razonamiento": 6616,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002105 DE 15 SET. 2011",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002105",
+   "cita": "002105",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2011-09-15",
+   "cita": "15 SET. 2011",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico, al interior de la banda de 1850 MHz a 1990 MHz, a TELEFÓNICA MÓVILES DE COLOMBIA S.A., para la operación y prestación de servicios móviles",
+   "cita": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico, al interior de la banda de 1850 MHz a 1990 MHz, a TELEFÓNICA MÓVILES DE COLOMBIA S.A., para la operación y prestación de servicios móviles",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico, al interior de la banda de 1850 MHz a 1990 MHz, a TELEFÓNICA MÓVILES DE COLOMBIA S.A.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "TELEFÓNICA MÓVILES DE COLOMBIA S.A.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "TELEFÓNICA MÓVILES DE COLOMBIA S.A.",
+     "cita": "TELEFÓNICA MÓVILES DE COLOMBIA S.A.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.037.330-7",
+     "cita": "COLOMBIA S.A., NIT 830.037.330-7",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2011-10-20",
+     "cita": "El término de duración del permiso será de diez (10) años contados a partir del 20 de octubre de 2011",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años contados a partir del 20 de octubre de 2011",
+     "cita": "El término de duración del permiso será de diez (10) años contados a partir del 20 de octubre de 2011",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "al interior de la banda de 1850 MHz a 1990 MHz",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "a. Segmento DD': de 1867,5 MHz a 1870 MHz y de 1947,5 MHz a 1950 MHz.",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "de 1867,5 MHz a 1870 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1870",
+       "cita": "de 1867,5 MHz a 1870 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "y de 1947,5 MHz a 1950 MHz.",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1950",
+       "cita": "y de 1947,5 MHz a 1950 MHz.",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "a. Segmento DD': de 1867,5 MHz a 1870 MHz y de 1947,5 MHz a 1950 MHz.",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "área de servicio nacional",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Nacional",
+       "cita": "área de servicio nacional",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "al interior de la banda de 1850 MHz a 1990 MHz",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "b. Segmento EE': de 1885 MHz a 1887,5 MHz y de 1965 MHz a 1967.5 MHz.",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1885",
+       "cita": "de 1885 MHz a 1887,5 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1887.5",
+       "cita": "de 1885 MHz a 1887,5 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1965",
+       "cita": "y de 1965 MHz a 1967.5 MHz.",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1967.5",
+       "cita": "y de 1965 MHz a 1967.5 MHz.",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "b. Segmento EE': de 1885 MHz a 1887,5 MHz y de 1965 MHz a 1967.5 MHz.",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "área de servicio nacional",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Nacional",
+       "cita": "área de servicio nacional",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "al interior de la banda de 1850 MHz a 1990 MHz",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "c. Segmento EE\": de 1887.5 MHz a 1890 MHz y de 1967.5 MHz a 1970 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1887.5",
+       "cita": "de 1887.5 MHz a 1890 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1890",
+       "cita": "de 1887.5 MHz a 1890 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1967.5",
+       "cita": "y de 1967.5 MHz a 1970 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1970",
+       "cita": "y de 1967.5 MHz a 1970 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "c. Segmento EE\": de 1887.5 MHz a 1890 MHz y de 1967.5 MHz a 1970 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "área de servicio nacional",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Nacional",
+       "cita": "área de servicio nacional",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "mediante la Resolución 1157 del 15 de junio de 2011, el Ministerio de Tecnologías de la Información y las Comunicaciones estableció las condiciones, requisitos y el procedimiento",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1438",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "mediante la Resolución 1438 del 2 de agosto de 2010. el Ministerio de Tecnologías de la fitormación y las Comunicaciones atribuyó, a título primario",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "27",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "la Resolución 27 de 2011, modificada por la Resolución 11 de 2011. invito a manifestar",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "11",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "modificada por la Resolución 11 de 2011",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cumplir con la instalación y operación de infraestructura para la expansión de cobertura de la red móvil",
+     "pagina": 5,
+     "ubicacion": "art. 5 parágrafo 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en las siguientes localidades:",
+     "pagina": 5,
+     "ubicacion": "art. 5 parágrafo 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Instalación y operación de infraestructura para la expansión de cobertura de la red móvil en las localidades del Anexo",
+     "cita": "TELEFÓNICA MÓVILES DE COLOMBIA S.A.. deberá cumplir con la instalación y operación de infraestructura para la expansión de cobertura de la red móvil, en los plazos y términos establecidos en la Resolución 1157 de 2011. en las siguientes localidades:",
+     "pagina": 5,
+     "ubicacion": "art. 5 parágrafo 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en las siguientes localidades:",
+     "pagina": 5,
+     "ubicacion": "art. 5 parágrafo 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "en los plazos y términos establecidos en la Resolución 1157 de 2011",
+     "cita": "en los plazos y términos establecidos en la Resolución 1157 de 2011",
+     "pagina": 5,
+     "ubicacion": "art. 5 parágrafo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "5-6"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "suministrar la conexión y prestación del servicio de internet en las instituciones educativas",
+     "pagina": 6,
+     "ubicacion": "art. 5 parágrafo 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "en las instituciones educativas que determine el Ministerio de Tecnologías de la Información y las Comunicaciones",
+     "pagina": 6,
+     "ubicacion": "art. 5 parágrafo 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Suministrar la conexión y prestación del servicio de internet en las instituciones educativas que determine el Ministerio de Tecnologías de la Información y las Comunicaciones",
+     "cita": "Igualmente. TELEFÓNICA MÓVILES DE COLOMBIA S.A. deberá suministrar la conexión y prestación del servicio de internet en las instituciones educativas que determine el Ministerio de Tecnologías de la Información y las Comunicaciones",
+     "pagina": 6,
+     "ubicacion": "art. 5 parágrafo 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "instituciones educativas",
+     "pagina": 6,
+     "ubicacion": "art. 5 parágrafo 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "en los plazos y términos de la Resolución 001157 del 15 de junio de 2011",
+     "cita": "en los plazos y términos de la Resolución 001157 del 15 de junio de 2011",
+     "pagina": 6,
+     "ubicacion": "art. 5 parágrafo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "informe trimestral del avance de las actividades correspondientes a las obligaciones",
+     "pagina": 6,
+     "ubicacion": "art. 5 parágrafo 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "informe trimestral del avance de las actividades correspondientes a las obligaciones",
+     "pagina": 6,
+     "ubicacion": "art. 5 parágrafo 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Presentar al MINTIC un informe trimestral del avance de las actividades correspondientes a las obligaciones durante el término de vigencia del permiso",
+     "cita": "TELEFÓNICA MÓVILES DE COLOMBIA S.A. deberá presentar al Ministerio de Tecnologías de la Información y las Comunicaciones, un informe trimestral del avance de las actividades correspondientes a las obligaciones, durante el término de vigencia del presente permiso.",
+     "pagina": 6,
+     "ubicacion": "art. 5 parágrafo 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "trimestral",
+     "cita": "informe trimestral",
+     "pagina": 6,
+     "ubicacion": "art. 5 parágrafo 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Mediante la Resolución 002105 del 15 de septiembre de 2011, MINTIC otorga a Telefónica Móviles de Colombia S.A. un permiso para el uso de 15 MHz de espectro en la banda de 1900 MHz (tres bloques pareados FDD de 2x2.5 MHz) por 10 años contados a partir del 20 de octubre de 2011, resultante de la subasta efectuada mediante Resolución 1157 de 2011. El valor adjudicado en subasta fue de USD 15.900.000 por bloque (USD 47.700.000 en total), pagaderos un 50% en dinero y un 50% en obligaciones de hacer (cobertura móvil en localidades e internet en sedes educativas). No se expresa expediente ni valor total en COP.",
+  "dudas": [
+   "El documento no especifica el código numérico del expediente administrativo.",
+   "Los valores económicos están establecidos únicamente en Dólares Americanos (USD) y sujetos a liquidación proporcional por desocupación/disponibilidad regional, sin fijar una cifra global expresada en COP."
+  ]
+ }
+}

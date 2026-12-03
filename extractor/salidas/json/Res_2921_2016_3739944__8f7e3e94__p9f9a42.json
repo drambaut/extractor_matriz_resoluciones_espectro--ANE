@@ -1,0 +1,256 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_2921_2016_3739944.pdf",
+ "nombre_archivo": "Res_2921_2016_3739944.pdf",
+ "md5": "8f7e3e940796927cb9836cfe423c4dc8",
+ "paginas": 8,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:15:59",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 34.2,
+  "tokens_entrada": 19429,
+  "tokens_salida": 2906,
+  "tokens_razonamiento": 4122,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0002921 DE 2016",
+   "pagina": 2,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0002921",
+   "cita": "0002921",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2016-12-23",
+   "cita": "23 DIC 2016",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se reconoce el cumplimiento parcial de obligaciones de hacer a cargo de COLOMBIA TELECOMUNICACIONES S.A. E.S.P., con NIT 830.122.566-1 establecidas en las Resoluciones 1157 y 2105 de 2011.",
+   "cita": "Por la cual se reconoce el cumplimiento parcial de obligaciones de hacer a cargo de COLOMBIA TELECOMUNICACIONES S.A. E.S.P., con NIT 830.122.566-1 establecidas en las Resoluciones 1157 y 2105 de 2011.",
+   "pagina": 2,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "RECONOCER PARCIALMENTE a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., como pago preliminar, la suma de QUINIENTOS CINCUENTA Y SEIS MILLONES CIENTO VEINTICUATRO MIL CIENTO TREINTA Y OCHO PESOS ($556.124.138)",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "por la conexión y prestación del servicio de Internet en ciento noventa y dos (192) Instituciones educativas, dentro del periodo comprendido entre el 1 de enero y 31 de diciembre de 2015.",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2016-12-23",
+   "cita": "ARTÍCULO QUINTO. La presente Resolución rige a partir de su expedición.",
+   "pagina": 8,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Código de Expediente: 12300.",
+     "pagina": 8,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "2105/2011",
+     "cita": "El 15 de septiembre de 2011 mediante Resolución MINTIC 2105 el MINISTERIO TIC otorgó permiso para el acceso, uso y explotación de quince (15) MHz de espectro radioeléctrico",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Mediante Resolución MINTIC 1157 del 15 de junio de 2011, el Ministerio de Tecnologías de la Información y las Comunicaciones - MINISTERIO TIC- estableció las condiciones, requisitos y el procedimiento",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "El 15 de septiembre de 2011 mediante Resolución MINTIC 2105 el MINISTERIO TIC otorgó permiso para el acceso, uso y explotación de quince (15) MHz de espectro radioeléctrico",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2538",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "El 14 de octubre de 2011 mediante Resolución MINTIC 2538 se resolvió el recurso de reposición interpuesto por TELEFÓNICA MÓVILES COLOMBIA S.A., hoy COLOMBIA TELECOMUNICACIONES S.A. E.S.P., contra la Resolución MINTIC 2105 de 2011",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "896",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "El 30 de abril de 2012 mediante Resolución MINTIC 896 se reemplazaron por el Ministerio veinte (20) localidades",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2374",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "El 22 de julio de 2013 mediante Resolución MINTIC 2374 se modificó la Resolución MINTIC 896 de 2012",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "3525",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "El 30 de diciembre de 2015 la Dirección de Industria de Comunicaciones del MINISTERIO TIC expidio la Resolucion MINTIC 0003525 de 2015, reconociendo parcialmente el cumplimiento de obligaciones de hacer",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "por la conexión y prestación del servicio de Internet en ciento noventa y dos (192) Instituciones educativas",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "Instituciones educativas",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento de cumplimiento parcial como pago preliminar por la conexión y prestación del servicio de Internet en 192 Instituciones Educativas (Anexo 5 de la Res. 1157/2011) en el periodo del 1 de enero al 31 de diciembre de 2015.",
+     "cita": "RECONOCER PARCIALMENTE a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., como pago preliminar, la suma de QUINIENTOS CINCUENTA Y SEIS MILLONES CIENTO VEINTICUATRO MIL CIENTO TREINTA Y OCHO PESOS ($556.124.138), como parte de pago del valor por el derecho al uso del espectro radioeléctrico: por la conexión y prestación del servicio de Internet en ciento noventa y dos (192) Instituciones educativas, dentro del periodo comprendido entre el 1 de enero y 31 de diciembre de 2015.",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "192",
+     "cita": "ciento noventa y dos (192) Instituciones educativas",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "Instituciones educativas",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 de enero y 31 de diciembre de 2015",
+     "cita": "dentro del periodo comprendido entre el 1 de enero y 31 de diciembre de 2015",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": "556124138",
+     "cita": "QUINIENTOS CINCUENTA Y SEIS MILLONES CIENTO VEINTICUATRO MIL CIENTO TREINTA Y OCHO PESOS ($556.124.138)",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto reconoce parcialmente a Colombia Telecomunicaciones S.A. E.S.P. el cumplimiento de obligaciones de hacer como pago preliminar por la suma de $556.124.138 COP, correspondiente a la prestación del servicio de Internet en 192 instituciones educativas durante la vigencia 2015. Constituye un acto preparatorio en el marco del permiso otorgado por la Resolución 2105 de 2011, sin modificar la asignación de frecuencias, el plazo ni las condiciones del permiso.",
+  "dudas": []
+ }
+}

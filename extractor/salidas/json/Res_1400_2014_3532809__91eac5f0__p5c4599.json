@@ -1,0 +1,278 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/UT TIGO_ETB/Res_1400_2014_3532809.pdf",
+ "nombre_archivo": "Res_1400_2014_3532809.pdf",
+ "md5": "91eac5f04db28a0be6cd408fabfc2781",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:47:26",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 27.9,
+  "tokens_entrada": 14048,
+  "tokens_salida": 2713,
+  "tokens_razonamiento": 3124,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO • 0CF 1400 DE 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "1400",
+   "cita": "RESOLUCIÓN NÚMERO • 0CF 1400 DE 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-06-27",
+   "cita": "27 JUN 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución 2623 de 2013",
+   "cita": "Por la cual se modifica la Resolución 2623 de 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por la cual se modifica la Resolución 2623 de 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar los literales a), b), c), d) y e), este último modificado por el artículo quinto de la Resolución 422 de 2014, del artículo décimo tercero de la Resolución 2623 de 2013",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2014-06-27",
+   "cita": "La presente resolución rige a partir de su expedición.",
+   "pagina": 5,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "2320",
+     "cita": "Expediente: (2320)",
+     "pagina": 5,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "UT TIGO-ETB",
+     "cita": "Unión Temporal Colombia Móvil - ETB",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "razon_social": {
+     "valor": "Unión Temporal Colombia Móvil - ETB",
+     "cita": "Unión Temporal Colombia Móvil - ETB",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2623/2013",
+     "cita": "Resolución 2623 de 2013",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2623",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "Por la cual se modifica la Resolución 2623 de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "422",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "este último modificado por el artículo quinto de la Resolución 422 de 2014",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "otorgados en virtud de la Resolución 449 de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "estudiantes, directivos o docentes de educación básica y media en las instituciones educativas de que trata la presente resolución",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "La Unión Temporal Colombia Móvil - ETB deberá garantizar un mínimo de 61.396 nuevos usuarios del plan estructurado en cumplimiento de este artículo.",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2623/2013] Modificación de las condiciones, mecanismo y plazo de entrega de la obligación de penetración de Internet inalámbrico para un mínimo de 61.396 nuevos usuarios beneficiarios con terminales y servicio por 36 meses.",
+     "cita": "La Unión Temporal Colombia Móvil - ETB deberá garantizar un mínimo de 61.396 nuevos usuarios del plan estructurado en cumplimiento de este artículo.",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "61396",
+     "cita": "garantizar un mínimo de 61.396 nuevos usuarios del plan estructurado",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios del plan estructurado",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "A más tardar el 30 de octubre de 2014",
+     "cita": "A más tardar el 30 de octubre de 2014 la Unión Temporal Colombia Móvil - ETB deberá haber entregado el equipo terminal al usuario final o a la entidad pública beneficiaria",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "pagará un valor de $1.833.109, correspondiente a al ajuste en la ocupación de los segmentos asignados",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "ajuste en la ocupación de los segmentos asignados de que trata el anexo 9 de la Resolución 449 de 2013",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Pago por ajuste en el cálculo del valor inicial del espectro debido al recálculo de datos poblacionales del DANI.",
+     "cita": "la Unión Temporal Colombia Móvil - ETB pagará un valor de $1.833.109, correspondiente a al ajuste en la ocupación de los segmentos asignados de que trata el anexo 9 de la Resolución 449 de 2013.",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Dentro de los treinta (30) días calendario siguientes a la fecha de ejecutoria de la presente resolución",
+     "cita": "Dentro de los treinta (30) días calendario siguientes a la fecha de ejecutoria de la presente resolución",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1833109",
+     "cita": "$1.833.109",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 1400 del 27 de junio de 2014 modifica el artículo 13 de la Resolución 2623 de 2013 (previamente modificado por la Res. 422 de 2014) ajustando los términos, beneficiarios y plazos para el cumplimiento de la obligación de penetración de Internet inalámbrico (61.396 usuarios) otorgada a la Unión Temporal Colombia Móvil - ETB. Asimismo, impone un pago de ajuste por $1.833.109 COP debido a una corrección en los datos poblacionales del DANI tomados por la ANE. No altera la duración del permiso ni modifica frecuencias.",
+  "dudas": []
+ }
+}

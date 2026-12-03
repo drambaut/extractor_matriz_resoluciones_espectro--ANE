@@ -1,0 +1,564 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 00370 del 03 de febrero del 2022.pdf",
+ "nombre_archivo": "Res 00370 del 03 de febrero del 2022.pdf",
+ "md5": "3bb8004efcf28ee3d01204f9cc1afc65",
+ "paginas": 13,
+ "escaneado": true,
+ "procesado": "2026-11-19T15:14:26",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 79.6,
+  "tokens_entrada": 20267,
+  "tokens_salida": 5917,
+  "tokens_razonamiento": 4707,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.926,
+  "completas": [
+   1,
+   2,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "omitidas": [
+   13
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00370 DEL 03 DE FEBRERO DEL 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "00370",
+   "cita": "RESOLUCIÓN NÚMERO 00370 DEL 03 DE FEBRERO DEL 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-02-03",
+   "cita": "Dada en Bogotá, D. C., a los 03 DÍAS DE FEBRERO DE 2022",
+   "pagina": 11,
+   "ubicacion": "art. 6"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo / de la Resolución 331 del 20 de febrero de 2020",
+   "cita": "\"Por la cual se modifica el Anexo / de la Resolución 331 del 20 de febrero de 2020\"",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTÍCULO 1. Modificación. Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades:",
+   "pagina": 9,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código 99000004",
+     "pagina": 11,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "otorgó a COMUNICACIÓN CELULAR S.A. COMCEL S.A., en adelante COMCEL S.A.., permiso para el acceso, uso y explotación",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "331/2020",
+     "cita": "Mediante la Resolución 331 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones, en adelante el Ministerio, otorgó a COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20)",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.1"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020",
+    "pagina": 8
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "de conformidad con lo previsto en el parágrafo 1 del literal b del artículo 23 de la Resolución 3078 de 2019",
+    "pagina": 6
+   },
+   {
+    "numero_acto": "825",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "resuelto por el Ministerio a través de la Resolución 825 del 11 de mayo de 2020",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "modificar el municipio de la obligación de ampliación de cobertura en la siguiente localidad:",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 1409 BARRANCONCITO, municipio de Sipí, departamento de Chocó",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ajuste del municipio para la localidad 1409 BARRANCONCITO de Sipí a Nóvita, departamento de Chocó (Año 2)",
+     "cita": "Se ajusta el municipio de la obligación quedando de la siguiente manera: NÓVITA CHOCÓ 1409 BARRANCONCITO 4,7555 -76,808 Año 2",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "1409 BARRANCONCITO",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad 1409 BARRANCONCITO",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 2",
+     "cita": "Año 2",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 0875 EL RATON / TOLOBA ARRIBA, municipio de Montelíbano, departamento de Córdoba",
+     "pagina": 9,
+     "ubicacion": "art. 2.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de la localidad 0875 EL RATON / TOLOBA ARRIBA por la localidad LA ARGENTINA en Hato Corozal, Casanare (código 2830, Año 5)",
+     "cita": "La anterior localidad será reemplazada por la localidad LA ARGENTINA LA ARGENTINA HATO COROZAL CASANARE 2830 5,8804 -71,6947 Año 5",
+     "pagina": 9,
+     "ubicacion": "art. 2.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "LA ARGENTINA HATO COROZAL CASANARE 2830",
+     "pagina": 9,
+     "ubicacion": "art. 2.1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "por la localidad LA ARGENTINA",
+     "pagina": 9,
+     "ubicacion": "art. 2.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 5",
+     "cita": "Año 5",
+     "pagina": 9,
+     "ubicacion": "art. 2.1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 2677 SITIO NUEVO, municipio de Fortul, departamento de Arauca:",
+     "pagina": 9,
+     "ubicacion": "art. 2.2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de la localidad 2677 SITIO NUEVO por la localidad EL CHAPETON en Macaravita, Santander (código 2846, Año 1)",
+     "cita": "La anterior localidad será reemplazada por la localidad EL CHAPETON EL CHAPETON MACARAVITA SANTANDER 2846 6,4453 -72,6173 •Año 1",
+     "pagina": 9,
+     "ubicacion": "art. 2.2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "EL CHAPETON MACARAVITA SANTANDER 2846",
+     "pagina": 9,
+     "ubicacion": "art. 2.2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "por la localidad EL CHAPETON",
+     "pagina": 9,
+     "ubicacion": "art. 2.2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 1",
+     "cita": "•Año 1",
+     "pagina": 9,
+     "ubicacion": "art. 2.2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 2065 SABANAS DEL YARI, municipio de San Vicente del Caguán, departamento de Caquetá:",
+     "pagina": 9,
+     "ubicacion": "art. 2.3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de la localidad 2065 SABANAS DEL YARI por la localidad LA GUAJIRITA en Becerril, Cesar (código 2893, Año 1)",
+     "cita": "La anterior localidad será reemplazada por la localidad LA GUAJIRITA LA GUAJIRITA BECERRIL CESAR 2893 9,7544 -73,3185 Año 1",
+     "pagina": 9,
+     "ubicacion": "art. 2.3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "LA GUAJIRITA BECERRIL CESAR 2893",
+     "pagina": 9,
+     "ubicacion": "art. 2.3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "por la localidad LA GUAJIRITA",
+     "pagina": 9,
+     "ubicacion": "art. 2.3"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 1",
+     "cita": "Año 1",
+     "pagina": 9,
+     "ubicacion": "art. 2.3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 1908 EL SALADO, municipio de Leguízamo, departamento de Putumayo:",
+     "pagina": 9,
+     "ubicacion": "art. 2.4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de la localidad 1908 EL SALADO por la localidad LOS CHOCHOS en Trinidad, Casanare (código 2994, Año 2)",
+     "cita": "La anterior localidad será reemplazada por la localidad LOS CHOCHOS LOS CHOCHOS TRINIDAD CASANARE 2994 5,4453 -71,3482 Año 2",
+     "pagina": 10,
+     "ubicacion": "art. 2.4"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "LOS CHOCHOS TRINIDAD CASANARE 2994",
+     "pagina": 10,
+     "ubicacion": "art. 2.4"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "por la localidad LOS CHOCHOS",
+     "pagina": 10,
+     "ubicacion": "art. 2.4"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 2",
+     "cita": "Año 2",
+     "pagina": 10,
+     "ubicacion": "art. 2.4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 2069 LAURELES, municipio de San Vicente del Caguán, departamento de Caquetá:",
+     "pagina": 10,
+     "ubicacion": "art. 2.5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de la localidad 2069 LAURELES por la localidad LAS ENRRAMADAS en Hato Corozal, Casanare (código 3074, Año 1)",
+     "cita": "La anterior localidad será reemplazada por la localidad LAS ENRRAMADAS LAS ENRRAMADAS HATO COROZAL CASANARE 3074 5,9603 -71,881 Año 1",
+     "pagina": 10,
+     "ubicacion": "art. 2.5"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "LAS ENRRAMADAS HATO COROZAL CASANARE 3074",
+     "pagina": 10,
+     "ubicacion": "art. 2.5"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "por la localidad LAS ENRRAMADAS",
+     "pagina": 10,
+     "ubicacion": "art. 2.5"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 1",
+     "cita": "Año 1",
+     "pagina": 10,
+     "ubicacion": "art. 2.5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 2036 BETANIA, municipio de Inírida, departamento de Guainía:",
+     "pagina": 10,
+     "ubicacion": "art. 2.6"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de la localidad 2036 BETANIA por la localidad LA RIVERITA en San Luis de Palenque, Casanare (código 3297, Año 2)",
+     "cita": "La anterior localidad será reemplazada por la localidad LA RIVERITA LA RIVERITA SAN LUIS DE PALENQUE CASANARE 3297 5,1483 -71,3019 Año 2",
+     "pagina": 10,
+     "ubicacion": "art. 2.6"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "LA RIVERITA SAN LUIS DE PALENQUE CASANARE 3297",
+     "pagina": 10,
+     "ubicacion": "art. 2.6"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "por la localidad LA RIVERITA",
+     "pagina": 10,
+     "ubicacion": "art. 2.6"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 2",
+     "cita": "Año 2",
+     "pagina": 10,
+     "ubicacion": "art. 2.6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 2129 MORICHAL, municipio de Inírida, departamento de Guainía:",
+     "pagina": 10,
+     "ubicacion": "art. 2.7"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de la localidad 2129 MORICHAL por la localidad LAS PALMAS en Hato Corozal, Casanare (código 3389, Año 1)",
+     "cita": "La anterior localidad será reemplazada por la localidad LAS PALMAS LAS PALMAS HATO COROZAL CASANARE 3389 5,9861 -71,8779 • AñO 1",
+     "pagina": 10,
+     "ubicacion": "art. 2.7"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "LAS PALMAS HATO COROZAL CASANARE 3389",
+     "pagina": 10,
+     "ubicacion": "art. 2.7"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "por la localidad LAS PALMAS",
+     "pagina": 10,
+     "ubicacion": "art. 2.7"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 1",
+     "cita": "• AñO 1",
+     "pagina": 10,
+     "ubicacion": "art. 2.7"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 00370 de 2022 modifica el Anexo I de la Resolución 331 de 2020 para el operador COMCEL S.A. (CLARO) en el expediente 99000004. Ajusta la jurisdicción municipal de la localidad 1409 (Barranconcito a Nóvita, Chocó) y reemplaza 7 localidades de cobertura por ausencia de población o imprecisiones geográficas. No altera plazos del permiso ni asignación de espectro.",
+  "dudas": []
+ }
+}

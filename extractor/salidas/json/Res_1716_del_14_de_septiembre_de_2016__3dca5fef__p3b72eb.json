@@ -1,0 +1,301 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Recursos/Res 1716 del 14 de septiembre de 2016.pdf",
+ "nombre_archivo": "Res 1716 del 14 de septiembre de 2016.pdf",
+ "md5": "3dca5fefa5eeeb4036f7f9d3be2bfe5d",
+ "paginas": 18,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:31:16",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 26.6,
+  "tokens_entrada": 24216,
+  "tokens_salida": 2939,
+  "tokens_razonamiento": 4026,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.959,
+  "completas": [
+   1,
+   2,
+   7,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   8,
+   9
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NUMERO 1716 DE 2016",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "1716",
+   "cita": "RESOLUCIÓN NUMERO 1716",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2016-09-14",
+   "cita": "14 SEP 2016",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve un recurso de reposición interpuesto por COMUNICACIÓN CELULAR COMCEL S.A. - COMCEL S.A., con NIT 800. 153. 993-7 contra la Resolución 0001187 del 28 de junio de 2016",
+   "cita": "Por la cual se resuelve un recurso de reposición interpuesto por COMUNICACIÓN CELULAR COMCEL S.A. - COMCEL S.A., con NIT 800. 153. 993-7 contra la Resolución 0001187 del 28 de junio de 2016",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve un recurso de reposición",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "se ampliará en seis (6) meses el término inicialmente establecido en el Anexo I de la Resolución 0001187 de 2016",
+   "pagina": 7,
+   "ubicacion": "Considerando numeral 1"
+  },
+  "fecha_efectos": {
+   "valor": "2016-10-10",
+   "cita": "ARTÍCULO SEXTO. - La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 15,
+   "ubicacion": "Art. 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Código expediente 11083",
+     "pagina": 16,
+     "ubicacion": "Notificación por Aviso"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR COMCEL S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR COMCEL S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR COMCEL S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800. 153. 993-7",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "1187/2016",
+     "cita": "contra la Resolución 0001187 del 28 de junio de 2016",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2016-10-10",
+     "cita": "quedando en firme el día 10/10/2016",
+     "pagina": 18,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "0001187",
+    "anio": "2016",
+    "relacion": "resuelve recurso contra",
+    "cita": "recurso de reposición interpuesto por COMUNICACIÓN CELULAR COMCEL S.A. - COMCEL S.A. ... contra la Resolución 0001187 del 28 de junio de 2016",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2261",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "renovó el permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico, otorgado mediante Resolucion 2261 de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "4105",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "Para las localidades de que trata la Resolución No. 4105 de 2014 y sus modificaciones",
+    "pagina": 12
+   },
+   {
+    "numero_acto": "1340",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "así como para las localidades de que trata la Resolución No. 1340 de 2015",
+    "pagina": 12
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura de su servicio en las localidades en las cuales se han identificado dificultades para la penetración del mercado móvil terrestre descritas en el Anexo I",
+     "pagina": 11,
+     "ubicacion": "Art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 12,
+     "ubicacion": "Anexo I"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1187/2016] Ampliación de cobertura en 2 localidades indígenas con presencia de comunidades étnicas (Casanare y Vaupés).",
+     "cita": "Casanare - Paz de Ariporo - Resguardo Indigena San José y Vaupes - Yavareté- San Jose de Piracuara el término para el cumplimiento de la obligacion de cobertura sera de dieciocho (18) meses",
+     "pagina": 11,
+     "ubicacion": "Art. 1, Parágrafo 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "2",
+     "cita": "Casanare - Paz de Ariporo - Resguardo Indigena San José y Vaupes - Yavareté- San Jose de Piracuara",
+     "pagina": 11,
+     "ubicacion": "Art. 1, Parágrafo 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 11,
+     "ubicacion": "Art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "dieciocho (18) meses, contados a partir de la firmeza del acto administrativo",
+     "cita": "dieciocho (18) meses, contados a partir de la firmeza del acto administrativo",
+     "pagina": 11,
+     "ubicacion": "Art. 1, Parágrafo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura de su servicio en las localidades",
+     "pagina": 11,
+     "ubicacion": "Art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 12,
+     "ubicacion": "Anexo I"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1187/2016] Ampliación de cobertura en 18 localidades restantes del Anexo I.",
+     "cita": "ANEXO I LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 12,
+     "ubicacion": "Anexo I"
+    },
+    "cantidad_comprometida": {
+     "valor": "18",
+     "cita": "ANEXO I LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 12,
+     "ubicacion": "Anexo I"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "No Departamento Municipio Localidad",
+     "pagina": 12,
+     "ubicacion": "Anexo I"
+    },
+    "plazo_segun_acto": {
+     "valor": "Un año",
+     "cita": "Un año",
+     "pagina": 12,
+     "ubicacion": "Anexo I"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición de CLARO contra la Res. 1187/2016. Modifica los plazos de cobertura para dos localidades indígenas (ampliándolos de 12 a 18 meses) y aclara las condiciones para la constitución de garantías de contraprestación periódica.",
+  "dudas": [
+   "La resolución 1187/2016 mencionada en el considerando establece las fechas de vigencia (01/07/2016 a 30/06/2017), pero al ser un antecedente y no ser fijado por la parte resolutiva de este acto, se dejan los campos de inicio y fin permiso en null."
+  ]
+ }
+}

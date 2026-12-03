@@ -1,0 +1,545 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/MOVISTAR Concesion 1994-2005/20050328 Concesion 003 - Modificación 7 MOVISTAR Occidente.pdf",
+ "nombre_archivo": "20050328 Concesion 003 - Modificación 7 MOVISTAR Occidente.pdf",
+ "md5": "57f8af47c36277d52ab77edbeaf739f3",
+ "paginas": 9,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:39:23",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 90.0,
+  "tokens_entrada": 18010,
+  "tokens_salida": 5749,
+  "tokens_razonamiento": 4331,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000003 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000003",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000003 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2005-03-28",
+   "cita": "28 de marzo de 2005",
+   "pagina": 6,
+   "ubicacion": "firmas"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000003 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y TELEFÓNICA MOVILES COLOMBIA S.A.",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000003 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y TELEFÓNICA MOVILES COLOMBIA S.A.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificación del Contrato de Concesión para la prestación del Servicio de Telefonía Móvil Celular, en el sentido de ampliar el espectro asignado para la prestación del servicio, en las bandas de frecuencias de 1870,00 MHz a 1877,50 MHz y de 1950,00 MHz a 1957,50 MHz.",
+   "pagina": 1,
+   "ubicacion": "OBJETO"
+  },
+  "aspecto_afectado": {
+   "valor": "Frecuencias",
+   "cita": "Modificación del Contrato de Concesión para la prestación del Servicio de Telefonía Móvil Celular, en el sentido de ampliar el espectro asignado para la prestación del servicio, en las bandas de frecuencias de 1870,00 MHz a 1877,50 MHz y de 1950,00 MHz a 1957,50 MHz.",
+   "pagina": 1,
+   "ubicacion": "OBJETO"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "TELEFÓNICA MOVILES COLOMBIA S.A.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "TELEFÓNICA MÓVILES COLOMBIA S.A.",
+     "cita": "TELEFÓNICA MOVILES COLOMBIA S.A.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000003/1994",
+     "cita": "Contrato de Concesión No. 000003 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "bandas de frecuencias de 1870,00 MHz a 1877,50 MHz y de 1950,00 MHz a 1957,50 MHz",
+       "pagina": 1,
+       "ubicacion": "OBJETO"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1870,00 a 1877,50 MHz para transmisión desde la estación móvil hacia la estación base, y de 1950,00 MHz a 1957,50 MHz para transmisión desde la estación base hacia la estación móvil",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "1870",
+       "cita": "1870,00 MHz",
+       "pagina": 1,
+       "ubicacion": "OBJETO"
+      },
+      "superior_1_mhz": {
+       "valor": "1877.5",
+       "cita": "1877,50 MHz",
+       "pagina": 1,
+       "ubicacion": "OBJETO"
+      },
+      "inferior_2_mhz": {
+       "valor": "1950",
+       "cita": "1950,00 MHz",
+       "pagina": 1,
+       "ubicacion": "OBJETO"
+      },
+      "superior_2_mhz": {
+       "valor": "1957.5",
+       "cita": "1957,50 MHz",
+       "pagina": 1,
+       "ubicacion": "OBJETO"
+      },
+      "mhz_declarados": {
+       "valor": "15",
+       "cita": "1870,00 MHz a 1877,50 MHz y de 1950,00 MHz a 1957,50 MHz",
+       "pagina": 1,
+       "ubicacion": "OBJETO"
+      },
+      "ambito_geografico": {
+       "valor": "Departamental",
+       "cita": "ÁREA: OCCIDENTAL",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "territorios_incluidos": {
+       "valor": "Área Occidental",
+       "cita": "ÁREA: OCCIDENTAL",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "835,02 a 844,98 MHz",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "835,02 a 844,98 MHz... para transmisión desde la estación móvil hacia la estación base, y de 880,02 a 889,98 MHz... para transmisión desde la estación base hacia la estación móvil",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "835.02",
+       "cita": "835,02",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "superior_1_mhz": {
+       "valor": "844.98",
+       "cita": "844,98",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "880.02",
+       "cita": "880,02",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "superior_2_mhz": {
+       "valor": "889.98",
+       "cita": "889,98",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "mhz_declarados": {
+       "valor": "19.92",
+       "cita": "835,02 a 844,98 MHz... y de 880,02 a 889,98 MHz",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "ambito_geografico": {
+       "valor": "Departamental",
+       "cita": "ÁREA: OCCIDENTAL",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "territorios_incluidos": {
+       "valor": "Área Occidental",
+       "cita": "ÁREA: OCCIDENTAL",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "846,51 a 848,97 MHz",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "846,51 a 848,97 MHz... para transmisión desde la estación móvil hacia la estación base, y de 891,51 a 893,97... para transmisión desde la estación base hacia la estación móvil",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "846.51",
+       "cita": "846,51",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "superior_1_mhz": {
+       "valor": "848.97",
+       "cita": "848,97",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "891.51",
+       "cita": "891,51",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "superior_2_mhz": {
+       "valor": "893.97",
+       "cita": "893,97",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "mhz_declarados": {
+       "valor": "4.92",
+       "cita": "846,51 a 848,97 MHz... y de 891,51 a 893,97",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "ambito_geografico": {
+       "valor": "Departamental",
+       "cita": "ÁREA: OCCIDENTAL",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "territorios_incluidos": {
+       "valor": "Área Occidental",
+       "cita": "ÁREA: OCCIDENTAL",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000003",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000003 DEL 28 DE MARZO DE 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000508",
+    "anio": "2005",
+    "relacion": "citado",
+    "cita": "a través de Resolución 000508 del 28 de marzo de 2005 asignó las bandas de frecuencia de 1870,00 MHz a 1877,50 MHz y de 1950,00 MHz a 1957,50 MHz",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cubrir un total de mil quinientos (1500) kilómetros de las rutas indicadas en el anexo No. 1.",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera (sin categoría indicada)",
+     "cita": "cubrir un total de mil quinientos (1500) kilómetros de las rutas indicadas en el anexo No. 1.",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cubrir un total de 1.500 kilómetros de las rutas indicadas en el Anexo No. 1 como obligación de hacer pagadera por el espectro adicional asignado.",
+     "cita": "EL CONCESIONARIO, dentro del año siguiente a la firma de la presente Modificación, deberá cubrir un total de mil quinientos (1500) kilómetros de las rutas indicadas en el ariexo No. 1.",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda"
+    },
+    "cantidad_comprometida": {
+     "valor": "1500",
+     "cita": "mil quinientos (1500) kilómetros",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda"
+    },
+    "unidad": {
+     "valor": "km",
+     "cita": "kilómetros",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda"
+    },
+    "plazo_segun_acto": {
+     "valor": "Dentro del año siguiente a la firma de la presente Modificación",
+     "cita": "dentro del año siguiente a la firma de la presente Modificación",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "7-9"
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "interceptación de llamadas telefónicas móviles en forma remota",
+     "pagina": 4,
+     "ubicacion": "cláusula cuarta"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "facilidad de hardware y software que permita a la Fiscalía General de la Nación o la entidad que la ley determine, adelantar la labor de interceptación de llamadas telefónicas móviles en forma remota",
+     "pagina": 4,
+     "ubicacion": "cláusula cuarta"
+    },
+    "descripcion_obligacion": {
+     "valor": "Disponer, a su costa, de la facilidad de hardware y software que permita adelantar la interceptación de llamadas telefónicas móviles en forma remota y disponer de puertos de conexión por CCM.",
+     "cita": "Disponer, a su costa, de la facilidad de hardware y software que permita a la Fiscalía General de la Nación o la entidad que la ley determine, adelantar la labor de interceptación de llamadas telefónicas móviles en forma remota",
+     "pagina": 4,
+     "ubicacion": "cláusula cuarta"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Seis (6) meses contados a partir de la firma de la presente Modificación",
+     "cita": "seis meses (6) contados a partir de la firma de la presente Modificación",
+     "pagina": 4,
+     "ubicacion": "cláusula cuarta"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "registro con todos sus abonados el cual deberá estar, en todo momento, disponible para consulta por parte de la DIJIN",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "registro con todos sus abonados",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta"
+    },
+    "descripcion_obligacion": {
+     "valor": "Mantener debidamente actualizado un registro con todos sus abonados disponible para consulta de la DIJIN.",
+     "cita": "Mantener debidamente actualizado, un registro con todos sus abonados el cual deberá estar, en todo momento, disponible para consulta por parte de la DIJIN, de conformidad con la Ley.",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "En todo momento",
+     "cita": "en todo momento",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "medición del Nivel de Satisfacción del Usuario - NSU consagrado en el Anexo 2",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Nivel de Satisfacción del Usuario - NSU",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta"
+    },
+    "descripcion_obligacion": {
+     "valor": "Dar cumplimiento a la medición del Nivel de Satisfacción del Usuario (NSU) según el Anexo 2.",
+     "cita": "Dar cumplimiento a la medición del Nivel de Satisfacción del Usuario - NSU consagrado en el Anexo 2 de la presente Modificación.",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modificación al Contrato de Concesión 000003 de 1994 (Área Occidental) para Telefónica Móviles Colombia S.A. que amplía 15 MHz de espectro en la banda de 1900 MHz (1870-1877.5 / 1950-1957.5 MHz). El valor del espectro adicional se fijará mediante estudio y será pagado mediante obligaciones de hacer consistentes en cubrir 1.500 km de rutas de carretera (Anexo 1). El valor total en COP queda supeditado a estudio técnico o a una suma supletoria de US$ 6.444.510,1 a los dos años si no hay estudio.",
+  "dudas": [
+   "No se especifica número de expediente en el documento.",
+   "El valor final en COP de la contraprestación no se consigna de forma fija en la modificación sino que queda sujeto a un estudio posterior o valor en USD supletorio a dos años."
+  ]
+ }
+}

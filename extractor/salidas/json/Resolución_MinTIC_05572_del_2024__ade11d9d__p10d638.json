@@ -1,0 +1,309 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/TIGO AWS/Resolución MinTIC 05572 del 2024.pdf",
+ "nombre_archivo": "Resolución MinTIC 05572 del 2024.pdf",
+ "md5": "ade11d9dc18d17ab877af28ebf172a7a",
+ "paginas": 59,
+ "escaneado": false,
+ "procesado": "2026-10-20T08:48:23",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 32.0,
+  "tokens_entrada": 60639,
+  "tokens_salida": 3814,
+  "tokens_razonamiento": 4126,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 05572 DEL 26 DE DICIEMBRE DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "05572",
+   "cita": "RESOLUCIÓN NÚMERO 05572 DEL 26 DE DICIEMBRE DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-12-26",
+   "cita": "RESOLUCIÓN NÚMERO 05572 DEL 26 DE DICIEMBRE DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se renueva el permiso para uso del espectro radioeléctrico a COLOMBIA MÓVIL S.A. E.S.P., con NIT 830.114.921-1, en las bandas de frecuencia 1740 MHz a 1755 MHz pareado con 2140 MHz a 2155 MHz",
+   "cita": "“Por medio de la cual se renueva el permiso para uso del espectro radioeléctrico a COLOMBIA MÓVIL S.A. E.S.P., con NIT 830.114.921-1, en las bandas de frecuencia 1740 MHz a 1755 MHz pareado con 2140 MHz a 2155 MHz”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar el permiso otorgado a COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, mediante la Resolución MinTIC 2623 del 26 de julio de 2013",
+   "pagina": 44,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "por el término de un (1) año, que se contarán desde el 3 de diciembre de 2024 hasta el 3 de diciembre de 2025.",
+   "pagina": 44,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2024-12-03",
+   "cita": "que se contarán desde el 3 de diciembre de 2024 hasta el 3 de diciembre de 2025.",
+   "pagina": 44,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28614 del 15/11/2024",
+   "cita": "Cuadro de Características Técnicas de la Red (CCTR) número 28614 del 15 de noviembre de 2024",
+   "pagina": 44,
+   "ubicacion": "art. 1"
+  },
+  "contraprestacion_total_cop": {
+   "valor": "46998571062",
+   "cita": "equivale a la suma de CUARENTA Y SEIS MIL NOVECIENTOS NOVENTA Y OCHO MILLONES CUARENTA Y SEIS MIL NOVECIENTOS NOVENTA Y OCHO MILLONES QUINIENTOS SETENTA Y UN MIL SESENTA Y DOS PESOS M/CTE (COP$46.998.571.062)",
+   "pagina": 46,
+   "ubicacion": "art. 3"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "46998571062",
+   "cita": "la cual deberá pagar como contraprestación pecuniaria COLOMBIA MÓVIL S.A. E.S.P., mediante un único pago del 100% a más tardar el 31 de octubre de 2025.",
+   "pagina": 46,
+   "ubicacion": "art. 3"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "0",
+   "cita": "esta obligación no se configura como una obligación de hacer. En consecuencia, no se acepta la solicitud de COLOMBIA MÓVIL de reconocer los costos asociados",
+   "pagina": 40,
+   "ubicacion": "Consideraciones"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12320",
+     "cita": "Expediente: 12320",
+     "pagina": 52,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "se renueva el permiso para uso del espectro radioeléctrico a COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "2623/2013",
+     "cita": "mediante la Resolución MinTIC 2623 del 26 de julio de 2013",
+     "pagina": 44,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2024-12-03",
+     "cita": "que se contarán desde el 3 de diciembre de 2024 hasta el 3 de diciembre de 2025.",
+     "pagina": 44,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2025-12-03",
+     "cita": "que se contarán desde el 3 de diciembre de 2024 hasta el 3 de diciembre de 2025.",
+     "pagina": 44,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "un (1) año",
+     "cita": "por el término de un (1) año",
+     "pagina": 44,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "en las bandas de frecuencia 1740 MHz a 1755 MHz pareado con 2140 MHz a 2155 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado con",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "inferior_1_mhz": {
+       "valor": "1740",
+       "cita": "1740 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "superior_1_mhz": {
+       "valor": "1755",
+       "cita": "1755 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "inferior_2_mhz": {
+       "valor": "2140",
+       "cita": "2140 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "superior_2_mhz": {
+       "valor": "2155",
+       "cita": "2155 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "explotación de 30 MHz del espectro radioeléctrico",
+       "pagina": 44,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2623",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "otorgado a COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, mediante la Resolución MinTIC 2623 del 26 de julio de 2013",
+    "pagina": 44
+   },
+   {
+    "numero_acto": "0010",
+    "anio": "2022",
+    "relacion": "ceder permiso otorgado por",
+    "cita": "Por medio de la Resolución MinTIC 0010 del 3 de enero de 2022 el Ministerio de Tecnologías de la Información y las Comunicaciones, autorizó la cesión",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1055",
+    "anio": "2024",
+    "relacion": "renueva permiso renovado por",
+    "cita": "Mediante la Resolución MinTIC 1055 del 3 de abril de 2024... este Ministerio renovó el permiso otorgado por la Resolución MinTIC 2623",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "deberá efectuar la actualización tecnológica de las estaciones base señaladas en el Anexo II",
+     "pagina": 46,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Grupo A – Estaciones Base en Centros Poblados",
+     "pagina": 55,
+     "ubicacion": "Anexo II, Tabla 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Actualización tecnológica a 4G LTE en 12 estaciones base ubicadas en centros poblados o municipios del Grupo A.",
+     "cita": "deberá efectuar la actualización tecnológica... El PRST deberá implementar mínimo tecnología 4G LTE para la actualización tecnológica.",
+     "pagina": 53,
+     "ubicacion": "Anexo I"
+    },
+    "cantidad_comprometida": {
+     "valor": "12",
+     "cita": "Tabla 1. Grupo A – Estaciones Base en Centros Poblados... (registra 12 estaciones)",
+     "pagina": 55,
+     "ubicacion": "Anexo II, Tabla 1"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "actualización tecnológica de 13 estaciones base",
+     "pagina": 38,
+     "ubicacion": "Consideraciones"
+    },
+    "plazo_segun_acto": {
+     "valor": "2025-09-30",
+     "cita": "deberá cumplirse a más tardar el treinta (30) de septiembre de 2025.",
+     "pagina": 54,
+     "ubicacion": "Anexo I, num 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "esta obligación no se configura como una obligación de hacer. En consecuencia, no se acepta la solicitud de COLOMBIA MÓVIL de reconocer los costos asociados",
+     "pagina": 40,
+     "ubicacion": "Consideraciones"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "deberá efectuar la actualización tecnológica de las estaciones base señaladas en el Anexo II",
+     "pagina": 46,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera (sin categoría indicada)",
+     "cita": "Grupo B – Estaciones Base en tramos de carreteras",
+     "pagina": 57,
+     "ubicacion": "Anexo II, Tabla 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Actualización tecnológica a 4G LTE en la estación base MAG0013 para el tramo de carretera en Prado - Sevilla, Magdalena.",
+     "cita": "1 MAG0013 MAG0013 Magdalena 47980000 PRADO - SEVILLA",
+     "pagina": 57,
+     "ubicacion": "Anexo II, Tabla 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Tabla 2. Grupo B – Estaciones Base en tramos de carreteras... (registra 1 estación)",
+     "pagina": 57,
+     "ubicacion": "Anexo II, Tabla 2"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "actualización tecnológica de 13 estaciones base",
+     "pagina": 38,
+     "ubicacion": "Consideraciones"
+    },
+    "plazo_segun_acto": {
+     "valor": "2025-09-30",
+     "cita": "deberá cumplirse a más tardar el treinta (30) de septiembre de 2025.",
+     "pagina": 54,
+     "ubicacion": "Anexo I, num 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "no se acepta la solicitud de COLOMBIA MÓVIL de reconocer los costos asociados",
+     "pagina": 40,
+     "ubicacion": "Consideraciones"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto renueva el permiso IMT de Colombia Móvil (TIGO) en la banda AWS (30 MHz) por un año hasta el 3 de diciembre de 2025. Se establece una contraprestación total de $46.998.571.062 pagaderos al 100% como componente pecuniario. Se impone la actualización tecnológica a 4G LTE de 13 estaciones base como condición de la renovación, con plazo al 30 de septiembre de 2025, aclarando que no se reconocen como obligaciones de hacer económicas.",
+  "dudas": []
+ }
+}

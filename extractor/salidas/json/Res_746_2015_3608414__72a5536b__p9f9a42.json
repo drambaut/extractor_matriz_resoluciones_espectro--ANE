@@ -1,0 +1,175 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_746_2015_3608414.pdf",
+ "nombre_archivo": "Res_746_2015_3608414.pdf",
+ "md5": "72a5536b1fdf09008de42963ae989ce9",
+ "paginas": 9,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:26:26",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 26.1,
+  "tokens_entrada": 19154,
+  "tokens_salida": 1356,
+  "tokens_razonamiento": 2683,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO* C320746",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000746",
+   "cita": "RESOLUCIÓN NUMERO 000746",
+   "pagina": 9,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-04-29",
+   "cita": "29 ABR 2015",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve una solicitud de revocatoria directa",
+   "cita": "Por la cual se resuelve una solicitud de revocatoria directa",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "ARTÍCULO PRIMERO: Rechazar por improcedente la solicitud de revocatoria directa respecto del Auto No. 001377 de 2013",
+   "pagina": 9,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO PRIMERO: Rechazar por improcedente la solicitud de revocatoria directa respecto del Auto No. 001377 de 2013",
+   "pagina": 9,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A.E.S.P. con código de expediente 12300",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A E.S.P",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A E.S.P",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "001377",
+    "anio": "2013",
+    "relacion": "solicitud de revocatoria directa contra",
+    "cita": "solicitud de revocatoria directa respecto del Auto No. 001377 de 2013",
+    "pagina": 9
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "La Resolución 000746 del 29 de abril de 2015 rechaza por improcedente la solicitud de revocatoria directa presentada por Colombia Telecomunicaciones S.A. E.S.P. contra el Auto No. 001377 de 2013 en el marco de una investigación por reporte de calidad e indicadores. No otorga, renueva ni modifica permisos de uso de espectro radioeléctrico, ni altera frecuencias ni plazos.",
+  "dudas": []
+ }
+}

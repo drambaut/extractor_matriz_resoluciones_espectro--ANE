@@ -1,0 +1,429 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 333/2022 Res 1531 del 11 de Mayo del 2022 Resuelve Rec Tepos a Res 631 de 2022 Res 333 2020.pdf",
+ "nombre_archivo": "2022 Res 1531 del 11 de Mayo del 2022 Resuelve Rec Tepos a Res 631 de 2022 Res 333 2020.pdf",
+ "md5": "3d66282e6946e1fc20972569abc3a1dc",
+ "paginas": 14,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:42:47",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 26.8,
+  "tokens_entrada": 22608,
+  "tokens_salida": 4628,
+  "tokens_razonamiento": 1545,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.928,
+  "completas": [
+   1,
+   2,
+   4,
+   8,
+   10,
+   11,
+   12,
+   13
+  ],
+  "extracto": [
+   3,
+   5,
+   6,
+   7,
+   9
+  ],
+  "omitidas": [
+   14
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01531 DE 11 DE MAYO DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01531",
+   "cita": "RESOLUCIÓN NÚMERO 01531 DE 11 DE MAYO DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-05-11",
+   "cita": "Dada en Bogotá, D. C., a los 11 días del mes de mayo de 2022.",
+   "pagina": 12,
+   "ubicacion": "Cierre"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P., en contra de la Resolución 631 del 25 de febrero de 2022",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P., en contra de la Resolución 631 del 25 de febrero de 2022”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Artículo 1. Admisión del Recurso de Reposición. Admitir el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. en contra de la Resolución No. 631 del 25 de febrero de 2022.",
+   "pagina": 10,
+   "ubicacion": "Art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 333 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades:",
+   "pagina": 10,
+   "ubicacion": "Art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "Artículo 7. Vigencia. La presente Resolución rige a partir de la fecha de su firmeza. ",
+   "pagina": 12,
+   "ubicacion": "Art. 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000002",
+     "cita": "Expediente con Código 99000002",
+     "pagina": 12,
+     "ubicacion": "Cierre"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "COLOMBIA MÓVIL S.A. ESP, identificada con NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Considerando 2.1"
+    },
+    "acto_relacionado": {
+     "valor": "0631/2022",
+     "cita": "en contra de la Resolución No. 631 del 25 de febrero de 2022.",
+     "pagina": 10,
+     "ubicacion": "Art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2020-04-01",
+     "cita": "contados desde la firmeza de la resolución que otorgó el permiso para el uso de espectro radioeléctrico IMT, es decir a partir del 1 de abril de 2020",
+     "pagina": 6,
+     "ubicacion": "Consideraciones pág. 6"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "en el rango de frecuencias 713 MHz a 723 MHz pareado con 768 MHz a 778 MHz, por el Término de veinte (20) años.",
+     "pagina": 1,
+     "ubicacion": "Considerando 2.1"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "un (1) bloque de veinte (20) MHz de espectro radioeléctrico para la operación del servicio móvil terrestre IMT... en el rango de frecuencias 713 MHz a 723 MHz pareado con 768 MHz a 778 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 2.1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "713 MHz a 723 MHz pareado con 768 MHz a 778 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 2.1"
+      },
+      "inferior_1_mhz": {
+       "valor": "713",
+       "cita": "713 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 2.1"
+      },
+      "superior_1_mhz": {
+       "valor": "723",
+       "cita": "723 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 2.1"
+      },
+      "inferior_2_mhz": {
+       "valor": "768",
+       "cita": "768 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 2.1"
+      },
+      "superior_2_mhz": {
+       "valor": "778",
+       "cita": "778 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 2.1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "un (1) bloque de veinte (20) MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 2.1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "631",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución 631 del 25 de febrero de 2022",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "333",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Que mediante la Resolución 333 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones... otorgó a COLOMBIA MÓVIL S.A. ESP... permiso",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1090",
+    "anio": "2022",
+    "relacion": "citado",
+    "cita": "la citada solicitud fue decidida mediante Resolución número 1090 del 1 de abril de 2022.",
+    "pagina": 10
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura en las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazada por la localidad EL SILENCIO - EL VENTIADERO",
+     "pagina": 10,
+     "ubicacion": "Art. 2, Num. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Puesta en funcionamiento del servicio móvil terrestre IMT en la localidad 3396 EL SILENCIO - EL VENTIADERO, reemplazando a la localidad 2066 RÍO YARÍ.",
+     "cita": "La anterior localidad será reemplazada por la localidad EL SILENCIO - EL VENTIADERO... 3396... SAN LUIS... ANTIOQUIA",
+     "pagina": 10,
+     "ubicacion": "Art. 2, Num. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la localidad",
+     "pagina": 10,
+     "ubicacion": "Art. 2, Num. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazada por la localidad",
+     "pagina": 10,
+     "ubicacion": "Art. 2, Num. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "2 meses a partir de la firmeza de la Resolución 631 de 2022",
+     "cita": "Plazo (a partir de la firmeza de la Res. 631 del 2022)... 2 meses",
+     "pagina": 10,
+     "ubicacion": "Art. 2, Num. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura en las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazada por la localidad MARACAIBITO",
+     "pagina": 11,
+     "ubicacion": "Art. 2, Num. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Puesta en funcionamiento del servicio móvil terrestre IMT en la localidad 3657 MARACAIBITO, reemplazando a la localidad 1616 CENTRO COMUNITARIO.",
+     "cita": "La anterior localidad será reemplazada por la localidad MARACAIBITO... 3657... HACARÍ... NORTE DE SANTANDER",
+     "pagina": 11,
+     "ubicacion": "Art. 2, Num. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la localidad",
+     "pagina": 11,
+     "ubicacion": "Art. 2, Num. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazada por la localidad",
+     "pagina": 11,
+     "ubicacion": "Art. 2, Num. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "2 meses a partir de la firmeza de la Resolución 631 de 2022",
+     "cita": "Plazo (a partir de la firmeza de la Res. 631 del 2022)... 2 meses",
+     "pagina": 11,
+     "ubicacion": "Art. 2, Num. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura en las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazada por la localidad GUAYUREME",
+     "pagina": 11,
+     "ubicacion": "Art. 2, Num. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Puesta en funcionamiento del servicio móvil terrestre IMT en la localidad 3406 GUAYUREME, reemplazando a la localidad 1583 CONSEJO COMUNITARIO MAYOR DEL BAJO ATRATO - COCOMAUNGUIA.",
+     "cita": "La anterior localidad será reemplazada por la localidad GUAYUREME... 3406... HATO COROZAL... CASANARE",
+     "pagina": 11,
+     "ubicacion": "Art. 2, Num. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la localidad",
+     "pagina": 11,
+     "ubicacion": "Art. 2, Num. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazada por la localidad",
+     "pagina": 11,
+     "ubicacion": "Art. 2, Num. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "2 meses a partir de la firmeza de la Resolución 631 de 2022",
+     "cita": "Plazo (a partir de la firmeza de la Res. 631 del 2022)... 2 meses",
+     "pagina": 11,
+     "ubicacion": "Art. 2, Num. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura en las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "Art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazada por la localidad LOS TROZOS",
+     "pagina": 12,
+     "ubicacion": "Art. 2, Num. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Puesta en funcionamiento del servicio móvil terrestre IMT en la localidad 3658 LOS TROZOS, reemplazando a la localidad 1587 COMUNIDAD INDÍGENA DE BELLA LUZ.",
+     "cita": "La anterior localidad será reemplazada por la localidad LOS TROZOS... 3658... ANORÍ... ANTIOQUIA",
+     "pagina": 12,
+     "ubicacion": "Art. 2, Num. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la localidad",
+     "pagina": 12,
+     "ubicacion": "Art. 2, Num. 4"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazada por la localidad",
+     "pagina": 12,
+     "ubicacion": "Art. 2, Num. 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "2 meses a partir de la firmeza de la Resolución 631 de 2022",
+     "cita": "Plazo (a partir de la firmeza de la Res. 631 del 2022)... 2 meses",
+     "pagina": 12,
+     "ubicacion": "Art. 2, Num. 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve recurso de reposición interpuesto por Tigo (Colombia Móvil) contra la Res. 631 de 2022. Concede un plazo adicional de 2 meses (contados desde la firmeza de la Res. 631/2022) para el despliegue de 4 localidades de reemplazo, reconociendo el tiempo que tomó la administración en decidir el cambio. Niega plazos adicionales para otras localidades (Betania y Cabildo Indígena Puerto Olave) por considerar falta de diligencia del operador.",
+  "dudas": [
+   "No se encontró la fecha de ejecutoria/firmeza específica para este acto (Res 1531/2022)."
+  ]
+ }
+}

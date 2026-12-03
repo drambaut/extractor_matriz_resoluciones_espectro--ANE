@@ -1,0 +1,189 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Prorrogas/Resolucion 1939 del 03 de septiembre de 2012.pdf",
+ "nombre_archivo": "Resolucion 1939 del 03 de septiembre de 2012.pdf",
+ "md5": "522d446194bed096ebc47f08d0877582",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:50:56",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 26.3,
+  "tokens_entrada": 15419,
+  "tokens_salida": 1956,
+  "tokens_razonamiento": 3890,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "001939",
+   "cita": "001939",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2012-09-03",
+   "cita": "- 3 SEP 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se prorroga el permiso remporal para el usa de unas hundas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S..- COMCEL S.. para la operación y pressación del serricio moniterrentre",
+   "cita": "\"Por medio de la cual se prorroga el permiso remporal para el usa de unas hundas de\nfrecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S..-\nCOMCEL S.. para la operación y pressación del serricio moniterrentre\".",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "ARTÍCULO PRIMERO.- PRÓRROGA DEL PERMISO TEMPORAL. Prorrogar el\npeniso temporal para el uso del espectro codineléctrico otorgado inediante Resolución\nNo. 002261 del 3 de vorubre de 2011",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "pos el periodo comprendido enire el 4 de septiembre de 2012 y el 15 de diciembre de 2012",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2012-09-04",
+   "cita": "pos el periodo comprendido enire el 4 de septiembre de 2012 y el 15 de diciembre de 2012",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "expediente código 11083",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800153993-7",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "002261/2011",
+     "cita": "Resolución No. 002261 del 3 de vorubre de 2011",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2012-09-04",
+     "cita": "quedo en firme el día 04/09/2012 respecto a concesionario COMUNICACION CELULAR S A COMCEL S A",
+     "pagina": 7,
+     "ubicacion": "constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": "2012-09-04",
+     "cita": "pos el periodo comprendido enire el 4 de septiembre de 2012 y el 15 de diciembre de 2012",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2012-12-15",
+     "cita": "pos el periodo comprendido enire el 4 de septiembre de 2012 y el 15 de diciembre de 2012",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "002261",
+    "anio": "2011",
+    "relacion": "renueva",
+    "cita": "Resolución No. 002261 del 3 de vorubre de 2011",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "001204",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "promogado por medio de la Resolución No. (41204 de 2012",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "1438",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "Resolución No. 1438 del 2 de agosto de 2010",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Prorroga el permiso temporal otorgado a COMUNICACIÓN CELULAR S.A. COMCEL S.A. (expediente 11083) mediante Resolución 002261 de 2011 para el periodo del 4 de septiembre de 2012 al 15 de diciembre de 2012 (o hasta la resolución de asignación de la subasta de espectro). El valor del permiso se calcula en USD 317.217 por MHz/año liquidables en pesos a la TRM vigente. La parte resolutiva prorroga las condiciones de la Resolución 002261 de 2011 sin especificar rangos concretos de frecuencias.",
+  "dudas": [
+   "La parte resolutiva no explicita los rangos de frecuencia exactos en MHz, sino que remite a las condiciones establecidas en la Resolución 002261 de 2011."
+  ]
+ }
+}

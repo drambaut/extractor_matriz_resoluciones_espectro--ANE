@@ -1,0 +1,272 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/CLARO 850_1900 MHz/Actuación administrativa/Res 2068 del 30 de julio de 2018.pdf",
+ "nombre_archivo": "Res 2068 del 30 de julio de 2018.pdf",
+ "md5": "2381fbc2c53620844e3866b049df777b",
+ "paginas": 12,
+ "escaneado": true,
+ "procesado": "2026-10-19T16:37:00",
+ "version_instrucciones": "d28403",
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 35.5,
+  "tokens_entrada": 18486,
+  "tokens_salida": 2544,
+  "tokens_razonamiento": 5769,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0002068 DE 2018",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0002068",
+   "cita": "RESOLUCIÓN NÚMERO 0002068 DE 2018",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-07-30",
+   "cita": "30 JUL 2018",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se TERMINA la actuación administrativa iniciada mediante Resolución 1403 de 2014",
+   "cita": "Por la cual se TERMINA la actuación administrativa iniciada mediante Resolución 1403 de 2014",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Terminar la actuación administrativa iniciada mediante la Resolución 1403 del 27 de junio de 2014",
+   "pagina": 9,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Terminar la actuación administrativa iniciada mediante la Resolución 1403 del 27 de junio de 2014",
+   "pagina": 9,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2018-09-10",
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 9,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "Expediente 12327",
+     "pagina": 6,
+     "ubicacion": "Sección II, numeral 2"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "Considerando"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "Considerando"
+    },
+    "nit": {
+     "valor": "800153993",
+     "cita": "Nit o Cédula No. 800153993",
+     "pagina": 10,
+     "ubicacion": "Aviso No. 2714-18"
+    },
+    "acto_relacionado": {
+     "valor": "1403/2014",
+     "cita": "Resolución 1403 de 2014",
+     "pagina": 3,
+     "ubicacion": "Encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2018-09-10",
+     "cita": "quedando en firme el día 10/09/2018",
+     "pagina": 12,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   },
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Expediente 12300",
+     "pagina": 6,
+     "ubicacion": "Sección II, numeral 1"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 5,
+     "ubicacion": "Considerando"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 5,
+     "ubicacion": "Considerando"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "1403/2014",
+     "cita": "Resolución 1403 de 2014",
+     "pagina": 3,
+     "ubicacion": "Encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   },
+   {
+    "expediente": {
+     "valor": "12301",
+     "cita": "Expediente 12301",
+     "pagina": 7,
+     "ubicacion": "Sección II, numeral 3"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 4,
+     "ubicacion": "Considerando"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 4,
+     "ubicacion": "Considerando"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "1403/2014",
+     "cita": "Resolución 1403 de 2014",
+     "pagina": 3,
+     "ubicacion": "Encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1403",
+    "anio": "2014",
+    "relacion": "termina",
+    "cita": "Por la cual se TERMINA la actuación administrativa iniciada mediante Resolución 1403 de 2014",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "La Resolución 0002068 de 2018 termina y archiva la actuación administrativa de reorganización de la banda de 1900 MHz iniciada mediante la Resolución 1403 de 2014 para CLARO, MOVISTAR y TIGO, tras la ejecución de un acuerdo voluntario de colaboración entre dichos operadores. No otorga, modifica ni libera asignaciones de espectro en este acto ni altera plazos de vigencia de los permisos. La fecha de ejecutoria respecto a COMCEL S.A. quedó acreditada el 10/09/2018.",
+  "dudas": [
+   "La constancia de firmeza anexa en la página 12 aplica únicamente a COMUNICACIÓN CELULAR S.A. COMCEL S.A.; no constan en el documento las fechas de firmeza para COLOMBIA TELECOMUNICACIONES S.A. E.S.P. ni COLOMBIA MÓVIL S.A. E.S.P."
+  ]
+ }
+}

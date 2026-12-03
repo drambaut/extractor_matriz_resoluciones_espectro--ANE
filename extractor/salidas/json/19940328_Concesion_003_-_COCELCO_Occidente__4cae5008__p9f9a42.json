@@ -1,0 +1,363 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/MOVISTAR Concesion 1994-2005/19940328 Concesion 003 - COCELCO Occidente.pdf",
+ "nombre_archivo": "19940328 Concesion 003 - COCELCO Occidente.pdf",
+ "md5": "4cae50086aa2872f994330990062d471",
+ "paginas": 12,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:55:10",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 49.5,
+  "tokens_entrada": 21256,
+  "tokens_salida": 3737,
+  "tokens_razonamiento": 5387,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE CONCESION",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "fecha_acto": {
+   "valor": "1994-03-28",
+   "cita": "veintiocho (28) das del mes de marzo de mil novecientos noventa y cuatro (1994)",
+   "pagina": 12,
+   "ubicacion": "cierre"
+  },
+  "titulo_acto": {
+   "valor": "Concesión para las prestación del servicio de Telefonia Mosil Celular.",
+   "cita": "Concesión para las prestación del servicio de Telefonia Mosil Celular.",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "El objeto de este contrato es la prestación por cuenta y riesgo del CONCESIONARIO del servicio de telefonia movil celular en Colombia, mediante contrato de concesion",
+   "pagina": 2,
+   "ubicacion": "cláusula primera"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "El objeto de este contrato es la prestación por cuenta y riesgo del CONCESIONARIO del servicio de telefonia movil celular en Colombia, mediante contrato de concesion",
+   "pagina": 2,
+   "ubicacion": "cláusula primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "129600000000",
+   "cita": "Ciento veimimueve mil siescicntos millones ($129.600.000.000.00; de pesos M/E",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "112000000000",
+   "cita": "ciento doce mil millones ($112.020.000.020.) de pesos Acto, por derechos de concesion",
+   "pagina": 4,
+   "ubicacion": "cláusula sexta parágrafo 1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "17600000000",
+   "cita": "Diez y siete mil soscientos millones ($17.000.000.000.00) de pesos N!fere, por imarcisetón del planete Copancido en condiciones esprciales a los municipios con mayores Ärede necesidades basices insatisfechas.",
+   "pagina": 4,
+   "ubicacion": "cláusula sexta parágrafo 1"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "COMPAÑIA CELULAR DE COLOMBA - COCELCO S.A.",
+     "pagina": 2,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COMPAÑIA CELULAR DE COLOMBIA - COCELCO S.A.",
+     "cita": "COMPAÑIA CELULAR DE COLOMBA - COCELCO S.A.",
+     "pagina": 2,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "0070/1994",
+     "cita": "Que mediem lo Resolicion No. 070 de 1004, cl Minisiro do Commnicacienes gojedteele Licitación No C15de 1.993 alasociodad COMPAÑIA CELULAR DE COLOMBA COCELCO SA.",
+     "pagina": 2,
+     "ubicacion": "antecedentes"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "El término de duración de la concesión objeto de este contrato es de: (100 enes contras a partir de la fecha del perfeccioneariento del maismo",
+     "pagina": 3,
+     "ubicacion": "cláusula segunda"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "de 035.020 a 81 980 MOzy",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "transmaso desde de estación mobil bacia la este ión base, y de 880.020 2 689.980 MIL 3 800.510 a 893.970 MIla poa Cansmision desde lo estación base",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "835.02",
+       "cita": "035.020",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "superior_1_mhz": {
+       "valor": "844.98",
+       "cita": "81 980",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "880.02",
+       "cita": "880.020",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "superior_2_mhz": {
+       "valor": "889.98",
+       "cita": "689.980",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": "Nacional con exclusiones",
+       "cita": "el área Occidental",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "territorios_incluidos": {
+       "valor": "Área Occidental",
+       "cita": "el área Occidental",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "territorios_excluidos": {
+       "valor": "No aplica: autorización limitada a Área Occidental",
+       "cita": "el área Occidental",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "SiCiOATAN",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "transmaso desde de estación mobil bacia la este ión base, y de 880.020 2 689.980 MIL 3 800.510 a 893.970 MIla poa Cansmision desde lo estación base",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "845.01",
+       "cita": "SiCiOATAN",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "superior_1_mhz": {
+       "valor": "846.99",
+       "cita": "SiCiOATAN",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "inferior_2_mhz": {
+       "valor": "890.01",
+       "cita": "800.510",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "superior_2_mhz": {
+       "valor": "893.97",
+       "cita": "893.970",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": "Nacional con exclusiones",
+       "cita": "el área Occidental",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "territorios_incluidos": {
+       "valor": "Área Occidental",
+       "cita": "el área Occidental",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      },
+      "territorios_excluidos": {
+       "valor": "No aplica: autorización limitada a Área Occidental",
+       "cita": "el área Occidental",
+       "pagina": 3,
+       "ubicacion": "cláusula primera"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "070",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "Que mediem lo Resolicion No. 070 de 1004, cl Minisiro do Commnicacienes gojedteele Licitación No C15de 1.993 alasociodad COMPAÑIA CELULAR DE COLOMBA COCELCO SA.",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "3018",
+    "anio": "1993",
+    "relacion": "citado",
+    "cita": "MINISTERIO DI COMUNICACIONES inadame la Resolución No. 30l8 del 23 de cnero de 1903",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "democratización del plan empresarial en condiciones especiales a los municipios con mayores necesidades básicas insatisfechas",
+     "pagina": 4,
+     "ubicacion": "cláusula sexta parágrafo 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "los municipios con mayores necesidades básicas insatisfechas",
+     "pagina": 4,
+     "ubicacion": "cláusula sexta parágrafo 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Democratización del plan empresarial en condiciones especiales a los municipios con mayores índices de necesidades básicas insatisfechas",
+     "cita": "por democratización del plan empresarial en condiciones especiales a los municipios con mayores índices de necesidades básicas insatisfechas",
+     "pagina": 4,
+     "ubicacion": "cláusula sexta parágrafo 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "17600000000",
+     "cita": "Diez y siete mil soscientos millones ($17.000.000.000.00) de pesos N!fere",
+     "pagina": 4,
+     "ubicacion": "cláusula sexta parágrafo 1"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Contrato de concesión inicial para la prestación del servicio de telefonía móvil celular en la Red B del Área Occidental otorgado a COCELCO S.A. por un término de 10 años contados a partir del perfeccionamiento. La contraprestación total es de 129.600.000.000 COP, compuesta por 112.000.000.000 COP por derechos de concesión (en letras se indican 112 mil millones aunque en números figura $112.020.000.020) y 17.600.000.000 COP asignados al plan de democratización empresarial en municipios con NBI. Además se fija el pago trimestral del 5% de los ingresos brutos.",
+  "dudas": [
+   "No aparece el número del contrato en la carátula o texto encabezado, solo 'CONTRATO No. :'.",
+   "La transcripción OCR de las frecuencias de 845-846.99 MHz tiene inconsistencias tipográficas ('SiCiOATAN').",
+   "El valor numérico de derechos de concesión dice $112.020.000.020 en el parágrafo 1 pero en letras indica ciento doce mil millones ($112.000.000.000); por regla general prevalece la cifra en letras."
+  ]
+ }
+}

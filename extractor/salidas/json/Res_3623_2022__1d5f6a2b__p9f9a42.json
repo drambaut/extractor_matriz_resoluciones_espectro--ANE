@@ -1,0 +1,535 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_3623_2022.pdf",
+ "nombre_archivo": "Res_3623_2022.pdf",
+ "md5": "1d5f6a2b3fc4ed3ac0203cc7685cb080",
+ "paginas": 81,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:21:41",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 45.1,
+  "tokens_entrada": 77073,
+  "tokens_salida": 5214,
+  "tokens_razonamiento": 4119,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.745,
+  "completas": [
+   1,
+   2,
+   3,
+   15,
+   18,
+   19,
+   70,
+   79,
+   80,
+   81
+  ],
+  "extracto": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   16,
+   17,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN 03623 DEL 19 DE OCTUBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "03623",
+   "cita": "RESOLUCIÓN 03623 DEL 19 DE OCTUBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-10-19",
+   "cita": "RESOLUCIÓN 03623 DEL 19 DE OCTUBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se reconoce la inversión total de las obligaciones de hacer autorizadas para el pago parcial de la contraprestación económica por la renovación del permiso para uso del espectro radioeléctrico por parte COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con el NIT 830.122.566-1 en el marco de las Resoluciones MINTIC 1157 y 2105 de 2011 y aquellas que las nodifiquen o complementen",
+   "cita": "\"Por la cual se reconoce la inversión total de las obligaciones de hacer autorizadas para el pago\nparcial de la contraprestación económica por la renovación del permiso para uso del espectro\nradioeléctrico por parte COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con el NIT\n830.122.566-1 en el marco de las Resoluciones MINTIC 1157 y 2105 de 2011 y aquellas que las\nnodifiquen o complementen\"",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Reconocer parcialmente a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830.122.566-1, la suma de SEISCIENTOS NOVENTA Y CINCO MILLONES SEISCIENTOS TRES MIL CIENTO NOVENTA Y UN PESOS MCTE ($695.603.191) como inversiones soportadas para dar cumplimiento a la obligación de hacer",
+   "pagina": 79,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "dar cumplimiento a la obligación de hacer relacionada con la conexión y prestación del servicio de Internet en las instituciones educativas autorizadas, en el periodo comprendido entre el 1 de enero de 2021 al 19 de octubre de 2021",
+   "pagina": 79,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Expediente con código: 12300",
+     "pagina": 81,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "2105/2011",
+     "cita": "Resolución 2105 del 15 de septiembre de 2011",
+     "pagina": 79,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Mediante Resolución 1157 del 15 de junió de 2011, el Ministerio de Tecnologías de la Información y las Comunicaciones",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "otorgado según Resolución MINTIC 2105 de 2011",
+    "pagina": 54
+   },
+   {
+    "numero_acto": "2538",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "Mediante Resolución 2538 del 14 de octubre de 2011, se resolvió el recurso de reposición interpuesto por TELEFÓNICA MÓVILES COLOMBIA S.A, contra la Resolución 2105 de 2011",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "896",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "Mediante Resolución 896 del 30 de abril de 2012, se reemplazaron por el Ministerio veinte (20) localidades de las treinta y seis (36) definidas inicialmente",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "2788",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "Mediante Resolución 2788 del 22 de noviembre de 2012, se modificó el permiso otorgado TELEFÓNICA MÓVILES COLOMBIA S.A, estableciendo que el beneficiario de éste para todos los efectos sería COLOMBIA TELECOMUNICACIONES.",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "2374",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "Posteriormente, mediante Resolución 2374 del 22 de julio de 2013, se modificó la Resolución 896 de 2012",
+    "pagina": 8
+   },
+   {
+    "numero_acto": "3511",
+    "anio": "2017",
+    "relacion": "modifica",
+    "cita": "se expidió la Resolución 3511 de 2017, que definió nuevas localidades para que COLOMBIA TELECOMUNICACIONES S.A. E.S.P, cumpla con la instalación y operación de infraestructura",
+    "pagina": 10
+   },
+   {
+    "numero_acto": "2079",
+    "anio": "2018",
+    "relacion": "modifica",
+    "cita": "el 30 de julio de 2018 se expidió la Resolución 2079, la cual modificó el artículo primero de la Resolución 2105 de 2011",
+    "pagina": 11
+   },
+   {
+    "numero_acto": "2043",
+    "anio": "2019",
+    "relacion": "modifica",
+    "cita": "mediante la Resolución 2043 del 16 de agosto de 2019 expedida por el Viceministro de Conectividad y Digitalización se reemplazó una (1) localidad asignada en la Resolución 3511 de 2017",
+    "pagina": 12
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "la obligación de hacer relacionada con la conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento parcial por concepto de tráfico de internet en instituciones educativas autorizadas (período del 1 de enero de 2021 al 19 de octubre de 2021).",
+     "cita": "Tráfico | DOSCIENTOS NOVENTA Y TRES MILLONES SEISCIENTOS CINCUENTA Y OCHO MIL SETECIENTOS OCHENTA Y CUATRO PESOS MCTE | $293.658.784",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "293658784",
+     "cita": "$293.658.784",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "la obligación de hacer relacionada con la conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento parcial por concepto de Servicio de Mesa de Ayuda en instituciones educativas autorizadas (período del 1 de enero de 2021 al 19 de octubre de 2021).",
+     "cita": "Servicio de Mesa de Ayuda | NOVENTA Y DOS MILLONES NOVECIENTOS DIEZ MIL CUATROCIENTOS NOVENTA Y SIETE PESOS MCTE | $92.910.497",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "92910497",
+     "cita": "$92.910.497",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "la obligación de hacer relacionada con la conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento parcial por concepto de Mantenimiento Preventivo y Correctivo en instituciones educativas autorizadas (período del 1 de enero de 2021 al 19 de octubre de 2021).",
+     "cita": "Mantenimiento Preventivo y Correctivo | DOSCIENTOS DIECINUEVE MILLONES QUINIENTOS OCHOMIL CIENTO SETENTA Y UN PESOS M/CTE | $219.508.171",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "219508171",
+     "cita": "$219.508.171",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "la obligación de hacer relacionada con la conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento por concepto de Repuestos/Reposiciones para la conectividad en instituciones educativas autorizadas para los años 2015 a 2020.",
+     "cita": "Repuestos/ Reposiciones | OCHENTA Y. NUEVE MILLONES QUINIENTO VEINTICINCO MIL SETECIENTOS TREINTA Y NUEVE PESOS MCTE | $89.525.739",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "89525739",
+     "cita": "$89.525.739",
+     "pagina": 79,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Determinar el saldo pendiente por pagar por COLOMBIA TELECOMUNICACIONES S.A. E.S.P. al Fondo Único de Tecnologías de la Información y las Comunicaciones",
+     "pagina": 80,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "por concepto del cincuenta por ciento (50%) del valor del espectro radioeléctrico",
+     "pagina": 80,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Determinación del saldo pendiente por pagar en efectivo al FUTIC por concepto del 50% del valor del espectro radioeléctrico otorgado mediante Resolución 2105 de 2011, por un monto de $11.392.777.418 MCTE al 19 de octubre de 2021, sujeto a indexación con IPC hasta la fecha del pago efectivo.",
+     "cita": "Determinar el saldo pendiente por pagar por COLOMBIA TELECOMUNICACIONES S.A. E.S.P. al Fondo Único de Tecnologías de la Información y las Comunicaciones, por concepto del cincuenta por ciento (50%) del valor del espectro radioeléctrico, en a la suma de ONCE MIL TRESCIENTOS NOVENTA Y DOS MILLONES SETECIENTOS SETENTA Y SIETE MIL CUATROCIENTOS DIECIOCHO PESOS M/CTE. ($11.392.777.418)",
+     "pagina": 80,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "11392777418",
+     "cita": "($11.392.777.418)",
+     "pagina": 80,
+     "ubicacion": "art. 3"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto efectúa el reconocimiento definitivo de inversiones en obligaciones de hacer a Colombia Telecomunicaciones S.A. E.S.P. en el marco del permiso otorgado mediante la Resolución 2105 de 2011 (expediente 12300). En el Artículo 1 se reconocen $695.603.191 COP por concepto de tráfico de internet, mesa de ayuda, mantenimiento y repuestos para instituciones educativas. En el Artículo 3 se determina el saldo final no cubierto en obligaciones de hacer por la suma de $11.392.777.418 COP (a 19/10/2021), que el operador debe pagar en efectivo al FUTIC con la indexación correspondiente.",
+  "dudas": []
+ }
+}

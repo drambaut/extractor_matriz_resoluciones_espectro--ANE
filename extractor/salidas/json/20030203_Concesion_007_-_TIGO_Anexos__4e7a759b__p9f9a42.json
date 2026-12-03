@@ -1,0 +1,373 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20030203 Concesion 007 - TIGO Anexos.pdf",
+ "nombre_archivo": "20030203 Concesion 007 - TIGO Anexos.pdf",
+ "md5": "4e7a759b7a1ca814f525bd78d2f35f1e",
+ "paginas": 72,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:44:06",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 63.9,
+  "tokens_entrada": 54472,
+  "tokens_salida": 3126,
+  "tokens_razonamiento": 9789,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A.",
+   "pagina": 6,
+   "ubicacion": "encabezado Anexo 2"
+  },
+  "numero_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "fecha_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "titulo_acto": {
+   "valor": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A.",
+   "cita": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A.",
+   "pagina": 6,
+   "ubicacion": "encabezado Anexo 2"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "Concesión: Es el otorgamiento que a título de concesión hace el Ministerio a favor del Concesionario para la prestación, operación, explotación, organización y gestión de los Servicios PCS y el establecimiento de la red asociada a la prestación de los Servicios PCS en el Área Oriental.",
+   "pagina": 7,
+   "ubicacion": "Anexo 2"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Concesión: Es el otorgamiento que a título de concesión hace el Ministerio a favor del Concesionario para la prestación, operación, explotación, organización y gestión de los Servicios PCS y el establecimiento de la red asociada a la prestación de los Servicios PCS en el Área Oriental.",
+   "pagina": 7,
+   "ubicacion": "Anexo 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A.",
+     "pagina": 6,
+     "ubicacion": "encabezado Anexo 2"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A.",
+     "cita": "MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A.",
+     "pagina": 6,
+     "ubicacion": "encabezado Anexo 2"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "Concesión por diez (10) años para la prestación de los Servicios de Comunicación Personal -PCS- en las Areas Oriental, Occidental y Costa Atlántica.",
+     "pagina": 8,
+     "ubicacion": "Anexo 2"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Plan Minimo de Expansión, orientado a establecer las metas de expansión de cobertura de los Servicios de Comunicación Personal -PCS- por municipios",
+     "pagina": 14,
+     "ubicacion": "Anexo 3, numeral 1.1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "metas de expansión de cobertura de los Servicios de Comunicación Personal -PCS- por municipios",
+     "pagina": 14,
+     "ubicacion": "Anexo 3, numeral 1.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Plan Mínimo de Expansión para la cobertura de los Servicios de Comunicación Personal (PCS) en 42 municipios del Área Oriental.",
+     "cita": "El Plan Minimo de Expansión está orientado a establecer las metas de expansión de cobertura de los Servicios de Comunicación Personal -PCS- por municipios",
+     "pagina": 15,
+     "ubicacion": "Anexo 3, numeral 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "42",
+     "cita": "Tabla No. 2.3 - Municipios y Plazos del Plan Mínimo de Expansión - Área de Concesión Oriental -",
+     "pagina": 18,
+     "ubicacion": "Anexo 3, Tabla 2.3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "metas de expansión de cobertura de los Servicios de Comunicación Personal -PCS- por municipios",
+     "pagina": 14,
+     "ubicacion": "Anexo 3, numeral 1.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta 5 años contados a partir de la suscripción del Contrato de Concesión",
+     "cita": "El Plan de Expansión, en sus tres elementos, deberá ejecutarse en un término no mayor a 5 años de la fecha de suscripción del Contrato de Concesión",
+     "pagina": 14,
+     "ubicacion": "Anexo 3, numeral 1.2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Plan de Cobertura de Vias, encaminado a garantizar una adecuada cobertura de los Servicios de Comunicación Personal -PCS- en los principales corredores viales del país",
+     "pagina": 14,
+     "ubicacion": "Anexo 3, numeral 1.1"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera (sin categoría indicada)",
+     "cita": "kilometraje mínimo de vías que deberá ser cubierto en desarrollo de este Plan con los Servicios de Comunicación Personal -PCS-",
+     "pagina": 19,
+     "ubicacion": "Anexo 3, numeral 3.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Plan de Cobertura de Vías para la prestación de los Servicios de Comunicación Personal (PCS) en el Área Oriental.",
+     "cita": "1.032 kilómetros",
+     "pagina": 19,
+     "ubicacion": "Anexo 3, Tabla 3.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1032",
+     "cita": "1.032 kilómetros",
+     "pagina": 19,
+     "ubicacion": "Anexo 3, Tabla 3.1"
+    },
+    "unidad": {
+     "valor": "km",
+     "cita": "1.032 kilómetros",
+     "pagina": 19,
+     "ubicacion": "Anexo 3, Tabla 3.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Al quinto año",
+     "cita": "Plazo Máximo para la Cobertura de Vías Al quinto año",
+     "pagina": 20,
+     "ubicacion": "Anexo 3, Tabla 3.2.3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Plan de Expansión en Condiciones Especiales, con el cual se pretende apoyar el desarrollo de los servicios de telecomunicaciones en los municipios con mayores indices de necesidades básicas insatisfechas",
+     "pagina": 14,
+     "ubicacion": "Anexo 3, numeral 1.1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "soluciones comunitarias de telefonía en una localidad rural remota de cada uno de los municipios",
+     "pagina": 21,
+     "ubicacion": "Anexo 3, numeral 4.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Plan de Expansión en Condiciones Especiales para el establecimiento de soluciones comunitarias de telefonía en 89 localidades del Área Oriental.",
+     "cita": "4.7.1 Área de Concesión Oriental",
+     "pagina": 28,
+     "ubicacion": "Anexo 3, numeral 4.7.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "89",
+     "cita": "4.7.1 Área de Concesión Oriental",
+     "pagina": 28,
+     "ubicacion": "Anexo 3, numeral 4.7.1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "soluciones comunitarias de telefonía en una localidad rural remota de cada uno de los municipios",
+     "pagina": 21,
+     "ubicacion": "Anexo 3, numeral 4.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "60 meses contados a partir de la fecha de suscripción del correspondiente Contrato de Concesión",
+     "cita": "plazo máximo de sesenta (60) meses contados a partir de la fecha de suscripción del correspondiente Contrato de Concesión.",
+     "pagina": 26,
+     "ubicacion": "Anexo 3, numeral 4.4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El documento contiene los Anexos 1 a 7 del Contrato de Concesión para la prestación de servicios PCS a favor de Colombia Móvil S.A. (TIGO) en el Área Oriental por un plazo de 10 años. Incluye el Plan de Expansión con compromisos de cobertura en 42 municipios, 1.032 km de corredores viales y 89 localidades rurales en condiciones especiales en el Área Oriental. El cuerpo principal del contrato y su número de contrato no se incluyen en el texto del archivo.",
+  "dudas": [
+   "El número exacto del contrato de concesión no consta explícitamente en el cuerpo del texto del documento.",
+   "La fecha de firma/expedición del contrato no se especifica en el cuerpo de los anexos.",
+   "Los rangos específicos de frecuencias en MHz no aparecen especificados numéricamente en los anexos facilitados."
+  ]
+ }
+}

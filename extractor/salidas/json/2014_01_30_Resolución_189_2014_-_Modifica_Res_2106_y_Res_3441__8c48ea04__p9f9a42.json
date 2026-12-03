@@ -1,0 +1,312 @@
+{
+ "archivo": "../Datos/04_2010_2011_Otros/01_ASIGDIR_2011/TIGO/2014 01 30 Resolución 189 2014 - Modifica Res 2106 y Res 3441.pdf",
+ "nombre_archivo": "2014 01 30 Resolución 189 2014 - Modifica Res 2106 y Res 3441.pdf",
+ "md5": "8c48ea048e0c900aec355cacb02c0c80",
+ "paginas": 3,
+ "escaneado": true,
+ "procesado": "2026-11-24T10:49:36",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 41.0,
+  "tokens_entrada": 13476,
+  "tokens_salida": 3115,
+  "tokens_razonamiento": 2356,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMEROG 00189",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "00189",
+   "cita": "00189",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-01-30",
+   "cita": "30 ENE 2014",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se prorroga el plazo de cumplimiento de una obligación a Colombia Móvil S.A. ESP",
+   "cita": "Por medio de la cual se prorroga el plazo de cumplimiento de una obligación a Colombia Móvil S.A.\r\nESP",
+   "pagina": 2,
+   "ubicacion": "Encabezado de la página 2"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTÍCULO PRIMERO. - Prorrogar en doce meses, contados a partir de plazo de cumplimiento de la obligación",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Prorrogar en doce meses, contados a partir de plazo de cumplimiento de la obligación de que tratan los artículos 5º de la Resolución 2106 de 2011 y 1° de la Resolución 3441 de 2012, para las siguientes localidades:",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2014-01-30",
+   "cita": "ARTICULO TERCERO. VIGENCIA. La presente Resolución rige a partir de la fecha de su\r\nexpedición.",
+   "pagina": 3,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12301",
+     "cita": "Expediente: 12301",
+     "pagina": 3,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA Móvil S.A. ESP",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "Colombia Móvil S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2106/2011",
+     "cita": "mediante Resolución 2106 de 2011, por medio de la cual se otorgó a la empresa Colombia Móvil S.A. ESP., permiso para el acceso, uso y explotación de 5 MHz",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "banda de 1.850 a 1.990 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Segmento AA de 1.850 MHz a 1.852,5 MHz y de 1.930\r\nMHz a 1.932,5 MHz.",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1850",
+       "cita": "1.850 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1852.5",
+       "cita": "1.852,5 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1930",
+       "cita": "1.930\r\nMHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1932.5",
+       "cita": "1.932,5 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "explotación de 5 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "área de\r\nservicios nacional",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "territorios_incluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2106",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "Prorrogar en doce meses, contados a partir de plazo de cumplimiento de la obligación de que tratan los artículos 5º de la Resolución 2106 de 2011",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "3441",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "Prorrogar en doce meses, contados a partir de plazo de cumplimiento de la obligación de que tratan los artículos... 1° de la Resolución 3441 de 2012",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "mediante la Resolución 1157 del 15 de junio de 2011, el Ministerio... estableció las condiciones",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2773",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "mediante Resolución 2773 del 5 de agosto de 2013 el Ministerio... modificó algunas de las localidades establecidas en la Resolución 3441 de 2012.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2777",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "mediante el artículo i de la Resolución 2777 del 6 de agosto de 2013, el Ministerio... adicionó dos incisos al artículo quinto de la Resolución 2106 de 2011",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cubrimiento",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Prorroga de 12 meses para el cumplimiento de cobertura en las localidades de Chorro de Lágrimas (Remedios, Antioquia), Altamira (Betulia, Antioquia), San Luis Beltrán (Yondó, Antioquia), Puerto Nariño (Saravena, Arauca), Corregimiento de la Pesquera (Arauquita, Arauca) y Miravalles (El Castillo, Meta).",
+     "cita": "Prorrogar en doce meses... para las siguientes localidades: Chorro de Lágrimas, Remedios, Antioquia; Altamira, Betulia, Antioquia; San Luis Beltrán, Yondó, Antioquia; Puerto Nariño, Saravena, Arauca; Corregimiento de la Pesquera, Arauquita, Arauca; Miravalles, El Castillo, Meta.",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "6",
+     "cita": "las siguientes localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses contados a partir del vencimiento del plazo original",
+     "cita": "Prorrogar en doce meses, contados a partir de plazo de cumplimiento de la obligación de que tratan los artículos 5º de la Resolución 2106 de 2011 y 1° de la Resolución 3441 de 2012",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto prorroga por 12 meses el plazo de cumplimiento de obligaciones de cobertura en 6 localidades específicas para TIGO (Colombia Móvil). La razón es la falta de disponibilidad de espectro para enlaces de microondas y problemas de orden público. No modifica frecuencias ni el plazo general del permiso.",
+  "dudas": [
+   "No se menciona el NIT del operador.",
+   "No se especifica el valor económico de las obligaciones prorrogadas.",
+   "El número de resolución aparece como '00189', aunque en el pie de página y encabezados posteriores hay errores de transcripción o escaneo (como '00189' con una G extra o 'G0Q189')."
+  ]
+ }
+}

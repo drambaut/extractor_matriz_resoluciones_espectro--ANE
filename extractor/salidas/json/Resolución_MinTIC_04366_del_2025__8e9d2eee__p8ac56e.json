@@ -1,0 +1,332 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/06_DEV_2025/Resolución MinTIC 04366 del 2025.pdf",
+ "nombre_archivo": "Resolución MinTIC 04366 del 2025.pdf",
+ "md5": "8e9d2eeef31ae033227ce282c1dfc487",
+ "paginas": 10,
+ "escaneado": false,
+ "procesado": "2026-10-20T16:48:18",
+ "version_instrucciones": "8ac56e",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 62.5,
+  "tokens_entrada": 17727,
+  "tokens_salida": 3762,
+  "tokens_razonamiento": 1784,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 4366 DEL 20 DE OCTUBRE DE 2025",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "4366",
+   "cita": "RESOLUCIÓN NÚMERO 4366 DEL 20 DE OCTUBRE DE 2025",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2025-10-20",
+   "cita": "20 DE OCTUBRE DE 2025",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se autoriza a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC una devolución parcial de espectro radioeléctrico en la banda de AWS en el rango de frecuencias de 1735 MHz a 1740 MHz pareado con 2135 MHz a 2140 MHz y se modifica el artículo 1 de la Resolución MinTIC 1053 del 3 de abril de 2024",
+   "cita": "“Por la cual se autoriza a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC una devolución parcial de espectro radioeléctrico en la banda de AWS en el rango de frecuencias de 1735 MHz a 1740 MHz pareado con 2135 MHz a 2140 MHz y se modifica el artículo 1 de la Resolución MinTIC 1053 del 3 de abril de 2024”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Devuelve",
+   "cita": "Autorizar a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC identificada con NIT 830.122.566-1, a partir de la firmeza del presente acto administrativo, la devolución parcial de los (10) MHz de la banda de AWS",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Frecuencias",
+   "cita": "Autorizar a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC identificada con NIT 830.122.566-1, a partir de la firmeza del presente acto administrativo, la devolución parcial de los (10) MHz de la banda de AWS en los rangos de frecuencia de 1735 MHz a 1740 MHz pareado con 2135 MHz a 2140 MHz",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "a partir de la firmeza del presente acto administrativo",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28870 del 25/07/2025",
+   "cita": "Cuadro de Características Técnicas de la Red (CCTR) número 28870 del 25 de julio de 2025 (expediente con código 12318).",
+   "pagina": 5,
+   "ubicacion": "Considerando II-2.4"
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "estableció el valor total de la contraprestación económica que deberá pagar TELEFÓNICA... equivalente a la suma de OCHENTA Y OCHO MIL SEISCIENTOS SESENTA Y UN MILLONES NOVECIENTOS VEINTICUATRO MIL NOVENTA Y CUATRO PESOS M/CTE (COP$88.661.924.094)",
+   "pagina": 3,
+   "ubicacion": "Considerando II-2.1"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente: 12318",
+     "pagina": 7,
+     "ubicacion": "Firmas"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "1053/2024",
+     "cita": "modifica el artículo 1 de la Resolución MinTIC 1053 del 3 de abril de 2024",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2023-12-03",
+     "cita": "desde el 3 de diciembre de 2023 hasta el 3 de diciembre de 2025",
+     "pagina": 1,
+     "ubicacion": "Considerando I"
+    },
+    "fin_permiso": {
+     "valor": "2025-12-03",
+     "cita": "desde el 3 de diciembre de 2023 hasta el 3 de diciembre de 2025",
+     "pagina": 1,
+     "ubicacion": "Considerando I"
+    },
+    "duracion_permiso": {
+     "valor": "dos (2) años",
+     "cita": "por un término de dos (2) años",
+     "pagina": 1,
+     "ubicacion": "Considerando I"
+    },
+    "segmentos": [
+     {
+      "situacion": "devuelto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "en la banda de AWS",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado con",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "inferior_1_mhz": {
+       "valor": "1735",
+       "cita": "1735 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "superior_1_mhz": {
+       "valor": "1740",
+       "cita": "1740 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "inferior_2_mhz": {
+       "valor": "2135",
+       "cita": "2135 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "superior_2_mhz": {
+       "valor": "2140",
+       "cita": "2140 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "diez (10) MHz",
+       "pagina": 2,
+       "ubicacion": "Considerando I"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "en las bandas de frecuencia de 1725 MHz a 1735 MHz pareado con 2125 MHz a 2135 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado con",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "1725",
+       "cita": "1725 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "1735",
+       "cita": "1735 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "2125",
+       "cita": "2125 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "2135",
+       "cita": "2135 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "explotación de 20 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1053",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "modifica el artículo 1 de la Resolución MinTIC 1053 del 3 de abril de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3046",
+    "anio": "2024",
+    "relacion": "citado",
+    "cita": "modificada por las Resoluciones MinTIC 3046 del 13 de agosto de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "5070",
+    "anio": "2024",
+    "relacion": "citado",
+    "cita": "5070 del 5 de diciembre de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "5351",
+    "anio": "2024",
+    "relacion": "citado",
+    "cita": "5351 del 20 de diciembre de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2625",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "Renovar el permiso otorgado... mediante la Resolución MinTIC 2625 del 26 de julio de 2013",
+    "pagina": 6
+   },
+   {
+    "numero_acto": "61548",
+    "anio": "2023",
+    "relacion": "citado",
+    "cita": "Resolución SIC No. 61548 del 6 de octubre de 2023",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "efectuar la actualización tecnológica de treinta y ocho (38) Estaciones Base",
+     "pagina": 3,
+     "ubicacion": "Considerando II-2.1"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "treinta y ocho (38) Estaciones Base",
+     "pagina": 3,
+     "ubicacion": "Considerando II-2.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Actualización tecnológica a 4G LTE de 38 estaciones base renovadas en Res 1053/2024. El operador reportó cumplimiento en el 2T-2025.",
+     "cita": "estableciendo que TELEFONICA debía efectuar la actualización tecnológica de treinta y ocho (38) Estaciones Base. Al respecto TELEFÓNICA reportó... que actualizó a tecnología 4G LTE las mencionadas Estaciones Base.",
+     "pagina": 3,
+     "ubicacion": "Considerando II-2.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "38",
+     "cita": "treinta y ocho (38) Estaciones Base",
+     "pagina": 3,
+     "ubicacion": "Considerando II-2.1"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "Estaciones Base",
+     "pagina": 3,
+     "ubicacion": "Considerando II-2.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Indivisible de la Resolución 1053 de 2024",
+     "cita": "permanecerán exigibles y susceptibles de verificación en tanto subsista la vigencia de la Resolución MinTIC 1053 de 2024",
+     "pagina": 3,
+     "ubicacion": "Considerando II-2.1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Autoriza la devolución de un bloque de 10 MHz (1735-1740/2135-2140) del permiso renovado por la Resolución 1053 de 2024. El operador conserva 20 MHz (1725-1735/2125-2135) hasta el 2025-12-03. La contraprestación de COP 88.661.924.094 se mantiene íntegra pese a la devolución parcial. Requiere ajustar la garantía de cumplimiento en un plazo de 10 días tras la firmeza.",
+  "dudas": [
+   "No se incluye la fecha de firmeza ni ejecutoria en este documento; queda pendiente de verificación externa."
+  ]
+ }
+}

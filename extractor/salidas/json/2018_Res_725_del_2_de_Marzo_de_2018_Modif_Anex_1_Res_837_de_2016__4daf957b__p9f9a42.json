@@ -1,0 +1,242 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/02_ASIGDIR_2010/TIGO/2018 Res 725 del 2 de Marzo de 2018 Modif Anex 1 Res 837 de 2016.pdf",
+ "nombre_archivo": "2018 Res 725 del 2 de Marzo de 2018 Modif Anex 1 Res 837 de 2016.pdf",
+ "md5": "4daf957b34deea638a3be62c0c0253ac",
+ "paginas": 21,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:45:58",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 34.5,
+  "tokens_entrada": 23441,
+  "tokens_salida": 2168,
+  "tokens_razonamiento": 2563,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.894,
+  "completas": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "extracto": [
+   3,
+   4,
+   5
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO0000725",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0000725",
+   "cita": "RESOLUCIÓN NÚMERO0000725",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-03-02",
+   "cita": "2 MAR 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo 1 de la Resolución 837 de 2016, (Expediente con código 12337)",
+   "cita": "\"Por la cual se modifica el Anexo 1 de la Resolución 837 de 2016, (Expediente con código 12337)\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por la cual se modifica el Anexo 1 de la Resolución 837 de 2016",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar la localidad de San Pablo municipio de Teorama en el Departamento de Norte de Santander establecida en el Anexo 1 de la Resolución 837 de 2016",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12337",
+     "cita": "(Expediente con código 12337)",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "considerando 1.3"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "considerando 1.3"
+    },
+    "nit": {
+     "valor": "830.114.921",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P, NIT 830.114.921",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "837/2016",
+     "cita": "Resolución 837 de 2016",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "837",
+    "anio": "2016",
+    "relacion": "modifica",
+    "cita": "Por la cual se modifica el Anexo 1 de la Resolución 837 de 2016",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1433",
+    "anio": "2016",
+    "relacion": "modifica",
+    "cita": "modificado por la Resolución 1433 de 2016",
+    "pagina": 6
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "adecúe y ajuste su infraestructura para ampliar la cobertura de servicio en la siguiente localidad:",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Palmar de Candelaria",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 00837/2016] Adecuar y ajustar infraestructura para ampliar la cobertura del servicio en la localidad de Palmar de Candelaria (municipio de Luruaco, departamento del Atlántico), en sustitución de la localidad de San Pablo (municipio de Teorama, departamento de Norte de Santander) por fuerza mayor.",
+     "cita": "Modificar la localidad de San Pablo municipio de Teorama en el Departamento de Norte de Santander establecida en el Anexo 1 de la Resolución 837 de 2016, modificado por la Resolución 1433 de 2016, para que COLOMBIA MÓVIL S.A. E.S.P, NIT 830.114.921 adecúe y ajuste su infraestructura para ampliar la cobertura de servicio en la siguiente localidad: Atlántico Luruaco Palmar de Candelaria",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "en la siguiente localidad: Atlántico Luruaco Palmar de Candelaria",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en la siguiente localidad:",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 meses, a partir de la firmeza de la presente resolución",
+     "cita": "10 meses, a partir de la firmeza de la presente resolución",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 0000725 de 2018 modifica el Anexo 1 de la Resolución 837 de 2016 (modificada por la Res. 1433 de 2016) reemplazando la localidad de cobertura de San Pablo (Teorama, Norte de Santander) por la localidad de Palmar de Candelaria (Luruaco, Atlántico), otorgando un nuevo plazo de 10 meses a partir de la firmeza. El cambio se autoriza por hechos de fuerza mayor derivados del atentado terrorista a la infraestructura. No altera espectro asignado ni plazos generales del permiso.",
+  "dudas": []
+ }
+}

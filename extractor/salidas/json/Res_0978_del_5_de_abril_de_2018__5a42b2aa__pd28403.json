@@ -1,0 +1,236 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/CLARO 850_1900 MHz/Modificatoria/Res 0978 del 5 de abril de 2018.pdf",
+ "nombre_archivo": "Res 0978 del 5 de abril de 2018.pdf",
+ "md5": "5a42b2aa9092b48f69c0bd4b0b1243fb",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-10-19T16:36:14",
+ "version_instrucciones": "d28403",
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 106.4,
+  "tokens_entrada": 12433,
+  "tokens_salida": 2562,
+  "tokens_razonamiento": 13828,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0000978",
+   "cita": "0000978",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-04-05",
+   "cita": "5 ABR 2018",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se CONCEDE a los proveedores COMUNICACIÓN CELULAR S.A. COMCEL S.A.., identificada con NIT. 800153993-7, y a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830122566-1, un plazo que se extenderá hasta el 6 de julio de 2018, para que implementen las medidas técnicas tendientes a reorganizar la banda de 850 MHz. Códigos de expediente 12326 y 12327",
+   "cita": "Por la cual se CONCEDE a los proveedores COMUNICACIÓN CELULAR S.A. COMCEL S.A.., identificada con NIT. 800153993-7, y a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830122566-1, un plazo que se extenderá hasta el 6 de julio de 2018",
+   "pagina": 2,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "por tratarse de un acto preparatorio dentro de la solicitud de reorganización de la banda de 850 MHz que los mismos han propuesto.",
+   "pagina": 5,
+   "ubicacion": "art. 3"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "por tratarse de un acto preparatorio dentro de la solicitud de reorganización de la banda de 850 MHz que los mismos han propuesto.",
+   "pagina": 5,
+   "ubicacion": "art. 3"
+  },
+  "fecha_efectos": {
+   "valor": "2018-04-05",
+   "cita": "ARTÍCULO QUINTO. La presente resolución rige a partir de su expedición.",
+   "pagina": 5,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "Códigos de expediente 12326 y 12327",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT. 800153993-7",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "598/2014",
+     "cita": "Que mediante Resolución 598 de 27 de marzo de 2014, se renovó el permiso para uso del espectro radioeléctrico hasta el 28 de marzo de 2024 a COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   },
+   {
+    "expediente": {
+     "valor": "12326",
+     "cita": "Códigos de expediente 12326 y 12327",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT. 830122566-1",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "597/2014",
+     "cita": "Que mediante Resolución 597 de 27 de marzo de 2014, se renovó el permiso para uso del espectro radioeléctrico hasta el 28 de marzo de 2024 a COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 3,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "597",
+    "anio": "2014",
+    "relacion": "permiso original",
+    "cita": "Que mediante Resolución 597 de 27 de marzo de 2014, se renovó el permiso para uso del espectro radioeléctrico hasta el 28 de marzo de 2024 a COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "0885",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "modificada por la Resolución 0885 de 15 de mayo de 2015.",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "598",
+    "anio": "2014",
+    "relacion": "permiso original",
+    "cita": "Que mediante Resolución 598 de 27 de marzo de 2014, se renovó el permiso para uso del espectro radioeléctrico hasta el 28 de marzo de 2024 a COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "0884",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "modificada por la Resolución 0884 de 15 de mayo de 2015.",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Acto preparatorio que concede a COMCEL y a COLOMBIA TELECOMUNICACIONES un plazo hasta el 6 de julio de 2018 para implementar medidas técnicas tendientes a reorganizar la banda de 850 MHz. No genera un nuevo estado de asignación de frecuencias ni modifica los permisos vigentes. Se advierte expresamente que contra la resolución no procede recurso alguno.",
+  "dudas": [
+   "El acto menciona conjuntamente los expedientes 12326 y 12327 sin detallar en el texto a cuál operador corresponde cada uno, aunque de los antecedentes técnicos se asigna 12326 a Movistar y 12327 a Claro."
+  ]
+ }
+}

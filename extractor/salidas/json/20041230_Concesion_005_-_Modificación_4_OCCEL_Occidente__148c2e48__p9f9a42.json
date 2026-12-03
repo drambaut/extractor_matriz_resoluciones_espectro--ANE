@@ -1,0 +1,616 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/CLARO Concesion 1994-2005/20041230 Concesion 005 - Modificación 4 OCCEL Occidente.pdf",
+ "nombre_archivo": "20041230 Concesion 005 - Modificación 4 OCCEL Occidente.pdf",
+ "md5": "148c2e48c0447e63c62ebd35fa935b6f",
+ "paginas": 9,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:51:00",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 39.6,
+  "tokens_entrada": 17757,
+  "tokens_salida": 6379,
+  "tokens_razonamiento": 4513,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000005 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000005",
+   "cita": "NÚMERO 000005 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2004-12-30",
+   "cita": "30 de Diciembre de 2004",
+   "pagina": 6,
+   "ubicacion": "Pie de firma"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000005 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y OCCIDENTE Y CARIBE CELULAR S.A - OCCEL S.A.",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000005 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y OCCIDENTE Y CARIBE CELULAR S.A - OCCEL S.A.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "las partes proceden a modificar el CONTRATO, en los siguientes términos:",
+   "pagina": 2,
+   "ubicacion": "Encabezado de la parte acordada"
+  },
+  "aspecto_afectado": {
+   "valor": "Frecuencias",
+   "cita": "ampliar el espectro asignado para la prestación del servicio, en las bandas de frecuencias de 1877,50 MHz a 1885,00 MHz y de 1957,50 MHz a 1965,00 MHz.",
+   "pagina": 1,
+   "ubicacion": "Objeto"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "OCCIDENTE Y CARIBE CELULAR S.A - OCCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "OCCIDENTE Y CARIBE CELULAR S.A - OCCEL S.A.",
+     "cita": "OCCIDENTE Y CARIBE CELULAR S.A - OCCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000005/1994",
+     "cita": "Contrato de Concesión No. 000005 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Considerando C"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "824,04 a 825,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "para transmisión desde la estación móvil hacia la estación base, y de 869,04 a 870,00 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "824.04",
+       "cita": "824,04",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "superior_1_mhz": {
+       "valor": "825",
+       "cita": "825,00",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "869.04",
+       "cita": "869,04",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "superior_2_mhz": {
+       "valor": "870",
+       "cita": "870,00",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_incluidos": {
+       "valor": "área OCCIDENTAL",
+       "cita": "área OCCIDENTAL",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "825,03 a 834,99 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "para transmisión desde la estación móvil hacia la estación base, y de 869,04 a 870,00 MHz, de 870,03 a 879,99",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "825.03",
+       "cita": "825,03",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "superior_1_mhz": {
+       "valor": "834.99",
+       "cita": "834,99",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "870.03",
+       "cita": "870,03",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "superior_2_mhz": {
+       "valor": "879.99",
+       "cita": "879,99",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_incluidos": {
+       "valor": "área OCCIDENTAL",
+       "cita": "área OCCIDENTAL",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "845,01 a 846,48 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "para transmisión desde la estación móvil hacia la estación base, y de 869,04 a 870,00 MHz, de 870,03 a 879,99, de 890,01 a 891,48 MHz",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "845.01",
+       "cita": "845,01",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "superior_1_mhz": {
+       "valor": "846.48",
+       "cita": "846,48",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "890.01",
+       "cita": "890,01",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "superior_2_mhz": {
+       "valor": "891.48",
+       "cita": "891,48",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_incluidos": {
+       "valor": "área OCCIDENTAL",
+       "cita": "área OCCIDENTAL",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "1877,50 MHz a 1885,00 MHz y de 1957,50 MHz a 1965,00 MHz",
+       "pagina": 1,
+       "ubicacion": "Objeto"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1877,50 a 1885,00 MHz para transmisión desde la estación móvil hacia la estación base, y de 869,04 a 870,00 MHz, de 870,03 a 879,99, de 890,01 a 891,48 MHz y de 1957,50 MHz a 1965,00 MHz para transmisión desde la estación base hacia la estación móvil",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1877.5",
+       "cita": "1877,50",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1885",
+       "cita": "1885,00",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1957.5",
+       "cita": "1957,50",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1965",
+       "cita": "1965,00",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "mhz_declarados": {
+       "valor": "15",
+       "cita": "1877,50 MHz a 1885,00 MHz y de 1957,50 MHz a 1965,00 MHz",
+       "pagina": 1,
+       "ubicacion": "Objeto"
+      },
+      "ambito_geografico": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_incluidos": {
+       "valor": "área OCCIDENTAL",
+       "cita": "área OCCIDENTAL",
+       "pagina": 2,
+       "ubicacion": "Cláusula Primera, parágrafo 1"
+      },
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000005",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "Otrosí al Contrato de Concesión No. 000005 del 28 de marzo de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3619",
+    "anio": "1993",
+    "relacion": "citado",
+    "cita": "Resolución No. 3619 de 1993",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000282",
+    "anio": "1994",
+    "relacion": "citado",
+    "cita": "Resolución No. 000282 de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2720",
+    "anio": "2004",
+    "relacion": "citado",
+    "cita": "Resolución 2720 del 30 de Diciembre de 2004 asignó las bandas de frecuencia de 1877,50 MHz a 1885,00 MHz y de 1957,50 MHz a 1965,00 MHz",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de la cobertura dei servicio de Telefonía Móvil Celular en las vías del país.",
+     "pagina": 1,
+     "ubicacion": "Considerando H"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera (sin categoría indicada)",
+     "cita": "cubrir un total de mil quinientos (1500) kilómetros de las rutas indicadas en el anexo No. 1 del presente otrosi",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda, numeral 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cubrir un total de 1.500 kilómetros de las rutas indicadas en el anexo No. 1 del otrosí de acuerdo con las prioridades y porcentajes de cobertura del anexo.",
+     "cita": "deberá cubrir un total de mil quinientos (1500) kilómetros de las rutas indicadas en el anexo No. 1 del presente otrosi, de acuerdo con las prioridades y en los porcentajes de cobertura indicados en el mismo anexo",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda, numeral 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1500",
+     "cita": "mil quinientos (1500) kilómetros",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda, numeral 1"
+    },
+    "unidad": {
+     "valor": "km",
+     "cita": "kilómetros",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda, numeral 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "dentro del año siguiente a la firma del presente otrosí",
+     "cita": "dentro del año siguiente a la firma del presente otrosí",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda, numeral 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "interceptación de llamadas telefónicas móviles en forma remota",
+     "pagina": 4,
+     "ubicacion": "Cláusula Cuarta, numeral 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "facilidad de hardware y software",
+     "pagina": 4,
+     "ubicacion": "Cláusula Cuarta, numeral 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "Disponer a su costa de la facilidad de hardware y software que permita a la Fiscalía General de la Nación adelantar la labor de interceptación de llamadas telefónicas móviles en forma remota.",
+     "cita": "Disponer, a su costa, de la facilidad de hardware. y software que permita a la Fiscalía General de la Nación o la entidad que la ley deiermine, adelantar la labor de interceptación de llamadas telefónicas móviles en forma remota",
+     "pagina": 4,
+     "ubicacion": "Cláusula Cuarta, numeral 6"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "seis meses (6) contados a partir de la firma del presente otrosí",
+     "cita": "contará con seis meses (6) contados a partir de la firma dei presente otrosí para el cumplimiento de esta obligación",
+     "pagina": 4,
+     "ubicacion": "Cláusula Cuarta, numeral 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "registro con todos sus abonados el cual deberá estar, en todo momento, disponibie para consuita por parte de la DIJIN",
+     "pagina": 4,
+     "ubicacion": "Cláusula Cuarta, numeral 7"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "registro con todos sus abonados",
+     "pagina": 4,
+     "ubicacion": "Cláusula Cuarta, numeral 7"
+    },
+    "descripcion_obligacion": {
+     "valor": "Mantener debidamente actualizado un registro con todos sus abonados disponible para consulta por parte de la DIJIN.",
+     "cita": "Mantener debidamente actualizado, un registro con todos sus abonados el cual deberá estar, en todo momento, disponibie para consuita por parte de la DIJIN.",
+     "pagina": 4,
+     "ubicacion": "Cláusula Cuarta, numeral 7"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "en todo momento",
+     "cita": "en todo momento",
+     "pagina": 4,
+     "ubicacion": "Cláusula Cuarta, numeral 7"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "medición del Nivel de Satisfacción del Usuario - NSU",
+     "pagina": 5,
+     "ubicacion": "Cláusula Cuarta, numeral 8"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Nivel de Satisfacción del Usuario - NSU",
+     "pagina": 5,
+     "ubicacion": "Cláusula Cuarta, numeral 8"
+    },
+    "descripcion_obligacion": {
+     "valor": "Dar cumplimiento a la medición del Nivel de Satisfacción del Usuario - NSU consagrado en el Anexo 2 del otrosí.",
+     "cita": "Dar cumplimiento a la medición del Nivel de Satisfacción del Usuario - NSU consagrado en el Anexo 2 del presente Otrosí.",
+     "pagina": 5,
+     "ubicacion": "Cláusula Cuarta, numeral 8"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modificación al Contrato de Concesión 000005 de 1994 suscrito con OCCEL S.A. Adiciona 15 MHz de espectro en la banda de 1900 MHz (1877,5-1885 MHz y 1957,5-1965 MHz) para el área OCCIDENTAL. El valor del espectro y de las obligaciones se fijará según un estudio contratado por el Ministerio, previendo como pago la cobertura de 1.500 km de vías en un plazo de 1 año.",
+  "dudas": [
+   "No se especifica un código de expediente numérico explícito en el documento."
+  ]
+ }
+}

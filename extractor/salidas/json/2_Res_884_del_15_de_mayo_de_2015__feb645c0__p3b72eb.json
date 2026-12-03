@@ -1,0 +1,268 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/01_REN_2014/CLARO/2_Res 884 del 15 de mayo de 2015.pdf",
+ "nombre_archivo": "2_Res 884 del 15 de mayo de 2015.pdf",
+ "md5": "feb645c01996823a166b4f84e08c349d",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:06:12",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 61.6,
+  "tokens_entrada": 14852,
+  "tokens_salida": 2603,
+  "tokens_razonamiento": 923,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCION NUMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0000884",
+   "cita": ": 0000884",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-05-15",
+   "cita": "15 MAY 2015",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se modifica la Resolución 598 de 2014.",
+   "cita": "Por medio de la cual se modifica la Resolución 598 de 2014.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTÍCULO PRIMERO. Modificar el articulo 5 de la Resolución N° 598 de 2014",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "aclarando las fechas de pago de la contraprestación económica por parte de Comunicación Celular S.A. Comcel S.A., en el caso en que no presente proyectos de pago mediante obligaciones de hacer, no se apruchen obligaciones de hacer por parte del Ministerio o el Proveedor de Redes y Servicios de Telec",
+   "pagina": 3,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO CUARTO.- La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 6,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "12327",
+     "pagina": 6,
+     "ubicacion": "pie de firma"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "Comunicación Celular S.A. Comcel S.A.",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "598/2014",
+     "cita": "Resolución N° 598 de 2014",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "598",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "ARTÍCULO PRIMERO. Modificar el articulo 5 de la Resolución N° 598 de 2014",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "modalidad_sujeta_a_aprobacion",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "El Ministerio podrá autorizar que la diferencia entre los $286.609.760.000 y los $150.000.000.000 de que trata el numeral 5.I del presente articulo, es decir la suma de $136.609.760.000, se pague mediante obligaciones de hacer",
+     "pagina": 4,
+     "ubicacion": "art. 1 (parágrafo primero)"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Para tales efectos Comunicación Celular S.A. Comcel S.A. podri presentar para aprobación del Ministerio el proyecto correspondiente.",
+     "pagina": 4,
+     "ubicacion": "art. 1 (parágrafo primero)"
+    },
+    "descripcion_obligacion": {
+     "valor": "Opción de pagar el saldo restante de $136.609.760.000 mediante proyectos de obligaciones de hacer sujetos a presentación y aprobación trimestral del Ministerio, o en su defecto mediante cuotas trimestrales en dinero de $3.794.715.556 indexadas con TES.",
+     "cita": "Si Comunicación Celular S.A. Comcel S.A. presenta en el primer mes de cada trimestre proyectos de pago mediante obligaciones de hacer y éstos son aprobados por el Ministerio",
+     "pagina": 4,
+     "ubicacion": "art. 1 (parágrafo primero, literal c)"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "primer mes de cada trimestre",
+     "cita": "Si Comunicación Celular S.A. Comcel S.A. presenta en el primer mes de cada trimestre proyectos de pago mediante obligaciones de hacer",
+     "pagina": 4,
+     "ubicacion": "art. 1 (parágrafo primero, literal c)"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "criterios para la presentación. aprobación, cjecución y verificación de las obligaciones de hacer",
+     "pagina": 5,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "definición de los criterios para la presentación. aprobación, cjecución y verificación de las obligaciones de hacer",
+     "pagina": 5,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ampliación por parte del Ministerio del término para definir los criterios de presentación, aprobación, ejecución y verificación de las obligaciones de hacer a un año contado a partir de la firmeza de la presente resolución.",
+     "cita": "ARTÍCULO SEGUNDO.- El término para la definición de los criterios para la presentación. aprobación, cjecución y verificación de las obligaciones de hacer, de que trata el Paragrafo Primero del Articulo Sexto de la Resolución 598 de 2014, será de un año contado a partir de la finneza de la presente Resol",
+     "pagina": 5,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "un año contado a partir de la firmeza de la presente Resolución",
+     "cita": "será de un año contado a partir de la finneza de la presente Resolución.",
+     "pagina": 5,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modifica el artículo 5 de la Resolución 598 de 2014 estableciendo el mecanismo y cronograma de pago del saldo remanente de contraprestación económica ($136.609.760.000) en cuotas trimestrales de $3.794.715.556 o mediante proyectos de obligaciones de hacer sujetos a aprobación. No modifica frecuencias ni amplía el plazo del permiso ni genera un nuevo estado de espectro. Firmeza pendiente de soporte documental.",
+  "dudas": [
+   "No se incluye constancia de ejecutoria o firmeza en el expediente adjunto.",
+   "El NIT de Comunicación Celular S.A. Comcel S.A. no aparece mencionado explícitamente en el texto de la resolución."
+  ]
+ }
+}

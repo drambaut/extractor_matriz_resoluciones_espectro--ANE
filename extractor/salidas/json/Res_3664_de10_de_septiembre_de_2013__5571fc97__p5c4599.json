@@ -1,0 +1,354 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/DIRECTV/Res 3664 de10 de septiembre de 2013.pdf",
+ "nombre_archivo": "Res 3664 de10 de septiembre de 2013.pdf",
+ "md5": "5571fc971be1b98a9dba28b18c10656e",
+ "paginas": 4,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:25:09",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 20.4,
+  "tokens_entrada": 13412,
+  "tokens_salida": 3321,
+  "tokens_razonamiento": 2493,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÜMER 03664 DE 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "03664",
+   "cita": "RESOLUCIÓN NÜMER 03664 DE 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-09-10",
+   "cita": "1 0 SEP 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se resuelve un recurso de reposición y se corrige la Resolución N° 2626 de 2013",
+   "cita": "Por medio de la cual se resuelve un recurso de reposición y se corrige la Resolución N° 2626 de 2013",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por medio de la cual se resuelve un recurso de reposición",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "Corregir el artículo segundo de la Resolución 2626 del 26 de julio de 2013, el cual quedara asi: ARTÍCULO SEGUNDO.- TÉRMINO DE DURACIÓN DEL PERMISO.- El término de duración del permiso será de diez (10) años, contados desde el momento en que se efectúe el pago",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2013-09-10",
+   "cita": "ARTÍCULO CUARTO.- La presente resolución rige a partir de la fecha de su expedición.",
+   "pagina": 4,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": "art. 1"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12322",
+     "cita": "Expediente: 12322",
+     "pagina": 4,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "DIRECTV",
+     "cita": "Directv Colombia Ltda.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "Directv Colombia Ltda.",
+     "cita": "Directv Colombia Ltda., con NIT 805.006.014-0",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": "805.006.014-0",
+     "cita": "NIT 805.006.014-0",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "2626/2013",
+     "cita": "Resolución N° 2626 de 2013",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "contados desde el momento en que se efectúe el pago de la contraprestación económica por el derecho al uso del espectro asignado, de que trata el numeral 1 del artículo sexto de la presente resolución, y se apruebe la garantía de cumplimiento.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "El término de duración del permiso será de diez (10) años",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "2.500 MHz a 2.690 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "TDD",
+       "cita": "rango de frecuencias 2.560 MHz a 2.615 MHz y de 2.675 MHz a 2.690 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "2560.0",
+       "cita": "2.560 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "2615.0",
+       "cita": "2.615 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": "70.0",
+       "cita": "permiso para el acceso, uso y explotación de 70 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "operación y prestación del servicio móvil terrestre",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "territorios_incluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "2.500 MHz a 2.690 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "TDD",
+       "cita": "rango de frecuencias 2.560 MHz a 2.615 MHz y de 2.675 MHz a 2.690 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "2675.0",
+       "cita": "2.675 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "2690.0",
+       "cita": "2.690 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": "70.0",
+       "cita": "permiso para el acceso, uso y explotación de 70 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "operación y prestación del servicio móvil terrestre",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "territorios_incluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2626",
+    "anio": "2013",
+    "relacion": "resuelve recurso contra",
+    "cita": "interpuso recurso de reposición a la Resolución 2626 de 2013",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "mediante Resolución 449 de 2013, el Ministerio de TIC estableció los requisitos y el procedimiento para otorgar permisos",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Las cabeceras municipales en que DirecTV Colombia LTDA deberá cumplir con la condición de despliegue de red serán las siguientes",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Las cabeceras municipales en que DirecTV Colombia LTDA deberá cumplir con la condición de despliegue de red",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Poner en operación el servicio en 58 cabeceras municipales específicas, con un cronograma de cumplimiento anualizado del 20% al 80% y finalización al quinto año.",
+     "cita": "deberá demostrar que tiene red de acceso instalada con tecnologías que cumplan con las condiciones de servicio exigidas en este artículo y poner en operación el servicio antes del quinto año",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "58.0",
+     "cita": "Municipio [Tabla de 1 a 58]",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "cabeceras municipales",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "antes del quinto año, contado a partir de la ejecutoria de la presente Resolución",
+     "cita": "poner en operación el servicio antes del quinto año, contado a partir de la ejecutoria de la presente Resolución",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición contra la Resolución 2626 de 2013 de DIRECTV. Clarifica que el plazo de 10 años inicia con el pago y la garantía. Modifica el listado de 58 cabeceras municipales de despliegue de red (sustituyendo Ciénaga por Yumbo).",
+  "dudas": [
+   "La fecha de ejecutoria no está presente en este documento.",
+   "El valor exacto de la contraprestación no se menciona en este acto, solo se cita el mecanismo de inicio del plazo."
+  ]
+ }
+}

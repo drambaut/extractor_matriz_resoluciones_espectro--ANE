@@ -1,0 +1,187 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20030203 Concesion 008 - TIGO Anexo 6.pdf",
+ "nombre_archivo": "20030203 Concesion 008 - TIGO Anexo 6.pdf",
+ "md5": "46eccbee6375f69331035d78d19eb63b",
+ "paginas": 18,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:45:08",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 37.6,
+  "tokens_entrada": 23812,
+  "tokens_salida": 1400,
+  "tokens_razonamiento": 4135,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "fecha_acto": {
+   "valor": null,
+   "cita": "año dos mil dos (2002).",
+   "pagina": 18,
+   "ubicacion": "cláusula 17.1"
+  },
+  "titulo_acto": {
+   "valor": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A. Anexo No. 6",
+   "cita": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A. Anexo No. 6",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Anexo No. 6 Formulario Único de Recaudo",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "ANEXO No. 7 DEL CONTRATO DE CONCESION CONTRATO DE FIDUCIA MERCANTIL IRREVOCABLE DE ADMINISTRACIÓN, INVERSIÓN Y PAGOS DEL VALOR POR TIEMPO",
+   "pagina": 4,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A.",
+     "cita": "MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "002",
+    "anio": "2002",
+    "relacion": "citado",
+    "cita": "licitación pública No. 002 de 2002 que abrió el Ministerio de Comunicaciones",
+    "pagina": 6
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El documento contiene los Anexos 6 (Formulario Único de Recaudo) y 7 (Minuta del Contrato de Fiducia Mercantil Irrevocable) del Contrato de Concesión PCS de Colombia Móvil S.A. Los formatos corresponden a modelos proforma sin diligenciar valores numéricos en COP/USD, fechas exactas de firma ni especificaciones de frecuencias radioeléctricas.",
+  "dudas": [
+   "El documento contiene minutas y formatos de anexos (Anexos 6 y 7) sin número de contrato específico ni datos numéricos de contraprestación o vigencia diligenciados en el texto.",
+   "No se especifican rangos de frecuencia ni fechas de inicio/fin del permiso dentro del texto de los anexos."
+  ]
+ }
+}

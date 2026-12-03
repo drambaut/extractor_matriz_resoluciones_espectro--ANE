@@ -1,0 +1,338 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/AVANTEL/Resolucion 427 de 16 marzo 2014 modifica Res 2627 de 2013 Avantel.pdf",
+ "nombre_archivo": "Resolucion 427 de 16 marzo 2014 modifica Res 2627 de 2013 Avantel.pdf",
+ "md5": "086999e94b2f65f134e3f41ba8e1314f",
+ "paginas": 21,
+ "escaneado": true,
+ "procesado": "2026-11-23T15:08:14",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 41.5,
+  "tokens_entrada": 22950,
+  "tokens_salida": 3194,
+  "tokens_razonamiento": 4219,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.788,
+  "completas": [
+   1,
+   2,
+   5,
+   6,
+   7,
+   8,
+   11,
+   12,
+   14,
+   15,
+   16,
+   17
+  ],
+  "extracto": [
+   3,
+   4
+  ],
+  "omitidas": [
+   9,
+   10,
+   13,
+   18,
+   19,
+   20,
+   21
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCION NUMERO 0300427 DE 2014",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "427",
+   "cita": "Resolución N° 427 de 6 de Marzo de 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-03-06",
+   "cita": "6 MAR 2014",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución 2627 del 26 de julio de 2013 y se dictan otras disposiciones",
+   "cita": "Por la cual se modifica la Resolución 2627 del 26 de julio de 2013 y se dictan otras disposiciones",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por la cual se modifica la Resolución 2627 del 26 de julio de 2013 y se dictan otras disposiciones",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "e) Meta de la obligación de penetración de internet inalámbrico. Avantel S.A.S deberá garantizar un mínimo de sesenta y siete mil trescientas noventa y seis (67.396) nuevos usuarios del plan estructurado en cumplimiento de este artículo.",
+   "pagina": 6,
+   "ubicacion": "art. 4"
+  },
+  "fecha_efectos": {
+   "valor": "2014-03-06",
+   "cita": "ARTICULO SEXTO. - La presente resolución rige a partir de su expedición.",
+   "pagina": 7,
+   "ubicacion": "art. 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12321",
+     "cita": "Expediente: 12321",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "AVANTEL",
+     "cita": "otorgó a AVANTEL S.A.S. un permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico",
+     "pagina": 3,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "AVANTEL S.A.S.",
+     "cita": "AVANTEL S.A.S",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.016.046-1",
+     "cita": "830016046 -1",
+     "pagina": 8,
+     "ubicacion": "Aviso No. 1955-14"
+    },
+    "acto_relacionado": {
+     "valor": "2627/2013",
+     "cita": "Resolución 2627 del 26 de julio de 2013",
+     "pagina": 3,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "AWS",
+       "cita": "el uso de las frecuencias en el rango de 1.710 MHz a 1.725 MHz pareada con 2.110 MH7. a 2.125 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 2"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1.710 MHz a 1.725 MHz pareada con 2.110 MH7. a 2.125 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "1710",
+       "cita": "1.710 MHz a 1.725 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "1725",
+       "cita": "1.710 MHz a 1.725 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "2110",
+       "cita": "2.110 MH7. a 2.125 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "2125",
+       "cita": "2.110 MH7. a 2.125 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2627",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "modifica la Resolución 2627 del 26 de julio de 2013",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Resolución 449 del 11 de marzo de 2013",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "obligación de penetración de internet inalámbrico. Avantel S.A.S deberá garantizar un mínimo de sesenta y siete mil trescientas noventa y seis (67.396) nuevos usuarios del plan estructurado",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "sesenta y siete mil trescientas noventa y seis (67.396) nuevos usuarios del plan estructurado",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 2627/2013] Meta de la obligación de penetración de internet inalámbrico: garantizar un mínimo de 67.396 nuevos usuarios del plan estructurado y la disponibilidad de los equipos terminales al 31 de julio de 2014.",
+     "cita": "Avantel S.A.S deberá cumplir esta obligación garantizando la disponibilidad de los equipos terminales al treinta y uno (31) de julio de 2014.",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "67396",
+     "cita": "sesenta y siete mil trescientas noventa y seis (67.396) nuevos usuarios",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "2014-07-31",
+     "cita": "al treinta y uno (31) de julio de 2014",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "La migración de las redes del COMANDO GENERAL DE LAS FUERZAS MILITARES será asumida en forma conjunta y solidaria ... Avantel S.A.S. el 13,947%",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "redes del COMANDO GENERAL DE LAS FUERZAS MILITARES",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 2627/2013] Asumir el 13,947% de la obligación de migración de las redes del Comando General de las Fuerzas Militares de forma conjunta y solidaria.",
+     "cita": "Avantel S.A.S. el 13,947%",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 427 de 2014 modifica la Resolución 2627 de 2013 otorgada a AVANTEL S.A.S. Ajusta la distribución porcentual de los costos de migración de las Fuerzas Militares (13,947% para Avantel), autoriza el uso de soluciones temporales en zonas afectadas por emisiones de las FFMM en la banda AWS (1710-1725 / 2110-2125 MHz), reglamenta el procedimiento de liquidación tras la liberación y ajusta la meta de penetración de Internet inalámbrico a 67.396 usuarios. No altera los plazos ni el espectro total asignado.",
+  "dudas": []
+ }
+}

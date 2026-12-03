@@ -1,0 +1,270 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Recurso/Res 01699 del 09 de julio de 2021.pdf",
+ "nombre_archivo": "Res 01699 del 09 de julio de 2021.pdf",
+ "md5": "9b05f149efc30d0260baf5cf815002e6",
+ "paginas": 12,
+ "escaneado": true,
+ "procesado": "2026-11-19T16:32:59",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 18.5,
+  "tokens_entrada": 21778,
+  "tokens_salida": 2756,
+  "tokens_razonamiento": 1960,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01699 DEL 09 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01699",
+   "cita": "RESOLUCIÓN NÚMERO 01699 DEL 09 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-07-09",
+   "cita": "Dada en Bogotá, D.C., a los nueve (09) días del mes de Julio de 2021.",
+   "pagina": 9,
+   "ubicacion": "Pie de firma"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 01065 del 6 de mayo de 2021",
+   "cita": "\"Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 01065 del 6 de mayo de 2021\".",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "RESUELVE Artículo 1. Admisión del Recurso. Admitir el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 01065 del 6 de mayo de 2021.",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el artículo 1 de la Resolución No. 01065 del 6 de mayo de 2021, en el sentido de eliminar el numeral 11 y en consecuencia modificar el Anexo I de la Resolución 331 de 2020 ajustando el municipio al que pertenece la localidad de CIENAGA DE OPON",
+   "pagina": 8,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de su firmeza",
+   "pagina": 9,
+   "ubicacion": "art. 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código: 99000004",
+     "pagina": 9,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "01065/2021",
+     "cita": "en contra de la Resolución No. 01065 del 6 de mayo de 2021",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "01065",
+    "anio": "2021",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución No. 01065 del 6 de mayo de 2021",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000331",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "modificar el Anexo I de la Resolución 331 de 2020 ajustando el municipio al que pertenece la localidad de CIENAGA DE OPON",
+    "pagina": 8
+   },
+   {
+    "numero_acto": "000825",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "resuelto a través de la Resolución 000825 del 11 de mayo de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "001198",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "Mediante la Resolución 001198 del 08 de julio de 2020, MinTIC modificó el Anexo I de la Resolución 000331 de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "002020",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "posteriormente el MinTIC expidió la Resolución 2020 del 2 de octubre de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "002683",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "resuelto por este Ministerio a través de la Resolución 02683 del 18 de diciembre de 2020",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "002438",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "expidió la Resolución 002438 del 27 de noviembre de 2020",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ajustando el municipio al que pertenece la localidad de CIENAGA DE OPON de conformidad con las razones expuestas en la parte considerativa",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad Ciénaga de Opon - Barrancabermeja - Santander",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ajuste geográfico de la localidad Ciénaga de Opon (Código 2156) asignada en Año 4, corrigiendo el municipio a Barrancabermeja, Santander (Lat: 6.9057, Long: -73.9019).",
+     "cita": "CIENAGA DE OPON BARRANCABERMEJA SANTANDER -73,9019 6,9057 Año 4 2156",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Localidad Ciénaga de Opon - Barrancabermeja - Santander",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad Ciénaga de Opon",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 4",
+     "cita": "Tiempo Años Año 4",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición de COMCEL contra la Res. 01065/2021. Modifica la resolución recurrida para revertir el cambio de la localidad Ciénaga de Opon, aclarando que pertenece al municipio de Barrancabermeja. Niega las pretensiones de mantener las localidades Boca de Tanando Yuto y El Mango, y rechaza la solicitud de ampliar plazos de ejecución de obligaciones.",
+  "dudas": [
+   "La fecha de ejecutoria no consta en el documento.",
+   "El acto rige a partir de la firmeza, pero no se indica una fecha efectiva fija."
+  ]
+ }
+}

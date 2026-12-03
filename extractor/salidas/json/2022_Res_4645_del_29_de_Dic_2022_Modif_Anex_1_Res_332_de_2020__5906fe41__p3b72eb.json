@@ -1,0 +1,374 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 332/2022 Res 4645 del 29 de Dic 2022 Modif Anex 1 Res 332 de 2020.pdf",
+ "nombre_archivo": "2022 Res 4645 del 29 de Dic 2022 Modif Anex 1 Res 332 de 2020.pdf",
+ "md5": "5906fe41ecfd0583dd43761d8c8d0b19",
+ "paginas": 6,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:00:16",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 413.8,
+  "tokens_entrada": 14284,
+  "tokens_salida": 3621,
+  "tokens_razonamiento": 2305,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 04645 DEL 29 DE DICIEMBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "04645",
+   "cita": "RESOLUCIÓN NÚMERO 04645 DEL 29 DE DICIEMBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-12-29",
+   "cita": "29 DE DICIEMBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo I de la Resolución 332 del 20 de febrero de 2020",
+   "cita": "“Por la cual se modifica el Anexo I de la Resolución 332 del 20 de febrero de 2020”",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 4,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000001",
+     "cita": "Expediente: 99000001",
+     "pagina": 4,
+     "ubicacion": "Firma"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "1.1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "sociedad COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "1.1"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "identificada con NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "1.1"
+    },
+    "acto_relacionado": {
+     "valor": "332/2020",
+     "cita": "mediante la Resolución 332 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones (en adelante el Ministerio), otorgó a la sociedad COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "1.1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años.",
+     "pagina": 1,
+     "ubicacion": "1.1"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "en el rango de frecuencias 703 MHz a 713 MHz pareado con 758 MHz a 768 MHz",
+       "pagina": 1,
+       "ubicacion": "1.1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 1,
+       "ubicacion": "1.1"
+      },
+      "inferior_1_mhz": {
+       "valor": "703",
+       "cita": "703 MHz",
+       "pagina": 1,
+       "ubicacion": "1.1"
+      },
+      "superior_1_mhz": {
+       "valor": "713",
+       "cita": "713 MHz",
+       "pagina": 1,
+       "ubicacion": "1.1"
+      },
+      "inferior_2_mhz": {
+       "valor": "758",
+       "cita": "758 MHz",
+       "pagina": 1,
+       "ubicacion": "1.1"
+      },
+      "superior_2_mhz": {
+       "valor": "768",
+       "cita": "768 MHz",
+       "pagina": 1,
+       "ubicacion": "1.1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "un (1) bloque de veinte (20) MHz",
+       "pagina": 1,
+       "ubicacion": "1.1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "332",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Anexo IV de la Resolución 3078 de 2019",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "333",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "artículo 4 de la Resolución 333 de 2020.",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 861 (El Cedro): ... será reemplazada por la siguiente localidad: ... MAYASQUER",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Sustitución de localidad 861 (El Cedro) por 3722 (Mayasquer, Cumbal, Nariño) correspondiente al año 3.",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: ... 3722 MAYASQUER CUMBAL NARIÑO",
+     "pagina": 3,
+     "ubicacion": "art. 1.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades: 1. Localidad 861",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "2023-07-02",
+     "cita": "02/07/2023",
+     "pagina": 3,
+     "ubicacion": "art. 1.1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 2188 (Purace El Voga): ... será reemplazada por la siguiente localidad: ... JUNIN",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Sustitución de localidad 2188 (Purace El Voga) por 3723 (Junín, El Peñón, Santander) correspondiente al año 4.",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: ... 3723 JUNIN EL PEÑÓN SANTANDER",
+     "pagina": 3,
+     "ubicacion": "art. 1.2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "2. Localidad 2188",
+     "pagina": 3,
+     "ubicacion": "art. 1.2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 4",
+     "cita": "Año 4",
+     "pagina": 3,
+     "ubicacion": "art. 1.2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 1537 (Cabildo Indígena Dominico): ... será reemplazada por la siguiente localidad: ... TRAPAL",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Sustitución de localidad 1537 (Cabildo Indígena Dominico) por 3724 (Trapal, Bolívar, Santander) correspondiente al año 5.",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: ... 3724 TRAPAL BOLÍVAR SANTANDER",
+     "pagina": 3,
+     "ubicacion": "art. 1.3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "3. Localidad 1537",
+     "pagina": 3,
+     "ubicacion": "art. 1.3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 5",
+     "cita": "Año 5",
+     "pagina": 3,
+     "ubicacion": "art. 1.3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica el Anexo I de la Resolución 332 de 2020 para TIGO (Colombia Móvil). Autoriza la sustitución de tres localidades de cobertura obligatoria (El Cedro, Purace El Voga y Cabildo Indígena Dominico) que no existen en las jurisdicciones certificadas, por Mayasquer, Junín y Trapal respectivamente. No altera plazos generales ni frecuencias, pero fija fecha límite específica para la localidad 3722.",
+  "dudas": [
+   "No se encontró constancia de firmeza para determinar la fecha de ejecutoria.",
+   "El plazo de cumplimiento de las nuevas localidades 3723 y 3724 se define por el año de despliegue original (4 y 5) sin dar fecha exacta."
+  ]
+ }
+}

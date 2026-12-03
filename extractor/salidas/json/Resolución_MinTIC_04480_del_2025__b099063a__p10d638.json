@@ -1,0 +1,225 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/04_CES_2025/Resolución MinTIC 04480 del 2025.pdf",
+ "nombre_archivo": "Resolución MinTIC 04480 del 2025.pdf",
+ "md5": "b099063a20f93c7c6698329f2d25f0a7",
+ "paginas": 24,
+ "escaneado": false,
+ "procesado": "2026-10-20T09:10:27",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.7-flash",
+  "segundos": 199.3,
+  "tokens_entrada": 32457,
+  "tokens_salida": 2941,
+  "tokens_razonamiento": 633,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 04480 DEL 24 DE OCTUBRE DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "04480",
+   "cita": "RESOLUCIÓN NÚMERO 04480 DEL 24 DE OCTUBRE DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2025-10-24",
+   "cita": "Dada en Bogotá, D. C., a los veinticuatro (24) días del mes de octubre de 2025.",
+   "pagina": 21,
+   "ubicacion": "art. 8"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve la solicitud de autorización de cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP mediante Resolución MinTIC 1226 del 20 de mayo de 2019 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+   "cita": "Por la cual se resuelve la solicitud de autorización de cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP mediante Resolución MinTIC 1226 del 20 de mayo de 2019 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Cede",
+   "cita": "AUTORIZAR la CESIÓN del permiso para el acceso, uso y explotación de un bloque de 10 MHz de espectro radioeléctrico para la operación de servicios de radiocomunicaciones móviles terrestres en el territorio nacional",
+   "pagina": 19,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Titular",
+   "cita": "AUTORIZAR la CESIÓN del permiso para el acceso, uso y explotación de un bloque de 10 MHz de espectro radioeléctrico para la operación de servicios de radiocomunicaciones móviles terrestres en el territorio nacional y en el rango de frecuencias de 1885 MHz a 1890 MHz pareado con 1965 MHz a 1970 MHz",
+   "pagina": 19,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28986 del 09/10/2025",
+   "cita": "Cuadro de Características Técnicas de la Red (CCTR) número 28986 del 9 de octubre de 2025, elaborado por la Agencia Nacional del Espectro (ANE)",
+   "pagina": 20,
+   "ubicacion": "art. 1, parágrafo"
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12337",
+     "cita": "expediente con código 12337",
+     "pagina": 19,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "UT TIGO-MOVISTAR",
+     "cita": "a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+     "pagina": 19,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+     "cita": "a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES",
+     "pagina": 19,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "901.844.241-9",
+     "cita": "UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES identificada con NIT 901.844.241-9",
+     "pagina": 19,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "1226/2019",
+     "cita": "mediante la Resolución MinTIC 1226 del 20 de mayo de 2019, modificada por las Resoluciones MinTIC 1934 del 5 de agosto de 2019, 3224 del 9 de diciembre de 2019 y 3521 del 17 de septiembre de 2024",
+     "pagina": 19,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2029-05-20",
+     "cita": "desde la firmeza de la presente Resolución y hasta el 20 de mayo de 2029 (inclusive)",
+     "pagina": 19,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "hasta el 20 de mayo de 2029",
+     "cita": "desde la firmeza de la presente Resolución y hasta el 20 de mayo de 2029 (inclusive)",
+     "pagina": 19,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "La implementación tendrá lugar a nivel nacional sobre las radio-bases que cuenten con equipos soportando la banda 1900 MHz con tecnología 3G.",
+       "pagina": 13,
+       "ubicacion": "numeral 2.1.9"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "rango de frecuencias de 1885 MHz a 1890 MHz pareado con 1965 MHz a 1970 MHz",
+       "pagina": 19,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1885",
+       "cita": "rango de frecuencias de 1885 MHz a 1890 MHz pareado con 1965 MHz a 1970 MHz",
+       "pagina": 19,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1890",
+       "cita": "rango de frecuencias de 1885 MHz a 1890 MHz pareado con 1965 MHz a 1970 MHz",
+       "pagina": 19,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1965",
+       "cita": "rango de frecuencias de 1885 MHz a 1890 MHz pareado con 1965 MHz a 1970 MHz",
+       "pagina": 19,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1970",
+       "cita": "rango de frecuencias de 1885 MHz a 1890 MHz pareado con 1965 MHz a 1970 MHz",
+       "pagina": 19,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "bloque de 10 MHz de espectro radioeléctrico para la operación de servicios de radiocomunicaciones móviles terrestres en el territorio nacional y en el rango de frecuencias de 1885 MHz a 1890 MHz pareado con 1965 MHz a 1970 MHz",
+       "pagina": 19,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1226",
+    "anio": "2019",
+    "relacion": "cede permiso otorgado por",
+    "cita": "AUTORIZAR la CESIÓN del permiso para el acceso, uso y explotación de un bloque de 10 MHz de espectro radioeléctrico (...) otorgado a COLOMBIA MÓVIL S.A. ESP identificada con NIT 830.114.921-1 mediante la Resolución MinTIC 1226 del 20 de mayo de 2019",
+    "pagina": 19
+   },
+   {
+    "numero_acto": "1934",
+    "anio": "2019",
+    "relacion": "modifica",
+    "cita": "modificada por las Resoluciones MinTIC 1934 del 5 de agosto de 2019",
+    "pagina": 19
+   },
+   {
+    "numero_acto": "3224",
+    "anio": "2019",
+    "relacion": "modifica",
+    "cita": "3224 del 9 de diciembre de 2019",
+    "pagina": 19
+   },
+   {
+    "numero_acto": "3521",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "y 3521 del 17 de septiembre de 2024, expediente con código 12337",
+    "pagina": 19
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto autoriza la cesión total del permiso de 10 MHz en la banda de 1900 MHz (1885-1890 MHz / 1965-1970 MHz, exp. 12337) de Colombia Móvil S.A. ESP a favor de la Unión Temporal Colombia Móvil – Colombia Telecomunicaciones, desde su ejecutoria y hasta el 20 de mayo de 2029. Niega la solicitud de aplicar la metodología de indexación de la Resolución 3227 de 2023 y el acogimiento inmediato a la Resolución 4121 de 2023 sobre garantías. No se fijan nuevos valores económicos ni obligaciones de hacer en este acto; la constancia de ejecutoria se encuentra pendiente.",
+  "dudas": []
+ }
+}

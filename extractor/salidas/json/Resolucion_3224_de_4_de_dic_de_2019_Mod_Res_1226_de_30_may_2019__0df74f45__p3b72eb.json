@@ -1,0 +1,267 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/TIGO/Resolucion 3224 de 4 de dic de 2019 Mod Res_1226 de 30 may 2019.pdf",
+ "nombre_archivo": "Resolucion 3224 de 4 de dic de 2019 Mod Res_1226 de 30 may 2019.pdf",
+ "md5": "0df74f452ec6ebeb9f8852602e5275d9",
+ "paginas": 43,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:37:35",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 17.4,
+  "tokens_entrada": 22596,
+  "tokens_salida": 2327,
+  "tokens_razonamiento": 1885,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.416,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   7,
+   8,
+   9,
+   10,
+   13,
+   14,
+   15,
+   16,
+   17,
+   21,
+   29,
+   39,
+   43
+  ],
+  "extracto": [],
+  "omitidas": [
+   5,
+   6,
+   11,
+   12,
+   18,
+   19,
+   20,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   40,
+   41,
+   42
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 003224",
+   "pagina": 2,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "03224",
+   "cita": "003224",
+   "pagina": 2,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-12-09",
+   "cita": "9 DIC 2019",
+   "pagina": 2,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el articulo 2 de la Resolución 1226 del 20 de mayo de 2019",
+   "cita": "Por la cual se modifica el articulo 2 de la Resolución 1226 del 20 de mayo de 2019",
+   "pagina": 2,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "modifica el articulo 2 de la Resolución 1226 del 20 de mayo de 2019",
+   "pagina": 2,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "establecer las condiciones de pago de la contraprestación económica, en caso de que el titular del permiso opte por pagar el total del porcentaje a que se refiere dicho numeral en dinero y no mediante obligaciones de hacer.",
+   "pagina": 2,
+   "ubicacion": "Considerando"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de su firmeza",
+   "pagina": 3,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12337",
+     "cita": "Expediente: 12337",
+     "pagina": 1,
+     "ubicacion": "Notificación"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 2,
+     "ubicacion": "Considerando"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MOVIL SA ESP",
+     "cita": "Nombre : COLOMBIA MOVIL SA ESP",
+     "pagina": 7,
+     "ubicacion": "Cámara de Comercio"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "N.I.T. : 830114921-1",
+     "pagina": 7,
+     "ubicacion": "Cámara de Comercio"
+    },
+    "acto_relacionado": {
+     "valor": "1226/2019",
+     "cita": "Resolución 1226 del 20 de mayo de 2019",
+     "pagina": 2,
+     "ubicacion": "Considerando"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "renovó por diez (10) años el permiso de uso del espectro radioeléctrico",
+     "pagina": 2,
+     "ubicacion": "Considerando"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1226",
+    "anio": "2019",
+    "relacion": "modifica",
+    "cita": "se modifica el articulo 2 de la Resolución 1226 del 20 de mayo de 2019",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "443",
+    "anio": "2010",
+    "relacion": "permiso original",
+    "cita": "Resolución 443 del 16 de abril de 2010",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "condiciones de pago de la contraprestación económica",
+     "pagina": 2,
+     "ubicacion": "Considerando"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "opte por pagar en dinero el 30 % de la contraprestación económica",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "En caso de que el operador opte por pagar en dinero el 30% de la contraprestación (opción alternativa a las obligaciones de hacer), el valor se fija en USD $20.084.940, pagaderos en 6 cuotas mensuales del 5% del valor total de la contraprestación.",
+     "cita": "el valor a pagar correspondiente se fija en la suma de VEINTE MILLONES OCHENTA Y CUATRO MIL NOVECIENTOS CUARENTA DOLARES AMERICANOS (USD $20.084.940) que será pagada a favor del Fondo Único de Tecnologías de la Información y las Comunicaciones en seis (6) cuotas",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "20084940",
+     "cita": "VEINTE MILLONES OCHENTA Y CUATRO MIL NOVECIENTOS CUARENTA DOLARES AMERICANOS (USD $20.084.940)",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "DOLARES AMERICANOS (USD $)",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Cuotas el 31 de enero, 28 de febrero, 31 de marzo, 30 de abril, 29 de mayo y 30 de junio de 2020.",
+     "cita": "1) Un primer pago... el 31 de enero de 2020... 6) Un sexto pago... el 30 de junio de 2020.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "debe realizar los pagos antes mencionados en pesos colombianos, aplicando como parámetro de indexación los Títulos de Tesoreria TES Clase B, a largo plazo, a partir del 21 de mayo de 2019... calculado teniendo en cuenta la TRM vigente para el 21 de mayo de 2019",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica la Resolución 1226/2019 para establecer un esquema de pago en dinero (USD $20.084.940) en caso de que TIGO decida no ejecutar el 30% de la contraprestación mediante obligaciones de hacer. Define un cronograma de 6 cuotas mensuales entre enero y junio de 2020, indexadas con TES Clase B y convertidas a COP según la TRM del 21 de mayo de 2019. No modifica frecuencias ni plazos del permiso renovado.",
+  "dudas": [
+   "No se registra un valor total en COP de la contraprestación en este acto, ya que depende de una TRM e indexación futura para cada pago.",
+   "El acto rige desde la firmeza, pero no se adjunta constancia de la misma."
+  ]
+ }
+}

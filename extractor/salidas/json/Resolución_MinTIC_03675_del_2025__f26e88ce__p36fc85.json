@@ -1,0 +1,296 @@
+{
+ "archivo": "../Datos/10_2024_2025_Otros/06_DEV_2025/Resolución MinTIC 03675 del 2025.pdf",
+ "nombre_archivo": "Resolución MinTIC 03675 del 2025.pdf",
+ "md5": "f26e88ce1a71a2a3c081f4826e99ae01",
+ "paginas": 13,
+ "escaneado": false,
+ "procesado": "2026-10-19T15:17:56",
+ "version_instrucciones": "36fc85",
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 119.4,
+  "tokens_entrada": 18029,
+  "tokens_salida": 3899,
+  "tokens_razonamiento": 5718,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 03675 DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "03675",
+   "cita": "RESOLUCIÓN NÚMERO 03675 DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2025-09-09",
+   "cita": "Dada en Bogotá, D. C., a los nueve (9) días del mes de septiembre de 2025.",
+   "pagina": 9,
+   "ubicacion": "art. 5"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se autoriza una devolución de espectro radioeléctrico en la banda de 850 MHz y se modifica el artículo 1 de la Resolución MinTIC 2657 del 22 de julio de 2024",
+   "cita": "Por la cual se autoriza una devolución de espectro radioeléctrico en la banda de 850 MHz y se modifica el \nartículo 1 de la Resolución MinTIC 2657 del 22 de julio de 2024",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Devuelve",
+   "cita": "Autorizar a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC identificada con NIT 830.122.566-1, a partir del 10 de septiembre de 2025, la devolución de los veinticinco (25) MHz de la banda de 850 MHz",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Frecuencias",
+   "cita": "Autorizar a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC identificada con NIT 830.122.566-1, a partir del 10 de septiembre de 2025, la devolución de los veinticinco (25) MHz de la banda de 850 MHz en los rangos de frecuencia de 836,5 MHz a 849 MHz y de 881,5 MHz a 894 MHz",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "expediente": {
+   "valor": "99000011",
+   "cita": "Expediente: 99000011",
+   "pagina": 9,
+   "ubicacion": "notificación"
+  },
+  "operador": {
+   "valor": "MOVISTAR",
+   "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC (en adelante, TELEFÓNICA MOVISTAR)",
+   "pagina": 8,
+   "ubicacion": "art. 2"
+  },
+  "razon_social": {
+   "valor": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+   "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC identificada \ncon NIT 830.122.566-1",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "nit": {
+   "valor": "830.122.566-1",
+   "cita": "NIT 830.122.566-1",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "fecha_ejecutoria": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28914 del 27/08/2025",
+   "cita": "Cuadro de Características Técnicas de la Red (CCTR) con el número 28914 de fecha 27 de agosto de 2025",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "inicio_permiso": {
+   "valor": "2024-03-29",
+   "cita": "que se contarán desde el 29 de marzo de 2024 hasta el 28 de septiembre de 2025.",
+   "pagina": 8,
+   "ubicacion": "art. 2"
+  },
+  "fin_permiso": {
+   "valor": "2025-09-28",
+   "cita": "que se contarán desde el 29 de marzo de 2024 hasta el 28 de septiembre de 2025.",
+   "pagina": 8,
+   "ubicacion": "art. 2"
+  },
+  "duracion_permiso": {
+   "valor": "dieciocho (18) meses",
+   "cita": "por el término de dieciocho (18) meses, que se contarán desde el 29 de marzo de 2024 hasta el 28 de septiembre de 2025.",
+   "pagina": 8,
+   "ubicacion": "art. 2"
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "actos_relacionados": [
+   {
+    "numero_acto": "2657",
+    "anio": "2024",
+    "relacion": "modifica",
+    "afectado_directamente": true,
+    "cita": "se modifica el artículo 1 de la Resolución MinTIC 2657 del 22 de julio de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "597",
+    "anio": "2014",
+    "relacion": "permiso original",
+    "afectado_directamente": false,
+    "cita": "mediante Resolución MinTIC 597 del 27 de marzo de 2014 incluidas sus modificaciones",
+    "pagina": 8
+   },
+   {
+    "numero_acto": "5297",
+    "anio": "2024",
+    "relacion": "modifica",
+    "afectado_directamente": false,
+    "cita": "Mediante Resolución MinTIC 5297 del 20 de diciembre de 2024 este Ministerio autorizó a TELEFÓNICA una reorganización en la banda de 1900 MHz.",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1921",
+    "anio": "2025",
+    "relacion": "modifica",
+    "afectado_directamente": false,
+    "cita": "a través de la Resolución MinTIC 1921 del 7 de mayo de 2025, el Ministerio resolvió una solicitud de modificación de las condiciones para el cumplimiento de obligaciones de actualización tecnológica",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "3016",
+    "anio": "2025",
+    "relacion": "cede",
+    "afectado_directamente": false,
+    "cita": "mediante Resolución MinTIC 3016 del 23 de julio de 2025, este Ministerio autorizó la cesión parcial de un bloque cinco (5) MHz en la banda de 1900 MHz",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1336",
+    "anio": "2025",
+    "relacion": "citado",
+    "afectado_directamente": false,
+    "cita": "TELEFÓNICA presentó solicitud de facilidad de pago otorgada mediante la Resolución MinTIC 1336 del 31 de marzo del 2025",
+    "pagina": 3
+   }
+  ],
+  "segmentos": [
+   {
+    "situacion": "devuelto",
+    "banda": {
+     "valor": "850 MHz",
+     "cita": "la devolución de los veinticinco (25) MHz de la banda de 850 MHz",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "duplexacion": {
+     "valor": "FDD",
+     "cita": "en los rangos de frecuencia de 836,5 MHz a 849 MHz pareado con 881,5 MHz a 894 MHz",
+     "pagina": 7,
+     "ubicacion": "considerandos"
+    },
+    "inferior_1_mhz": {
+     "valor": "836.5",
+     "cita": "en los rangos de frecuencia de 836,5 MHz a 849 MHz y de 881,5 MHz a 894 MHz",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "superior_1_mhz": {
+     "valor": "849",
+     "cita": "en los rangos de frecuencia de 836,5 MHz a 849 MHz y de 881,5 MHz a 894 MHz",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "inferior_2_mhz": {
+     "valor": "881.5",
+     "cita": "en los rangos de frecuencia de 836,5 MHz a 849 MHz y de 881,5 MHz a 894 MHz",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "superior_2_mhz": {
+     "valor": "894",
+     "cita": "en los rangos de frecuencia de 836,5 MHz a 849 MHz y de 881,5 MHz a 894 MHz",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "mhz_declarados": {
+     "valor": "25",
+     "cita": "devolución de los veinticinco (25) MHz de la banda de 850 MHz",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    }
+   },
+   {
+    "situacion": "vigente_tras_acto",
+    "banda": {
+     "valor": "1900 MHz",
+     "cita": "bloque de 10 MHz de espectro radioeléctrico para la operación de servicios de radiocomunicaciones móviles terrestres en el territorio nacional y en el rango de frecuencias de 1870 MHz a 1875 MHz pareado con 1950 MHz a 1955 MHz.",
+     "pagina": 7,
+     "ubicacion": "considerandos"
+    },
+    "duplexacion": {
+     "valor": "FDD",
+     "cita": "en el rango de frecuencias de 1870 MHz a 1875 MHz pareado con 1950 MHz a 1955 MHz.",
+     "pagina": 7,
+     "ubicacion": "considerandos"
+    },
+    "inferior_1_mhz": {
+     "valor": "1870",
+     "cita": "de 10 MHz en las bandas de frecuencia de 1870 MHz a 1875 MHz y de 1950 MHz a 1955 MHz",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "superior_1_mhz": {
+     "valor": "1875",
+     "cita": "de 10 MHz en las bandas de frecuencia de 1870 MHz a 1875 MHz y de 1950 MHz a 1955 MHz",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "inferior_2_mhz": {
+     "valor": "1950",
+     "cita": "de 10 MHz en las bandas de frecuencia de 1870 MHz a 1875 MHz y de 1950 MHz a 1955 MHz",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "superior_2_mhz": {
+     "valor": "1955",
+     "cita": "de 10 MHz en las bandas de frecuencia de 1870 MHz a 1875 MHz y de 1950 MHz a 1955 MHz",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "mhz_declarados": {
+     "valor": "10",
+     "cita": "de 10 MHz en las bandas de frecuencia de 1870 MHz a 1875 MHz y de 1950 MHz a 1955 MHz",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "inicio_permiso": {
+     "valor": "2024-03-29",
+     "cita": "que se contarán desde el 29 de marzo de 2024 hasta el 28 de septiembre de 2025.",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "fin_permiso": {
+     "valor": "2025-09-28",
+     "cita": "que se contarán desde el 29 de marzo de 2024 hasta el 28 de septiembre de 2025.",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    }
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Mediante la Resolución 03675 de 2025, el MinTIC autoriza a Colombia Telecomunicaciones S.A. ESP BIC la devolución de 25 MHz FDD en la banda de 850 MHz (836.5-849 / 881.5-894 MHz) a partir del 10 de septiembre de 2025, en cumplimiento de condicionamientos de la SIC. En consecuencia, se modifica el artículo 1 de la Resolución 2657 de 2024 para reflejar que únicamente le quedan asignados 10 MHz FDD en 1900 MHz (1870-1875 / 1950-1955 MHz) hasta el 28 de septiembre de 2025. El acto ordena el ajuste de las pólizas de garantía y aclara que las obligaciones pecuniarias y de actualización tecnológica asociadas a la Resolución 2657 permanecen vigentes y son exigibles de forma solidaria con la UT Colombia Móvil - Colombia Telecomunicaciones.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,425 @@
+{
+ "archivo": "../Datos/04_2010_2011_Otros/01_ASIGDIR_2011/TIGO/2020 Res 822 del 11 de Mayo del 2020 Modif Res 793 de 2019.pdf",
+ "nombre_archivo": "2020 Res 822 del 11 de Mayo del 2020 Modif Res 793 de 2019.pdf",
+ "md5": "24f9f5d9b27c5020ecebff1715c68674",
+ "paginas": 4,
+ "escaneado": true,
+ "procesado": "2026-11-24T11:02:03",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 170.4,
+  "tokens_entrada": 14350,
+  "tokens_salida": 4038,
+  "tokens_razonamiento": 1727,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000822 DE 11 DE MAYO DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000822",
+   "cita": "RESOLUCIÓN NÚMERO 000822",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-05-11",
+   "cita": "11 DE MAYO DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución 793 del 9 de abril de 2019",
+   "cita": "\"Por la cual se modifica la Resolución 793 del 9 de abril de 2019\"",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el artículo 1 de la Resolución 793 del 9 de abril de 2019, en el sentido de ampliar el plazo",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ampliar el plazo para que COLOMBIA MÓVIL S.A. ESP cumpla con la instalación de la infraestructura necesaria para la expansión de cobertura de la red móvil",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2020-05-11",
+   "cita": "La presente Resolución rige a partir de la fecha de su expedición.",
+   "pagina": 4,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12301",
+     "cita": "Expediente con Código 12301",
+     "pagina": 4,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "793/2019",
+     "cita": "Resolución 793 del 4 de abril de 2019",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "793",
+    "anio": "2019",
+    "relacion": "modifica",
+    "cita": "Modificar el artículo 1 de la Resolución 793 del 9 de abril de 2019",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "3509",
+    "anio": "2017",
+    "relacion": "citado",
+    "cita": "Resolución 3509 del 29 de diciembre de 2017, se definieron unas localidades para que COLOMBIA MÓVIL S.A. E.S.P., proceda con la instalación de infraestructura",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "en virtud de lo establecido en las Resoluciones 1157 y 2106 de 2011.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2106",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "en virtud de lo establecido en las Resoluciones 1157 y 2106 de 2011.",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "instalación de la infraestructura necesaria para la expansión de cobertura de la red móvil",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad Vereda El Papayal Municipio Villamaría Departamento Caldas",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 793/2019] Instalación de infraestructura para expansión de cobertura de red móvil en Vereda El Papayal, Villamaría, Caldas.",
+     "cita": "Vereda El Papayal Villamaría Caldas Septiembre 15 de 2020",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Vereda El Papayal",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Septiembre 15 de 2020",
+     "cita": "Septiembre 15 de 2020",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "instalación de la infraestructura necesaria para la expansión de cobertura de la red móvil",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad Vereda Valles Municipio Villamaría Departamento Caldas",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 793/2019] Instalación de infraestructura para expansión de cobertura de red móvil en Vereda Valles, Villamaría, Caldas.",
+     "cita": "Vereda Valles Villamaría Caldas Septiembre 15 de 2020",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Vereda Valles",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Septiembre 15 de 2020",
+     "cita": "Septiembre 15 de 2020",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "instalación de la infraestructura necesaria para la expansión de cobertura de la red móvil",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad Santo Domingo Municipio Villamaría Departamento Caldas",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 793/2019] Instalación de infraestructura para expansión de cobertura de red móvil en Santo Domingo, Villamaría, Caldas.",
+     "cita": "Santo Domingo Villamaría Caldas Septiembre 15 de 2020",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Santo Domingo",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Septiembre 15 de 2020",
+     "cita": "Septiembre 15 de 2020",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "instalación de la infraestructura necesaria para la expansión de cobertura de la red móvil",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad Vereda Potosí Municipio Villamaría Departamento Caldas",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 793/2019] Instalación de infraestructura para expansión de cobertura de red móvil en Vereda Potosí, Villamaría, Caldas.",
+     "cita": "Vereda Potosí Villamaría Caldas Septiembre 15 de 2020",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Vereda Potosí",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Septiembre 15 de 2020",
+     "cita": "Septiembre 15 de 2020",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "instalación de la infraestructura necesaria para la expansión de cobertura de la red móvil",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad Santa Bárbara Municipio Pasto Departamento Nariño",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 793/2019] Instalación de infraestructura para expansión de cobertura de red móvil en Santa Bárbara, Pasto, Nariño.",
+     "cita": "Santa Bárbara Pasto Nariño Septiembre 15 de 2020",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Santa Bárbara",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Septiembre 15 de 2020",
+     "cita": "Septiembre 15 de 2020",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Amplía el plazo para el cumplimiento de obligaciones de hacer (cobertura) en 5 localidades hasta el 15 de septiembre de 2020, debido a la emergencia sanitaria por COVID-19. No modifica frecuencias ni plazos del permiso de uso de espectro.",
+  "dudas": [
+   "No se especifica el NIT del operador en el documento.",
+   "La resolución 793 de 2019 se cita como '4 de abril' en los considerandos (p.2) pero como '9 de abril' en el título y art. 1."
+  ]
+ }
+}

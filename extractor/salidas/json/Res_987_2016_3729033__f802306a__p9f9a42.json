@@ -1,0 +1,236 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_987_2016_3729033.pdf",
+ "nombre_archivo": "Res_987_2016_3729033.pdf",
+ "md5": "f802306a7f991c87b30c4ab8936d8f83",
+ "paginas": 69,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:56:46",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 20.6,
+  "tokens_entrada": 47375,
+  "tokens_salida": 1412,
+  "tokens_razonamiento": 2470,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.52,
+  "completas": [
+   1,
+   2,
+   68,
+   69
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO \"\" 00CC987 DE 2016",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000987",
+   "cita": "RESOLUCIÓN NÚMERO \"\" 00CC987 DE 2016",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2016-06-02",
+   "cita": "- 2 JUN 2016",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve un Recurso de reposición",
+   "cita": "\"Por la cual se resuelve un Recurso de reposición\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "\"Por la cual se resuelve un Recurso de reposición\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO PRIMERO: Confirmar íntegramente la Resolución No. 1009 de 28 de mayo de 2015, mediante la cual se sancionó a la empresa COLOMBIA TELECOMUNICACIONES S.A.E.S.P.",
+   "pagina": 69,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Código: 12300",
+     "pagina": 69,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A E.S.P.",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P",
+     "pagina": 69,
+     "ubicacion": "art. 3"
+    },
+    "nit": {
+     "valor": "830122566-1",
+     "cita": "NIT: 830122566-1",
+     "pagina": 69,
+     "ubicacion": "pie de página"
+    },
+    "acto_relacionado": {
+     "valor": "1009/2015",
+     "cita": "Resolución No. 1009 de 28 de mayo de 2015",
+     "pagina": 4,
+     "ubicacion": "considerando"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1009",
+    "anio": "2015",
+    "relacion": "resuelve recurso contra",
+    "cita": "Resolución No. 1009 de 28 de mayo de 2015",
+    "pagina": 4
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Mediante la Resolución 000987 de 2016, el MINTIC resuelve el recurso de reposición interpuesto por Colombia Telecomunicaciones S.A. E.S.P. confirmando íntegramente la Resolución 1009 de 2015, mediante la cual se sancionó al operador por incumplimientos en el reporte de información de disponibilidad de elementos de red. El acto no modifica frecuencias, plazos ni tenencia de espectro.",
+  "dudas": []
+ }
+}

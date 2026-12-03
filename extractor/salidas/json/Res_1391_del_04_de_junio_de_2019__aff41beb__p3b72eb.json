@@ -1,0 +1,186 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Recursos/Res 1391 del 04 de junio de 2019.pdf",
+ "nombre_archivo": "Res 1391 del 04 de junio de 2019.pdf",
+ "md5": "aff41bebeea87cc879419afa309ee542",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:30:50",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 22.8,
+  "tokens_entrada": 19434,
+  "tokens_salida": 1806,
+  "tokens_razonamiento": 3664,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 001391 DE 2019",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "001391",
+   "cita": "001391",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-06-04",
+   "cita": "4 JUN 2019",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se resuelve un recurso de reposición instaurado por la sociedad COMUNICACIÓN / CELULAR S.A. COMCEL S.A. en contra de la Resolución N° 174 del 05 de febrero de 2019",
+   "cita": "Por medio de la cual se resuelve un recurso de reposición instaurado por la sociedad COMUNICACIÓN / CELULAR S.A. COMCEL S.A. en contra de la Resolución N° 174 del 05 de febrero de 2019",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve un recurso de reposición instaurado por la sociedad COMUNICACIÓN / CELULAR S.A. COMCEL S.A. en contra de la Resolución N° 174 del 05 de febrero de 2019",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO 1°: DECLARAR TERMINADA la presente Actuación Administrativa de solicitud de saldo a favor interpuesta por la sociedad COMUNICACIÓN CELULAR S.A. COMCEL S.A., con NIT. 800.153.003, y en consecuencia CONFIRMAR EL ARCHIVO de la misma",
+   "pagina": 9,
+   "ubicacion": "Art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "habilitación general código 12327",
+     "pagina": 2,
+     "ubicacion": "Considerando 9"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "Considerando 11"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "COMUNICACIÓN CELULAR S.A. NIT. 800.153.993-7 COMCEL S.A.",
+     "pagina": 10,
+     "ubicacion": "Notificación personal"
+    },
+    "acto_relacionado": {
+     "valor": "174/2019",
+     "cita": "recurso de reposición instaurado por la sociedad COMUNICACIÓN / CELULAR S.A. COMCEL S.A. en contra de la Resolución N° 174 del 05 de febrero de 2019",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2019-06-18",
+     "cita": "quedando en firme el día 18 de junio de 2019, agotando así la vía gubernativa.",
+     "pagina": 11,
+     "ubicacion": "Constancia de Firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "174",
+    "anio": "2019",
+    "relacion": "resuelve recurso contra",
+    "cita": "recurso de reposición instaurado por la sociedad COMUNICACIÓN / CELULAR S.A. COMCEL S.A. en contra de la Resolución N° 174 del 05 de febrero de 2019",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2107",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "solicitud de devolución de pagos realizados en exceso en virtud del uso del espectro radioeléctrico otorgado por la Resolución 2107 de 2014",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto resuelve el recurso de reposición interpuesto por Comcel confirmando la Resolución 174 de 2019. Se mantiene el archivo de la solicitud de devolución de pagos por uso de espectro (referente a 850 y 1900 MHz de 2012-2014) al no acreditarse un saldo a favor. El permiso mantiene sus condiciones originales sin cambios técnicos ni de plazos. Firmeza acreditada el 18 de junio de 2019.",
+  "dudas": [
+   "El Artículo 1 cita el NIT 800.153.003, lo cual parece ser un error tipográfico frente al 800.153.993-7 que aparece en la notificación y considerandos."
+  ]
+ }
+}

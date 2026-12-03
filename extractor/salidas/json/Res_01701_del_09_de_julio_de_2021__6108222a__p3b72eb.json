@@ -1,0 +1,432 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Recurso/Res 01701 del 09 de julio de 2021.pdf",
+ "nombre_archivo": "Res 01701 del 09 de julio de 2021.pdf",
+ "md5": "6108222a480d73d73e63307f784129d0",
+ "paginas": 12,
+ "escaneado": true,
+ "procesado": "2026-11-19T16:33:56",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 31.6,
+  "tokens_entrada": 20729,
+  "tokens_salida": 4186,
+  "tokens_razonamiento": 4293,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01701 DEL 09 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01701",
+   "cita": "01701",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-07-09",
+   "cita": "09 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACION CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 001107 del 12 de mayo de 2021",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACION CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 001107 del 12 de mayo de 2021",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve el recurso de reposición",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "modificar el Anexo I de la Resolución 000331 de 2020, ... en el sentido de ampliar el plazo en lo concerniente a la obligación de ampliación de cobertura",
+   "pagina": 1,
+   "ubicacion": "Considerandos"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de su firmeza",
+   "pagina": 9,
+   "ubicacion": "art. 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código: 99000004",
+     "pagina": 9,
+     "ubicacion": "Final del documento"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACION CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACION CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACION CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "000331/2020",
+     "cita": "otorgó a COMUNICACIÓN CELULAR S.A. COMCEL S.A., ... permiso para el acceso, uso y explotación del espectro radioeléctrico ... mediante la Resolución 000331 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "733 MHz a 743 MHz pareado con 788 MHz a 798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "733",
+       "cita": "733",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "743",
+       "cita": "743",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "788",
+       "cita": "788",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "798",
+       "cita": "798",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "un (1) bloque de veinte (20) MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "01107",
+    "anio": "2021",
+    "relacion": "resuelve recurso contra",
+    "cita": "Admitir el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A. ... en contra de la Resolución 01107 del 12 de mayo de 2021",
+    "pagina": 7
+   },
+   {
+    "numero_acto": "01177",
+    "anio": "2021",
+    "relacion": "modifica",
+    "cita": "Modificar parcialmente el artículo 1 de la Resolución 01177 de 7 de mayo de 2021",
+    "pagina": 8
+   },
+   {
+    "numero_acto": "000331",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 000331 de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura",
+    "pagina": 8
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Anexo IV de la Resolución 003078 de 2019",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad de Caguancito (2326)",
+     "pagina": 6,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Obligación de cobertura en la localidad CAGUANCITO (HUILA)",
+     "cita": "CAGUANCITO HUILA ... Dos (2) meses y seis (6) días contados desde el 13 de mayo de 2021",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "localidad",
+     "pagina": 6,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad",
+     "pagina": 6,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "Dos (2) meses y seis (6) días contados desde el 13 de mayo de 2021",
+     "cita": "Dos (2) meses y seis (6) días contados desde el 13 de mayo de 2021",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad de El Paraíso (2545)",
+     "pagina": 6,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Obligación de cobertura en la localidad EL PARAISO (HUILA)",
+     "cita": "EL PARAISO HUILA ... Dos (2) meses y seis (6) días contados desde el 13 de mayo de 2021",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "localidad",
+     "pagina": 6,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad",
+     "pagina": 6,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "Dos (2) meses y seis (6) días contados desde el 13 de mayo de 2021",
+     "cita": "Dos (2) meses y seis (6) días contados desde el 13 de mayo de 2021",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad SANTA ROSA (2445)",
+     "pagina": 6,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Obligación de cobertura en la localidad SANTA ROSA (NARIÑO)",
+     "cita": "SANTA ROSA NARIÑO ... 6 meses contados a partir del cumplimiento del plazo de 6 meses previsto en el Decreto 105 de 16 de marzo de 2021",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "localidad",
+     "pagina": 6,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad",
+     "pagina": 6,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "6 meses contados a partir del cumplimiento del plazo de 6 meses previsto en el Decreto 105 de 16 de marzo de 2021",
+     "cita": "6 meses contados a partir del cumplimiento del plazo de 6 meses previsto en el Decreto 105 de 16 de marzo de 2021",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad Mandí (1942)",
+     "pagina": 7,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Sustitución de la localidad Caño Hondo (4429) por Mandí (1942) en Vaupés",
+     "cita": "La anterior localidad será reemplazada por la localidad Mandí ... El plazo concedido ... será de seis (6) meses contados a partir de su firmeza",
+     "pagina": 8,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "localidad",
+     "pagina": 7,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad",
+     "pagina": 7,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "seis (6) meses contados a partir de su firmeza",
+     "cita": "seis (6) meses contados a partir de su firmeza",
+     "pagina": 8,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve el recurso de reposición de COMCEL contra la Resolución 01107 de 2021. Ajusta los plazos de ejecución de cobertura para las localidades de Caguancito, El Paraíso y Santa Rosa por motivos de fuerza mayor (calamidad pública). Además, autoriza el cambio de la localidad Caño Hondo por Mandí y fija un plazo de 6 meses para su cumplimiento.",
+  "dudas": [
+   "Existe una discrepancia en el documento: el título y el Artículo 1 mencionan la Resolución 001107 del 12 de mayo de 2021, mientras que el Artículo 2 ordena modificar la Resolución 01177 del 7 de mayo de 2021."
+  ]
+ }
+}

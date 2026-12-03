@@ -1,0 +1,230 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_2374_2013_3431195.pdf",
+ "nombre_archivo": "Res_2374_2013_3431195.pdf",
+ "md5": "fcc40db27e8a386e1adda41c08c89a6a",
+ "paginas": 3,
+ "escaneado": true,
+ "procesado": "2026-11-24T12:12:39",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 21.0,
+  "tokens_entrada": 12563,
+  "tokens_salida": 2186,
+  "tokens_razonamiento": 3444,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002374DE 22 JUL 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002374",
+   "cita": "RESOLUCIÓN NÚMERO 002374DE 22 JUL 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-07-22",
+   "cita": "RESOLUCIÓN NÚMERO 002374DE 22 JUL 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se modifica la Resolución 896 del 30 de abril de 2012",
+   "cita": "Por medio de la cual se modifica la Resolución 896 del 30 de abril de 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por medio de la cual se modifica la Resolución 896 del 30 de abril de 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ARTICULO PRIMERO.- Modificar el artículo primero de la Resolución 896 del 30 de abril de 2012, remplazando la localidad de Puerto López - El Bagre - Antioquia pol el corregimiento de Isaza en el municipio de Victoria en el departamento de Caldas.",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Expediente: 12300",
+     "pagina": 3,
+     "ubicacion": "al pie de firma"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "Colombia Telecomunicaciones S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "Colombia Telecomunicaciones S.A. ESP",
+     "cita": "Colombia Telecomunicaciones S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "896/2012",
+     "cita": "Modificar el artículo primero de la Resolución 896 del 30 de abril de 2012",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "896",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "Por medio de la cual se modifica la Resolución 896 del 30 de abril de 2012",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "remplazando algunas de las localidades de la Resolución 2105 de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Resolución 1157 del 15 de junio de 2011 estableció las condiciones, requisitos y el procedimiento para otorgar permisos",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cumplir con sus obligaciones de cobertura.",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "remplazando la localidad de Puerto López - El Bagre - Antioquia pol el corregimiento de Isaza en el municipio de Victoria en el departamento de Caldas.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 896/2012] Reemplazo de la localidad de cobertura de Puerto López (El Bagre, Antioquia) por el corregimiento de Isaza en el municipio de Victoria, departamento de Caldas.",
+     "cita": "remplazando la localidad de Puerto López - El Bagre - Antioquia pol el corregimiento de Isaza en el municipio de Victoria en el departamento de Caldas.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "remplazando la localidad de Puerto López - El Bagre - Antioquia pol el corregimiento de Isaza en el municipio de Victoria en el departamento de Caldas.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "remplazando la localidad de Puerto López - El Bagre - Antioquia pol el corregimiento de Isaza en el municipio de Victoria en el departamento de Caldas.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "seis meses y medio, contados a partir de la ejecutoria de la presente resolución",
+     "cita": "presente artículo será de seis meses y medio, contados a partir de la ejecutoria de la presente resolución.",
+     "pagina": 3,
+     "ubicacion": "art. 1 parágrafo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 002374 de 2013 modifica el artículo 1 de la Resolución 896 de 2012, cambiando la localidad de cobertura asignada a Colombia Telecomunicaciones S.A. ESP (Puerto López, El Bagre, Antioquia) por el corregimiento de Isaza (Victoria, Caldas) debido a problemas de orden público. Fija un plazo de 6.5 meses a partir de la ejecutoria para ejecutar la instalación. No modifica las frecuencias, la vigencia del permiso ni los valores económicos.",
+  "dudas": []
+ }
+}

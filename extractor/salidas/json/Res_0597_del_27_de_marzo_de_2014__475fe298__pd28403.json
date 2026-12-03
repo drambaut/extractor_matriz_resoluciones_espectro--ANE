@@ -1,0 +1,153 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/CLARO 850_1900 MHz/Res 0597 del 27 de marzo de 2014.pdf",
+ "nombre_archivo": "Res 0597 del 27 de marzo de 2014.pdf",
+ "md5": "475fe2984e619919c0289b126618de84",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-10-19T16:30:59",
+ "version_instrucciones": "d28403",
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 54.2,
+  "tokens_entrada": 11702,
+  "tokens_salida": 1245,
+  "tokens_razonamiento": 6313,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "CONTINSON EL RESOLICION UNERO 0598",
+   "pagina": 7,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0598",
+   "cita": "CONTINSON EL RESOLICION UNERO 0598",
+   "pagina": 7,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "titulo_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "COADICIONES NE RENOVACIÓN",
+   "pagina": 6,
+   "ubicacion": "Título III"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "COADICIONES NE RENOVACIÓN",
+   "pagina": 6,
+   "ubicacion": "Título III"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "Corautico lin Colala S.A. Comel 5.A.",
+     "pagina": 6,
+     "ubicacion": "art. 8"
+    },
+    "razon_social": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [],
+  "obligaciones": [],
+  "observaciones": "El documento corresponde a la Resolución 0598 de 2014 (pese al nombre del archivo 'Res 0597'), relativa a la renovación de permisos de uso del espectro a favor de Comcel S.A. (CLARO). El texto proporcionado proviene de una capa OCR severamente deteriorada y corrompida, lo que imposibilita la extracción textual exacta de fechas de expedición, rangos de frecuencia precisos, expediente y montos económicos sin incurrir en deducciones prohibidas. No es posible certificar condiciones cuantitativas ni técnicas del permiso con este texto.",
+  "dudas": [
+   "La calidad de transcripción OCR es extremadamente deficiente, presentando palabras mutiladas y caracteres corruptos en la totalidad del texto.",
+   "El nombre del archivo indica 'Res 0597 del 27 de marzo de 2014', pero el encabezado del documento cita de forma reiterada la 'RESOLUCION NUMERO 0598'.",
+   "Las fechas de expedición, vigencia y montos de contraprestación no se encuentran legibles de manera íntegra ni confiable.",
+   "Los rangos de frecuencia en las bandas citadas (pág. 2, 4 y 6) presentan cifras y caracteres corrompidos, impidiendo delimitar los bloques asignados."
+  ]
+ }
+}

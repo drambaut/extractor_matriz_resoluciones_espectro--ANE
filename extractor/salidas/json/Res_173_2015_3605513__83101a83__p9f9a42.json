@@ -1,0 +1,191 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_173_2015_3605513.pdf",
+ "nombre_archivo": "Res_173_2015_3605513.pdf",
+ "md5": "83101a8320eee7cce796e0c78ab25450",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-11-24T11:59:13",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 61.3,
+  "tokens_entrada": 21037,
+  "tokens_salida": 1562,
+  "tokens_razonamiento": 2156,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO N°:0000173",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0000173",
+   "cita": "0000173",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-02-11",
+   "cita": "11 FEB 2015",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "POR LA CUAL SE RESUELVE UN RECURSO DE QUEJA",
+   "cita": "\"POR LA CUAL SE RESUELVE UN RECURSO DE QUEJA\"",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "ARTICULO PRIMERO: NEGAR el recurso de Queja presentado por la empresa COLOMBIA TELECOMUNICACIONES S.A E.S.P",
+   "pagina": 11,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "la administración perdió competencia para entrar a pronunciarse o modificar el acto administrativo",
+   "pagina": 3,
+   "ubicacion": "II. ANÁLISIS DEL DESPACHO"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su notificación.",
+   "pagina": 11,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Código 12300",
+     "pagina": 8,
+     "ubicacion": "II. ANÁLISIS DEL DESPACHO"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A E.S.P",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A E.S.P",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A E.S.P",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT 830.122.566-1",
+     "pagina": 11,
+     "ubicacion": "Pie de página"
+    },
+    "acto_relacionado": {
+     "valor": "1549/2014",
+     "cita": "presenta recurso de queja contra la resolución No. 1549 del 10 de julio de 2014",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "512",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "impuso al proveedor COLOMBIA TELECOMUNICACIONES S.A E.S.P, una sanción administrativa equivalente a la suma de mil doscientos sesenta y seis (1266) salarios minimos legales mensuales vigentes",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1549",
+    "anio": "2014",
+    "relacion": "resuelve recurso contra",
+    "cita": "presenta recurso de queja contra la resolución No. 1549 del 10 de julio de 2014",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "597",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "se notificó de otro acto administrativo, como lo fue la Resolución 597 de 2014",
+    "pagina": 10
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto resuelve un recurso de queja confirmando la extemporaneidad de los recursos presentados contra la Resolución 512 de 2014 (sanción por calidad de red). No modifica condiciones de espectro ni plazos del permiso. Se identifica el expediente 12300 del operador MOVISTAR.",
+  "dudas": []
+ }
+}

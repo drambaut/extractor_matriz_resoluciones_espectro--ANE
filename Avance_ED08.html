@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avance Matriz ED08</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0}
+/* Layout: una columna de lectura (máx. 860px), secciones con encabezado corto; el flujo como secuencia vertical numerada */
+:root{
+  --bg:#f5f7f9; --panel:#ffffff; --fg:#14212b; --muted:#566673; --line:#d9e1e7;
+  --accent:#0d6b86; --accent-soft:#e3f0f4;
+  --ok:#1d7a4a; --ok-soft:#e2f2e9; --warn:#9a6200; --warn-soft:#fbf0dc; --bad:#a3352b; --bad-soft:#f8e4e1;
+  --ia:#6a43a8; --ia-soft:#efe8f8;
+  --f-head:-apple-system, "Segoe UI", system-ui, sans-serif;
+  --f-body:-apple-system, "Segoe UI", system-ui, sans-serif;
+  --f-mono:ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --bg:#0f161c; --panel:#162028; --fg:#e4ebf0; --muted:#9aabb8; --line:#2a3a46;
+  --accent:#5cb8d4; --accent-soft:#163542;
+  --ok:#5fcf93; --ok-soft:#163626; --warn:#e6b24f; --warn-soft:#3a2d12; --bad:#ef8a7f; --bad-soft:#3d1d1a;
+  --ia:#b79af0; --ia-soft:#2a2140; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#0f161c; --panel:#162028; --fg:#e4ebf0; --muted:#9aabb8; --line:#2a3a46;
+  --accent:#5cb8d4; --accent-soft:#163542;
+  --ok:#5fcf93; --ok-soft:#163626; --warn:#e6b24f; --warn-soft:#3a2d12; --bad:#ef8a7f; --bad-soft:#3d1d1a;
+  --ia:#b79af0; --ia-soft:#2a2140; color-scheme:dark }
+
+body{background:var(--bg);color:var(--fg);font:15px/1.6 var(--f-body);
+  padding-left:max(16px, env(safe-area-inset-left, 0px));padding-right:max(16px, env(safe-area-inset-right, 0px));padding-block:0 64px}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:44px}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2rem;font-weight:700}
+h2{font-size:1.35rem;font-weight:600}
+h3{font-size:1.02rem;font-weight:600}
+p{margin:0;max-width:68ch}
+section{display:flex;flex-direction:column;gap:16px}
+.eyebrow{font:500 .72rem/1 var(--f-body);letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+code,.mono{font-family:var(--f-mono);font-size:.86em}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.muted{color:var(--muted)}
+
+header.top{padding-top:36px;display:flex;flex-direction:column;gap:12px;border-bottom:1px solid var(--line);padding-bottom:22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:.88rem}
+nav.toc{display:flex;flex-wrap:wrap;gap:6px 8px}
+nav.toc a{font-size:.82rem;text-decoration:none;padding:4px 10px;border:1px solid var(--line);border-radius:999px;color:var(--fg);background:var(--panel)}
+nav.toc a:hover{border-color:var(--accent);color:var(--accent)}
+
+.script{background:var(--accent-soft);border-radius:10px;padding:20px 22px;display:flex;flex-direction:column;gap:10px}
+.script p{font-size:1.02rem}
+.script strong{color:var(--accent)}
+
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.kpi b{font:600 1.55rem/1.15 var(--f-head);font-variant-numeric:tabular-nums}
+.kpi span{font-size:.82rem;color:var(--muted)}
+@media (max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.pill{display:inline-block;font:600 .72rem/1 var(--f-body);letter-spacing:.03em;padding:5px 9px;border-radius:999px;white-space:nowrap}
+.pill.ok{background:var(--ok-soft);color:var(--ok)}
+.pill.warn{background:var(--warn-soft);color:var(--warn)}
+.pill.bad{background:var(--bad-soft);color:var(--bad)}
+.pill.ia{background:var(--ia-soft);color:var(--ia)}
+.pill.code{background:var(--accent-soft);color:var(--accent)}
+
+.asks{display:flex;flex-direction:column;gap:12px}
+.ask{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;display:grid;grid-template-columns:1fr auto;gap:6px 16px;align-items:start}
+.ask h3{grid-column:1}
+.ask .pill{grid-column:2;grid-row:1}
+.ask .cols{grid-column:1 / -1;display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:4px}
+.ask .cols > div{min-width:0}
+.ask .lbl{font:600 .7rem/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.ask ul{margin:0;padding-left:18px}
+.ask li{margin:2px 0}
+@media (max-width:640px){.ask .cols{grid-template-columns:1fr}}
+
+ol.flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;counter-reset:paso}
+ol.flow li{counter-increment:paso;display:grid;grid-template-columns:40px 1fr;gap:0 14px;position:relative;padding-bottom:18px}
+ol.flow li::before{content:counter(paso);grid-row:1 / span 3;width:32px;height:32px;border-radius:50%;background:var(--panel);border:2px solid var(--accent);color:var(--accent);
+  font:600 .9rem/28px var(--f-head);text-align:center;z-index:1}
+ol.flow li:not(:last-child)::after{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:var(--line)}
+ol.flow .head{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0}
+ol.flow p{grid-column:2;color:var(--fg)}
+ol.flow .ex{grid-column:2;color:var(--muted);font-size:.88rem}
+.legend{display:flex;flex-wrap:wrap;gap:10px 18px;font-size:.86rem;color:var(--muted);align-items:center}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:.9rem}
+th,td{text-align:left;vertical-align:top;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{font:600 .72rem/1.2 var(--f-body);letter-spacing:.07em;text-transform:uppercase;color:var(--muted);background:var(--bg)}
+tr:last-child td{border-bottom:0}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+td:first-child{min-width:150px}
+
+.bars{display:flex;flex-direction:column;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px}
+.bar{display:grid;grid-template-columns:150px 1fr 70px;gap:12px;align-items:center}
+.bar .track{height:14px;background:var(--bg);border-radius:7px;overflow:hidden;border:1px solid var(--line)}
+.bar .fill{height:100%;background:var(--muted)}
+.bar.now .fill{background:var(--ok)}
+.bar.mid .fill{background:var(--accent)}
+.bar b{font:600 1rem var(--f-head);font-variant-numeric:tabular-nums;text-align:right}
+.bar span{font-size:.86rem}
+@media (max-width:520px){.bar{grid-template-columns:1fr 56px}.bar .track{grid-column:1 / -1;grid-row:2}}
+
+.callout{border-left:3px solid var(--warn);background:var(--warn-soft);padding:14px 16px;border-radius:0 8px 8px 0;display:flex;flex-direction:column;gap:6px}
+.callout.ok{border-color:var(--ok);background:var(--ok-soft)}
+.finds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.find{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+@media (max-width:640px){.finds{grid-template-columns:1fr}}
+
+.next{display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
+.next li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:baseline;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px}
+
+details{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 16px}
+details + details{margin-top:8px}
+summary{cursor:pointer;padding:13px 0;font-weight:600;list-style-position:outside}
+details[open] summary{border-bottom:1px solid var(--line);margin-bottom:10px}
+details p{padding-bottom:14px}
+.rulegroup + .rulegroup{margin-top:8px}
+.rulegroup summary{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.rulegroup summary span.count{font-weight:400;color:var(--muted);font-size:.86rem;white-space:nowrap}
+.rules{list-style:none;margin:0;padding:0 0 14px;display:flex;flex-direction:column;gap:12px}
+.rules li{display:grid;grid-template-columns:44px 1fr;gap:2px 10px}
+.rules .num{font:600 .8rem/1.6 var(--f-mono);color:var(--accent)}
+.rules .txt{min-width:0}
+.rules .ex{grid-column:2;color:var(--muted);font-size:.86rem}
+.rules .pill{margin-left:6px;vertical-align:1px}
+.pill.v1{background:var(--bg);color:var(--muted);border:1px solid var(--line)}
+.pill.o19{background:var(--warn-soft);color:var(--warn)}
+.pill.o23{background:var(--ok-soft);color:var(--ok)}
+.pill.aj{background:var(--ia-soft);color:var(--ia)}
+.letters{display:flex;flex-wrap:wrap;gap:4px}
+.letters a{font:600 .82rem var(--f-mono);text-decoration:none;padding:3px 8px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.gloss{display:flex;flex-direction:column;gap:18px}
+.gloss h3{font-size:1.1rem;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:4px}
+.gloss dl{margin:0;display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:10px 18px}
+.gloss dt{font-weight:600;min-width:0}
+.gloss dd{margin:0;min-width:0}
+.gloss dd .ex{display:block;color:var(--muted);font-size:.86rem;margin-top:2px}
+@media (max-width:600px){.gloss dl{grid-template-columns:1fr;gap:2px}.gloss dd{margin-bottom:10px}}
+.files{display:flex;flex-direction:column;gap:8px}
+.file{display:grid;grid-template-columns:minmax(0,1fr) 2fr;gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.file:last-child{border-bottom:0}
+.file code{word-break:break-all}
+@media (max-width:640px){.file{grid-template-columns:1fr}}
+footer{color:var(--muted);font-size:.82rem;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <div class="eyebrow">Matriz de campos ED08 · Agencia Nacional del Espectro</div>
+  <h1>Avance de la matriz ED08</h1>
+  <div class="meta"><span>Corte: 23 de noviembre de 2026, 10 p. m.</span><span>Entrega: v5</span><span>Revisor: Oscar</span></div>
+  <nav class="toc" aria-label="Secciones">
+    <a href="#minuto">En un minuto</a><a href="#pedidos">Qué pidió Oscar</a><a href="#flujo">Cómo funciona</a>
+    <a href="#diseno">Por qué así</a><a href="#reglas">Sus reglas</a><a href="#coincidencia">Coincidencia</a><a href="#hallazgos">Para contarle</a>
+    <a href="#sigue">Qué sigue</a><a href="#preguntas">Si te preguntan</a><a href="#todas-reglas">Todas las reglas</a>
+    <a href="#terminos">Índice de términos</a><a href="#archivos">Archivos</a>
+  </nav>
+  <p class="muted">¿Algún término no es claro? Está explicado en el <a href="#terminos">índice de términos</a>, al final.</p>
+</header>
+
+<section id="corto">
+  <div class="eyebrow">En palabras simples</div>
+  <div class="script">
+    <p><strong>Qué es esto:</strong> un programa lee las resoluciones del Ministerio sobre espectro (los PDF) y llena solo la tabla donde se registra quién tiene qué frecuencias, desde cuándo y cuánto paga.</p>
+    <p><strong>Qué se hizo:</strong> Oscar revisó a mano una parte de la tabla y corrigió errores. Con esas correcciones le enseñamos al programa reglas nuevas:</p>
+    <ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px">
+      <li><strong>No confundir fechas</strong> (cuándo se firmó, cuándo quedó en firme y qué fechas cubre el permiso). <em>Lo que se hizo:</em> el programa ahora pone cada fecha en su propia columna y revisa que la constancia de firmeza sea de esa resolución y no de otra.</li>
+      <li><strong>Fijarse dónde vale cada permiso</strong> (país, departamento o ciudad). <em>Lo que se hizo:</em> el programa ahora lee del documento en qué territorio aplica, y así no suma dos veces el mismo espectro.</li>
+      <li><strong>Anotar el pago una sola vez</strong>. <em>Lo que se hizo:</em> el valor queda en una sola fila por resolución, aunque cubra varias frecuencias, y si la resolución trae varios valores, los suma una vez.</li>
+      <li><strong>No adivinar</strong>. <em>Lo que se hizo:</em> si un dato no está claro en el documento, el programa lo deja en blanco con una nota en vez de inventarlo.</li>
+      <li><strong>Que nada quede aprobado solo</strong>. <em>Lo que se hizo:</em> todo lo que llena el programa queda «En revisión» y lo que Oscar ya corrigió está protegido para que no se cambie.</li>
+    </ul>
+    <p><strong>Resultado:</strong> ahora el programa llega solo a lo mismo que Oscar en el <strong>99,6 %</strong> de los datos (antes, 42 %). Se leyeron todas las resoluciones pendientes, la tabla pasó de 247 a <strong>282 registros</strong> y no se tocó nada de lo que Oscar ya había corregido. Hay un tablero nuevo para consultar el espectro por operador, banda y fecha; falta probarlo en un equipo con Windows.</p>
+  </div>
+</section>
+
+<section id="minuto">
+  <div class="eyebrow">Si solo hay un minuto</div>
+  <div class="script">
+    <p>Oscar revisó la v4 y pidió tres cosas: <strong>meter sus reglas de revisión en el extractor</strong>, <strong>terminar la extracción</strong> de las carpetas pendientes y <strong>conservar el tablero sumándole sus vistas de espectro</strong>.</p>
+    <p>Las tres están hechas. Cuando el extractor procesa solo los actos que Oscar corrigió, ahora coincide con él en <strong>263 de 264 campos (99,6 %)</strong>. La v4 coincidía en 42 %.</p>
+    <p>La v5 tiene <strong>282 registros</strong> (35 nuevos), con la carpeta 05 completa. <strong>Nada de lo que Oscar corrigió se tocó.</strong> El tablero de Power BI tiene 8 páginas y falta probarlo en un equipo con Windows.</p>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>99,6 %</b><span>coincidencia con la revisión de Oscar</span></div>
+    <div class="kpi"><b>282</b><span>registros en la v5 (antes 247)</span></div>
+    <div class="kpi"><b>0</b><span>filas corregidas por Oscar alteradas</span></div>
+    <div class="kpi"><b>35</b><span>llamadas a Gemini en todo el día</span></div>
+  </div>
+</section>
+
+<section id="pedidos">
+  <div class="eyebrow">Su segundo correo, después de recibir la v4</div>
+  <h2>Qué pidió Oscar y cómo vamos</h2>
+  <p class="muted">Envió la matriz corregida (<code>MatrizCampos_ED08_v4_revisada.xlsx</code>, con 315 cambios anotados, casi todos en los permisos temporales de COMCEL en 1900 MHz) y su propuesta de tableros (<code>ED08_Proyecto_y_tableros_v6.pdf</code>).</p>
+  <div class="asks">
+    <div class="ask">
+      <h3>1. Meter sus reglas en el extractor y regenerar para comparar</h3>
+      <span class="pill ok">Hecho</span>
+      <div class="cols">
+        <div><div class="lbl">Lo que pidió</div>
+          <ul><li>Que el extractor aplique solo las reglas con las que él corrigió.</li><li>Regenerar la matriz y compararla con su revisión.</li></ul></div>
+        <div><div class="lbl">Lo que hicimos</div>
+          <ul><li>Programamos sus 7 reglas y 4 ajustes que salieron al comparar.</li><li>Comparamos campo por campo: 99,6 % igual.</li><li>Sus correcciones quedan protegidas: el extractor no las reescribe.</li></ul></div>
+      </div>
+    </div>
+    <div class="ask">
+      <h3>2. Continuar la extracción</h3>
+      <span class="pill ok">Hecho</span>
+      <div class="cols">
+        <div><div class="lbl">Lo que pidió</div>
+          <ul><li>Lo pendiente de <code>07_2019_Subasta_IMT</code> y <code>06_2014_2018_Otros</code>.</li><li>Agregar <code>05_2013_Subasta_4G</code>.</li></ul></div>
+        <div><div class="lbl">Lo que hicimos</div>
+          <ul><li>06 y 07: completas, sin gastar cuota (las lecturas ya estaban guardadas).</li><li>05: 31 de 31 actos. Otros 4 documentos son resoluciones generales y van a la hoja 04.</li><li>9 PDF están dañados o vacíos y no se pueden leer.</li></ul></div>
+      </div>
+    </div>
+    <div class="ask">
+      <h3>3. Tablero</h3>
+      <span class="pill warn">Falta probarlo en Windows</span>
+      <div class="cols">
+        <div><div class="lbl">Lo que pidió</div>
+          <ul><li>Conservar el tablero de seguimiento que le gustó.</li><li>Considerar sus 7 vistas de consulta de espectro (sección 5 del PDF).</li></ul></div>
+        <div><div class="lbl">Lo que hicimos</div>
+          <ul><li>Power BI con 8 páginas: las que había y sus vistas, sin repetir información.</li><li>Todas las cifras se calculan desde la matriz y se actualizan con un clic.</li><li>No se ha abierto en Power BI Desktop porque se construyó en Mac.</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="flujo">
+  <div class="eyebrow">El proceso de punta a punta</div>
+  <h2>Cómo funciona hoy el flujo</h2>
+  <p>La IA solo hace una cosa: <strong>leer cada acto una vez</strong>. Todo lo demás son reglas escritas en código, que se pueden revisar y que siempre dan el mismo resultado.</p>
+  <div class="legend"><span><span class="pill ia">IA</span> usa Gemini y gasta cuota</span><span><span class="pill code">Código</span> reglas fijas, sin costo</span></div>
+  <ol class="flow">
+    <li><div class="head"><h3>Leer el PDF</h3><span class="pill code">Código</span></div>
+      <p>Se saca el texto de cada página. Si el PDF es escaneado, el Mac le pasa OCR (reconocimiento de texto), que es gratis.</p>
+      <div class="ex">Ejemplo: <span class="mono">Resolucion 2912 del 30 de noviembre de 2012.pdf</span>, 9 páginas.</div></li>
+    <li><div class="head"><h3>Revisar si vale la pena llamar</h3><span class="pill code">Código</span></div>
+      <p>Si el documento ya fue leído, se usa esa lectura. Si es una resolución general, otro archivo de un acto ya registrado o un acto de la v3, queda en espera con su motivo y no se gasta la llamada.</p></li>
+    <li><div class="head"><h3>Gemini lee el acto</h3><span class="pill ia">IA</span></div>
+      <p>Devuelve cada campo de la matriz junto con la frase exacta del acto y la página de donde lo sacó. La respuesta se guarda, así que volver a correr el proceso no gasta cuota.</p>
+      <div class="ex">Por eso las carpetas 06 y 07 no costaron nada hoy: ya estaban leídas.</div></li>
+    <li><div class="head"><h3>Verificar las citas</h3><span class="pill code">Código</span></div>
+      <p>Comprueba que cada frase citada exista de verdad en el PDF. Si no aparece, el campo queda marcado «REVISAR».</p></li>
+    <li><div class="head"><h3>Aplicar las reglas</h3><span class="pill code">Código</span></div>
+      <p>Encadena cada acto con el que modifica, hereda los bloques en las prórrogas, separa las fechas, asigna las constancias, lee el territorio y pone los valores una sola vez. Aquí están las reglas de Oscar.</p>
+      <div class="ex">Archivo: <span class="mono">extractor/src/reglas_revision.py</span>.</div></li>
+    <li><div class="head"><h3>Escribir la matriz</h3><span class="pill code">Código</span></div>
+      <p>Parte de la matriz revisada de Oscar. No toca las filas protegidas: los actos de la v3, los que él corrigió y cualquier fila hecha a mano. Las filas nuevas entran como «En revisión».</p></li>
+    <li><div class="head"><h3>Recalcular en Excel</h3><span class="pill code">Código</span></div>
+      <p>Se abre y se guarda la matriz en Excel para que la hoja 03 calcule sus fórmulas (fechas efectivas, controles, vigencia).</p></li>
+    <li><div class="head"><h3>Resumen y tablero</h3><span class="pill code">Código</span></div>
+      <p>El resumen de procesamiento explica cada cambio con la regla que lo produjo, y Power BI lee la matriz y el resumen.</p></li>
+  </ol>
+  <div class="callout ok">
+    <h3>Cómo sabemos que las reglas funcionan</h3>
+    <p>Un script regenera, sin llamar a la IA, los actos que Oscar corrigió y los compara campo por campo con su versión. Cada regla nueva se prueba así antes de usarla en la matriz completa.</p>
+  </div>
+</section>
+
+<section id="diseno">
+  <div class="eyebrow">Para sustentar el diseño</div>
+  <h2>Por qué Gemini lee y Python verifica</h2>
+  <p>La pregunta típica es si se hace lo mismo dos veces: Python busca con reglas y luego Gemini busca lo mismo. La respuesta corta: <strong>cada uno hace una cosa distinta, y donde sí había repetición, se quitó.</strong></p>
+  <div class="tbl"><table>
+    <thead><tr><th>Trabajo</th><th>Quién lo hace</th><th>Por qué</th></tr></thead>
+    <tbody>
+      <tr><td>Interpretar el acto</td><td><span class="pill ia">Gemini</span></td><td>Decidir cuál de los números de la página es el del acto, de quién es una constancia o si un rango se asigna o solo se menciona exige entender el documento.</td></tr>
+      <tr><td>Calcular</td><td><span class="pill code">Python</span></td><td>Identificadores, encadenamiento, fechas de cierre y sumas son aritmética. El código no se equivoca en eso y no gasta cuota.</td></tr>
+      <tr><td>Verificar</td><td><span class="pill code">Python</span></td><td>Comprueba que cada frase que cita Gemini exista en el PDF. Es un control independiente, como un segundo revisor, y no una segunda lectura.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>La evidencia: las reglas solas no sirven para interpretar</h3>
+  <p>Se puso a la regla y a Gemini a sacar el mismo dato de los mismos documentos. Casi siempre dieron lo mismo. Un <strong>desacuerdo</strong> es un documento donde dieron respuestas distintas, por ejemplo, la regla dijo «Resolución 2261» y Gemini dijo «Resolución 4105». En cada desacuerdo se revisó cuál tenía razón comparando con el acto y el nombre del archivo.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Prueba</th><th>Resultado</th></tr></thead>
+    <tbody>
+      <tr><td>Número y fecha del acto: regla frente a Gemini (20/11)</td><td>Hubo 62 documentos con respuestas distintas. En 59 se equivocó la regla; Gemini acertó los 62</td></tr>
+      <tr><td>Encabezado de la página 1 leído con regla (23/11)</td><td>Hubo 14 documentos con respuestas distintas. Gemini acertó los 14; la regla tomaba un acto citado, no el acto mismo</td></tr>
+      <tr><td>Detectar resoluciones generales por el título (23/11)</td><td>5 falsas alarmas: marcó como generales 5 adjudicaciones de 2020 que citan el título de la Resolución 3078</td></tr>
+    </tbody>
+  </table></div>
+  <p class="muted">Conclusión: una regla fija confunde el acto con los actos que cita. Por eso Python no reemplaza a Gemini en lo que hay que interpretar, y tampoco sirve para «corregirlo».</p>
+  <h3>Lo que se corrigió el 23/11 en la noche</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Repetición que había</th><th>Qué se hizo</th><th>Medición</th></tr></thead>
+    <tbody>
+      <tr><td>Python le mandaba a Gemini «pistas» (número, fecha, expedientes) y Gemini las volvía a extraer</td><td>Se dejaron de enviar. Se pueden volver a encender en la configuración</td><td class="n">Eran el 1 % del texto y fallaban en el dato clave</td></tr>
+      <tr><td>Las resoluciones generales se mandaban a Gemini y la respuesta se descartaba</td><td>Antes de llamar, si la carpeta dice «resolución general» y el acto no nombra a un operador, queda en espera</td><td class="n">6 de 6 aciertos, 0 falsas alarmas</td></tr>
+      <tr><td>Un mismo acto en dos archivos se leía dos veces</td><td>Si el nombre del archivo y el encabezado dicen el mismo acto y ese acto ya está en la matriz, queda en espera</td><td class="n">40 de 40 coinciden con Gemini</td></tr>
+      <tr><td>Se leían actos que ya están en la v3 de Oscar y la respuesta no se escribía</td><td>Quedan en espera. Si Oscar quiere los datos complementarios, se incluyen con una opción</td><td class="n">Mismo nombre de archivo que la v3</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout ok">
+    <h3>Qué se ahorra en lo que falta por leer</h3>
+    <p>De los 193 PDF pendientes, <strong>36 ya no se mandan a Gemini</strong>: 31 son actos de la v3 y 5 son resoluciones generales. Nada se descarta en silencio: cada uno queda en el resumen como «en espera», con el motivo. Todo esto se probó con las respuestas guardadas, sin gastar cuota.</p>
+  </div>
+  <h3>Lo que falta</h3>
+  <p>Acortar las instrucciones que recibe Gemini en cada llamada: hoy le explican reglas que solo aplica Python (emparejar frecuencias FDD, sigla del operador, identificadores). Eso haría cada llamada entre 11 y 15 % más corta. Como cambia lo que Gemini lee, hay que probarlo con unos 10 documentos reales antes de usarlo, y esa prueba sí gasta cuota.</p>
+</section>
+
+<section id="reglas">
+  <div class="eyebrow">Pedido 1, en detalle</div>
+  <h2>Las reglas de Oscar, una por una</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Lo que pidió</th><th>Qué significa</th><th>Qué hace ahora el extractor</th></tr></thead>
+    <tbody>
+      <tr><td>No relacionar actos solo por expediente</td><td>Un expediente puede tener varios permisos.</td><td>Identifica el permiso por el expediente y el acto que lo creó: <span class="mono">PER-11083-2011-02261</span>.</td></tr>
+      <tr><td>Separar expedición, ejecutoria y período</td><td>Son tres fechas distintas: la firma, la firmeza y las fechas que cubre la autorización.</td><td>En las prórrogas, cada fecha va a su columna. El inicio del permiso es el de la autorización original.</td></tr>
+      <tr><td>Verificar de qué acto es cada constancia</td><td>El PDF de la 1204/2012 trae al final la constancia de la 329/2013.</td><td>Busca las constancias en todos los PDF y se las asigna al acto que nombran.</td></tr>
+      <tr><td>Usar el ámbito territorial</td><td>Dos bloques iguales en territorios distintos no se traslapan ni se suman dos veces.</td><td>Llena las 3 columnas nuevas de territorio cuando el acto lo dice. Si no lo dice, las deja en blanco (pendiente, no «Nacional»).</td></tr>
+      <tr><td>No duplicar valores económicos</td><td>El valor es del acto, no de cada bloque.</td><td>Lo pone una sola vez, en la primera fila del acto.</td></tr>
+      <tr><td>Lo pendiente queda «En revisión»</td><td>Nada se valida solo.</td><td>Todas las filas nuevas quedan «En revisión». Solo una persona las valida.</td></tr>
+      <tr><td>Leer columnas por su nombre</td><td>Él agregó columnas (AI–AK) y movió observaciones a AL.</td><td>Ya funcionaba así; no hubo que cambiar nada.</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Ajustes que salieron al comparar con su revisión</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>Caso</th><th>Qué pasaba</th><th>Qué hace ahora</th></tr></thead>
+    <tbody>
+      <tr><td>Un acto con dos efectos <span class="mono">(2912/2012)</span></td><td>El acto prorroga el permiso nacional y además da el mismo bloque en Bogotá. Salía una sola fila.</td><td>Crea una fila por efecto, cada una con su territorio y su período.</td></tr>
+      <tr><td>Varios valores sin total <span class="mono">(2912/2012)</span></td><td>El acto trae dos valores y no los suma. El total quedaba en blanco.</td><td>Los suma una vez, marcados para revisar.</td></tr>
+      <tr><td>Exclusiones por remisión <span class="mono">(1204 y 1939/2012)</span></td><td>Dicen «excepto los municipios señalados en el artículo 1» sin repetirlos. El territorio quedaba en blanco.</td><td>Toma la lista del acto al que remiten (2261/2011).</td></tr>
+      <tr><td>Fin incierto <span class="mono">(329/2013)</span></td><td>Vence «el 30 de junio de 2013 o cuando quede en firme la subasta, lo que ocurra primero». Se le ponía una fecha de cierre.</td><td>Deja el cierre en blanco con una nota, como hizo Oscar.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="coincidencia">
+  <div class="eyebrow">Prueba con los actos que Oscar corrigió</div>
+  <h2>Qué tanto coincide con Oscar</h2>
+  <p>Son 264 campos de los actos del expediente 11083 (permisos temporales de COMCEL en 1900 MHz). Se comparan con lo que Oscar dejó en su revisión.</p>
+  <div class="bars" role="img" aria-label="Coincidencia: v4 42 por ciento, reglas de Oscar 87 por ciento, con ajustes 99,6 por ciento">
+    <div class="bar"><span>v4 que se le entregó</span><div class="track"><div class="fill" style="width:41.7%"></div></div><b>42 %</b></div>
+    <div class="bar mid"><span>Con sus 7 reglas</span><div class="track"><div class="fill" style="width:86.7%"></div></div><b>87 %</b></div>
+    <div class="bar now"><span>Con los 4 ajustes</span><div class="track"><div class="fill" style="width:99.6%"></div></div><b>99,6 %</b></div>
+  </div>
+  <div class="callout">
+    <h3>El único campo que no coincide</h3>
+    <p>En la 2912/2012, Oscar escribió en territorios incluidos «Colombia según art.1; ver advertencia sobre Bogotá». El extractor pone «Colombia». Es una nota de criterio suya que no sale del texto del acto, así que no tiene sentido forzarla.</p>
+  </div>
+  <p class="muted">Importante: en la v5, los actos que Oscar corrigió quedan exactamente como él los dejó. La prueba mide si el extractor llegaría solo al mismo resultado, que es lo que importa para los actos que vienen.</p>
+</section>
+
+<section id="hallazgos">
+  <div class="eyebrow">Vale la pena decírselo</div>
+  <h2>Para contarle a Oscar</h2>
+  <div class="finds">
+    <div class="find"><span class="pill bad">Inconsistencia en el acto</span><h3>La 2912/2012 se contradice</h3>
+      <p>El valor de Bogotá dice en letras <strong>ciento treinta y nueve millones doscientos setenta y tres mil quinientos veinte</strong> y en números <strong>$139'275.520</strong>. Hay $2.000 de diferencia.</p>
+      <p class="muted">Oscar usó el de letras (total $686.203.554). El extractor ahora también toma el de letras y deja la diferencia anotada. Conviene que él confirme ese criterio.</p></div>
+    <div class="find"><span class="pill warn">Afecta las cifras</span><h3>41 bloques con vigencia por verificar</h3>
+      <p>Les falta la constancia de ejecutoria; son sobre todo las asignaciones 4G de 2013. Siguiendo su regla, no se completan suponiendo fechas.</p>
+      <p class="muted">Por eso el tablero muestra 240 MHz vigentes con fechas acreditadas. Con esas constancias, la cifra subiría.</p></div>
+    <div class="find"><span class="pill warn">Documentos</span><h3>9 PDF dañados o vacíos</h3>
+      <p>Están en el resumen v5 (hoja 6) con su ruta. Hay que pedirlos otra vez para poder leerlos.</p></div>
+    <div class="find"><span class="pill code">Criterio</span><h3>Territorio en blanco quiere decir pendiente</h3>
+      <p>Si el acto no dice el ámbito con una fórmula clara, el campo queda vacío. No se asume «Nacional».</p></div>
+  </div>
+</section>
+
+<section id="sigue">
+  <div class="eyebrow">Próximos pasos</div>
+  <h2>Qué sigue</h2>
+  <ul class="next">
+    <li><span class="pill warn">Nosotros</span><span><strong>Probar el tablero en Windows.</strong> Copiar los dos Excel v5 a <code>C:\ED08\</code>, abrir el proyecto y darle «Actualizar». El <code>LEEME.md</code> trae los valores esperados para comprobar, por ejemplo 240 MHz vigentes y 41 bloques por verificar.</span></li>
+    <li><span class="pill warn">Nosotros</span><span><strong>Enviar la entrega a Oscar</strong> (<code>Entrega_ED08_v5.zip</code>) con los hallazgos de arriba.</span></li>
+    <li><span class="pill code">Oscar</span><span><strong>Revisar y validar las 35 filas nuevas.</strong> Todas están «En revisión»; el resumen v5 dice de dónde salió cada dato.</span></li>
+    <li><span class="pill code">Oscar</span><span><strong>Decidir tres criterios:</strong> si se toma el valor en letras cuando no coincide con los números, cómo conseguir las constancias de ejecutoria de 2013 y si se carga la propuesta de nuevos topes (65 / 140 / 100 MHz) como regla.</span></li>
+  </ul>
+</section>
+
+<section id="preguntas">
+  <div class="eyebrow">Preguntas probables</div>
+  <h2>Si te preguntan</h2>
+  <div>
+    <details><summary>¿Por qué no da 100 %?</summary>
+      <p>Falta un solo campo de 264, y es una nota de criterio que Oscar escribió a mano («ver advertencia sobre Bogotá»). No está en el texto del acto, así que ninguna regla la puede sacar.</p></details>
+    <details><summary>¿Se dañó algo de lo que Oscar corrigió?</summary>
+      <p>No. Sus filas están protegidas y lo verificamos celda por celda: 0 filas suyas cambiaron. El extractor solo regenera las filas que hizo él mismo y que nadie había tocado.</p></details>
+    <details><summary>¿Por qué el tablero dice 240 MHz si hay más espectro asignado?</summary>
+      <p>Solo cuenta como vigente lo que tiene fechas acreditadas en un acto. Hay 41 bloques sin constancia de ejecutoria que aparecen aparte como «vigencia por verificar». Además, son cifras de la matriz en revisión y no reemplazan las oficiales.</p></details>
+    <details><summary>¿Cuánta IA se usó y cuánto costó?</summary>
+      <p>35 llamadas a Gemini en todo el día, con la cuota gratuita. La cuota es por proyecto de Google, no por clave: por eso se agotaron varias claves a la vez y se usaron claves de proyectos nuevos. Volver a generar la matriz no gasta nada porque las lecturas quedan guardadas.</p></details>
+    <details><summary>¿No se hace lo mismo dos veces, con reglas y con Gemini?</summary>
+      <p>Ya no. Gemini lee e interpreta cada acto una vez y Python verifica y calcula. Las pistas que Python le mandaba antes se quitaron, y los documentos cuya respuesta se iba a descartar quedan en espera sin llamar a Gemini. Python tampoco puede reemplazar a Gemini: en las pruebas, la regla confundía el acto con los actos citados (59 de 62 errores). El detalle está en la sección «Por qué así».</p></details>
+    <details><summary>¿Las filas nuevas ya están validadas?</summary>
+      <p>No. Todas quedan «En revisión», como pidió Oscar. El extractor nunca marca nada como validado.</p></details>
+    <details><summary>¿Qué pasa cuando llegue un lote nuevo?</summary>
+      <p>Se corre el extractor sobre la carpeta, que gasta una llamada por documento nuevo, salvo los que quedan en espera porque su respuesta se descartaría. Luego se abre y se guarda la matriz en Excel y se da «Actualizar» en Power BI. Las reglas de Oscar ya se aplican solas.</p></details>
+    <details><summary>¿Por qué no se probó el tablero en Power BI?</summary>
+      <p>Power BI Desktop solo funciona en Windows y el tablero se construyó en Mac. Los archivos se validaron contra los esquemas oficiales de Microsoft y las fórmulas contra el modelo, pero falta abrirlo.</p></details>
+  </div>
+</section>
+
+<section id="todas-reglas">
+  <div class="eyebrow">Referencia</div>
+  <h2>Todas las reglas del extractor</h2>
+  <p>Son 41 reglas para llenar la matriz y 5 de control. El número es el mismo que tienen en el archivo <code>extractor/prompts/convenciones_matriz.md</code>. La etiqueta dice de dónde salió cada una.</p>
+  <div class="legend">
+    <span><span class="pill v1">Equipo</span> aprendida de los 22 actos que el equipo llenó a mano</span>
+    <span><span class="pill o19">Oscar 19/11</span> revisión de la v3</span>
+    <span><span class="pill o23">Oscar 23/11</span> revisión de la v4</span>
+    <span><span class="pill aj">Ajuste 23/11</span> salió al comparar con Oscar</span>
+  </div>
+  <div>
+    <details class="rulegroup" open><summary>Cómo se arman las filas <span class="count">5 reglas</span></summary>
+      <ul class="rules">
+        <li><span class="num">1</span><span class="txt">Si un acto afecta varios permisos, va una fila por permiso, aunque sean del mismo operador. <span class="pill v1">Equipo</span></span><span class="ex">La 03317/2024 aplaza garantías de dos permisos de WOM: dos filas.</span></li>
+        <li><span class="num">2</span><span class="txt">Dentro de cada permiso, una fila por bloque de frecuencias cuando el acto otorga, renueva, cambia frecuencias o cambia de titular. <span class="pill v1">Equipo</span></span><span class="ex">La 02449/2024 renueva 3 bloques: 3 filas.</span></li>
+        <li><span class="num">3</span><span class="txt">Si el acto no toca el espectro (recursos, garantías, pagos), va una fila por permiso, sin banda ni frecuencias. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">4</span><span class="txt">Los valores económicos van una sola vez por acto, en su primera fila. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">40</span><span class="txt">Si el acto prorroga y además da el mismo bloque en otro territorio, son dos filas, cada una con su territorio y su período. <span class="pill aj">Ajuste 23/11</span></span><span class="ex">La 2912/2012: prórroga nacional y adición en Bogotá.</span></li>
+      </ul></details>
+    <details class="rulegroup"><summary>Frecuencias y bloques <span class="count">3 reglas</span></summary>
+      <ul class="rules">
+        <li><span class="num">5</span><span class="txt">Si el acto lista los tramos sin decir cuál va con cuál, se emparejan por la separación fija de cada banda (por ejemplo, 1900 MHz: +80 MHz). <span class="pill v1">Equipo</span></span><span class="ex">1850–1852,5 va con 1930–1932,5.</span></li>
+        <li><span class="num">24</span><span class="txt">Citar un bloque no es asignarlo. Si el acto solo menciona un bloque sin cambiarlo, queda como antecedente y no suma MHz. <span class="pill o19">Oscar 19/11</span></span></li>
+        <li><span class="num">38</span><span class="txt">Si una prórroga no repite los rangos y remite al acto original, hereda los bloques de ese acto. <span class="pill o23">Oscar 23/11</span></span></li>
+      </ul></details>
+    <details class="rulegroup"><summary>Identificadores <span class="count">6 reglas</span></summary>
+      <ul class="rules">
+        <li><span class="num">6</span><span class="txt">El acto se identifica como <span class="mono">RES-MINTIC-AAAA-NNNNN</span>, con el número en 5 dígitos. <span class="pill v1">Equipo</span></span><span class="ex">La 2912 de 2012 es RES-MINTIC-2012-02912.</span></li>
+        <li><span class="num">7</span><span class="txt">El permiso se identifica con su expediente y se conserva en renovaciones, recursos y modificaciones. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">8</span><span class="txt">El bloque (segmento) conserva su identificador mientras no cambien sus frecuencias. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">9</span><span class="txt">La adjudicación solo se llena en permisos otorgados por subasta. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">23</span><span class="txt">El expediente va por bloque, no por resolución: un operador puede tener varios permisos. <span class="pill o19">Oscar 19/11</span></span><span class="ex">La 05297/2024 de MOVISTAR tiene bloques de los expedientes 12326 y 12300.</span></li>
+        <li><span class="num">34</span><span class="txt">Si un expediente tiene varias autorizaciones, el permiso se identifica también por el acto que lo creó. <span class="pill o23">Oscar 23/11</span></span><span class="ex">PER-11083-2010-02573 y PER-11083-2011-02261.</span></li>
+      </ul></details>
+    <details class="rulegroup"><summary>Fechas <span class="count">8 reglas</span></summary>
+      <ul class="rules">
+        <li><span class="num">10</span><span class="txt">La ejecutoria sale de la constancia de firmeza, no de la fecha de firma. Puede estar en otro acto y vale solo para el titular notificado. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">11</span><span class="txt">Inicio y fin del permiso: se usan las fechas expresas del acto. Si dice «20 años desde la firmeza», el fin queda pendiente de verificar. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">12</span><span class="txt">El inicio del estado es la fecha en que el acto produce efectos («rige a partir del…»), que puede ser distinta de la firmeza. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">13</span><span class="txt">Un estado se cierra cuando empieza el acto siguiente que lo reemplaza. Si ese acto no está registrado, no se inventa el cierre. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">29</span><span class="txt">La firma electrónica, la expedición o un vencimiento estimado no reemplazan la ejecutoria. Sin constancia, se deja vacía. <span class="pill o19">Oscar 19/11</span></span></li>
+        <li><span class="num">36</span><span class="txt">Expedición, ejecutoria y período son fechas distintas. En una prórroga, el período va aparte del inicio de la autorización original. <span class="pill o23">Oscar 23/11</span></span></li>
+        <li><span class="num">37</span><span class="txt">La constancia tiene que nombrar a este acto. Si en el PDF está la de otro acto, se le asigna a ese otro. <span class="pill o23">Oscar 23/11</span></span><span class="ex">El PDF de la 1204/2012 trae la constancia de la 329/2013.</span></li>
+        <li><span class="num">41</span><span class="txt">Si el permiso vence «en tal fecha o cuando pase otra cosa, lo que ocurra primero», el cierre queda en blanco con nota. Un acto en otro territorio no cierra el estado anterior. <span class="pill aj">Ajuste 23/11</span></span><span class="ex">La 329/2013.</span></li>
+      </ul></details>
+    <details class="rulegroup"><summary>Qué tipo de acto es <span class="count">6 reglas</span></summary>
+      <ul class="rules">
+        <li><span class="num">14</span><span class="txt">La acción es «Otro» cuando el acto no otorga, renueva, modifica, cede ni devuelve el permiso (proyectos de cobertura, actos preparatorios, archivos). <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">15</span><span class="txt">El aspecto afectado dice qué cambió: cobertura, garantías, contraprestación o «sin cambio del permiso». <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">16</span><span class="txt">El acto relacionado es el que se renueva, se recurre o se modifica. Si no está en la matriz, se deja vacío con nota. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">30</span><span class="txt">Manda el contenido, no el nombre del archivo. <span class="pill o19">Oscar 19/11</span></span><span class="ex">Los PDF de la 0597 y la 0598/2014 tienen los nombres intercambiados.</span></li>
+        <li><span class="num">31</span><span class="txt">Las resoluciones generales de subasta no son asignaciones: van a la hoja 04, no a la 01. <span class="pill o19">Oscar 19/11</span></span><span class="ex">La 3078 y la 3121/2019.</span></li>
+        <li><span class="num">33</span><span class="txt">Se relaciona la cadena completa: original, recursos, modificaciones, renovaciones, cesiones y cierres. Lo que se reemplaza no se suma como si fuera simultáneo. <span class="pill o19">Oscar 19/11</span></span></li>
+      </ul></details>
+    <details class="rulegroup"><summary>Territorio <span class="count">1 regla</span></summary>
+      <ul class="rules">
+        <li><span class="num">35</span><span class="txt">Cada bloque lleva su ámbito (nacional, nacional con exclusiones, departamental o municipal) y los territorios incluidos y excluidos. Si el acto no lo dice, queda en blanco, que quiere decir pendiente y no «Nacional». Si el acto remite a la lista de otro acto, se toma de ese acto. <span class="pill o23">Oscar 23/11</span></span><span class="ex">La 1204 y la 1939/2012 toman las exclusiones de la 2261/2011.</span></li>
+      </ul></details>
+    <details class="rulegroup"><summary>Valores económicos <span class="count">2 reglas</span></summary>
+      <ul class="rules">
+        <li><span class="num">28</span><span class="txt">Una vez por acto y sin sumar versiones. Si un recurso cambia el total, es una versión nueva, no un valor adicional. Un porcentaje de ingresos no es un valor fijo. Cero solo si el acto lo dice. <span class="pill o19">Oscar 19/11</span></span></li>
+        <li><span class="num">39</span><span class="txt">Si el acto trae varios valores sin total, se suman una sola vez. Si se contradice entre letras y números, vale el valor en letras y se anota. <span class="pill o23">Oscar 23/11</span></span><span class="ex">La 2912/2012: 139.273.520 en letras y 139.275.520 en números.</span></li>
+      </ul></details>
+    <details class="rulegroup"><summary>Obligaciones de hacer (hoja 02) <span class="count">9 reglas</span></summary>
+      <ul class="rules">
+        <li><span class="num">17</span><span class="txt">Una fila por componente. Carreteras primarias y secundarias van en filas separadas. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">18</span><span class="txt">Si un recurso cambia una obligación, se registra de nuevo y se anota qué fila sustituye. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">19</span><span class="txt">Si la cantidad depende de un archivo complementario, se deja vacía. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">20</span><span class="txt">La unidad corresponde al objeto: localidades, sedes, secciones de carretera, estaciones. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">21</span><span class="txt">Si el valor es la suma de una tabla, lo suma el código, no la IA, y comprueba que cuadre con la cantidad. <span class="pill v1">Equipo</span></span></li>
+        <li><span class="num">25</span><span class="txt">Un plazo no es una cantidad: «8 semanas» va como plazo. <span class="pill o19">Oscar 19/11</span></span></li>
+        <li><span class="num">26</span><span class="txt">Cada obligación dice su naturaleza: compromiso nuevo, reconocimiento de algo ya hecho, entregable técnico o revocada. <span class="pill o19">Oscar 19/11</span></span></li>
+        <li><span class="num">27</span><span class="txt">El valor de una póliza o garantía no es una obligación de hacer. <span class="pill o19">Oscar 19/11</span></span></li>
+        <li><span class="num">32</span><span class="txt">Las versiones se rotulan: «[Revisión de NNNNN]» en la nueva y «[Histórica]» en la sustituida. <span class="pill o19">Oscar 19/11</span></span></li>
+      </ul></details>
+    <details class="rulegroup"><summary>Observaciones <span class="count">1 regla</span></summary>
+      <ul class="rules">
+        <li><span class="num">22</span><span class="txt">Frases cortas con las cifras clave, lo que no cambia y lo que queda pendiente. <span class="pill v1">Equipo</span></span></li>
+      </ul></details>
+    <details class="rulegroup"><summary>Control y protección <span class="count">5 reglas</span></summary>
+      <ul class="rules">
+        <li><span class="num">C1</span><span class="txt">Cada dato de Gemini trae su cita. Si la cita no aparece en el PDF, el campo queda marcado «REVISAR».</span></li>
+        <li><span class="num">C2</span><span class="txt">Las filas que Oscar corrigió, las de la v3 y las hechas a mano no se tocan nunca.</span></li>
+        <li><span class="num">C3</span><span class="txt">Todas las filas nuevas quedan «En revisión». Nada se valida solo.</span></li>
+        <li><span class="num">C4</span><span class="txt">Antes de llamar a Gemini, se dejan en espera las resoluciones generales, los actos repetidos en otro archivo y los actos de la v3.</span></li>
+        <li><span class="num">C5</span><span class="txt">Nada se descarta en silencio: todo lo que no se escribe queda en el resumen con su motivo.</span></li>
+      </ul></details>
+  </div>
+</section>
+
+<section id="terminos">
+  <div class="eyebrow">Para no perderse</div>
+  <h2>Índice de términos</h2>
+  <nav class="letters" aria-label="Letras">
+    <a href="#t-a">A</a><a href="#t-b">B</a><a href="#t-c">C</a><a href="#t-d">D</a><a href="#t-e">E</a><a href="#t-f">F</a>
+    <a href="#t-g">G</a><a href="#t-h">H</a><a href="#t-l">L</a><a href="#t-m">M</a><a href="#t-o">O</a><a href="#t-p">P</a>
+    <a href="#t-r">R</a><a href="#t-t">T</a><a href="#t-v">V</a>
+  </nav>
+  <div class="gloss">
+    <div id="t-a"><h3>A</h3><dl>
+      <dt>Acto administrativo</dt><dd>Decisión escrita del Ministerio. Aquí casi siempre es una resolución.<span class="ex">Ejemplo: Resolución 2912 de 2012.</span></dd>
+      <dt>Adición</dt><dd>Cuando un acto le suma algo a un permiso que ya existía, por ejemplo un territorio nuevo.</dd>
+      <dt>Ámbito territorial</dt><dd>Dónde vale el permiso: todo el país, todo el país menos algunos municipios, un departamento o un municipio.</dd>
+      <dt>Antecedente</dt><dd>Un acto o un bloque que se menciona pero que este acto no cambia. Se registra, pero no suma MHz.</dd>
+    </dl></div>
+    <div id="t-b"><h3>B</h3><dl>
+      <dt>Banda</dt><dd>Rango grande del espectro donde operan los celulares, nombrado por su frecuencia.<span class="ex">700, 850, 1900, AWS, 2500 y 3500 MHz.</span></dd>
+      <dt>Bloque (segmento)</dt><dd>El pedazo concreto de frecuencias que tiene un operador dentro de una banda.<span class="ex">1865–1867,5 MHz y 1945–1947,5 MHz.</span></dd>
+    </dl></div>
+    <div id="t-c"><h3>C</h3><dl>
+      <dt>Caché (lectura guardada)</dt><dd>La respuesta de Gemini queda guardada en un archivo. Si el proceso se vuelve a correr, se usa esa respuesta y no se gasta cuota.</dd>
+      <dt>Campo</dt><dd>Cada columna de la matriz: número del acto, fecha, banda, operador, etc.</dd>
+      <dt>Canalizado</dt><dd>Espectro que el plan del Estado ya tiene definido para servicios móviles (hoja 12), esté asignado o no.</dd>
+      <dt>Cita</dt><dd>La frase exacta del acto de donde Gemini sacó un dato, con su página. Sirve para comprobar que no lo inventó.</dd>
+      <dt>Coincidencia</dt><dd>Porcentaje de campos donde el extractor puso exactamente lo mismo que Oscar.<span class="ex">263 de 264 campos = 99,6 %.</span></dd>
+      <dt>Constancia de firmeza</dt><dd>Documento que certifica la fecha en que el acto quedó en firme (ejecutoriado). Suele ir al final del PDF.</dd>
+      <dt>Contraprestación</dt><dd>Lo que el operador paga por usar el espectro. Tiene una parte <strong>pecuniaria</strong> (dinero) y una parte en <strong>obligaciones de hacer</strong> (obras o servicios).</dd>
+      <dt>Cuota</dt><dd>Cuántas veces al día se puede usar Gemini gratis. Son unas 20 llamadas por proyecto de Google.</dd>
+    </dl></div>
+    <div id="t-d"><h3>D</h3><dl>
+      <dt>Desacuerdo</dt><dd>Un documento donde la regla de Python y Gemini dieron respuestas distintas para el mismo dato. Se revisa cuál tenía razón.<span class="ex">La regla dijo «2261/2011» y Gemini «4105/2014»: acertó Gemini, la regla tomó un acto citado.</span></dd>
+      <dt>Determinístico</dt><dd>Que siempre da el mismo resultado con la misma entrada. Las reglas escritas en código lo son; la IA no.</dd>
+    </dl></div>
+    <div id="t-e"><h3>E</h3><dl>
+      <dt>Ejecutoria (firmeza)</dt><dd>Fecha en que el acto queda en firme y ya no se puede recurrir. Es distinta de la fecha en que se firmó.</dd>
+      <dt>En espera</dt><dd>Documento que no se mandó a Gemini porque su respuesta se iba a descartar. Queda anotado con el motivo y se puede procesar después.</dd>
+      <dt>En revisión</dt><dd>Estado de toda fila que hizo el extractor. Solo una persona la puede pasar a «Validado».</dd>
+      <dt>Encabezado</dt><dd>La parte de arriba de la página 1 con el número y la fecha del acto.</dd>
+      <dt>Expedición</dt><dd>Fecha en que se firmó el acto.</dd>
+      <dt>Expediente</dt><dd>Número de la carpeta del Ministerio donde están todos los actos de un permiso.<span class="ex">11083: permisos temporales de COMCEL.</span></dd>
+      <dt>Extractor</dt><dd>El programa que lee los PDF, llama a Gemini, aplica las reglas y escribe la matriz.</dd>
+    </dl></div>
+    <div id="t-f"><h3>F</h3><dl>
+      <dt>Falsa alarma</dt><dd>Cuando una regla marca algo que no es. Por ejemplo, decir que un acto es resolución general cuando es una adjudicación.</dd>
+      <dt>FDD / TDD</dt><dd>Dos formas de usar el espectro. FDD usa dos tramos (uno para subir datos y otro para bajar); TDD usa uno solo.</dd>
+      <dt>Filas protegidas</dt><dd>Filas que el extractor nunca reescribe: las que Oscar corrigió, las de la v3 y las hechas a mano.</dd>
+    </dl></div>
+    <div id="t-g"><h3>G</h3><dl>
+      <dt>Gemini</dt><dd>La inteligencia artificial de Google que usamos para leer los actos.</dd>
+    </dl></div>
+    <div id="t-h"><h3>H</h3><dl>
+      <dt>Hojas de la matriz</dt><dd><strong>01</strong>: un registro por acto, permiso y bloque. <strong>02</strong>: obligaciones de hacer. <strong>03</strong>: cálculos automáticos de Excel. <strong>04</strong>: resoluciones generales de subasta. <strong>05</strong>: subastas. <strong>09</strong>: reglas de topes. <strong>12</strong>: espectro canalizado.</dd>
+    </dl></div>
+    <div id="t-l"><h3>L</h3><dl>
+      <dt>Llamada</dt><dd>Cada vez que se le manda un documento a Gemini. Gasta cuota.</dd>
+    </dl></div>
+    <div id="t-m"><h3>M</h3><dl>
+      <dt>Matriz ED08</dt><dd>El Excel donde se registran todos los actos de espectro, con sus permisos, bloques, fechas y obligaciones.</dd>
+      <dt>MHz</dt><dd>Megahercios: la unidad para medir frecuencias y cuánto espectro tiene un operador.</dd>
+      <dt>Mockup</dt><dd>Vista previa del tablero en una página web, para mostrarlo sin abrir Power BI.</dd>
+    </dl></div>
+    <div id="t-o"><h3>O</h3><dl>
+      <dt>Obligación de hacer</dt><dd>Parte del pago en obras o servicios en vez de dinero, como llevar internet a localidades o carreteras.</dd>
+      <dt>OCR</dt><dd>Reconocimiento de texto en PDF escaneados (fotos de papel). Lo hace el Mac, gratis.</dd>
+      <dt>Otorgamiento</dt><dd>Acto que da un permiso nuevo.</dd>
+    </dl></div>
+    <div id="t-p"><h3>P</h3><dl>
+      <dt>Período</dt><dd>Las fechas que cubre una autorización o una prórroga («del 16 de diciembre de 2012 al 28 de febrero de 2013»).</dd>
+      <dt>Permiso</dt><dd>La autorización a un operador para usar un bloque de espectro.</dd>
+      <dt>Pistas</dt><dd>Datos que Python sacaba con reglas y le mandaba a Gemini antes de leer. Se quitaron porque Gemini los volvía a sacar y la regla fallaba en el dato clave.</dd>
+      <dt>Power BI</dt><dd>Programa de Microsoft para tableros. Lee la matriz y muestra gráficos que se actualizan con un clic.</dd>
+      <dt>Prórroga</dt><dd>Acto que extiende el plazo de un permiso que ya existía.</dd>
+    </dl></div>
+    <div id="t-r"><h3>R</h3><dl>
+      <dt>Registro</dt><dd>Una fila de la hoja 01.</dd>
+      <dt>Regla</dt><dd>Instrucción fija escrita en código que se aplica siempre igual.<span class="ex">«Los valores económicos van una sola vez por acto».</span></dd>
+      <dt>Remisión</dt><dd>Cuando un acto no repite un dato y dice que es «el señalado en» otro acto. Hay que ir a buscarlo a ese otro acto.</dd>
+      <dt>Renovación</dt><dd>Acto que da un nuevo período largo a un permiso que vence (por ejemplo, 20 años más).</dd>
+      <dt>Resolución general de subasta</dt><dd>Acto que abre o reglamenta una subasta para todos. No le asigna espectro a nadie en particular.</dd>
+      <dt>Resumen de procesamiento</dt><dd>Excel que acompaña cada entrega y explica qué se hizo, cada cambio con la regla que lo produjo y qué quedó pendiente.</dd>
+    </dl></div>
+    <div id="t-t"><h3>T</h3><dl>
+      <dt>Tope</dt><dd>Máximo de espectro que un operador puede tener en un grupo de bandas, según el decreto vigente.<span class="ex">Dec. 984/2022: bandas bajas 50 MHz.</span></dd>
+    </dl></div>
+    <div id="t-v"><h3>V</h3><dl>
+      <dt>v3, v4, v4 revisada, v5</dt><dd><strong>v3</strong>: la versión que consolidó Oscar. <strong>v4</strong>: la que se le entregó. <strong>v4 revisada</strong>: la v4 con sus correcciones. <strong>v5</strong>: la entrega de hoy, que parte de la v4 revisada.</dd>
+      <dt>Verificador</dt><dd>La parte del extractor que comprueba cada dato de Gemini: que la cita exista, que las fechas estén en orden y que los valores cuadren.</dd>
+      <dt>Vigencia por verificar</dt><dd>Bloque al que le falta la fecha de inicio acreditada (normalmente, la constancia de ejecutoria). Se muestra aparte y no se suma como vigente.</dd>
+      <dt>Vigente</dt><dd>Bloque que, a la fecha de corte, ya empezó y todavía no ha terminado, según fechas acreditadas.</dd>
+    </dl></div>
+  </div>
+</section>
+
+<section id="archivos">
+  <div class="eyebrow">Dónde está cada cosa</div>
+  <h2>Archivos de la entrega</h2>
+  <div class="files">
+    <div class="file"><code>Entrega_ED08_v5.zip</code><span>El paquete para Oscar: matriz v5, resumen v5, mockup del tablero y proyecto de Power BI.</span></div>
+    <div class="file"><code>MatrizCampos_ED08_v5.xlsx</code><span>La matriz: 282 registros y 415 obligaciones, recalculada en Excel.</span></div>
+    <div class="file"><code>Resumen_procesamiento_ED08_v5.xlsx</code><span>Explica la entrega: las reglas incorporadas, la comparación con Oscar, cada cambio con su regla, la carpeta 05 documento por documento y los bloqueados.</span></div>
+    <div class="file"><code>Tablero_ED08_PowerBI_mockup.html</code><span>Vista previa del tablero para mostrarlo sin abrir Power BI.</span></div>
+    <div class="file"><code>Tablero_ED08_PowerBI/</code><span>Proyecto de Power BI con 8 páginas y su <code>LEEME.md</code>.</span></div>
+  </div>
+</section>
+
+<footer>Cifras al 23/11/2026, 10 p. m. Base: <code>MatrizCampos_ED08_v4_revisada.xlsx</code> (revisión de Oscar). Comparación: <code>extractor/salidas/logs/contraste_revision_oscar.csv</code>.</footer>
+</div>
+</body>
+</html>

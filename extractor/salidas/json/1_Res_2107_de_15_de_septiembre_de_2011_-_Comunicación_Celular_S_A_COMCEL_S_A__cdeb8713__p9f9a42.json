@@ -1,0 +1,397 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/CLARO/1_Res 2107 de 15 de septiembre de 2011 - Comunicación Celular S.A. COMCEL S.A..pdf",
+ "nombre_archivo": "1_Res 2107 de 15 de septiembre de 2011 - Comunicación Celular S.A. COMCEL S.A..pdf",
+ "md5": "cdeb871345d3de56320a6b8669cce55f",
+ "paginas": 10,
+ "escaneado": true,
+ "procesado": "2026-11-24T11:12:47",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 113.7,
+  "tokens_entrada": 15626,
+  "tokens_salida": 4514,
+  "tokens_razonamiento": 2209,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002107 DE 15 SET. 2011",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "002107",
+   "cita": "002107 DE 15 SET. 2011 RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2011-09-15",
+   "cita": "15 SET. 2011",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico, al interior de la banda de 1850 MHz a 1990 MHz. a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., para la operación y prestación de servicios móviles terrestres.",
+   "cita": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico, al interior de la banda de 1850 MHz a 1990 MHz. a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., para la operación y prestación de servicios móviles terrestres.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTÍCULO PRIMERO. OTORGAMIENTO. Otorgar a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., NIT 800153993-7, permiso para el acceso, uso y explotación de cinco MHz de espectro radioeléctrico",
+   "pagina": 5,
+   "ubicacion": "Artículo Primero"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., NIT 800153993-7, permiso para el acceso, uso y explotación de cinco MHz de espectro radioeléctrico para la operación de servicios de radiocomunicaciones móviles terrestres",
+   "pagina": 5,
+   "ubicacion": "Artículo Primero"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO DÉCIMO SEGUNDO. VIGENCIA. La presente Resolución rige a partir de la fecha de su ejecutoria.",
+   "pagina": 9,
+   "ubicacion": "Artículo Duodécimo"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "DIECISEIS MILLONES NOVENTA Y NUEVE MIL NOVECIENTOS NOVENTA Y NUEVE DOLARES AMERICANOS (USD 16'099.999)",
+   "pagina": 5,
+   "ubicacion": "Artículo Cuarto"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "El cincuenta (50%) por ciento del valor correspondiente al resultado de la subasta... será pagado a favor del Fondo de Tecnologías de la Información y las Comunicaciones",
+   "pagina": 5,
+   "ubicacion": "Artículo Quinto"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": "El otro cincuenta (50%) por ciento, se pagará mediante el cumplimiento de las obligaciones de hacer, en los términos establecidos en la Resolución 1157 de 2011.",
+   "pagina": 7,
+   "ubicacion": "Artículo Quinto"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800153993-7",
+     "pagina": 5,
+     "ubicacion": "Artículo Primero"
+    },
+    "acto_relacionado": {
+     "valor": "1157/2011",
+     "cita": "Que mediante la Resolución 1157 del 15 de junio de 2011, el Ministerio de Tecnologías de la Información y las Comunicaciones estableció las condiciones. requisitos y el procedimiento para otorgar permisos para el uso de hasta 30MHz de espectro radioeléctrico",
+     "pagina": 3,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": "dentro de los seis (6) meses siguientes a la ejecutoria de la presente resolución.",
+     "pagina": 5,
+     "ubicacion": "Artículo Quinto"
+    },
+    "inicio_permiso": {
+     "valor": "2011-10-20",
+     "cita": "será de diez (10) años contados a partir del 20 de octubre de 2011",
+     "pagina": 5,
+     "ubicacion": "Artículo Segundo"
+    },
+    "fin_permiso": {
+     "valor": "2021-10-19",
+     "cita": "El término de duración del permiso será de diez (10) años contados a partir del 20 de octubre de 2011",
+     "pagina": 5,
+     "ubicacion": "Artículo Segundo"
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "El término de duración del permiso será de diez (10) años contados a partir del 20 de octubre de 2011",
+     "pagina": 5,
+     "ubicacion": "Artículo Segundo"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "al interior de la banda de 1850 MHz a 1990 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "por bloque pareado de 2x2.5MHz (5MHz).",
+       "pagina": 5,
+       "ubicacion": "Artículo Cuarto"
+      },
+      "inferior_1_mhz": {
+       "valor": "1852.5",
+       "cita": "de 1852.5 MHz a 1855MHz",
+       "pagina": 5,
+       "ubicacion": "Artículo Primero"
+      },
+      "superior_1_mhz": {
+       "valor": "1855",
+       "cita": "de 1852.5 MHz a 1855MHz",
+       "pagina": 5,
+       "ubicacion": "Artículo Primero"
+      },
+      "inferior_2_mhz": {
+       "valor": "1932.5",
+       "cita": "de 1932.5 MHz. a 1935MHz.",
+       "pagina": 5,
+       "ubicacion": "Artículo Primero"
+      },
+      "superior_2_mhz": {
+       "valor": "1935",
+       "cita": "de 1932.5 MHz. a 1935MHz.",
+       "pagina": 5,
+       "ubicacion": "Artículo Primero"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "permiso para el acceso, uso y explotación de cinco MHz de espectro radioeléctrico",
+       "pagina": 5,
+       "ubicacion": "Artículo Primero"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "con área de servicio nacional en las siguientes bandas de frecuencias",
+       "pagina": 5,
+       "ubicacion": "Artículo Primero"
+      },
+      "territorios_incluidos": {
+       "valor": "Nacional",
+       "cita": "con área de servicio nacional",
+       "pagina": 5,
+       "ubicacion": "Artículo Primero"
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "permiso otorgado bajo condiciones de",
+    "cita": "Que mediante la Resolución 1157 del 15 de junio de 2011... estableció las condiciones. requisitos y el procedimiento para otorgar permisos para el uso de hasta 30MHz",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "27",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "la Resolución 27 de 2011. modificada por la Resolución 11 de 2011. invitó a manifestar interés",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "1438",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "Que mediante la Resolución 1438 del 2 de agosto de 2010. el Ministerio de Tecnologías de la Información y las Comunicaciones atribuyó... las bandas de frecuencias",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "deberá cumplir con la instalación y operación de infraestructura para la expansión de cobertura de la red móvil",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en las siguientes localidades: TARAPACA, SAMANIEGO, SAN TEODORO, LA PRIMAVERA, PUERTO ECHEVERRY, ALTO BAUDO, LOMA ARRECHA, SANTA ROSA, CIANOGA, ONZAGA, EL UVAL, FLOR DE LA GUAJIRA, CAMPO BELLO, MINA GUARAPO, PIEDRAS BLANCAS, CAREPA, DORADAL, SAN MIQUEL",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Instalación y operación de infraestructura para cobertura en 13 localidades listadas: Tarapaca (Nariño), Samaniego (Nariño), San Teodoro (Vichada), Puerto Echeverry (Chocó), Loma Arrecha (Bolivar), Cianoga (Santander), El Uval (Santander), Flor de la Guajira (La Guajira), Campo Bello (Santander), Onzaga (Santander), Mina Guarapo (Bolivar), Piedras Blancas (Antioquia) y Doradal (Antioquia).",
+     "cita": "deberá cumplir con la instalación y operación de infraestructura para la expansión de cobertura de la red móvil... en las siguientes localidades",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "13",
+     "cita": "en las siguientes localidades: [lista de 13 localidades]",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en las siguientes localidades:",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "en los plazos y términos establecidos en la Resolución 1157 de 2011",
+     "cita": "en los plazos y términos establecidos en la Resolución 1157 de 2011",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "El otro cincuenta (50%) por ciento, se pagará mediante el cumplimiento de las obligaciones de hacer",
+     "pagina": 7,
+     "ubicacion": "Artículo Quinto"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "deberá suministrar la conexión y prestación del servicio de internet en las instituciones educativas que determine el Ministerio",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "en las instituciones educativas que determine el Ministerio",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Suministro de conexión y servicio de internet en instituciones educativas determinadas por el Ministerio.",
+     "cita": "deberá suministrar la conexión y prestación del servicio de internet en las instituciones educativas que determine el Ministerio",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": "instituciones educativas que determine el Ministerio",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "instituciones educativas",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "en los términos de la Resolución 001157 del 15 de junio de 2011",
+     "cita": "en los términos de la Resolución 001157 del 15 de junio de 2011",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "El otro cincuenta (50%) por ciento, se pagará mediante el cumplimiento de las obligaciones de hacer",
+     "pagina": 7,
+     "ubicacion": "Artículo Quinto"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "deberá presentar al Ministerio... un informe trimestral del avance de las actividades correspondientes a las obligaciones",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "un informe trimestral del avance",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Presentación de informe trimestral de avance de obligaciones durante la vigencia del permiso.",
+     "cita": "deberá presentar al Ministerio de Tecnologías de la Información y las Comunicaciones un informe trimestral del avance de las actividades correspondientes a las obligaciones, durante el término de vigencia del presente permiso.",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "un informe trimestral",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 2"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "informe",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "trimestral",
+     "cita": "un informe trimestral",
+     "pagina": 7,
+     "ubicacion": "Parágrafo 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Se otorga permiso a COMCEL tras subasta pública por 5 MHz en la banda de 1900 MHz. El valor total de la adjudicación es de USD 16.099.999 por 10 años, pagaderos 50% en dinero y 50% en obligaciones de hacer (cobertura en 13 localidades y escuelas). La vigencia inicia el 20 de octubre de 2011.",
+  "dudas": [
+   "No se identifica número de expediente administrativo en el documento.",
+   "Los valores económicos están expresados en USD, no en COP, por lo que se dejan los campos COP en null.",
+   "La fecha de ejecutoria no se menciona, solo se indica que el acto rige desde ella."
+  ]
+ }
+}

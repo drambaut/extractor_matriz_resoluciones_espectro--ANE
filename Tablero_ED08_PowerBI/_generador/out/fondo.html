@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablero ED08 Mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    color-scheme: light;
+    /* Identidad ANE / GOV.CO */
+    --ane:#005a70; --ane-dark:#00445a; --ane-2:#0b7d97; --gov:#0943b5; --accent:#f6b800;
+    /* Lienzo tipo Power BI */
+    --backdrop:#e9ecef; --canvas:#f4f6f8; --visual:#ffffff; --line:#e1e6eb; --grid:#edf0f3;
+    --ink:#1f2d3d; --ink-2:#52667a; --ink-3:#7b8a99;
+    /* Serie categórica por operador (validada: CVD ΔE ≥ 15, normal ≥ 22) */
+    --op-claro:#0083a3; --op-tigo:#c98a00; --op-movistar:#3366cc; --op-wom:#d4572a; --op-ut:#13a3a3; --op-otros:#9aa5b1;
+    /* Serie única */
+    --single:#005a70;
+    /* Componentes de la contraprestación (validados: CVD ΔE 19,6 · normal 26,3) */
+    --part-1:#0083a3; --part-2:#c98a00;
+    /* Estado (reservados) */
+    --st-ok:#2f855a; --st-warn:#b7791f; --st-bad:#c0392b; --st-neutral:#9fb3c8;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;background:var(--backdrop);color:var(--ink);font:13px/1.4 "Nunito Sans","Segoe UI",system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column}
+  button{font:inherit;color:inherit;cursor:pointer}
+
+  /* ---------- Barra superior (servicio) ---------- */
+  .gov{background:var(--gov);height:30px;display:flex;align-items:center;padding:0 16px;flex:none}
+  .gov img{height:18px;width:auto;display:block}
+  .appbar{background:var(--ane-dark);color:#fff;height:46px;display:flex;align-items:center;gap:14px;padding:0 16px;flex:none}
+  .appbar .waffle{width:28px;height:28px;display:grid;grid-template-columns:repeat(3,4px);gap:3px;place-content:center;opacity:.85}
+  .appbar .waffle i{width:4px;height:4px;background:#fff;border-radius:1px}
+  .crumbs{display:flex;align-items:center;gap:8px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+  .crumbs span{opacity:.7;font-weight:400}
+  .mock{background:var(--accent);color:#1f2d3d;font-size:11px;font-weight:800;letter-spacing:.04em;padding:3px 8px;border-radius:4px;white-space:nowrap}
+  .appbar .sp{flex:1}
+  .toolbar{background:#fff;border-bottom:1px solid var(--line);height:40px;display:flex;align-items:center;gap:2px;padding:0 10px;flex:none}
+  .tb{display:flex;align-items:center;gap:6px;background:none;border:0;padding:6px 10px;border-radius:4px;font-size:13px;color:var(--ink)}
+  .tb:hover{background:var(--canvas)}
+  .tb svg{width:16px;height:16px;stroke:var(--ane);fill:none;stroke-width:1.7}
+  .tb.on{background:#e6f2f5}
+  .toolbar .sp{flex:1}
+  .meta{font-size:12px;color:var(--ink-2);white-space:nowrap;padding-right:6px}
+
+  /* ---------- Cuerpo ---------- */
+  .body{flex:1;display:flex;min-height:0}
+  .rail{width:44px;background:#fff;border-right:1px solid var(--line);display:flex;flex-direction:column;align-items:center;gap:6px;padding-top:10px;flex:none}
+  .rail i{width:28px;height:28px;border-radius:6px;display:grid;place-items:center}
+  .rail i svg{width:17px;height:17px;stroke:var(--ink-2);fill:none;stroke-width:1.7}
+  .rail i.on{background:#e6f2f5}.rail i.on svg{stroke:var(--ane)}
+  .stage{flex:1;position:relative;min-width:0;overflow:hidden}
+  .scaler{position:absolute;left:50%;top:50%;transform-origin:center center}
+  .canvas{width:1280px;height:720px;background:var(--canvas);box-shadow:0 2px 10px rgba(16,42,67,.14);position:relative;overflow:hidden}
+
+  /* Panel de filtros */
+  .filters{width:236px;background:#fff;border-left:1px solid var(--line);flex:none;display:flex;flex-direction:column;transition:width .2s}
+  .filters.closed{width:34px}
+  .filters.closed .fbody,.filters.closed .fhead b{display:none}
+  .fhead{display:flex;align-items:center;justify-content:space-between;padding:10px 10px 8px 12px;border-bottom:1px solid var(--line)}
+  .fhead b{font-size:14px}
+  .fhead button{background:none;border:0;padding:2px 4px;border-radius:4px}
+  .fhead button:hover{background:var(--canvas)}
+  .fbody{padding:10px 12px;overflow:auto}
+  .fsec{font-size:11px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-3);margin:6px 0 8px}
+  .fcard{border:1px solid var(--line);border-radius:4px;padding:8px 10px;margin-bottom:8px;background:var(--canvas)}
+  .fcard b{display:block;font-size:12.5px}
+  .fcard span{font-size:12px;color:var(--ink-2)}
+  .fcard.set{border-left:3px solid var(--ane)}
+  .fnote{font-size:11.5px;color:var(--ink-2);margin-top:12px;line-height:1.45}
+
+  /* Pestañas de página */
+  .tabs{height:38px;background:#fff;border-top:1px solid var(--line);display:flex;align-items:stretch;padding-left:52px;flex:none;overflow-x:auto}
+  .tab{background:none;border:0;border-bottom:3px solid transparent;padding:0 16px;font-size:13px;color:var(--ink-2);white-space:nowrap}
+  .tab:hover{background:var(--canvas)}
+  .tab[aria-selected="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--ane)}
+
+  /* ---------- Contenido del lienzo ---------- */
+  .rhead{height:72px;background:#fff;display:flex;align-items:center;gap:16px;padding:0 18px;position:relative;border-bottom:1px solid var(--line)}
+  .rhead::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:linear-gradient(90deg,var(--ane) 0 70%,var(--ane-2) 70% 85%,var(--accent) 85%)}
+  .rhead img{height:46px;width:auto}
+  .rhead .tt b{display:block;font-size:19px;font-weight:800;color:var(--ane);line-height:1.15}
+  .rhead .tt span{font-size:12px;color:var(--ink-2)}
+  .slicers{margin-left:auto;display:flex;gap:8px}
+  .slicer{width:150px}
+  .slicer label{display:block;font-size:10.5px;font-weight:700;color:var(--ink-2);margin-bottom:2px}
+  .slicer div{border:1px solid #c9d3dd;border-radius:3px;height:28px;display:flex;align-items:center;justify-content:space-between;padding:0 8px;font-size:12px;background:#fff}
+  .slicer div::after{content:"";width:6px;height:6px;border-right:1.5px solid var(--ink-2);border-bottom:1.5px solid var(--ink-2);transform:rotate(45deg) translateY(-2px)}
+
+  .page{position:absolute;left:0;right:0;top:72px;bottom:0;padding:12px 16px 14px;display:none;gap:12px}
+  .page.on{display:grid}
+  #p1{grid-template-columns:repeat(6,1fr);grid-template-rows:94px 1fr 1fr}
+  #p2{grid-template-columns:1fr 1fr 1.3fr;grid-template-rows:94px 1fr 1fr}
+  #p3{grid-template-columns:1fr 1fr 1fr;grid-template-rows:94px 1fr 1fr}
+  #p4{grid-template-columns:1fr 1fr 1fr;grid-template-rows:94px 1fr 1fr}
+  #p5{grid-template-columns:1fr 1fr 1fr;grid-template-rows:94px 1fr 1fr}
+  #p6{grid-template-columns:2fr 1fr;grid-template-rows:94px 1fr 1fr}
+  #p7{grid-template-columns:1fr 1fr 1fr;grid-template-rows:94px 1.2fr 1fr}
+  #p8{grid-template-columns:1fr 1fr 1fr;grid-template-rows:94px 1fr 1fr}
+  .cards{display:grid;gap:12px;grid-column:1/-1}
+
+  .v{background:var(--visual);border:1px solid var(--line);border-radius:4px;padding:10px 12px 8px;display:flex;flex-direction:column;min-width:0;min-height:0;position:relative}
+  .v:hover{outline:1px solid #b8c4cf}
+  .v h3{margin:0;font-size:13.5px;font-weight:700;color:var(--ink);line-height:1.25;padding-right:44px}
+  .v .sub{font-size:11px;color:var(--ink-3);margin-top:1px}
+  .v .plot{flex:1;min-height:0;position:relative;margin-top:6px}
+  .v .plot svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+  .vh{position:absolute;top:6px;right:8px;display:flex;gap:2px;opacity:0;transition:opacity .15s}
+  .v:hover .vh{opacity:1}
+  .vh i{width:18px;height:18px;display:grid;place-items:center;border-radius:3px}
+  .vh i svg{width:13px;height:13px;stroke:var(--ink-2);fill:none;stroke-width:1.6}
+
+  /* Tarjetas (visual tipo card) */
+  .card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:12px 14px;display:flex;flex-direction:column;justify-content:center;border-left:4px solid var(--ane)}
+  .card b{font-size:30px;font-weight:800;line-height:1;color:var(--ink);letter-spacing:-.01em}
+  .card b small{font-size:15px;font-weight:700;color:var(--ink-2);margin-left:3px}
+  .card span{font-size:12px;color:var(--ink-2);margin-top:6px}
+  .card em{font-style:normal;font-size:11px;color:var(--ink-3);margin-top:2px}
+  .card.ok{border-left-color:var(--st-ok)}.card.warn{border-left-color:var(--st-warn)}.card.alt{border-left-color:var(--gov)}
+
+  /* Leyenda */
+  .legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:11px;color:var(--ink-2);margin-top:4px}
+  .legend b{font-weight:700;color:var(--ink)}
+  .legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px;vertical-align:-0.5px}
+  .legend .hatch{border-radius:2px;background:repeating-linear-gradient(45deg,#9aa5b1 0 2px,#fff 2px 4px)!important;outline:1px solid #9aa5b1}
+
+  /* Tabla (visual tipo table) */
+  .tbl{flex:1;overflow:auto;margin-top:6px;border-top:1px solid var(--line)}
+  .tbl table{width:100%;border-collapse:collapse;font-size:11.5px}
+  .tbl th{position:sticky;top:0;background:#fff;text-align:left;font-weight:700;color:var(--ink);padding:6px 6px;border-bottom:2px solid var(--ane);white-space:nowrap}
+  .tbl td{padding:4px 6px;border-bottom:1px solid var(--grid);white-space:nowrap;color:var(--ink)}
+  .tbl tr:nth-child(even) td{background:#fafbfc}
+  .tbl tr:hover td{background:#eef6f8}
+  .tbl .n{text-align:right;font-variant-numeric:tabular-nums}
+  .tbl .db{position:relative}
+  .tbl .db s{position:absolute;left:4px;top:5px;bottom:5px;background:#cfe6ec;border-radius:0 2px 2px 0;text-decoration:none}
+  .tbl .db span{position:relative}
+  .tbl tfoot td{font-weight:800;border-top:2px solid var(--line);background:#fff!important;position:sticky;bottom:0}
+  .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:0}
+
+  /* Lista de controles */
+  .ctl{flex:1;overflow:auto;margin-top:6px}
+  .ctl div{display:grid;grid-template-columns:1fr 46px;gap:8px;align-items:center;padding:3px 2px;border-bottom:1px solid var(--grid);font-size:12px}
+  .ctl div b{text-align:right;font-size:13px;font-variant-numeric:tabular-nums}
+  .ctl small{display:block;color:var(--ink-3);font-size:10.5px;line-height:1.3}
+  .pill{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700;padding:1px 6px;border-radius:9px;margin-left:4px;vertical-align:1px}
+  .pill.ok{background:#e3f3ea;color:var(--st-ok)}.pill.warn{background:#fbf0dc;color:#8a5a12}
+  .colhead{font-size:10.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--ane);margin-bottom:2px}
+
+  .note{font-size:11px;color:var(--ink-2);margin-top:4px;line-height:1.35}
+
+  /* Tooltip estilo Power BI */
+  #tip{position:fixed;pointer-events:none;background:#fff;border:1px solid #c9d3dd;box-shadow:0 4px 14px rgba(16,42,67,.18);border-radius:3px;padding:7px 10px;font-size:12px;z-index:50;display:none;min-width:150px}
+  #tip .r{display:flex;justify-content:space-between;gap:18px;line-height:1.55}
+  #tip .r span{color:var(--ink-2)}
+  #tip .r b{font-variant-numeric:tabular-nums}
+  #tip .h{font-weight:800;margin-bottom:2px}
+
+  /* Marcas */
+  .axis text{fill:var(--ink-3);font-size:10.5px}
+  .lbl{fill:var(--ink-2);font-size:11px}
+  .val{fill:var(--ink);font-size:11px;font-weight:700}
+  .gridl{stroke:var(--grid);stroke-width:1}
+  .base{stroke:#c9d3dd;stroke-width:1}
+  .mk{transition:opacity .15s}
+  .dim .mk:not(.hl){opacity:.22}
+  .hit{fill:transparent;cursor:default}
+  .hit.click{cursor:pointer}
+
+  @media (max-width:1000px){ .filters{display:none} .meta{display:none} }
+  @media (max-width:640px){ .rail{display:none} .tabs{padding-left:8px} .crumbs span{display:none} .tb .t{display:none} .gov,.appbar,.toolbar{padding-left:16px;padding-right:16px} }
+</style>
+
+<style>
+  html,body{height:auto;overflow:hidden;background:#f4f6f8}
+  body{display:block}
+  .canvas{box-shadow:none}
+  .slicer div{border:0!important;background:transparent!important}
+  .slicer div::after{display:none!important}
+  .vh{display:none!important}
+  .v:hover{outline:none}
+</style>
+</head>
+<body>
+
+<div class="gov"><img src="data:image/png;base64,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" alt="GOV.CO"></div>
+<div class="appbar">
+  <div class="waffle" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="crumbs">ANE · Espectro IMT <span>›</span> Tablero ED08 · Matriz de permisos</div>
+  <div class="sp"></div>
+  <div class="mock">MOCKUP · DATOS REALES DE LA MATRIZ</div>
+</div>
+<div class="toolbar">
+  <button class="tb"><svg viewBox="0 0 24 24"><path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/></svg><span class="t">Archivo</span></button>
+  <button class="tb"><svg viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span class="t">Exportar</span></button>
+  <button class="tb"><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/></svg><span class="t">Compartir</span></button>
+  <button class="tb"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/></svg><span class="t">Actualizar</span></button>
+  <div class="sp"></div>
+  <span class="meta">Fuente: Matriz de campos ED08 · Corte: 20/11/2026</span>
+  <button class="tb on" id="ftoggle"><svg viewBox="0 0 24 24"><path d="M4 5h16l-6 7v6l-4 2v-8z"/></svg><span class="t">Filtros</span></button>
+</div>
+
+<div class="body">
+  <nav class="rail" aria-hidden="true">
+    <i><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9H4z"/></svg></i>
+    <i class="on"><svg viewBox="0 0 24 24"><path d="M5 20V10M10 20V4M15 20v-7M20 20v-4"/></svg></i>
+    <i><svg viewBox="0 0 24 24"><rect x="4" y="4" width="7" height="7"/><rect x="13" y="4" width="7" height="7"/><rect x="4" y="13" width="7" height="7"/><rect x="13" y="13" width="7" height="7"/></svg></i>
+    <i><svg viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg></i>
+  </nav>
+
+  <main class="stage" id="stage">
+    <div class="scaler" id="scaler">
+      <div class="canvas" id="canvas">
+        <header class="rhead">
+          <img src="data:image/png;base64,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" alt="Agencia Nacional del Espectro">
+          <div class="tt"><b id="ptitle">Permisos de espectro IMT · Resumen</b><span>Matriz de campos ED08 · actos administrativos, permisos, contraprestación y obligaciones de hacer</span></div>
+          <div class="slicers">
+            <div class="slicer"><label>Operador</label><div>Todos</div></div>
+            <div class="slicer"><label>Banda</label><div>Todas</div></div>
+            <div class="slicer"><label>Año del acto</label><div>2009 – 2025</div></div>
+          </div>
+        </header>
+
+        <!-- ============ PÁGINA 1 · RESUMEN ============ -->
+        <section class="page on" id="p1">
+          <div class="cards" style="grid-template-columns:repeat(5,1fr)">
+            <div class="card"><b id="k-actos"></b><span>Actos administrativos</span><em>Resoluciones particulares únicas</em></div>
+            <div class="card"><b id="k-reg"></b><span>Registros de permiso</span><em>Filas de 01_Ingreso (por segmento)</em></div>
+            <div class="card alt"><b id="k-obl"></b><span>Obligaciones de hacer</span><em>Filas de 02_Obligaciones_Hacer</em></div>
+            <div class="card alt"><b id="k-sub"></b><span>Valor adjudicado en subastas</span><em>2010 – 2023 · COP</em></div>
+            <div class="card warn"><b id="k-val"></b><span>Actos validados</span><em id="k-val2"></em></div>
+          </div>
+          <div class="v" style="grid-column:1/5">
+            <h3>Actos administrativos por año y operador</h3>
+            <div class="legend" id="lg-anio"></div>
+            <div class="plot" id="c-anio"></div>
+            <div class="vh"><i><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></i><i><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="18" cy="12" r="1"/></svg></i></div>
+          </div>
+          <div class="v" style="grid-column:5/7">
+            <h3>Actos por operador</h3>
+            <div class="sub">Clic en una barra para resaltar en el gráfico por año</div>
+            <div class="plot" id="c-op"></div>
+            <div class="vh"><i><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></i><i><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="18" cy="12" r="1"/></svg></i></div>
+          </div>
+          <div class="v" style="grid-column:1/3">
+            <h3>Actos por acción del acto</h3>
+            <div class="plot" id="c-accion"></div>
+          </div>
+          <div class="v" style="grid-column:3/5">
+            <h3>Aspecto del permiso afectado</h3>
+            <div class="plot" id="c-aspecto"></div>
+          </div>
+          <div class="v" style="grid-column:5/7">
+            <h3>Estado de revisión de los actos</h3>
+            <div class="plot" id="c-estado"></div>
+          </div>
+        </section>
+
+        <!-- ============ PÁGINA 2 · ESPECTRO Y SUBASTAS ============ -->
+        <section class="page" id="p2">
+          <div class="cards" style="grid-template-columns:repeat(4,1fr)">
+            <div class="card"><b>5</b><span>Subastas registradas</span><em>2010, 2011, 2013, 2019 y 2023</em></div>
+            <div class="card"><b id="k2-adj"></b><span>Adjudicaciones</span><em>Filas de 05_SubastasEspectro</em></div>
+            <div class="card alt"><b id="k2-mhz"></b><span>Espectro adjudicado</span><em>Suma de bloques adjudicados</em></div>
+            <div class="card alt"><b id="k2-val"></b><span>Valor de las licencias</span><em>COP corrientes</em></div>
+          </div>
+          <div class="v" style="grid-column:1/3">
+            <h3>Valor de licencias adjudicadas por subasta</h3>
+            <div class="sub">Miles de millones de COP · apilado por operador</div>
+            <div class="legend" id="lg-sub"></div>
+            <div class="plot" id="c-subval"></div>
+          </div>
+          <div class="v" style="grid-column:3;grid-row:2/4">
+            <h3>Detalle de adjudicaciones</h3>
+            <div class="sub">Valor en miles de millones de COP</div>
+            <div class="tbl" id="t-sub"></div>
+          </div>
+          <div class="v">
+            <h3>MHz adjudicados por banda</h3>
+            <div class="plot" id="c-banda"></div>
+          </div>
+          <div class="v">
+            <h3>Valor adjudicado por operador</h3>
+            <div class="sub">Miles de millones de COP</div>
+            <div class="plot" id="c-subop"></div>
+          </div>
+        </section>
+
+        <!-- ============ PÁGINA 3 · CONTRAPRESTACIÓN Y OBLIGACIONES ============ -->
+        <section class="page" id="p3">
+          <div class="cards" style="grid-template-columns:repeat(4,1fr)">
+            <div class="card"><b id="k3-tot"></b><span>Contraprestación registrada</span><em id="k3-n"></em></div>
+            <div class="card"><b id="k3-pec"></b><span>Componente pecuniario</span><em id="k3-pecp"></em></div>
+            <div class="card alt"><b id="k3-obl"></b><span>Obligaciones de hacer (valor)</span><em id="k3-oblp"></em></div>
+            <div class="card warn"><b id="k3-pend"></b><span>Por desagregar</span><em id="k3-pendn"></em></div>
+          </div>
+          <div class="v" style="grid-column:1/3">
+            <h3>Contraprestación por operador: pecuniaria y obligaciones de hacer</h3>
+            <div class="sub">Miles de millones de COP · solo actos que otorgan o renuevan (el valor se cuenta una vez por acto)</div>
+            <div class="legend" id="lg-contra"></div>
+            <div class="plot" id="c-contra"></div>
+          </div>
+          <div class="v">
+            <h3>Obligaciones de hacer por tipo</h3>
+            <div class="sub">Número de obligaciones registradas</div>
+            <div class="plot" id="c-obltipo"></div>
+          </div>
+          <div class="v" style="grid-column:1/3">
+            <h3>Actos con contraprestación</h3>
+            <div class="tbl" id="t-contra"></div>
+          </div>
+          <div class="v">
+            <h3>Obligaciones de hacer por operador</h3>
+            <div class="plot" id="c-oblop"></div>
+          </div>
+        </section>
+
+        <!-- ============ PÁGINA 4 · CALIDAD DEL DATO ============ -->
+        <section class="page" id="p4">
+          <div class="cards" style="grid-template-columns:repeat(5,1fr)">
+            <div class="card ok"><b>87 %</b><span>Coincidencia con Oscar</span><em>Antes: 42 %</em></div>
+            <div class="card"><b>88</b><span>Actos protegidos</span><em>v3 + corregidos en la revisión</em></div>
+            <div class="card alt"><b>68</b><span>Campos regenerados</span><em>Reglas nuevas · filas sin revisar</em></div>
+            <div class="card alt"><b>3</b><span>Documentos de la carpeta 05</span><em>Extraídos de 35</em></div>
+            <div class="card warn"><b>13</b><span>Documentos bloqueados</span><em>Carpetas 05, 06 y 07</em></div>
+          </div>
+          <div class="v">
+            <div class="colhead">1 · Extracción realizada</div>
+            <h3>Carpeta 05 · resultado por documento</h3>
+            <div class="plot" id="c-destino"></div>
+          </div>
+          <div class="v">
+            <div class="colhead">2 · Controles automáticos</div>
+            <h3>Control de registros (base calculada)</h3>
+            <div class="sub">Registros de la base calculada · los pendientes se mantienen marcados, no se completan por inferencia</div>
+            <div class="plot" id="c-control"></div>
+          </div>
+          <div class="v" style="grid-row:2/4;grid-column:3">
+            <div class="colhead">3 · Revisión documental</div>
+            <h3>Coincidencia con la revisión, por campo</h3>
+            <div class="sub">Campos iguales a los de Oscar · antes y ahora</div>
+            <div class="plot" id="c-revdoc" style="flex:none;height:250px"></div>
+            <h3 style="margin-top:10px">Documentos bloqueados o pendientes</h3><div class="sub">No se enviaron a la IA · ver hoja 6 del resumen</div><div class="ctl" id="l-bloq"></div>
+          </div>
+          <div class="v">
+            <h3>Vigencia a la fecha de consulta</h3>
+            <div class="sub">Registros de la base calculada</div>
+            <div class="plot" id="c-vig"></div>
+          </div>
+          <div class="v">
+            <h3>Reglas de la revisión incorporadas</h3>
+            <div class="ctl" id="l-ctl"></div>
+          </div>
+        </section>
+
+        <!-- ============ PÁGINA 5 · ESPECTRO POR BANDA ============ -->
+        <section class="page" id="p5">
+          <div class="cards" style="grid-template-columns:repeat(5,1fr)">
+            <div class="card"><b>&nbsp;</b><span>MHz registrados vigentes</span><em>Al corte · sin duplicar bloques</em></div>
+            <div class="card ok"><b>&nbsp;</b><span>MHz validados</span><em>Estados con revisión Validado</em></div>
+            <div class="card alt"><b>&nbsp;</b><span>MHz canalizados IMT</span><em>Hoja 12 · habilitados al corte</em></div>
+            <div class="card alt"><b>&nbsp;</b><span>MHz sin asignar</span><em>Canalizado − registrado</em></div>
+            <div class="card warn"><b>&nbsp;</b><span>Próximo vencimiento</span><em>&nbsp;</em></div>
+          </div>
+          <div class="v" style="grid-column:1/3">
+            <h3>Registrado vigente y canalizado por banda</h3>
+            <div class="sub">MHz al corte · canalización de la hoja 12_Espectro_Disponible</div>
+            <div class="plot" id="c-asigcan"></div>
+          </div>
+          <div class="v">
+            <h3>MHz vigentes por operador</h3>
+            <div class="sub">Registrados en la matriz, en revisión</div>
+            <div class="plot" id="c-mhzop"></div>
+          </div>
+          <div class="v" style="grid-column:1/3">
+            <h3>MHz vigentes por banda y operador</h3>
+            <div class="plot" id="c-bandaop"></div>
+          </div>
+          <div class="v">
+            <h3>Estados de espectro a la fecha de corte</h3>
+            <div class="sub">Sin fecha de inicio acreditada = vigencia por verificar</div>
+            <div class="plot" id="c-estcorte"></div>
+          </div>
+        </section>
+
+        <!-- ============ PÁGINA 6 · BLOQUES ============ -->
+        <section class="page" id="p6">
+          <div class="cards" style="grid-template-columns:repeat(4,1fr)">
+            <div class="card"><b>&nbsp;</b><span>Bloques vigentes al corte</span><em>Estados con fechas acreditadas</em></div>
+            <div class="card alt"><b>&nbsp;</b><span>MHz de esos bloques</span><em>Sin duplicar bloques por territorio</em></div>
+            <div class="card warn"><b>&nbsp;</b><span>Bloques con vigencia por verificar</span><em>Sin fecha de inicio del estado</em></div>
+            <div class="card ok"><b>&nbsp;</b><span>Bloques validados</span><em>Revisión Validado</em></div>
+          </div>
+          <div class="v" style="grid-row:2/4">
+            <h3>Bloques vigentes a la fecha de corte</h3>
+            <div class="sub">Titular, frecuencias, territorio y acto que lo respalda (archivo y página)</div>
+            <div class="tbl" id="t-bloq"></div>
+          </div>
+          <div class="v">
+            <h3>Bloques vigentes por banda</h3>
+            <div class="plot" id="c-bloqbanda"></div>
+          </div>
+          <div class="v">
+            <h3>Estados con vigencia por verificar</h3>
+            <div class="sub">Requieren constancia de ejecutoria o fecha efectiva</div>
+            <div class="tbl" id="t-sinfecha"></div>
+          </div>
+        </section>
+
+        <!-- ============ PÁGINA 7 · OPERADORES Y TOPES ============ -->
+        <section class="page" id="p7">
+          <div class="cards" style="grid-template-columns:repeat(4,1fr)">
+            <div class="card"><b>&nbsp;</b><span>Regla de topes aplicable</span><em>Hoja 09_Reglas_Topes · al corte</em></div>
+            <div class="card warn"><b>&nbsp;</b><span>Operadores en el tope o por encima</span><em>En alguna categoría</em></div>
+            <div class="card alt"><b>&nbsp;</b><span>Mayor ocupación del tope</span><em>&nbsp;</em></div>
+            <div class="card"><b>&nbsp;</b><span>MHz evaluados</span><em>Registrados vigentes · en revisión</em></div>
+          </div>
+          <div class="v">
+            <h3>Categoría 1 · asignado frente al tope</h3>
+            <div class="sub" id="s-tope1">&nbsp;</div>
+            <div class="plot" id="c-tope1"></div>
+          </div>
+          <div class="v">
+            <h3>Categoría 2 · asignado frente al tope</h3>
+            <div class="sub" id="s-tope2">&nbsp;</div>
+            <div class="plot" id="c-tope2"></div>
+          </div>
+          <div class="v">
+            <h3>Categoría 3 · asignado frente al tope</h3>
+            <div class="sub" id="s-tope3">&nbsp;</div>
+            <div class="plot" id="c-tope3"></div>
+          </div>
+          <div class="v" style="grid-column:1/4">
+            <h3>Margen por operador y categoría</h3>
+            <div class="sub">Margen = tope − MHz registrados vigentes. Las reglas de la hoja 09 siguen pendientes de verificar: el margen no es confirmado</div>
+            <div class="tbl" id="t-topes"></div>
+          </div>
+        </section>
+
+        <!-- ============ PÁGINA 8 · LÍNEA DE TIEMPO ============ -->
+        <section class="page" id="p8">
+          <div class="cards" style="grid-template-columns:repeat(4,1fr)">
+            <div class="card"><b>&nbsp;</b><span>Permisos</span><em>Identificados por autorización de origen</em></div>
+            <div class="card"><b>&nbsp;</b><span>Actos en el historial</span><em>&nbsp;</em></div>
+            <div class="card alt"><b>&nbsp;</b><span>Estados de espectro</span><em>Asignaciones, prórrogas y cambios</em></div>
+            <div class="card warn"><b>&nbsp;</b><span>Antecedentes y cierres</span><em>No suman MHz</em></div>
+          </div>
+          <div class="v" style="grid-column:1/4">
+            <h3>Evolución de los MHz registrados vigentes</h3>
+            <div class="sub">Al 31 de diciembre de cada año · por operador · cada bloque se cuenta una vez</div>
+            <div class="plot" id="c-evol"></div>
+          </div>
+          <div class="v" style="grid-column:1/4">
+            <h3>Historial de actos y estados</h3>
+            <div class="sub">Elige un permiso arriba para ver su secuencia: otorgamiento, prórrogas, modificaciones, cesiones y cierres</div>
+            <div class="tbl" id="t-hist"></div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <aside class="filters" id="filters">
+    <div class="fhead"><b>Filtros</b><button id="fclose" aria-label="Contraer filtros">»</button></div>
+    <div class="fbody">
+      <div class="fsec">En esta página</div>
+      <div class="fcard"><b>Operador</b><span>es (Todos)</span></div>
+      <div class="fcard"><b>Banda</b><span>es (Todas)</span></div>
+      <div class="fcard"><b>Acción del acto</b><span>es (Todas)</span></div>
+      <div class="fsec">En todas las páginas</div>
+      <div class="fcard set"><b>Año del acto</b><span>2009 – 2025</span></div>
+      <div class="fcard"><b>Estado de revisión</b><span>es (Todos)</span></div>
+      <div class="fcard set"><b>Versión de la matriz</b><span>v5 (base: revisión de Oscar protegida)</span></div>
+      <p class="fnote">Modelo sugerido: tablas 01_Ingreso, 02_Obligaciones_Hacer, 03_Base_Calculada y 05_SubastasEspectro relacionadas por <b>id_acto</b> e <b>id_adjudicacion</b>.</p>
+    </div>
+  </aside>
+</div>
+
+<nav class="tabs" role="tablist">
+  <button class="tab" role="tab" aria-selected="true" data-p="p1" data-t="Resumen">Resumen</button>
+  <button class="tab" role="tab" aria-selected="false" data-p="p5" data-t="Espectro por banda">Espectro por banda</button>
+  <button class="tab" role="tab" aria-selected="false" data-p="p6" data-t="Bloques">Bloques</button>
+  <button class="tab" role="tab" aria-selected="false" data-p="p7" data-t="Operadores y topes">Operadores y topes</button>
+  <button class="tab" role="tab" aria-selected="false" data-p="p2" data-t="Espectro y subastas">Espectro y subastas</button>
+  <button class="tab" role="tab" aria-selected="false" data-p="p3" data-t="Contraprestación y obligaciones">Contraprestación y obligaciones</button>
+  <button class="tab" role="tab" aria-selected="false" data-p="p8" data-t="Línea de tiempo">Línea de tiempo</button>
+  <button class="tab" role="tab" aria-selected="false" data-p="p4" data-t="Calidad del dato">Calidad del dato</button>
+</nav>
+
+<div id="tip"></div>
+
+
+
+<script>
+(function(){
+  const pid=(location.hash||'#p1').slice(1);
+  const TITLES={"p1": "Resumen", "p2": "Espectro y subastas", "p3": "Contraprestación y obligaciones", "p4": "Calidad del dato", "p5": "Espectro por banda", "p6": "Bloques", "p7": "Operadores y topes", "p8": "Línea de tiempo"};
+  const canvas=document.getElementById('canvas');
+  document.body.innerHTML=''; document.body.appendChild(canvas);
+  canvas.style.position='relative';
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===pid));
+  document.getElementById('ptitle').textContent='Permisos de espectro IMT · '+TITLES[pid];
+  // Ajustes de texto: sin cifras fijas en el fondo
+  const set=(sel,t)=>{const e=document.querySelector(sel); if(e) e.textContent=t;};
+  document.querySelectorAll('#p4 h3').forEach(h=>{ if(h.textContent.startsWith('Documentos bloqueados')) h.textContent='Documentos bloqueados'; });
+  document.querySelectorAll('#p4 .sub').forEach(s=>{ if(s.textContent.startsWith('107 registros')) s.textContent='Registros de la base calculada · los pendientes se mantienen marcados, no se completan por inferencia'; });
+  set('#p4 .card:nth-child(1) em','Último lote procesado');
+  const tercero={p2:'Año de subasta',p5:'Fecha de corte',p6:'Fecha de corte',p7:'Fecha de corte',p8:'Permiso'}[pid];
+  if(tercero){ const l=document.querySelectorAll('.slicer label'); if(l[2]) l[2].textContent=tercero; }
+  // em dinámicos -> vacíos con id para superponer tarjetas
+  const dyn=[['#p1 .card:nth-child(4) em','e-p1-sub'],['#p2 .card:nth-child(1) em','e-p2-anios'],
+             ['#p4 .card:nth-child(1) em','e-p4-antes'],['#p4 .card:nth-child(4) em','e-p4-05'],
+             ['#p5 .card:nth-child(5) em','e-p5-venc'],['#p7 .card:nth-child(3) em','e-p7-ocup'],
+             ['#p8 .card:nth-child(2) em','e-p8-actos']];
+  dyn.forEach(([s,id])=>{const e=document.querySelector(s); if(e){e.id=id;}});
+  ['k-val2','k3-n','k3-pecp','k3-oblp','k3-pendn','e-p1-sub','e-p2-anios','e-p4-antes','e-p4-05','e-p5-venc','e-p7-ocup','e-p8-actos','s-tope1','s-tope2','s-tope3'].forEach(id=>{const e=document.getElementById(id); if(e) e.innerHTML='&nbsp;';});
+  // números de las tarjetas -> vacíos
+  document.querySelectorAll('.page.on .card b').forEach((b,i)=>{ if(!b.id) b.id=pid+'-kpi'+i; b.innerHTML='&nbsp;'; });
+  // zonas de gráficos y tablas -> vacías
+  document.querySelectorAll('.plot,.tbl,.ctl,.legend').forEach(e=>e.innerHTML='');
+  document.querySelectorAll('.slicer div').forEach(e=>e.innerHTML='&nbsp;');
+  const out={};
+  const cr=canvas.getBoundingClientRect();
+  const R=e=>{const r=e.getBoundingClientRect();return [Math.round(r.left-cr.left),Math.round(r.top-cr.top),Math.round(r.width),Math.round(r.height)];};
+  const page=document.getElementById(pid);
+  page.querySelectorAll('.plot,.tbl,.ctl,.sub[id]').forEach(e=>{ if(e.id) out[e.id]=R(e); });
+  page.querySelectorAll('.card').forEach((c,i)=>{ out[pid+'-card'+i]=R(c); const b=c.querySelector('b'); out[pid+'-num'+i]=R(b); const em=c.querySelector('em'); if(em) out[pid+'-em'+i]=R(em); });
+  document.querySelectorAll('.slicer div').forEach((s,i)=>out['slicer'+i]=R(s));
+  const pre=document.createElement('script'); pre.type='application/json'; pre.id='rects'; pre.textContent=JSON.stringify(out);
+  document.head.appendChild(pre);
+})();
+</script>
+</body>
+</html>

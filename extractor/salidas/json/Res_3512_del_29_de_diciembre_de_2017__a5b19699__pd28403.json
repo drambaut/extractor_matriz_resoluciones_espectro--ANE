@@ -1,0 +1,201 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/CLARO 850_1900 MHz/Modificatoria/Res 3512 del 29 de diciembre de 2017.pdf",
+ "nombre_archivo": "Res 3512 del 29 de diciembre de 2017.pdf",
+ "md5": "a5b19699110ded2014bce8c23f5c599c",
+ "paginas": 14,
+ "escaneado": true,
+ "procesado": "2026-10-19T16:34:11",
+ "version_instrucciones": "d28403",
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 30.6,
+  "tokens_entrada": 20606,
+  "tokens_salida": 2306,
+  "tokens_razonamiento": 2999,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0003512 DE 2017 29 DIC 2017",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0003512",
+   "cita": "0003512",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2017-12-29",
+   "cita": "29 DIC 2017",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se aprueba el \"PROYECTO DE COBERTURA CORREGIMIENTO DE PASQUILLA, LOCALIDAD DE CIUDAD BOLIVAR\", para ser ejeculado como obligación de hacer para el pago parcial de la contraprestación económica por la renovación del permiso para uso del espectro radioeléctrico...",
+   "cita": "\"Por medio de la cual se aprueba el \"PROYECTO DE COBERTURA CORREGIMIENTO DE PASQUILLA, LOCALIDAD DE CIUDAD BOLIVAR\", para ser ejeculado como obligación de hacer para el pago parcial de la contraprestación económica por la renovación del permiso para uso del espectro radioeléctrico",
+   "pagina": 3,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Aprobar el PROYECTO DE COBERTURA CORREGIMIENTO DE PASQUILLA, LOCALIDAD DE CIUDAD BOLIVAR",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "para ser ejecutado como obligación de hacer para el pago parcial de la contraprestación económica por la renovación del permiso",
+   "pagina": 3,
+   "ubicacion": "título"
+  },
+  "fecha_efectos": {
+   "valor": "2018-02-20",
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 11,
+   "ubicacion": "art. 8"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": "art. 2"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": "art. 2"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "913162970",
+   "cita": "El valor de la contraprestación económica a pagar mediante obligación de hacer aprobada en el articulo primero de la presente resolución es de hasta NOVECIENTOS TRECE MILLONES CIENTO SESENTA Y DOS MIL NOVECIENTOS SETENTA PESOS COLOMBIANOS ($913.162.970)",
+   "pagina": 7,
+   "ubicacion": "art. 2"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "expediente con código 12327",
+     "pagina": 11,
+     "ubicacion": "pie de firma"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "identificada bajo el NIT 800.153.993-7",
+     "pagina": 3,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "598/2014",
+     "cita": "otorgado mediante Resolución 598 de 2014",
+     "pagina": 3,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2018-02-20",
+     "cita": "quedando en firme el día 20/02/2018",
+     "pagina": 14,
+     "ubicacion": "constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "598",
+    "anio": "2014",
+    "relacion": "permiso original",
+    "cita": "otorgado mediante Resolución 598 de 2014",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "consiste en la instalación de una estación base para prestar el servicio de telefonía e Intemet móvil (2G, 3G y 4G)",
+     "pagina": 4,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en el corregimiento de Pasquilla, localidad de Ciudad Bolivar en Bogotá; D.C.",
+     "pagina": 4,
+     "ubicacion": "considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Instalación de una estación base para prestar el servicio de telefonía e Internet móvil (2G, 3G y 4G) en el corregimiento de Pasquilla, Ciudad Bolívar, para beneficiar a 3.500 habitantes y al Colegio Público Rural de Pasquilla (1.200 estudiantes).",
+     "cita": "consiste en la instalación de una estación base para prestar el servicio de telefonía e Intemet móvil (2G, 3G y 4G) en el corregimiento de Pasquilla, localidad de Ciudad Bolivar en Bogotá; D.C., que beneficiará a 3.500 habitantes ubicados en la zona rural... y al Colegio Público Rural de Pasquilla",
+     "pagina": 4,
+     "ubicacion": "considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "consiste en la instalación de una estación base",
+     "pagina": 4,
+     "ubicacion": "considerandos"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "instalación de una estación base",
+     "pagina": 4,
+     "ubicacion": "considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 meses contados a partir de la firmeza",
+     "cita": "El plazo máximo de entrada en servicio de la red móvil en el Corregimiento de Pasquilla en la localidad de Ciudad Bolívar es de diez (10) meses contados a partir de la firmeza de la presente resolución.",
+     "pagina": 7,
+     "ubicacion": "art. 1 parágrafo 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": "913162970",
+     "cita": "NOVECIENTOS TRECE MILLONES CIENTO SESENTA Y DOS MIL NOVECIENTOS SETENTA PESOS COLOMBIANOS ($913.162.970)",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    }
+   }
+  ],
+  "observaciones": "Acto aprueba el proyecto de cobertura en el Corregimiento de Pasquilla (Bogotá) como pago parcial de la contraprestación de la renovación del permiso 12327 (Res 598/2014). El valor aprobado es de $913.162.970, compuesto por $507.143.155 (CAPEX) y $406.019.815 (OPEX). El plazo de ejecución es de 10 meses tras la firmeza del acto (20/02/2018).",
+  "dudas": []
+ }
+}

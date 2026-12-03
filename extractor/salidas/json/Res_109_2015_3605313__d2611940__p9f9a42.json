@@ -1,0 +1,173 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_109_2015_3605313.pdf",
+ "nombre_archivo": "Res_109_2015_3605313.pdf",
+ "md5": "d2611940c43edd27ad1145969cd0d2bc",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-24T11:40:11",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 16.8,
+  "tokens_entrada": 19886,
+  "tokens_salida": 1334,
+  "tokens_razonamiento": 2121,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN Na* 0000109",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0000109",
+   "cita": "RESOLUCIÓN Na* 0000109",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-01-30",
+   "cita": "30 ENE 2015",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve una solicitud de revocatoria directa",
+   "cita": "Por la cual se resuelve una solicitud de revocatoria directa",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "RESU EL VE ARTÍCULO PRIMERO: Rechazar por improcedente la solicitud de revocatoria directa respecto del Auto No. 000530 de 2013",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ninguna decisión se ha adoptado frente a lo que resulta ser objeto de la investigación.",
+   "pagina": 2,
+   "ubicacion": "consideraciones del despacho"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "con código de expediente 12300",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "proveedor COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "considerando primero"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "considerando primero"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "Auto 000530/2013",
+     "cita": "solicitud de revocatoria directa respecto del Auto No. 000530 de 2013",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000530",
+    "anio": "2013",
+    "relacion": "solicitud de revocatoria directa contra",
+    "cita": "solicitud de revocatoria directa respecto del Auto No. 000530 de 2013",
+    "pagina": 7
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Acto administrativo que rechaza por improcedente una solicitud de revocatoria directa contra el Auto 530 de 2013, acto de trámite que inició una investigación por calidad. No modifica condiciones técnicas ni jurídicas del permiso de espectro del operador MOVISTAR (expediente 12300).",
+  "dudas": []
+ }
+}

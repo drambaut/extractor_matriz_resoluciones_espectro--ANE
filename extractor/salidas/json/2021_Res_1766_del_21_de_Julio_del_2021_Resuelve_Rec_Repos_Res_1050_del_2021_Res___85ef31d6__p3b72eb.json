@@ -1,0 +1,180 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 333/2021 Res 1766 del 21 de Julio del 2021 Resuelve Rec Repos Res 1050 del 2021 Res 333 2020.pdf",
+ "nombre_archivo": "2021 Res 1766 del 21 de Julio del 2021 Resuelve Rec Repos Res 1050 del 2021 Res 333 2020.pdf",
+ "md5": "85ef31d6f2977a1b9bdb7a0e4666d747",
+ "paginas": 7,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:41:27",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.7-flash",
+  "segundos": 214.9,
+  "tokens_entrada": 15386,
+  "tokens_salida": 1872,
+  "tokens_razonamiento": 890,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01766 DEL 21 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01766",
+   "cita": "RESOLUCIÓN NÚMERO 01766 DEL 21 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-07-21",
+   "cita": "RESOLUCIÓN NÚMERO 01766 DEL 21 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP con NIT 830.114.921-1, en contra de la Resolución No. 01050 del 5 de mayo de 2021",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP con NIT 830.114.921-\n1, en contra de la Resolución No. 01050 del 5 de mayo de 2021”.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Artículo 1. Admisión del Recurso. Admitir el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP con NIT 830.114.921-1, en contra de la Resolución 01050 del 5 de mayo de 2021.\nArtículo 2. Decisión. Confirmar en todas sus partes la Resolución 1050 del 5 de mayo del 2021.",
+   "pagina": 3,
+   "ubicacion": "arts. 1 y 2"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Artículo 2. Decisión. Confirmar en todas sus partes la Resolución 1050 del 5 de mayo del 2021.",
+   "pagina": 3,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "Artículo 5. Vigencia. La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 4,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000002",
+     "cita": "Expediente: 99000002",
+     "pagina": 4,
+     "ubicacion": "final del texto"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP con NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP con NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "01050/2021",
+     "cita": "recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP con NIT 830.114.921-1, en contra de la Resolución 01050 del 5 de mayo de 2021",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "01050",
+    "anio": "2021",
+    "relacion": "resuelve recurso contra",
+    "cita": "recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP con NIT 830.114.921-1, en contra de la Resolución 01050 del 5 de mayo de 2021.",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "000333",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Mediante la Resolución 000333 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones otorgó a COLOMBIA MÓVIL S.A. ESP con NIT 830.114.921-1, permiso para el acceso, uso y explotación de un (1) bloque de veinte (20) MHz de espectro radioeléctrico",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resuelve el recurso de reposición interpuesto por Colombia Móvil contra la Resolución 01050 de 2021, confirmándola en todas sus partes al negar la solicitud de aclaración sobre el periodo de ajuste del plan de trabajo. No modifica frecuencias, plazos ni condiciones económicas del permiso. No genera un nuevo estado de espectro ni modifica obligaciones vigentes.",
+  "dudas": []
+ }
+}

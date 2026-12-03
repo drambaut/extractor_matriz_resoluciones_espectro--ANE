@@ -1,0 +1,175 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20051006 Concesion 009 - Modificatorio 1 TIGO.pdf",
+ "nombre_archivo": "20051006 Concesion 009 - Modificatorio 1 TIGO.pdf",
+ "md5": "5471f9d9d4d173c0aa8a50452c7b1be5",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-24T18:28:11",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 24.4,
+  "tokens_entrada": 14794,
+  "tokens_salida": 1726,
+  "tokens_razonamiento": 3356,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN NUMERO 01 AL CONTRATO DE CONCESIÓN No. 0009 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01",
+   "cita": "MODIFICACIÓN NUMERO 01",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2005-10-06",
+   "cita": "- 6 OCT. 2005",
+   "pagina": 6,
+   "ubicacion": "firmas"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN NUMERO 01 AL CONTRATO DE CONCESIÓN No. 0009 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "cita": "MODIFICACIÓN NUMERO 01 AL CONTRATO DE CONCESIÓN No. 0009 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003, •SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Hemos convenido modificar el contrato de concesión para la prestación del Servicio Público de Comunicación Personal -PCS- suscrito el díal 3 de febrero de 2003",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Garantías",
+   "cita": "es preciso modificar la CLAUSULA DÉCIMA del contrato de concesión del 3 de febrero de 2003, con el fin de ajustar su contenido al tenor de la resolución No. 00887 del 16 de junio de 2003.",
+   "pagina": 2,
+   "ubicacion": "consideración f"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "número de identificación tributario (NIT) 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "0009/2003",
+     "cita": "CONTRATO DE CONCESIÓN No. 0009 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "0009",
+    "anio": "2003",
+    "relacion": "modifica",
+    "cita": "CONTRATO DE CONCESIÓN No. 0009 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Modificación No. 01 al Contrato de Concesión PCS de Colombia Móvil S.A. E.S.P. Ajusta los plazos de estudio y aprobación de garantías (Cláusula Décima), modifica las definiciones y parámetros técnicos de calidad (Anexos 2 y 4), la cláusula de multas (Cláusula Vigésima) y el mecanismo de solución de controversias a arbitramento (Cláusula Vigésima Séptima). No modifica espectro, plazo ni contraprestación económica del permiso.",
+  "dudas": [
+   "El encabezado del documento cita el Contrato de Concesión No. 0009 de 2003, mientras que en las cláusulas séptima y octava de la página 5 se menciona como No. 00007.",
+   "No se menciona un número de expediente explícito en el texto del documento."
+  ]
+ }
+}

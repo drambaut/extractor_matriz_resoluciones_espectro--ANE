@@ -1,0 +1,231 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/2020 02 12 Resolucion 212 de 2020.pdf",
+ "nombre_archivo": "2020 02 12 Resolucion 212 de 2020.pdf",
+ "md5": "2f55d14482b398505c0915518baa1e6f",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:32:35",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 182.5,
+  "tokens_entrada": 16835,
+  "tokens_salida": 2655,
+  "tokens_razonamiento": 17478,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000212 DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000212",
+   "cita": "000212",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-02-12",
+   "cita": "12 FEB 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se establecen las obligaciones señaladas en el numeral 2.2 del artículo 2 de la Resolución 3386 de 2019",
+   "cita": "\"Por la cual se establecen las obligaciones señaladas en el numeral 2.2 del artículo 2 de la Resolución 3386 de 2019\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "ARTÍCULO 1. Establecimiento de las obligaciones de hacer. El veinte por ciento (20%) del valor total de la contraprestación económica establecida en el articulo 2 de la Resolución 3386 de 2019, será pagado mediante el cumplimiento de obligaciones de hacer",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "El veinte por ciento (20%) del valor total de la contraprestación económica establecida en el articulo 2 de la Resolución 3386 de 2019, será pagado mediante el cumplimiento de obligaciones de hacer consistentes en la puesta en funcionamiento del servicio móvil terrestre IMT",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2020-02-12",
+   "cita": "ARTÍCULO 4. VIGENCIA. La presente Resolución rige a partir de la fecha de su expedición.",
+   "pagina": 3,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente con Código 11083",
+     "pagina": 3,
+     "ubicacion": "pie de firmas"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "3386/2019",
+     "cita": "Resolución 3386 de 2019",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3386",
+    "anio": "2019",
+    "relacion": "modifica",
+    "cita": "El veintitrés (23) de diciembre de 2019 el Ministerio de Tecnologías de la Información y las Comunicaciones en adelante el MINISTERIO, expidió la Resolución 3386 de 2019, por la cual se renovó el permiso",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3081",
+    "anio": "2009",
+    "relacion": "permiso original",
+    "cita": "permiso otorgado inicialmente a COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7 a través de la Resolución 3081 del veinticuatro (24) de diciembre de 2009",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de hacer consistentes en la puesta en funcionamiento del servicio móvil terrestre IMT en las localidades establecidas en el ANEXO No. 1 - OBLIGACIONES DE HACER",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT en las localidades establecidas en el ANEXO No. 1",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Puesta en funcionamiento del servicio móvil terrestre IMT en 54 localidades del Anexo 1, con tecnologías que soporten DL Peak 73,7 Mbps y UL Peak 36,7 Mbps y potencia RSRP de al menos -100 dBm en radio de 2 km, como pago del 20% de la contraprestación de la Resolución 3386 de 2019.",
+     "cita": "El veinte por ciento (20%) del valor total de la contraprestación económica establecida en el articulo 2 de la Resolución 3386 de 2019, será pagado mediante el cumplimiento de obligaciones de hacer consistentes en la puesta en funcionamiento del servicio móvil terrestre IMT en las localidades",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "54",
+     "cita": "54",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "CANTIDAD MÍNIMA ACUMULADA DE LOCALIDADES INSTALADAS Y EN OPERACIÓN",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Veinticuatro (24) meses contados a partir de la firmeza del acto administrativo (18 localidades a los 8 meses, 36 localidades a los 16 meses y 54 localidades a los 24 meses)",
+     "cita": "Veinticuatro (24) meses",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 000212 de 2020 establece las obligaciones de hacer correspondientes al 20% de la contraprestación de la Resolución 3386 de 2019 (renovación de permiso de COMCEL S.A. en 1900 MHz), fijando el despliegue de 54 localidades en un plazo de 24 meses a partir de la firmeza (con metas intermedias de 18 localidades a 8 meses y 36 a 16 meses). Establece un tope máximo de reconocimiento de hasta $1.730.834.860 COP por localidad, pero no fija un valor total de contraprestación en pesos (la contraprestación total de la renovación fue fijada en USD por la Res. 3386/2019). No modifica frecuencias ni plazos del permiso, por lo que no genera nuevo estado de espectro.",
+  "dudas": [
+   "La acción del acto se clasificó como 'Otro' por tratarse del establecimiento/aprobación de proyectos de cobertura como forma de pago de contraprestación (conforme convención C.14), aunque materialmente desarrolla/modifica las condiciones de pago fijadas en la Resolución 3386 de 2019 (lo cual podría categorizarse alternativamente como 'Modifica').",
+   "El acto cita como antecedente que el permiso fue renovado por 20 años desde el 24 de diciembre de 2019 hasta el 23 de diciembre de 2039 mediante Resolución 3386 de 2019; no obstante, conforme a la regla 11 para actos sin efecto sobre el espectro, las fechas del permiso se dejan en null.",
+   "El anexo 1 contempla además la entrega de un plan de trabajo y cronograma dentro de los 90 días calendario siguientes a la firmeza y reportes semestrales (obligaciones técnicas-administrativas sin valor remuneratorio)."
+  ]
+ }
+}

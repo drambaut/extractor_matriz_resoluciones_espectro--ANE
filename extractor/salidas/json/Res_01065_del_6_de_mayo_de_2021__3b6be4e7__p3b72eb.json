@@ -1,0 +1,300 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 01065 del 6 de mayo de 2021.pdf",
+ "nombre_archivo": "Res 01065 del 6 de mayo de 2021.pdf",
+ "md5": "3b6be4e7e21d33ad8e5511ef30beb41e",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-11-19T15:26:09",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 101.8,
+  "tokens_entrada": 19003,
+  "tokens_salida": 2973,
+  "tokens_razonamiento": 2363,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01065 DEL 6 DE MAYO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01065",
+   "cita": "RESOLUCIÓN NÚMERO 01065 DEL 6 DE MAYO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-05-06",
+   "cita": "Dada en Bogotá, D.C., a los seis (06) días del mes de mayo de 2021.",
+   "pagina": 7,
+   "ubicacion": "Final de la parte resolutiva"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo I de la Resolución 000331 del 20 de febrero de 2020",
+   "cita": "Por la cual se modifica el Anexo I de la Resolución 000331 del 20 de febrero de 2020",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Artículo 1. Modificación. Modificar el Anexo I de la Resolución 000331 de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 7,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código 99000004",
+     "pagina": 8,
+     "ubicacion": "Pie de página final"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A. con NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A. con NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "000331/2020",
+     "cita": "Resolución 000331 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "rango de frecuencias 733 MHz a 743 MHz pareado con 788 MHz a 798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "733 MHz a 743 MHz pareado con 788 MHz a 798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "733",
+       "cita": "733 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "743",
+       "cita": "743 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "788",
+       "cita": "788 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "798",
+       "cita": "798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "veinte (20) MHz de espectro radioeléctrico",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000331",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "modifica el Anexo I de la Resolución 000331 del 20 de febrero de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000825",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "resolvió aclarar el primer inciso del artículo 1 de la Resolución 000331 del 20 de febrero de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "001198",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "modificó el Anexo I de la Resolución 000331 de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "002020",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "modificó el Anexo I de la Resolución 000331 de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "002438",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "modificó el Anexo I de la Resolución 000331 de 2020",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000331/2020] Reemplazo de 13 localidades del Anexo I original por no existencia de la localidad (no hace parte del territorio) o presencia de servicios IMT previos, según listado priorizado de la Subasta 2019.",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades [...] por la siguiente localidad que haya quedado disponible en el listado priorizado y ordenado de localidades restantes del Anexo IV de la Resolución 3078 de 2019",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": "13",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades: 1. Guafal... 2. Ventaquemada... 3. Huasano... 4. Totoro... 5. Obando... 6. El Mango... 7. Santa Isabel... 8. El Paramo... 9. Boca de Tanando Yuto... 10. La Casita... 11. Cienaga de Opon... 12. Playa de Oro... 13. Resguardo Siona",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Sin cambios",
+     "cita": "los plazos de ejecución de las obligaciones establecidas en esa Resolución se mantienen incólumes.",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modifica el listado de localidades de cobertura de COMCEL para el permiso de 700 MHz (Exp. 99000004). Reemplaza 13 localidades debido a mediciones de cobertura previa o certificaciones de planeación municipal. Mantiene vigentes los plazos originales de la Resolución 331 de 2020.",
+  "dudas": [
+   "No se registra la fecha de ejecutoria ni la de inicio/fin del permiso en el texto."
+  ]
+ }
+}

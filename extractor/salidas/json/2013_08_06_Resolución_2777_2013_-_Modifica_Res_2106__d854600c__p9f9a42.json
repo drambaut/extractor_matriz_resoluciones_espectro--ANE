@@ -1,0 +1,344 @@
+{
+ "archivo": "../Datos/04_2010_2011_Otros/01_ASIGDIR_2011/TIGO/2013 08 06 Resolución 2777 2013 - Modifica Res 2106.pdf",
+ "nombre_archivo": "2013 08 06 Resolución 2777 2013 - Modifica Res 2106.pdf",
+ "md5": "d854600c836b7d35fa979c20f5761552",
+ "paginas": 10,
+ "escaneado": true,
+ "procesado": "2026-11-24T10:48:55",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 59.7,
+  "tokens_entrada": 19777,
+  "tokens_salida": 3238,
+  "tokens_razonamiento": 6143,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002777",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002777",
+   "cita": "002777",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-08-06",
+   "cita": "- 6 AGO 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se modifica la Resolución 2106 del 15 de septiembre de 2011.",
+   "cita": "Por medio de la cual se modifica la Resolución 2106 del 15 de septiembre de 2011.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "se modifica la Resolución 2106 del 15 de septiembre de 2011.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "El otro cincuenta por ciento (50%) se pagará mediante el cumplimiento de las obligaciones de hacer, en los términos establecidos en la Resolución 1157 de 2011.",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su notificación.",
+   "pagina": 10,
+   "ubicacion": "art. 5 (Vigencia)"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12301",
+     "cita": "Expediente: 12301",
+     "pagina": 10,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "otorgó a la empresa Colombia Móvil S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP.",
+     "cita": "empresa Colombia Móvil S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2106/2011",
+     "cita": "modifica la Resolución 2106 del 15 de septiembre de 2011.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en la banda de 1.850 a 1.990 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Segmento AA de 1.850 Mhz a 1.852,5 MHz y de 1.930 MHz a 1.932,5 Mhz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1850.0",
+       "cita": "1.850 Mhz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1852.5",
+       "cita": "1.852,5 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1930.0",
+       "cita": "1.930 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1932.5",
+       "cita": "1.932,5 Mhz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "5.0",
+       "cita": "explotación de 5 MHz de espectro radioeléctrico",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "con área de servicios nacional",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "territorios_incluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2106",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "modifica la Resolución 2106 del 15 de septiembre de 2011.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Resolución 1157 del 15 de junio de 2011 estableció las condiciones, los requisitos y el procedimiento para otorgar permisos",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "instalar y operar infraestructura para expansión de cobertura de la red móvil",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en las siguientes localidades: LOCALIDADES A CUBRIR MEDIANTE LAS OBLIGACIONES DE HACER",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Instalación y operación de infraestructura para expansión de cobertura en 12 localidades específicas (Santa Isabel, Chorro de Lágrima, Miravalles, Filo Turbay, La Tulia, San Luis Beltrán, Alfonso López, Contratación, Veturosa, Pantanillo, Altamira, La Guayana).",
+     "cita": "LOCALIDADES A CUBRIR MEDIANTE LAS OBLIGACIONES DE HACER MUNICIPIO SITIO GRUPO DEPARTAMENTO [Cuadro con 12 registros]",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "12",
+     "cita": "en las siguientes localidades: LOCALIDADES A CUBRIR MEDIANTE LAS OBLIGACIONES DE HACER [Se cuentan 12 filas en la tabla]",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LOCALIDADES A CUBRIR MEDIANTE LAS OBLIGACIONES DE HACER",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "en los plazos y términos establecidos en la Resolución 1157 de 2011",
+     "cita": "en los plazos y términos establecidos en la Resolución 1157 de 2011.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "llevar conectividad y prestar el servicio de acceso a Internet a instituciones educativas",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "Remplazar las Instituciones educativas, asi:",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Suministrar conexión de internet a instituciones educativas que el Ministerio TIC seleccione de una lista de sedes previamente beneficiadas por el Modificatorio 6 de los contratos 007, 008 y 009 de 2003.",
+     "cita": "se efectuará la escogencia por parte del Ministerio TIC para la prestación del servicio de conectividad, en cumplimiento de los establecido en la Resolución 1157 de 2011, a partir de la ejecutoria de la presente Resolución",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": "se efectuará la escogencia por parte del Ministerio TIC",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "NOMBRE SEDE",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "hasta la finalización del permiso para el uso del espectro",
+     "cita": "hasta la finalización del permiso para el uso del espectro de acuerdo con lo establecido en el Articulo Segundo de la Resolución 2106 del 2011",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica el permiso de 1900 MHz de Colombia Móvil (TIGO) en cuanto a sus obligaciones de hacer. Define 12 localidades para cobertura móvil y establece un proceso de sustitución de instituciones educativas, cuya elección final queda a cargo del Ministerio de una lista de candidatos.",
+  "dudas": [
+   "No se identifica el NIT de Colombia Móvil en el texto.",
+   "La cantidad exacta de instituciones educativas a conectar no está determinada en el acto, ya que está sujeta a una selección posterior.",
+   "La fecha de notificación no consta, por lo que la fecha efectiva de inicio de este estado no se puede calcular con precisión."
+  ]
+ }
+}

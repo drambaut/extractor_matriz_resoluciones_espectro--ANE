@@ -1,0 +1,218 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/MOVISTAR 850_1900 MHz/Resolución MinTIC 01921 del 2025.pdf",
+ "nombre_archivo": "Resolución MinTIC 01921 del 2025.pdf",
+ "md5": "1bc6aab491463c36c976f6860d02a585",
+ "paginas": 15,
+ "escaneado": false,
+ "procesado": "2026-10-20T08:41:31",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 18.5,
+  "tokens_entrada": 22040,
+  "tokens_salida": 2319,
+  "tokens_razonamiento": 2073,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01921 DEL 07 DE MAYO DE 2025",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01921",
+   "cita": "RESOLUCIÓN NÚMERO 01921",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2025-05-07",
+   "cita": "07 DE MAYO DE 2025",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve una solicitud de modificación de condiciones para el cumplimiento de obligaciones a cargo de COLOMBIA TELECOMUNICACIONES S.A. ESP BIC con NIT 830.122.566-1, derivadas de la Resolución MinTIC 2657 del 22 de julio de 2024",
+   "cita": "“Por la cual se resuelve una solicitud de modificación de condiciones para el cumplimiento de obligaciones a cargo de COLOMBIA TELECOMUNICACIONES S.A. ESP BIC con NIT 830.122.566-1, derivadas de la Resolución MinTIC 2657 del 22 de julio de 2024”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por lo anterior, el Ministerio procederá a modificar la Tabla 1 del Anexo II. ESTACIONES BASE SUJETAS DE ACTUALIZACIÓN TECNOLÓGICA y se acepta lo solicitado por TELEFÓNICA",
+   "pagina": 4,
+   "ubicacion": "Considerando 2.1.1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ajustar los objetivos de cobertura de la obligación de actualización tecnológica",
+   "pagina": 4,
+   "ubicacion": "Considerando 2.1.1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12326",
+     "cita": "Expediente: 12326",
+     "pagina": 13,
+     "ubicacion": "Pie de firma"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT 830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "2657/2024",
+     "cita": "derivadas de la Resolución MinTIC 2657 del 22 de julio de 2024",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2657",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "modificar la Tabla 1 del Anexo II. ESTACIONES BASE SUJETAS DE ACTUALIZACIÓN TECNOLÓGICA y se acepta lo solicitado por TELEFÓNICA, en el sentido de ajustar los objetivos de cobertura de la obligación de actualización tecnológica",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "597",
+    "anio": "2014",
+    "relacion": "permiso original",
+    "cita": "renovó el permiso otorgado a COLOMBIA TELECOMUNICACIONES S.A. E.S.P BIC (en adelante TELEFÓNICA), con NIT 830.122.566-1, mediante la Resolución MinTIC 597 del 27 de marzo de 2014",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2156",
+    "anio": "2024",
+    "relacion": "citado",
+    "cita": "posibilidad de utilizar la metodología de verificación dispuesta en la Resolución MinTIC 2156 de 2024",
+    "pagina": 10
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "actualización tecnológica cumpliendo los criterios establecidos en el presente anexo en las Estaciones Base (en adelante, EB) señaladas en el Anexo II",
+     "pagina": 11,
+     "ubicacion": "Anexo I, num. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "Estaciones Base objeto de actualización tecnológica",
+     "pagina": 11,
+     "ubicacion": "Anexo I, num. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Actualización tecnológica a 4G LTE en 4 estaciones base (S8742, S9127, S9892, S6945), garantizando condiciones de cobertura equivalentes a las existentes en 3G (niveles de potencia RSRP >= -100 dBm en centros poblados).",
+     "cita": "El PRST deberá implementar mínimo tecnología 4G LTE para la actualización tecnológica. (...) Mismas condiciones de cobertura 3G con corte a 3T-2024, de acuerdo con los mapas de cobertura",
+     "pagina": 12,
+     "ubicacion": "Anexo I num. 1 y Anexo II Tabla 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "4",
+     "cita": "Tabla 1. Grupo A – Objetivo de cobertura Centro Poblado",
+     "pagina": 12,
+     "ubicacion": "Anexo II"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "Estaciones Base objeto de actualización tecnológica",
+     "pagina": 11,
+     "ubicacion": "Anexo I, num. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "2024-12-16",
+     "cita": "El cumplimiento de la obligación de actualización tecnológica deberá cumplirse a más tardar el dieciséis (16) de diciembre de 2024.",
+     "pagina": 12,
+     "ubicacion": "Anexo I, num. 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve solicitud de Movistar modificando las condiciones de las obligaciones de cobertura (actualización tecnológica 4G) fijadas en la renovación de 2024. Elimina la exigencia de cobertura del 100% en localidades donde el 3G previo no era total, permitiendo paridad de huella. Suprime el reporte de mediciones manuales (Anexo II previo) al adoptar el Ministerio herramientas de verificación remota y en la nube.",
+  "dudas": []
+ }
+}

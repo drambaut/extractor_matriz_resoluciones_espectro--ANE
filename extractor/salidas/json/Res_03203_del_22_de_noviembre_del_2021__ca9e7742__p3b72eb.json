@@ -1,0 +1,266 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Recurso/Res 03203 del 22 de noviembre del 2021.pdf",
+ "nombre_archivo": "Res 03203 del 22 de noviembre del 2021.pdf",
+ "md5": "ca9e77422dd599337e8dfe38b37379aa",
+ "paginas": 21,
+ "escaneado": true,
+ "procesado": "2026-11-19T16:39:17",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 224.8,
+  "tokens_entrada": 26677,
+  "tokens_salida": 2851,
+  "tokens_razonamiento": 8909,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.972,
+  "completas": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "extracto": [
+   3,
+   4,
+   5
+  ],
+  "omitidas": [
+   21
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 03203 DEL 22 DE NOVIEMBRE DEL 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "03203",
+   "cita": "RESOLUCIÓN NÚMERO 03203 DEL 22 DE NOVIEMBRE DEL 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-11-22",
+   "cita": "RESOLUCIÓN NÚMERO 03203 DEL 22 DE NOVIEMBRE DEL 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A., identificada con NIT 800.153.993-7, en contra de la Resolución 2334 del 9 de septiembre de 2021",
+   "cita": "\"Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A., identificada con NIT 800.153.993-7, en contra de la Resolución 2334 del 9 de septiembre de 2021\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A., identificada con NIT 800.153.993-7, en contra de la Resolución 2334 del 9 de septiembre de 2021",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 000331 de 2020, en el sentido de reemplazar en lo concerniente a la obligación de ampliación de cobertura, las siguientes localidades",
+   "pagina": 9,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO 5. Vigencia. La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 19,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código 99000004",
+     "pagina": 19,
+     "ubicacion": "art. 5 / firmas"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "otorgó a COMUNICACIÓN CELULAR S.A. COMCEL S.A., en adelante COMCEL S.A., permiso para el acceso, uso y explotación del espectro radioeléctrico",
+     "pagina": 1,
+     "ubicacion": "considerando I"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A., identificada con NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A., identificada con NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "2334/2021",
+     "cita": "en contra de la Resolución 2334 del 9 de septiembre de 2021",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2334",
+    "anio": "2021",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución 2334 del 9 de septiembre de 2021",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000331",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 000331 de 2020, en el sentido de reemplazar en lo concerniente a la obligación de ampliación de cobertura, las siguientes localidades",
+    "pagina": 9
+   },
+   {
+    "numero_acto": "1077",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "Mediante la Resolución 1077 del 7 de mayo de 2021, en atención a las solicitudes presentadas por COMCEL S.A.', este Ministerio modificó el Anexo I de la mencionada Resolución 331 de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1700",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "por el Ministerio mediante la Resolución 1700 del 9 de julio de 2021. La Resolución 1077 del 7 de mayo de 2021, quedó",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1354",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "en el marco de las funciones que le atribuye la Resolución MinTIC 1354 de 2020",
+    "pagina": 9
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar en lo concerniente a la obligación de ampliación de cobertura, las siguientes localidades",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazar en lo concerniente a la obligación de ampliación de cobertura, las siguientes localidades",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 02334/2021] Modificación del plazo a 1 año contado a partir de la firmeza de la Resolución 2334 de 2021 para el cumplimiento de la obligación de ampliación de cobertura en 26 localidades de reemplazo del Año 1 asignadas a COMCEL S.A.",
+     "cita": "ampliar el plazo otorgado en la resolución recurrida, toda vez que es cierto que en las nuevas localidades asignadas mediante dicho acto administrativo el operador apenas dará inicio a las actividades necesarias para poder cumplir con sus obligaciones. En tal sentido, resulta viable concederle un plazo igual al inicialmente otorgado a través de la Resolución 331 del 20 de febrero de 2020 para el cumplimiento de la obligación de ampliación de cobertura de aquellas localidades previstas para el año uno (1), el cual se contará a partir de la firmeza de la Resolución 2334 de 2021",
+     "pagina": 8,
+     "ubicacion": "considerando IV"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar en lo concerniente a la obligación de ampliación de cobertura, las siguientes localidades",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 año a partir de la firmeza de la Resolución 2334 de 2021",
+     "cita": "para el cumplimiento de la obligación de ampliación de cobertura de aquellas localidades previstas para el año uno (1), el cual se contará a partir de la firmeza de la Resolución 2334 de 2021",
+     "pagina": 8,
+     "ubicacion": "considerando IV"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve el recurso de reposición interpuesto por COMCEL S.A. contra la Resolución 2334 de 2021, modificando su artículo 1 para ampliar a un (1) año, contado a partir de la firmeza de dicha resolución recurrida, el plazo para el cumplimiento de la obligación de ampliación de cobertura en 26 localidades de reemplazo del Año 1 del permiso de 700 MHz (Resolución 331 de 2020). No modifica frecuencias, titularidad, contraprestación ni plazo total del permiso. Firmeza de la presente resolución pendiente.",
+  "dudas": [
+   "El acto lista individualmente 26 localidades reemplazadas en el artículo 2 pero no indica un número total consolidado por escrito, por lo que cantidad_comprometida se deja en null conforme a la regla de usar solo cantidades literales explícitas."
+  ]
+ }
+}

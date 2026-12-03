@@ -1,0 +1,425 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Recurso/Res 01700 del 09 de julio de 2021.pdf",
+ "nombre_archivo": "Res 01700 del 09 de julio de 2021.pdf",
+ "md5": "988bb99793f5652351aa4bcaafa863a1",
+ "paginas": 19,
+ "escaneado": true,
+ "procesado": "2026-11-19T16:33:24",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 23.9,
+  "tokens_entrada": 23945,
+  "tokens_salida": 3932,
+  "tokens_razonamiento": 2401,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.778,
+  "completas": [
+   1,
+   2,
+   15,
+   16,
+   17
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "omitidas": [
+   18,
+   19
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01700 DEL 09 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01700",
+   "cita": "RESOLUCIÓN NÚMERO 01700 DEL 09 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-07-09",
+   "cita": "09 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 001077 del 7 de mayo de 2021",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 001077 del 7 de mayo de 2021",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "requiriendo la modificación de la solicitud de cambio de localidad a prórroga en el plazo, debido a los avances en la consulta previa y en la ejecución.",
+   "pagina": 9,
+   "ubicacion": "Considerando"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de su firmeza",
+   "pagina": 15,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código: 99000004",
+     "pagina": 16,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A., en adelante COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "001077/2021",
+     "cita": "en contra de la Resolución No. 001077 del 7 de mayo de 2021",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "733 MHz a 743 MHz pareado con 788 MHz a 798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 1,
+       "ubicacion": "Considerando"
+      },
+      "inferior_1_mhz": {
+       "valor": "733",
+       "cita": "733 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando"
+      },
+      "superior_1_mhz": {
+       "valor": "743",
+       "cita": "743 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando"
+      },
+      "inferior_2_mhz": {
+       "valor": "788",
+       "cita": "788 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando"
+      },
+      "superior_2_mhz": {
+       "valor": "798",
+       "cita": "798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "un (1) bloque de veinte (20) MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "001077",
+    "anio": "2021",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución No. 001077 del 7 de mayo de 2021",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "otorgó a COMUNICACIÓN CELULAR S.A. COMCEL S.A., en adelante COMCEL S.A., permiso para el acceso, uso y explotación del espectro radioeléctrico",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "PUERTO HUNGRÍA",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 001077/2021] Ampliación de plazo para brindar cobertura del servicio móvil terrestre IMT en la localidad Puerto Hungría (Código 341), departamento de Caquetá.",
+     "cita": "ampliar a ocho (8) meses, el plazo para brindar cobertura del servicio móvil en la localidad de Puerto Hungría (341), contados a partir de la firmeza de la Resolución 001077 de 2021.",
+     "pagina": 11,
+     "ubicacion": "Considerando"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "PUERTO HUNGRÍA",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en las siguientes localidades",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses a partir de la firmeza de la Resolución 1077 de 2021",
+     "cita": "8",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "RESGUARDO YARINAL",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 001077/2021] Ampliación de plazo para cobertura en Resguardo Yarinal (Código 1460).",
+     "cita": "4 meses contados a partir del 1 de septiembre de 2021",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "RESGUARDO YARINAL",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en las siguientes localidades",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "plazo_segun_acto": {
+     "valor": "4 meses contados a partir del 1 de septiembre de 2021",
+     "cita": "4 meses contados a partir del 1 de septiembre de 2021",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "CHIGUACO",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 001077/2021] Ampliación de plazo para cobertura en Chiguaco (Código 1264).",
+     "cita": "4 meses contados a partir del 1 de septiembre de 2021",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "CHIGUACO",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en las siguientes localidades",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "plazo_segun_acto": {
+     "valor": "4 meses contados a partir del 1 de septiembre de 2021",
+     "cita": "4 meses contados a partir del 1 de septiembre de 2021",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "SITIO NUEVO",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 001077/2021] Ampliación de plazo para cobertura en Sitio Nuevo (Código 2681).",
+     "cita": "5",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "SITIO NUEVO",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en las siguientes localidades",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "plazo_segun_acto": {
+     "valor": "5 meses a partir de la firmeza de la Resolución 1077 de 2021",
+     "cita": "5",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición interpuesto por COMCEL contra la Resolución 001077 de 2021. Modifica parcialmente los plazos para la puesta en funcionamiento del servicio IMT en 4 localidades específicas (Puerto Hungría, Resguardo Yarinal, Chiguaco y Sitio Nuevo), extendiéndolos o fijándolos a partir de fechas determinadas (1 de septiembre de 2021 para casos indígenas). No altera el espectro asignado ni el plazo total del permiso original.",
+  "dudas": []
+ }
+}

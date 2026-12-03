@@ -1,0 +1,285 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Prorrogas/Resolucion 0329 del 28 de febrero de 2013.pdf",
+ "nombre_archivo": "Resolucion 0329 del 28 de febrero de 2013.pdf",
+ "md5": "b047b1ef9aa572df1497ffd833e8a4f0",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:48:27",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 37.5,
+  "tokens_entrada": 14429,
+  "tokens_salida": 3081,
+  "tokens_razonamiento": 6860,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000329 DE 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000329",
+   "cita": "000329",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-02-28",
+   "cita": "28 FEB 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se prorroga el permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A.- COMCEL S.A.-, para la operación y prestación del servicio móvil terrestre",
+   "cita": "Por medio de la cual se prorroga el permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A.- COMCEL S.A.-, para la operación y prestación del servicio móvil terrestre",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "PRORROGAR el permiso temporal para el uso del espectro",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "PRORROGAR el permiso temporal para el uso del espectro",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "1098388220",
+   "cita": "pagará al Fondo de Tecnologías de la Información y las Comunicaciones - FONTIC, la suma de UN MIL NOVENTA Y OCHO MILLONES TRES CIENTOS OCHENTA Y OCHO MIL DOS CIENTOS VEINTE PESOS M/CTE ($1'098.388.220)",
+   "pagina": 4,
+   "ubicacion": "art. 2"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "1098388220",
+   "cita": "pagará al Fondo de Tecnologías de la Información y las Comunicaciones - FONTIC, la suma de UN MIL NOVENTA Y OCHO MILLONES TRES CIENTOS OCHENTA Y OCHO MIL DOS CIENTOS VEINTE PESOS M/CTE ($1'098.388.220)",
+   "pagina": 4,
+   "ubicacion": "art. 2"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "expediente código 11083",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800153993-7",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "002261/2011",
+     "cita": "Resolución No. 002261 de 2011",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "hasta el 30 de junio de 2013 o hasta la fecha de firmeza del acto administrativo de asignación del espectro a subastar para las bandas de 1.850 MHz a 1.990 MHz, lo que ocurra primero",
+     "cita": "hasta el 30 de junio de 2013 o hasta la fecha de firmeza del acto administrativo de asignación del espectro a subastar para las bandas de 1.850 MHz a 1.990 MHz, lo que ocurra primero",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "002261",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "Resolución No. 002261 de 2011",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "001204",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "Resoluciones 001204 del 29 de mayo",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "001939",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "001939 del 3 de septiembre",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "002912",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "002912 del 30 de noviembre de 2012",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "ARTÍCULO TERCERO.-. FORMA DE PAGO",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "El valor del espectro asignado en el artículo primero de la presente resolución será pagado",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Pago del valor del espectro asignado de manera temporal ($1.098.388.220) a favor del FONTIC.",
+     "cita": "El valor del espectro asignado en el artículo primero de la presente resolución será pagado por la empresa COMUNICACIÓN CELULAR - COMCEL S.A., dentro del mes siguiente a la fecha en que quede ejecutoriado el presente acto administrativo.",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "dentro del mes siguiente a la fecha en que quede ejecutoriado el presente acto administrativo",
+     "cita": "dentro del mes siguiente a la fecha en que quede ejecutoriado el presente acto administrativo",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1098388220",
+     "cita": "suma de UN MIL NOVENTA Y OCHO MILLONES TRES CIENTOS OCHENTA Y OCHO MIL DOS CIENTOS VEINTE PESOS M/CTE ($1'098.388.220)",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "ARTÍCULO CUARTO.- COMUNICACIÓN CELULAR S.A. COMCEL S.A. devolverá el espectro",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "espectro cuya prórroga para su uso temporal se permite mediante la presente resolución",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Devolución del espectro concedido temporalmente una vez finalizado el plazo fijado y radicación de comunicación del representante legal declarando el cumplimiento de dicha obligación.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A. devolverá el espectro cuya prórroga para su uso temporal se permite mediante la presente resolución, una vez finalizado el término referido en el artículo primero de la esta resolución",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "una vez finalizado el término referido en el artículo primero de la esta resolución o a la fecha que defina el Ministerio",
+     "cita": "una vez finalizado el término referido en el artículo primero de la esta resolución o a la fecha que defina el Ministerio de Tecnologías de la Información y las Comunicaciones en la resolución de asignación del espectro subastado",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 000329 de 2013 prorroga el permiso temporal otorgado a COMCEL S.A. (expediente 11083) en la banda de 1900 MHz hasta el 30 de junio de 2013 o hasta la firmeza de la asignación del espectro subastado. Establece una contraprestación de $1.098.388.220 a pagar dentro del mes siguiente a su ejecutoria. La parte resolutiva no incluye especificidades numéricas de los rangos de espectro, remitiéndose a la Resolución 002261 de 2011. Queda pendiente la acreditación de la fecha de ejecutoria.",
+  "dudas": []
+ }
+}

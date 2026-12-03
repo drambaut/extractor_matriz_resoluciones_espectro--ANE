@@ -1,0 +1,305 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/PARTNERS/Actuaciones/Resolución número 01947 de 2024.pdf",
+ "nombre_archivo": "Resolución número 01947 de 2024.pdf",
+ "md5": "71f148978ad367593dd4344be38ce868",
+ "paginas": 120,
+ "escaneado": false,
+ "procesado": "2026-11-19T11:09:13",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 24.1,
+  "tokens_entrada": 156323,
+  "tokens_salida": 3203,
+  "tokens_razonamiento": 2713,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01947 DEL 31 DE MAYO DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01947",
+   "cita": "RESOLUCIÓN NÚMERO 01947",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-05-31",
+   "cita": "31 DE MAYO DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve una actuación administrativa en contra de PARTNERS TELECOM COLOMBIA S.A.S.",
+   "cita": "“Por la cual se resuelve una actuación administrativa en contra de PARTNERS TELECOM COLOMBIA S.A.S.”",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Por la cual se resuelve una actuación administrativa en contra de PARTNERS TELECOM COLOMBIA S.A.S.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "incumplimiento en 284 localidades de la obligación de ampliación de cobertura del servicio móvil",
+   "pagina": 4,
+   "ubicacion": "CONSIDERANDO SÉPTIMO"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "la presente Resolución rige a partir de su firmeza",
+   "pagina": 118,
+   "ubicacion": "art. 11"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": "observaciones"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": "observaciones"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": "observaciones"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000003",
+     "cita": "número de expediente 99000003",
+     "pagina": 1,
+     "ubicacion": "CONSIDERANDO PRIMERO"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S. (en adelante PARTNERS o PTC)",
+     "pagina": 1,
+     "ubicacion": "CONSIDERANDO PRIMERO"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "NIT 901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "CONSIDERANDO PRIMERO"
+    },
+    "acto_relacionado": {
+     "valor": "0330/2020",
+     "cita": "Mediante Resolución 330 de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones (en adelante MinTIC o este Ministerio) otorgó a PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "CONSIDERANDO PRIMERO"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "por el término de veinte (20) años, contados a partir de la firmeza del presente acto administrativo",
+     "pagina": 1,
+     "ubicacion": "CONSIDERANDO PRIMERO nota 8"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "permiso para el uso del espectro radioeléctrico por el término de veinte (20) años",
+     "pagina": 1,
+     "ubicacion": "CONSIDERANDO PRIMERO"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "en el rango de frecuencias 723 MHz a 733 MHz pareado con 778 MHz a 788 MHz",
+       "pagina": 1,
+       "ubicacion": "CONSIDERANDO PRIMERO"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "723 MHz a 733 MHz pareado con 778 MHz a 788 MHz",
+       "pagina": 1,
+       "ubicacion": "CONSIDERANDO PRIMERO"
+      },
+      "inferior_1_mhz": {
+       "valor": "723",
+       "cita": "723 MHz",
+       "pagina": 1,
+       "ubicacion": "CONSIDERANDO PRIMERO"
+      },
+      "superior_1_mhz": {
+       "valor": "733",
+       "cita": "733 MHz",
+       "pagina": 1,
+       "ubicacion": "CONSIDERANDO PRIMERO"
+      },
+      "inferior_2_mhz": {
+       "valor": "778",
+       "cita": "778 MHz",
+       "pagina": 1,
+       "ubicacion": "CONSIDERANDO PRIMERO"
+      },
+      "superior_2_mhz": {
+       "valor": "788",
+       "cita": "788 MHz",
+       "pagina": 1,
+       "ubicacion": "CONSIDERANDO PRIMERO"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "un (1) bloque de veinte (20) MHz de espectro radioeléctrico",
+       "pagina": 1,
+       "ubicacion": "CONSIDERANDO PRIMERO"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "0330",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Mediante Resolución 330 de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones (en adelante MinTIC o este Ministerio) otorgó a PARTNERS TELECOM COLOMBIA S.A.S.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "contenida en la Resolución 3078 de 2019",
+    "pagina": 4
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura en la localidad de San Pedro de Guajaray, en el municipio de Medina, Cundinamarca (Código 3351)",
+     "pagina": 116,
+     "ubicacion": "art. 4.1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad de San Pedro de Guajaray, en el municipio de Medina, Cundinamarca",
+     "pagina": 116,
+     "ubicacion": "art. 4.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Incumplimiento de la obligación de ampliación de cobertura; se impone multa conminatoria de 250 SMLMV y se ordena cumplir en 30 días.",
+     "cita": "Declarar incumplidas las obligaciones de ampliación de cobertura previstas en la Resolución 3078 de 2019 y en la Resolución 330 de 2020",
+     "pagina": 116,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Código de Localidad 3351",
+     "pagina": 116,
+     "ubicacion": "art. 3.1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Código de Localidad",
+     "pagina": 116,
+     "ubicacion": "art. 3.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "30 días calendario",
+     "cita": "plazo de treinta (30) días calendarios, a partir de la ejecutoria del presente acto administrativo",
+     "pagina": 116,
+     "ubicacion": "art. 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura en la localidad de Malambo, municipio de Guaduas, Cundinamarca (Código 3536)",
+     "pagina": 116,
+     "ubicacion": "art. 4.2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad de Malambo, municipio de Guaduas, Cundinamarca",
+     "pagina": 116,
+     "ubicacion": "art. 4.2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Incumplimiento de la obligación de ampliación de cobertura; se impone multa conminatoria de 250 SMLMV y se ordena cumplir en 30 días.",
+     "cita": "Doscientos cincuenta salarios mínimos legales mensuales vigentes (250 SMLMV) para el año 2024, por el incumplimiento",
+     "pagina": 116,
+     "ubicacion": "art. 4.2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Código de Localidad 3536",
+     "pagina": 116,
+     "ubicacion": "art. 3.2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Código de Localidad",
+     "pagina": 116,
+     "ubicacion": "art. 3.2"
+    },
+    "plazo_segun_acto": {
+     "valor": "30 días calendario",
+     "cita": "plazo de treinta (30) días calendarios, a partir de la ejecutoria del presente acto administrativo",
+     "pagina": 116,
+     "ubicacion": "art. 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución que resuelve actuación administrativa acumulando los procesos BDI 4838 y 4839 de 2023. Declara el incumplimiento de obligaciones de cobertura en 2 localidades (San Pedro de Guajaray y Malambo) e impone multas conminatorias de 250 SMLMV cada una. Archiva la investigación para 440 localidades adicionales (423 por cumplimiento verificado y 17 por vandalismo/fuerza mayor pendiente de fondo). No modifica ni renueva el espectro asignado originalmente por la Res 330/2020.",
+  "dudas": []
+ }
+}

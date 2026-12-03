@@ -1,0 +1,178 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/CLARO Concesion 1994-2005/19940413 Concesion 006 - Modificación 1 CELCARIBE Costa Atlántica.pdf",
+ "nombre_archivo": "19940413 Concesion 006 - Modificación 1 CELCARIBE Costa Atlántica.pdf",
+ "md5": "c5b73782f10cbe90537c86d44632a890",
+ "paginas": 2,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:48:08",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 27.8,
+  "tokens_entrada": 12354,
+  "tokens_salida": 1898,
+  "tokens_razonamiento": 5151,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "OTROSI AL CONTRATO No. 000006 PARA LA CONCESION DE LA PRESTACION DEL SERVICIO DE TELEFONIA MOVIL CELULAR",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000006",
+   "cita": "OTROSI AL CONTRATO No. 000006 PARA LA CONCESION DE LA PRESTACION DEL SERVICIO DE TELEFONIA MOVIL CELULAR",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "1994-04-13",
+   "cita": "a los trece (13) días del mes de abril de mil novecientos noventa Y cuantro (1994).",
+   "pagina": 2,
+   "ubicacion": "firmas"
+  },
+  "titulo_acto": {
+   "valor": "OTROSI AL CONTRATO No. 000006 PARA LA CONCESION DE LA PRESTACION DEL SERVICIO DE TELEFONIA MOVIL CELULAR CELEBRADO ENTRE EL COMUNICACIONES EMPRESA REGIONAL COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A. -CELCARIBE S.A- FECHA 28 DE MARZO DE 1994.",
+   "cita": "OTROSI AL CONTRATO No. 000006 PARA LA CONCESION DE LA PRESTACION DEL SERVICIO DE TELEFONIA MOVIL CELULAR CELEBRADO ENTRE EL COMUNICACIONES EMPRESA REGIONAL COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A. -CELCARIBE S.A- FECHA 28 DE MARZO DE 1994.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "CONCESIONARIO un plazo adicional al estipulado en la Cláusula Sexta del contrato; de treinta días hábiles contados a partir de la expiración del término estipulado para pagar el valor de concesión",
+   "pagina": 2,
+   "ubicacion": "cláusula primera"
+  },
+  "aspecto_afectado": {
+   "valor": "Garantías",
+   "cita": "CONCESIONARIO un plazo adicional al estipulado en la Cláusula Sexta del contrato; de treinta días hábiles contados a partir de la expiración del término estipulado para pagar el valor de concesión",
+   "pagina": 2,
+   "ubicacion": "cláusula primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A. -CELCARIBE S.A-",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A. -CELCARIBE S.A-",
+     "cita": "COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A. -CELCARIBE S.A-",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000006/1994",
+     "cita": "OTROSI AL CONTRATO No. 000006 PARA LA CONCESION DE LA PRESTACION DEL SERVICIO DE TELEFONIA MOVIL CELULAR CELEBRADO ENTRE EL COMUNICACIONES EMPRESA REGIONAL COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A. -CELCARIBE S.A- FECHA 28 DE MARZO DE 1994.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000006",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "OTROSI AL CONTRATO No. 000006 PARA LA CONCESION DE LA PRESTACION DEL SERVICIO DE TELEFONIA MOVIL CELULAR CELEBRADO ENTRE EL COMUNICACIONES EMPRESA REGIONAL COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A. -CELCARIBE S.A- FECHA 28 DE MARZO DE 1994.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000282",
+    "anio": "1994",
+    "relacion": "citado",
+    "cita": "mediante Resolución No. 000282 de 1994.",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El Otrosí al Contrato No. 000006 otorga a Celcaribe S.A. una ampliación de 30 días hábiles para cancelar la contraprestación de la concesión, fijando intereses moratorios del 37,31% anual. No altera rangos de espectro ni la duración del contrato original. Las cifras de contraprestación corresponden al contrato previo citado y no son fijadas de forma original por este acto.",
+  "dudas": [
+   "Existe discrepancia entre la cifra en letras 'noventa y un mil novecientos sesenta y un millones' y la cifra numérica escrita como '$21,961.000.00.00'.",
+   "No se menciona el número de expediente administrativo en el texto del acto."
+  ]
+ }
+}

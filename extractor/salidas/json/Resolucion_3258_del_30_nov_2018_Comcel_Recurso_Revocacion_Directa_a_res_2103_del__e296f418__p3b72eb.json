@@ -1,0 +1,175 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/05_TEMP_2018-2019/AVANTEL/Resolucion 3258 del 30 nov 2018 Comcel Recurso Revocacion Directa a res 2103 del 31 de Julio 2018.pdf",
+ "nombre_archivo": "Resolucion 3258 del 30 nov 2018 Comcel Recurso Revocacion Directa a res 2103 del 31 de Julio 2018.pdf",
+ "md5": "e296f4185bbdf0f5095bf940e1b549a4",
+ "paginas": 9,
+ "escaneado": true,
+ "procesado": "2026-11-19T18:02:09",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 450.7,
+  "tokens_entrada": 17168,
+  "tokens_salida": 1684,
+  "tokens_razonamiento": 1607,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0003258",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0003258",
+   "cita": "RESOLUCIÓN NÚMERO 0003258\nDE 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-11-30",
+   "cita": "30 NOV 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve una solicitud de revocación directa presentada por COMUNICACIÓN CELULAR COMCEL S.A. -COMCEL S.A., contra la Resolución 2103 del 31 de julio de 2018",
+   "cita": "\"Por la cual se resuelve una solicitud de revocación directa presentada por COMUNICACIÓN CELULAR\nCOMCEL S.A. -COMCEL S.A., contra la Resolución 2103 del 31 de julio de 2018\".",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "ARTICULO PRIMERO.- NO ACCEDER a la solicitud de revocatoria que contra la Resolución 2103 del 31 de julio\nde 2018 presentó COMUNICACIÓN CELULAR COMCEL S.A. -COMCEL S.A.",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTICULO PRIMERO.- NO ACCEDER a la solicitud de revocatoria que contra la Resolución 2103 del 31 de julio\nde 2018 presentó COMUNICACIÓN CELULAR COMCEL S.A. -COMCEL S.A.",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTICULO TERCERO.- La presente resolución rige a partir de su firmeza.",
+   "pagina": 6,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12347",
+     "cita": "bajo el\nexpediente con código 12347.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "operador": {
+     "valor": "AVANTEL",
+     "cita": "otorgó a AVANTEL\nS.A.S., identificada con NIT 830016046-1 (en adelante, \"Avantel\"), un permiso temporal para uso del espectro\nradioeléctrico",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "AVANTEL S.A.S.",
+     "cita": "AVANTEL S.A.S.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "830016046-1",
+     "cita": "830016046-1",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "2103/2018",
+     "cita": "contra la Resolución 2103 del 31 de julio\nde 2018",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2018-12-21",
+     "cita": "quedando en firme el día\n21/12/2018 agotándo así la vía gubernativa.",
+     "pagina": 9,
+     "ubicacion": "constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2103",
+    "anio": "2018",
+    "relacion": "citado",
+    "cita": "ARTICULO PRIMERO.- NO ACCEDER a la solicitud de revocatoria que contra la Resolución 2103 del 31 de julio\nde 2018 presentó COMUNICACIÓN CELULAR COMCEL S.A. -COMCEL S.A.",
+    "pagina": 5
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Mediante esta resolución, el MinTIC no accede a la solicitud de revocación directa presentada por COMCEL S.A. contra la Resolución 2103 del 31 de julio de 2018, la cual otorgó un permiso temporal a Avantel S.A.S. en la banda de 700 MHz (expediente 12347). El acto no modifica frecuencias, plazos ni condiciones del permiso temporal, por lo que no genera un nuevo estado de espectro. La constancia de firmeza acredita ejecutoria el 21 de diciembre de 2018.",
+  "dudas": []
+ }
+}

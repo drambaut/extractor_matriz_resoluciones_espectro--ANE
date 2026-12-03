@@ -1,0 +1,230 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/02_ASIGDIR_2010/TIGO/2013 Res 1247 del 20 de Mayo de 2013 Renueva Permiso Res 443 y 511 de 2010.pdf",
+ "nombre_archivo": "2013 Res 1247 del 20 de Mayo de 2013 Renueva Permiso Res 443 y 511 de 2010.pdf",
+ "md5": "bc1cc69d4307c59042adcbf820733006",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:40:28",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 42.0,
+  "tokens_entrada": 15990,
+  "tokens_salida": 2277,
+  "tokens_razonamiento": 4391,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 001247",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "001247",
+   "cita": "RESOLUCIÓN NÚMERO 001247",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-05-20",
+   "cita": "20 MAY 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se renueva el permiso otorgado mediante Resolución 443 de 2010 y se dictan otras disposiciones",
+   "cita": "Por medio de la cual se renueva el permiso otorgado mediante Resolución 443 de 2010 y se dictan otras disposiciones",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "ARTÍCULO PRIMERO. Renovar el permiso para el acceso, uso y explotación del espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "ARTÍCULO PRIMERO. Renovar el permiso para el acceso, uso y explotación del espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2013-05-20",
+   "cita": "ARTÍCULO SÉPTIMO. VIGENCIA. La presente Resolución rige a partir de la fecha de su expedición.",
+   "pagina": 5,
+   "ubicacion": "art. 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "20754314970",
+   "cita": "veinte mil setecientos cincuenta y cuatro millones trescientos catorce mil novecientos setenta pesos M/CTE $20.754.314.970",
+   "pagina": 2,
+   "ubicacion": "art. 2"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "20754314970",
+   "cita": "veinte mil setecientos cincuenta y cuatro millones trescientos catorce mil novecientos setenta pesos M/CTE $20.754.314.970, los cuales deberá pagar el asignatario",
+   "pagina": 2,
+   "ubicacion": "art. 2"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11079",
+     "cita": "Expediente: 11079",
+     "pagina": 5,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "Colombia Móvil S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "Colombia Móvil S.A. ESP.",
+     "cita": "Colombia Móvil S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "443/2010",
+     "cita": "otorgado mediante Resolución 443 de 2010",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "tres años",
+     "cita": "hasta por un término igual al inicialmente concedido, esto es, de tres años.",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "bandas de frecuencia de 1855 MHz a 1860 MHz y de 1935 MHz a 1940 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "bandas de frecuencia de 1855 MHz a 1860 MHz y de 1935 MHz a 1940 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1855",
+       "cita": "1855 MHz a 1860 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1860",
+       "cita": "1855 MHz a 1860 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1935",
+       "cita": "1935 MHz a 1940 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1940",
+       "cita": "1935 MHz a 1940 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "443",
+    "anio": "2010",
+    "relacion": "renueva",
+    "cita": "renueva el permiso otorgado mediante Resolución 443 de 2010",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "511",
+    "anio": "2010",
+    "relacion": "modifica",
+    "cita": "otorgado mediante Resolución 443 de 2010, modificada por la Resolución 511 de 2010",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "La Resolución 001247 del 20 de mayo de 2013 renueva por un periodo de tres (3) años el permiso de uso de espectro en la banda de 1900 MHz (1855-1860 MHz y 1935-1940 MHz) a Colombia Móvil S.A. ESP (TIGO), originalmente otorgado por la Res. 443 de 2010. Fija un valor de contraprestación 100% pecuniaria de $20.754.314.970 COP pagadero al FONTIC dentro del mes siguiente a la ejecutoria. Queda pendiente la constancia de firmeza para determinar las fechas de inicio y fin del periodo renovado.",
+  "dudas": [
+   "No se incluye en el documento constancia de firmeza ni fecha exacta de ejecutoria, por lo cual inicio_permiso y fin_permiso quedan en null a la espera de la acreditación del cómputo.",
+   "El NIT de Colombia Móvil S.A. ESP. no se encuentra expresamente mencionado en el documento."
+  ]
+ }
+}

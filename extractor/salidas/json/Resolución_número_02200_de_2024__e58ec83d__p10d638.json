@@ -1,0 +1,179 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/TIGO AWS/Resolución número 02200 de 2024.pdf",
+ "nombre_archivo": "Resolución número 02200 de 2024.pdf",
+ "md5": "e58ec83d9b605ec0c6f19c635c402ef6",
+ "paginas": 20,
+ "escaneado": false,
+ "procesado": "2026-10-20T08:52:26",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.7-flash",
+  "segundos": 181.9,
+  "tokens_entrada": 31283,
+  "tokens_salida": 2081,
+  "tokens_razonamiento": 981,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02200 DEL 19 DE JUNIO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "02200",
+   "cita": "RESOLUCIÓN NÚMERO 02200 DEL 19 DE JUNIO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-06-19",
+   "cita": "RESOLUCIÓN NÚMERO 02200 DEL 19 DE JUNIO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P., con NIT 830.114.921-1, en contra de la Resolución MinTIC 01055 del 3 de abril de 2024",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P., con NIT 830.114.921-1, \nen contra de la Resolución MinTIC 01055 del 3 de abril de 2024”",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "ARTÍCULO 1. Admisión del recurso. ADMITIR el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. \nen contra de la Resolución MinTIC 1055 del 3 de abril de 2024.",
+   "pagina": 18,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO 3. Sobre la reposición. No reponer y confirmar en todas sus partes la Resolución MinTIC 1055 del 3 de abril \nde 2024, de acuerdo con las consideraciones expuestas previamente.",
+   "pagina": 18,
+   "ubicacion": "art. 3"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12320",
+     "cita": "Expediente: 12320",
+     "pagina": 18,
+     "ubicacion": "notificación"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P. (en adelante Colombia Móvil, TIGO, \nCM y/o el operador)",
+     "pagina": 1,
+     "ubicacion": "considerando 1.3"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P., con NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "1055/2024",
+     "cita": "Resolución MinTIC 1055 del 3 de abril \nde 2024",
+     "pagina": 18,
+     "ubicacion": "art. 3"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1055",
+    "anio": "2024",
+    "relacion": "resuelve recurso contra",
+    "cita": "ARTÍCULO 3. Sobre la reposición. No reponer y confirmar en todas sus partes la Resolución MinTIC 1055 del 3 de abril \nde 2024, de acuerdo con las consideraciones expuestas previamente.",
+    "pagina": 18
+   },
+   {
+    "numero_acto": "2623",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "1.2 Mediante la Resolución MinTIC 2623 del 26 de julio de 2013, modificada por la Resolución MinTIC 3806 del 27 de \nseptiembre de 2013, el MinTIC le otorgó a la UNIÓN TEMPORAL COLOMBIA MÓVIL -ETB, con NIT 900.634.221-\n7 permiso para el acceso, uso y explotación de 30 MHz de espectro radioeléctrico",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "0010",
+    "anio": "2022",
+    "relacion": "cede permiso otorgado por",
+    "cita": "1.3 Por medio de la Resolución MinTIC 0010 del 3 de enero de 2022 el Ministerio autorizó la cesión del permiso de uso \ndel espectro radioeléctrico otorgado a la UNIÓN TEMPORAL COLOMBIA MÓVIL – ETB mediante la Resolución \nMinTIC 2623 del 26 de julio de 2013 a favor de COLOMBIA MÓVIL S.A. E.S.P.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3806",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "Mediante la Resolución MinTIC 2623 del 26 de julio de 2013, modificada por la Resolución MinTIC 3806 del 27 de \nseptiembre de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El Ministerio resuelve el recurso de reposición interpuesto por Colombia Móvil S.A. E.S.P. contra la Resolución 1055 de 2024, decidiendo no reponer y confirmar en todas sus partes la resolución recurrida. No modifica condiciones económicas, frecuencias, cobertura ni vigencia del permiso de espectro renovado. No genera nuevo estado de espectro.",
+  "dudas": []
+ }
+}

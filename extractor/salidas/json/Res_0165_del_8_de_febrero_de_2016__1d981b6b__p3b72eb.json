@@ -1,0 +1,307 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Recursos/Res 0165 del 8 de febrero de 2016.pdf",
+ "nombre_archivo": "Res 0165 del 8 de febrero de 2016.pdf",
+ "md5": "1d981b6bf30ba357687b25d566eee047",
+ "paginas": 16,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:54:13",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 34.6,
+  "tokens_entrada": 17406,
+  "tokens_salida": 2889,
+  "tokens_razonamiento": 5932,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.864,
+  "completas": [
+   1,
+   2,
+   7,
+   8,
+   9,
+   10,
+   12,
+   13,
+   16
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "omitidas": [
+   11,
+   14,
+   15
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 1900165",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000165",
+   "cita": "Que la Resolución N° 165 del 08/02/2016",
+   "pagina": 16,
+   "ubicacion": "Constancia de firmeza"
+  },
+  "fecha_acto": {
+   "valor": "2016-02-08",
+   "cita": "- 8 FEB 2016",
+   "pagina": 8,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve un recurso de reposición contra la Resolución N° 2175 de 23 de septiembre de 2015",
+   "cita": "Por la cual se resuelve un recurso de reposición contra la Resolución N° 2175 de 23 de septiembre de 2015",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve un recurso de reposición contra la Resolución N° 2175 de 23 de septiembre de 2015",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "exclusivamente para las localidades y plazos indicados para cubrir la obligación de cobertura",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. • Comcel S.A.",
+     "pagina": 8,
+     "ubicacion": "art. 3"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - Comcel S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. • Comcel S.A.",
+     "pagina": 8,
+     "ubicacion": "art. 3"
+    },
+    "nit": {
+     "valor": "800.153.993",
+     "cita": "Nit: 800153993 -",
+     "pagina": 16,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "acto_relacionado": {
+     "valor": "2175/2015",
+     "cita": "recurso de reposición contra la Resolución N° 2175 de 23 de septiembre de 2015",
+     "pagina": 3,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2016-03-04",
+     "cita": "quedando en firme el día 04/03/2016",
+     "pagina": 16,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2175",
+    "anio": "2015",
+    "relacion": "resuelve recurso contra",
+    "cita": "recurso de reposición contra la Resolución N° 2175 de 23 de septiembre de 2015",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "4105",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "obligaciones de cobertura derivadas de la Resolución N° 4105 de 2014",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "879",
+    "anio": "2015",
+    "relacion": "modifica",
+    "cita": "impuestas a Comcel S.A, mediante la Resolución No. 4105 de 2014, modificada por la Resolución No. 879 de 2015",
+    "pagina": 5
+   },
+   {
+    "numero_acto": "1340",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "recurso de reposición contra la Resolución No. 1340 del 30 de junio de 2015",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2346",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "mediante la Resolución N° 2346 de 2 de Octubre de 2015 rechazó",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "exclusivamente para las localidades y plazos indicados para cubrir la obligación de cobertura",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2175/2015] Cobertura en 3 localidades en Caquetá y Vichada (Santa Ramos en Puerto Rico, Caquetá; Vereda Chaparral, Guanape o Chupave en Cumaribo, Vichada; Vereda Murillo en Puerto Carreño, Vichada).",
+     "cita": "Corregimiento de Santa Ramos | 1 año a partir de la firmeza de la presente resolución.",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "3",
+     "cita": "Corregimiento de Santa Ramos | Vereda Chaparral, Guanape o Chupave | Vereda Murillo",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 año a partir de la firmeza de la presente resolución",
+     "cita": "1 año a partir de la firmeza de la presente resolución.",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "exclusivamente para las localidades y plazos indicados para cubrir la obligación de cobertura",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2175/2015] Cobertura en 4 localidades (Unión Campesina en Abrego, Norte de Santander; Pacelli en Tibú, Norte de Santander; Popales en Ayapel, Córdoba; El Paso en Girardot, Cundinamarca).",
+     "cita": "Unión Campesina | 8 meses a partir de la firmeza de la presente resolución.",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "4",
+     "cita": "Unión Campesina | Pacelli | Popales | El Paso",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses a partir de la firmeza de la presente resolución",
+     "cita": "8 meses a partir de la firmeza de la presente resolución.",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución 0165 de 2016 que resuelve el recurso de reposición interpuesto por Comcel S.A. (CLARO) contra la Resolución 2175 de 2015. Modifica el artículo segundo de la Resolución 2175/2015 ampliando los plazos para cumplir la obligación de expansión de cobertura a 1 año desde la firmeza para 3 localidades (Caquetá y Vichada) y a 8 meses desde la firmeza para 4 localidades (Norte de Santander, Córdoba y Cundinamarca). No modifica anchos de banda ni plazos generales del permiso de espectro.",
+  "dudas": [
+   "No se menciona de manera explícita el número de expediente del permiso en el documento; únicamente se registra el Nit del operador y el Código 11083 en la constancia de firmeza de la página 16."
+  ]
+ }
+}

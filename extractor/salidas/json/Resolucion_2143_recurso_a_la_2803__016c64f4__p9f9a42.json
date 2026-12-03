@@ -1,0 +1,420 @@
+{
+ "archivo": "../Datos/08_2021_2023_Otros/01_REN_2021-2022/MOVISTAR/Resolucion 2143, recurso a la 2803.pdf",
+ "nombre_archivo": "Resolucion 2143, recurso a la 2803.pdf",
+ "md5": "016c64f458773de2bfebe2c25ae6a710",
+ "paginas": 134,
+ "escaneado": true,
+ "procesado": "2026-11-24T11:48:38",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 37.3,
+  "tokens_entrada": 60414,
+  "tokens_salida": 3165,
+  "tokens_razonamiento": 2067,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.381,
+  "completas": [
+   1,
+   2,
+   30,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   48,
+   51,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   84,
+   129,
+   134
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37
+  ],
+  "omitidas": [
+   47,
+   49,
+   50,
+   52,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113,
+   114,
+   115,
+   116,
+   117,
+   118,
+   119,
+   120,
+   121,
+   122,
+   123,
+   124,
+   125,
+   126,
+   127,
+   128,
+   130,
+   131,
+   132,
+   133
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002143 DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002143",
+   "cita": "002143",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-06-17",
+   "cita": "1 7 JUN 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. ESP BIC, identificada con NIT 830.122.566-1, en contra de la resolución 2803 del 19 de octubre de 2021",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. ESP BIC, identificada con NIT 830.122.566-1, en contra de la resolución 2803 del 19 de octubre de 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "se modificará el articulo 4 de la resolución 2802 de 19 de octubre de 2021, con el fin de adecuarlo a los anteriores razonamientos y, especialmente, con el fin de aplicar los criterios normativos previstos para establecer el valor del espectro",
+   "pagina": 12,
+   "ubicacion": "considerando 2.4.1"
+  },
+  "fecha_efectos": {
+   "valor": "2022-06-21",
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 40,
+   "ubicacion": "art. 10"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "555136796060.54",
+   "cita": "QUINIENTOS CINCUENTA Y CINCO MIL CIENTO TREINTA Y SEIS MILLONES SETECIENTOS NOVENTA Y SEIS MIL SESENTA PESOS CON CINCUENTA Y CUATRO CENTAVOS M/CTE ($555.136.796.060,54)",
+   "pagina": 38,
+   "ubicacion": "art. 5"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "555136796060.54",
+   "cita": "deberá pagar COLOMBIA TELECOMUNICACIONES S.A. ESP BIC así: 1) Un primer pago equivalente al veinte por ciento (20%) del valor total de la contraprestación económica prevista en los términos del artículo 2.2.2.3.6. del DUR-TIC",
+   "pagina": 39,
+   "ubicacion": "art. 5"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Expediente con Código 12300",
+     "pagina": 41,
+     "ubicacion": "pie de firma"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "2803/2021",
+     "cita": "en contra de la resolución 2803 del 19 de octubre de 2021",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2022-06-21",
+     "cita": "quedando en firme el día 21/06/2022 agotando así la vía gubernativa.",
+     "pagina": 134,
+     "ubicacion": "constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": "2021-10-20",
+     "cita": "veinte (20) años que se contarán desde el 20 de octubre de 2021 hasta el 19 de octubre de 2041, inclusive",
+     "pagina": 2,
+     "ubicacion": "considerando 1.11"
+    },
+    "fin_permiso": {
+     "valor": "2041-10-19",
+     "cita": "veinte (20) años que se contarán desde el 20 de octubre de 2021 hasta el 19 de octubre de 2041, inclusive",
+     "pagina": 2,
+     "ubicacion": "considerando 1.11"
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años que se contarán desde el 20 de octubre de 2021",
+     "pagina": 2,
+     "ubicacion": "considerando 1.11"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en la banda de 1900 MHz correspondiente a 15 MHz de espectro",
+       "pagina": 2,
+       "ubicacion": "considerando 1.10"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "de 1867,5 MHz a 1875 MHz y de 1947,5 MHz a 1955 MHz",
+       "pagina": 2,
+       "ubicacion": "considerando 1.10"
+      },
+      "inferior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "1867,5 MHz",
+       "pagina": 2,
+       "ubicacion": "considerando 1.10"
+      },
+      "superior_1_mhz": {
+       "valor": "1875",
+       "cita": "1875 MHz",
+       "pagina": 2,
+       "ubicacion": "considerando 1.10"
+      },
+      "inferior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "1947,5 MHz",
+       "pagina": 2,
+       "ubicacion": "considerando 1.10"
+      },
+      "superior_2_mhz": {
+       "valor": "1955",
+       "cita": "1955 MHz",
+       "pagina": 2,
+       "ubicacion": "considerando 1.10"
+      },
+      "mhz_declarados": {
+       "valor": "15",
+       "cita": "correspondiente a 15 MHz de espectro",
+       "pagina": 2,
+       "ubicacion": "considerando 1.10"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "con área de servicio nacional",
+       "pagina": 2,
+       "ubicacion": "considerando 1.9"
+      },
+      "territorios_incluidos": {
+       "valor": "Colombia",
+       "cita": "nacional",
+       "pagina": 2,
+       "ubicacion": "considerando 1.9"
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2803",
+    "anio": "2021",
+    "relacion": "resuelve recurso contra",
+    "cita": "se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. ESP BIC... en contra de la resolución 2803 del 19 de octubre de 2021",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "Ministerio otorgó a TELEFÓNICA MOVILES COLOMBIA S.A., hoy COLOMBIA TELECOMUNICACIONES S.A. ESP BIC... permiso para el acceso, uso y explotación de quince (15) MHz de espectro radioléctrico... mediante resolución 2105 del 15 de septiembre de 2011",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "historica_revocada",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "actualización tecnológica",
+     "pagina": 16,
+     "ubicacion": "considerando 2.4.2"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "actualización tecnológica",
+     "pagina": 16,
+     "ubicacion": "considerando 2.4.2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 02803/2021] Se revoca la obligación de actualización tecnológica impuesta en la resolución recurrida por no estar valorada bajo selección objetiva.",
+     "cita": "REVOCAR el artículo 3 de la Resolución 2803 de 19 de octubre de 2021... por cuanto dichas obligaciones no se encuentran valoradas a partir de un mecanismo de selección objetiva",
+     "pagina": 38,
+     "ubicacion": "art. 4 y considerando 2.4.2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "actualización tecnológica",
+     "pagina": 16,
+     "ubicacion": "considerando 2.4.2"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve el recurso de reposición contra la Resolución 2803/2021. Reduce el valor de la contraprestación a $555.136.796.060,54 y modifica el esquema de pagos (20% inicial, luego 10% y cuotas de 5%). Revoca la obligación de actualización tecnológica de la resolución recurrida.",
+  "dudas": []
+ }
+}

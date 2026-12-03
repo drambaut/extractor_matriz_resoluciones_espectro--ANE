@@ -1,0 +1,340 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Recurso/Res 00301 del 28 de enero del 2022.pdf",
+ "nombre_archivo": "Res 00301 del 28 de enero del 2022.pdf",
+ "md5": "cf3044d92202a4983168be2b546fbc90",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-11-19T16:31:54",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 26.9,
+  "tokens_entrada": 20473,
+  "tokens_salida": 3467,
+  "tokens_razonamiento": 3155,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00301 DEL 28 DE ENERO DEL 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "00301",
+   "cita": "RESOLUCIÓN NÚMERO 00301",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-01-28",
+   "cita": "28 DE ENERO DEL 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A., identificada con NIT 800.153.993-7, en contra de la Resolución 3074 del 11 de noviembre de 2021",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A., identificada con NIT 800.153.993-7, en contra de la Resolución 3074 del 11 de noviembre de 2021",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "RESUELVE Artículo 1. Admisión del Recurso. Admitir el recurso de reposición interpuesto por COMUNICACION CELULAR S.A - COMCEL S.A... Artículo 2. Decisión. Negar las pretensiones y solicitudes del recurso de reposición",
+   "pagina": 8,
+   "ubicacion": "art. 1 y 2"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "confirmar la Resolución No. 3074 del 11 de noviembre de 2021.",
+   "pagina": 8,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 8,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código 99000004",
+     "pagina": 8,
+     "ubicacion": "Pie de página, bloque de firmas"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "3074/2021",
+     "cita": "en contra de la Resolución 3074 del 11 de noviembre de 2021",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "un (1) bloque de veinte (20) MHz en el rango de frecuencias 733 MHz a 743 MHz pareado con 788 MHz a 798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "inferior_1_mhz": {
+       "valor": "733",
+       "cita": "733 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "superior_1_mhz": {
+       "valor": "743",
+       "cita": "743 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "inferior_2_mhz": {
+       "valor": "788",
+       "cita": "788 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "superior_2_mhz": {
+       "valor": "798",
+       "cita": "798 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "veinte (20) MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3074",
+    "anio": "2021",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución 3074 del 11 de noviembre de 2021",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "otorgó a COMUNICACIÓN CELULĂR S.A. COMCEL S.A., en adelante COMCEL S.A., permiso para el acceso, uso y explotación de un (1) bloque de veinte (20) MHz... por el término de veinte (20) años.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1077",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "el Ministerio modificó el Anexo 1 de la Resolución 00331 de 2020, en la que particularmente modificó el plazo para el cumplimiento de la obligación de cobertura",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1700",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "modificando, parcialmente, el plazo para el cumplimiento de la obligación de cobertura de 4 localidades, quedando en firme el 12 de julio de 2021.",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura de 11 localidades",
+     "pagina": 2,
+     "ubicacion": "Considerando 1.7"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad",
+     "pagina": 2,
+     "ubicacion": "Tabla del Considerando 1.7"
+    },
+    "descripcion_obligacion": {
+     "valor": "Confirmación de ampliación de plazo para el cumplimiento de la obligación de cobertura en 11 localidades (Mendes, La Campana, Piendamo Arriba, Manchay, Juanambu, San Vicente del Caguán, Morrocoy, El Vergel, El Placer, Vuelta Larga, El Guamo), con plazos de 4 o 6 meses desde la firmeza de la Resolución 3074 de 2021.",
+     "cita": "amplió el plazo, a partir de la firmeza de la citada resolución, para el cumplimiento de la obligación de ampliación de cobertura de 11 localidades",
+     "pagina": 2,
+     "ubicacion": "Considerando 1.7"
+    },
+    "cantidad_comprometida": {
+     "valor": "11",
+     "cita": "11 localidades",
+     "pagina": 2,
+     "ubicacion": "Considerando 1.7"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 2,
+     "ubicacion": "Considerando 1.7"
+    },
+    "plazo_segun_acto": {
+     "valor": "4 o 6 meses a partir de la firmeza de la Resolución 3074 de 2021",
+     "cita": "a partir de la firmeza de la citada resolución... PLAZO EN MESES [4, 6]",
+     "pagina": 2,
+     "ubicacion": "Considerando 1.7"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "se reemplazó, por razones de inexistencia, 5 localidades",
+     "pagina": 3,
+     "ubicacion": "Considerando 1.8"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad",
+     "pagina": 3,
+     "ubicacion": "Considerando 1.8"
+    },
+    "descripcion_obligacion": {
+     "valor": "Confirmación del reemplazo de 5 localidades inexistentes por: Comunidad Indígena Puerto Vaupés, Comunidad Indígena Yacayaka, San José de Kennedy, Salinas, y Sabanetas.",
+     "cita": "se reemplazó, por razones de inexistencia, 5 localidades... por la localidad de 2183 COMUNIDAD INDIGENA PUERTO VAUPES- MITÚ- VAUPÉS... 2184... 2218... 2411... 2546",
+     "pagina": 3,
+     "ubicacion": "Considerando 1.8"
+    },
+    "cantidad_comprometida": {
+     "valor": "5",
+     "cita": "5 localidades",
+     "pagina": 3,
+     "ubicacion": "Considerando 1.8"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 3,
+     "ubicacion": "Considerando 1.8"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses según el cronograma confirmado",
+     "cita": "el plazo otorgado inicialmente por la Resolución No. 331 del 2020.",
+     "pagina": 4,
+     "ubicacion": "Considerando 3, numeral 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Se resuelve el recurso de reposición interpuesto por CLARO contra la Resolución 3074 de 2021. El Ministerio niega las pretensiones de COMCEL de ampliar los plazos de cobertura de 11 localidades (pedía 8 meses) y de 5 reemplazos (pedía 12 meses). Se confirma íntegramente lo dispuesto en la Resolución 3074 de 2021.",
+  "dudas": [
+   "Los rangos de frecuencia no se establecen en la parte resolutiva de este acto, sino que se citan como antecedentes históricos de la Resolución 331 de 2020.",
+   "No se registra una fecha efectiva de cumplimiento ya que el acto solo confirma la vigencia de una resolución anterior tras negar el recurso."
+  ]
+ }
+}

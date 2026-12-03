@@ -1,0 +1,245 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 1308 2024-04-24 Claro.pdf",
+ "nombre_archivo": "Res 1308 2024-04-24 Claro.pdf",
+ "md5": "3c565dbf76e292fdf11ffef4d9034aeb",
+ "paginas": 13,
+ "escaneado": false,
+ "procesado": "2026-11-19T22:55:18",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 21.8,
+  "tokens_entrada": 25617,
+  "tokens_salida": 2659,
+  "tokens_razonamiento": 2505,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.931,
+  "completas": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [
+   3
+  ],
+  "omitidas": [
+   12,
+   13
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01308 DEL 24 DE ABRIL DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01308",
+   "cita": "RESOLUCIÓN NÚMERO 01308",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-04-24",
+   "cita": "24 DE ABRIL DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de COMUNICACIÓN CELULAR S.A. COMCEL S.A., con NIT 800.153.993-7 asignadas mediante la resolución número 331 del 20 de febrero de 2020",
+   "cita": "“Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de COMUNICACIÓN CELULAR S.A. COMCEL S.A., con NIT 800.153.993-7 asignadas mediante la resolución número 331 del 20 de febrero de 2020 por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico”",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "ARTÍCULO 1. Reconocimiento del cumplimiento de unas obligaciones de ampliación de cobertura. Reconocer la suma de TREINTA Y SEIS MIL DOSCIENTOS QUINCE MILLONES SETECIENTOS CUARENTA MIL DOSCIENTOS SESENTA Y TRES PESOS Y CINCUENTA Y UN CENTAVOS ($36.215.740.263,51)",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "informó la verificación del cumplimiento de la obligación de ampliación de cobertura en ciento dos (102) localidades asociadas a la Resolución 331 de 2020.",
+   "pagina": 4,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 9,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": "el valor CAPEX y del OPEX a reconocer en ciento dos (102) localidades: (...) TOTALES $26.116.455.755,52 $10.099.284.507,99",
+   "pagina": 5,
+   "ubicacion": "considerandos"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente: 99000004",
+     "pagina": 9,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "331/2020",
+     "cita": "asignadas mediante la resolución número 331 del 20 de febrero de 2020 por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "la fecha inicial de vigencia del permiso concedido se contabiliza a partir de los veintinueve (29) días del mes de mayo del año (2020)",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": "por un término de veinte (20) años, contados desde la aprobación de las garantías de cumplimiento",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "asignadas mediante la resolución número 331 del 20 de febrero de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "proceso de selección objetiva realizado mediante el mecanismo de subasta contenido en la Resolución 3078 de 2019",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1725",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "en virtud de las funciones dispuestas en la Resolución 1725 de 2020",
+    "pagina": 5
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de ampliación de cobertura del servicio móvil terrestre en determinadas localidades",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reconocer el cumplimiento de la obligación de ampliación de cobertura en ciento dos (102) localidades",
+     "pagina": 5,
+     "ubicacion": "considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento del cumplimiento de obligaciones de ampliación de cobertura para reducción de garantías, discriminadas en CAPEX y OPEX para 102 localidades de los años 1 y 2.",
+     "cita": "Reconocer la suma de TREINTA Y SEIS MIL DOSCIENTOS QUINCE MILLONES SETECIENTOS CUARENTA MIL DOSCIENTOS SESENTA Y TRES PESOS Y CINCUENTA Y UN CENTAVOS ($36.215.740.263,51) M/CTE a COMUNICACIÓN CELULAR S.A. COMCEL S.A., identificada con NIT 800.153.993-7, por concepto de cumplimiento de ciento dos (102) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "102",
+     "cita": "en ciento dos (102) localidades",
+     "pagina": 5,
+     "ubicacion": "considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 5,
+     "ubicacion": "considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": "periodo comprendido entre la fecha de instalación o el plazo máximo para instalar y la fecha de verificación técnica.",
+     "pagina": 5,
+     "ubicacion": "considerandos"
+    },
+    "valor_obligacion_cop": {
+     "valor": "36215740263.51",
+     "cita": "36.215.740.263,51",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": "6-9"
+   }
+  ],
+  "observaciones": "El acto reconoce el cumplimiento de 102 localidades de ampliación de cobertura (22 del Año 1 y 80 del Año 2) por un valor de $36.215.740.263,51, compuesto por CAPEX ($26.116.455.755,52) y OPEX ($10.099.284.507,99). Este reconocimiento se realiza para efectos de la reducción de la garantía de cumplimiento del permiso otorgado por la Resolución 331 de 2020. No genera cambios en las frecuencias ni en el plazo del permiso.",
+  "dudas": [
+   "No se encontró constancia de la fecha de ejecutoria o firmeza del acto administrativo.",
+   "El acto cita una Resolución 331 de 2019 en la página 5, pero el permiso original es la Resolución 331 de 2020; se asume error de digitación en el documento."
+  ]
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/04_CES_2025/Resolución MinTIC 03703 del 2025.pdf",
+ "nombre_archivo": "Resolución MinTIC 03703 del 2025.pdf",
+ "md5": "1c337a82e8f172115df450fa21248f35",
+ "paginas": 23,
+ "escaneado": false,
+ "procesado": "2026-10-20T09:06:54",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.7-flash",
+  "segundos": 388.0,
+  "tokens_entrada": 30577,
+  "tokens_salida": 3023,
+  "tokens_razonamiento": 1545,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 03703 DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "03703",
+   "cita": "RESOLUCIÓN NÚMERO 03703 DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2025-09-11",
+   "cita": "Dada en Bogotá, D. C., a los once (11) días de septiembre de 2025.",
+   "pagina": 18,
+   "ubicacion": "art. 8"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve la solicitud de autorización de cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP mediante Resolución MinTIC 333 del 20 de febrero de 2020 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+   "cita": "Por la cual se resuelve la solicitud de autorización de cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP mediante Resolución MinTIC 333 del 20 de febrero de 2020 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Cede",
+   "cita": "AUTORIZAR la CESIÓN del permiso para el acceso, uso y explotación de un bloque de 20 MHz de espectro radioeléctrico",
+   "pagina": 16,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Titular",
+   "cita": "AUTORIZAR la CESIÓN del permiso para el acceso, uso y explotación de un bloque de 20 MHz de espectro radioeléctrico para la operación de servicios de radiocomunicaciones móviles terrestres en el territorio nacional y en el rango de frecuencias de 713 MHz a 723 MHz pareado con 768 MHz a 778 MHz otorgado a COLOMBIA MÓVIL S.A. ESP identificada con NIT 830.114.921-1 mediante la Resolución MinTIC 333 del 20 de febrero de 2020 modificada por las Resoluciones MinTIC 1050 de 2021, 1766 de 2021, 2331 de 2021, 2632 de 2021, 3442 de 2021, 0631 de 2022, 1074 de 2022, 1090 de 2022, 2470 de 2022, 1531 de 2022, 2185 de 2022, 2186 de 2022, 2187 de 2022, 3163 de 2022, 3620 de 2022, 4451 de 2022, 0433 de 2023, 1083 de 2023 y 3670 de 2024, expediente con código 99000002, a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES identificada con NIT 901.844.241-9 desde el 12 de septiembre de 2025 y hasta el 1 de abril de 2040",
+   "pagina": 16,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2025-09-12",
+   "cita": "desde el 12 de septiembre de 2025 y hasta el 1 de abril de 2040",
+   "pagina": 16,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28765 del 29/04/2025",
+   "cita": "Cuadro de Características Técnicas de la Red (CCTR) número 28765 del 29 de abril de 2025",
+   "pagina": 17,
+   "ubicacion": "art. 1 parágrafo"
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000002",
+     "cita": "expediente con código 99000002",
+     "pagina": 16,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "UT TIGO-MOVISTAR",
+     "cita": "a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES",
+     "pagina": 16,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+     "cita": "UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES identificada con NIT 901.844.241-9",
+     "pagina": 16,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "901.844.241-9",
+     "cita": "UNIÓN TEMPORAL COLOMBIA MÓVIL  – COLOMBIA TELECOMUNICACIONES identificada con NIT 901.844.241-9",
+     "pagina": 16,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "333/2020",
+     "cita": "mediante la Resolución MinTIC 333 del 20 de febrero de 2020",
+     "pagina": 16,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2040-04-01",
+     "cita": "hasta el 1 de abril de 2040",
+     "pagina": 16,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por un término de veinte (20) años",
+     "pagina": 2,
+     "ubicacion": "considerando 1.8"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "en la banda de 700 MHz",
+       "pagina": 8,
+       "ubicacion": "considerando 2.1.8"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "en el rango de frecuencias de 713 MHz a 723 MHz pareado con 768 MHz a 778 MHz",
+       "pagina": 16,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "713",
+       "cita": "en el rango de frecuencias de 713 MHz a 723 MHz pareado con 768 MHz a 778 MHz",
+       "pagina": 16,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "723",
+       "cita": "en el rango de frecuencias de 713 MHz a 723 MHz pareado con 768 MHz a 778 MHz",
+       "pagina": 16,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "768",
+       "cita": "en el rango de frecuencias de 713 MHz a 723 MHz pareado con 768 MHz a 778 MHz",
+       "pagina": 16,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "778",
+       "cita": "en el rango de frecuencias de 713 MHz a 723 MHz pareado con 768 MHz a 778 MHz",
+       "pagina": 16,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "bloque de 20 MHz de espectro radioeléctrico",
+       "pagina": 16,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "333",
+    "anio": "2020",
+    "relacion": "cede permiso otorgado por",
+    "cita": "permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP mediante Resolución MinTIC 333 del 20 de febrero de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "5194",
+    "anio": "2024",
+    "relacion": "citado",
+    "cita": "el Ministerio mediante la Resolución MinTIC 5194 del 13 de diciembre de 2024, autorizó la cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP mediante Resolución MinTIC 332 del 20 de febrero de 2020 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+    "pagina": 5
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto autoriza la cesión total del permiso de uso de espectro otorgado a Colombia Móvil mediante Resolución 333 de 2020 (expediente 99000002) en banda de 700 MHz (20 MHz FDD: 713-723 MHz / 768-778 MHz) a favor de la Unión Temporal Colombia Móvil – Colombia Telecomunicaciones, con efectos a partir del 12 de septiembre de 2025 y vigencia hasta el 1 de abril de 2040. La cesionaria asume la totalidad de las obligaciones técnicas, económicas y de ampliación de cobertura pendientes del permiso original. No fija valores económicos nuevos.",
+  "dudas": [
+   "No se anexa constancia de ejecutoria en el documento; la fecha_ejecutoria queda pendiente."
+  ]
+ }
+}

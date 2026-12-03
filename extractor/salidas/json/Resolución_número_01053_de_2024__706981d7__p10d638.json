@@ -1,0 +1,266 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/MOVISTAR AWS/Resolución número 01053 de 2024.pdf",
+ "nombre_archivo": "Resolución número 01053 de 2024.pdf",
+ "md5": "706981d7c7460a4a729e39d42b4cc237",
+ "paginas": 53,
+ "escaneado": false,
+ "procesado": "2026-10-20T08:42:26",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 25.0,
+  "tokens_entrada": 67632,
+  "tokens_salida": 3244,
+  "tokens_razonamiento": 2767,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01053 DEL 03 DE ABRIL DEL 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01053",
+   "cita": "RESOLUCIÓN NÚMERO 01053",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-04-03",
+   "cita": "03 DE ABRIL DEL 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se renueva el permiso para uso del espectro radioeléctrico a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC, con NIT 830.122.566-1, en las bandas de 1725 MHz a 1740 MHz pareado con 2125 MHz a 2140 MHz",
+   "cita": "“Por medio de la cual se renueva el permiso para uso del espectro radioeléctrico a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC, con NIT 830.122.566-1, en las bandas de 1725 MHz a 1740 MHz pareado con 2125 MHz a 2140 MHz”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar el permiso otorgado a COLOMBIA TELECOMUNICACIONES S.A. E.S.P BIC, con NIT 830.122.566-1, mediante la Resolución MinTIC 2625 del 26 de julio de 2013",
+   "pagina": 30,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "por el término de dos (2) años, que se contarán desde el 3 de diciembre de 2023 hasta el 3 de diciembre de 2025.",
+   "pagina": 30,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 36,
+   "ubicacion": "art. 12"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28189 del 27/11/2023",
+   "cita": "Cuadro de Características Técnicas de la Red (CCTR) número 28189 del 27 de noviembre de 2023",
+   "pagina": 30,
+   "ubicacion": "art. 1"
+  },
+  "contraprestacion_total_cop": {
+   "valor": "88661924094",
+   "cita": "equivale a la suma de OCHENTA Y OCHO MIL SEISCIENTOS SESENTA Y UN MILLONES NOVECIENTOS VEINTICUATRO MIL NOVENTA Y CUATRO PESOS M/CTE (COP$88.661.924.094)",
+   "pagina": 31,
+   "ubicacion": "art. 3"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "88661924094",
+   "cita": "la cual deberá pagar como contraprestación pecuniaria COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC, mediante dos (2) pagos",
+   "pagina": 31,
+   "ubicacion": "art. 3"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente: 12318",
+     "pagina": 36,
+     "ubicacion": "Notificación"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT 830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "2625/2013",
+     "cita": "mediante la Resolución MinTIC 2625 del 26 de julio de 2013",
+     "pagina": 30,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2023-12-03",
+     "cita": "desde el 3 de diciembre de 2023",
+     "pagina": 30,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2025-12-03",
+     "cita": "hasta el 3 de diciembre de 2025.",
+     "pagina": 30,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "2 años",
+     "cita": "por el término de dos (2) años",
+     "pagina": 30,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "en las bandas de 1725 MHz a 1740 MHz pareado con 2125 MHz a 2140 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "inferior_1_mhz": {
+       "valor": "1725",
+       "cita": "1725 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "superior_1_mhz": {
+       "valor": "1740",
+       "cita": "1740 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "inferior_2_mhz": {
+       "valor": "2125",
+       "cita": "2125 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "superior_2_mhz": {
+       "valor": "2140",
+       "cita": "2140 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "explotación de 30 MHz del espectro radioeléctrico",
+       "pagina": 30,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2625",
+    "anio": "2013",
+    "relacion": "renueva",
+    "cita": "Renovar el permiso otorgado a COLOMBIA TELECOMUNICACIONES S.A. E.S.P BIC... mediante la Resolución MinTIC 2625 del 26 de julio de 2013",
+    "pagina": 30
+   },
+   {
+    "numero_acto": "4121",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "otorgó a COLOMBIA TELECOMUNICACIONES S.A. E.S.P... de conformidad con lo establecido en el artículo 2 de la Resolución MinTIC 2625 del 26 de julio de 2013, modificado por el artículo 1 de la Resolución 4121 del 25 de octubre de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3227",
+    "anio": "2023",
+    "relacion": "citado",
+    "cita": "aplicando las reglas de la Resolución MinTIC 3227 del 2023, “Por la cual se establece el factor de indexación del valor de la contraprestación por el uso del espectro radioeléctrico para Telecomunicaciones Móviles Internacionales-IMT”",
+    "pagina": 31
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "efectuar la actualización tecnológica de las estaciones base señaladas en el Anexo III",
+     "pagina": 32,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "deberá efectuar la actualización tecnológica de las estaciones base señaladas en el Anexo III",
+     "pagina": 32,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Actualización tecnológica a mínimo tecnología 4G LTE en 45 estaciones base listadas en el Anexo III, cumpliendo indicadores de velocidad (5 Mbps descarga), latencia y potencia.",
+     "cita": "deberá efectuar la actualización tecnológica... deberá implementar mínimo tecnología 4G LTE para la actualización tecnológica. Con dicha implementación el PRST deberá cumplir con los siguientes valores objetivo... Velocidad de descarga 5 Mbps mínimo",
+     "pagina": 37,
+     "ubicacion": "Anexo I, num. 1 y 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "45",
+     "cita": "identificaron cuarenta y cinco (45) EB (ver Anexo I y II) sin sectores con tecnología 4G LTE, siendo entonces dichas EB sujetas de la obligación de actualización tecnológica",
+     "pagina": 11,
+     "ubicacion": "Análisis num. 2.2.5"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "cuarenta y cinco (45) EB",
+     "pagina": 11,
+     "ubicacion": "Análisis num. 2.2.5"
+    },
+    "plazo_segun_acto": {
+     "valor": "2024-12-16",
+     "cita": "deberá cumplirse a más tardar el dieciséis (16) de diciembre de 2024.",
+     "pagina": 39,
+     "ubicacion": "Anexo I, num. 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "47-51"
+   }
+  ],
+  "observaciones": "El acto renueva por 2 años el permiso de AWS (30 MHz) de Movistar, fijando una contraprestación de $88.661.924.094 pagadera en dos cuotas pecuniarias. Se impone la obligación de actualizar 45 estaciones base a tecnología 4G LTE antes del 16 de diciembre de 2024. No se acepta la propuesta del operador de descontar proyectos de cobertura del valor del espectro.",
+  "dudas": [
+   "Aunque el acto menciona el expediente 12318 al final, la ANE en su concepto técnico citado en la pág. 8 menciona que una vez se habilite el expediente 12318 se generará el CCTR, pero el artículo 1 ya referencia el CCTR 28189."
+  ]
+ }
+}

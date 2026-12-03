@@ -1,0 +1,253 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/MOVISTAR Concesion 1994-2005/20040326 Concesion 003 - Prorroga BELLSOUTH Occidente.pdf",
+ "nombre_archivo": "20040326 Concesion 003 - Prorroga BELLSOUTH Occidente.pdf",
+ "md5": "93e212242e27959b96bc68ef7fa183a1",
+ "paginas": 22,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:24:17",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 38.7,
+  "tokens_entrada": 24181,
+  "tokens_salida": 2587,
+  "tokens_razonamiento": 2382,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "FORMALIZACIÓN DE LA PRORROGA DEL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000003 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000003",
+   "cita": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000003 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2004-03-26",
+   "cita": "26 de marzo de 2004",
+   "pagina": 7,
+   "ubicacion": "Pie de firma"
+  },
+  "titulo_acto": {
+   "valor": "FORMALIZACIÓN DE LA PRORROGA DEL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000003 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y BELLSOUTH COLOMBIA S.A.",
+   "cita": "FORMALIZACIÓN DE LA PRORROGA DEL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000003 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y BELLSOUTH COLOMBIA S.A.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "hemos convenido formalizar la prórroga del contrato de concesión No. 000003 del 28 de marzo de 1994",
+   "pagina": 1,
+   "ubicacion": "Consideraciones"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "El término de duración de la presente prórroga será de diez (10) años contados a partir del 29 de marzo de 2004 hasta el 28 de marzo del año 2014.",
+   "pagina": 4,
+   "ubicacion": "Cláusula segunda"
+  },
+  "fecha_efectos": {
+   "valor": "2004-03-29",
+   "cita": "contados a partir del 29 de marzo de 2004 hasta el 28 de marzo del año 2014.",
+   "pagina": 4,
+   "ubicacion": "Cláusula segunda"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "BELLSOUTH COLOMBIA S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "BELLSOUTH COLOMBIA S.A.",
+     "cita": "BELLSOUTH COLOMBIA S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000003/1994",
+     "cita": "contrato de concesión No. 000003 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Consideraciones"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2004-03-29",
+     "cita": "contados a partir del 29 de marzo de 2004 hasta el 28 de marzo del año 2014.",
+     "pagina": 4,
+     "ubicacion": "Cláusula segunda"
+    },
+    "fin_permiso": {
+     "valor": "2014-03-28",
+     "cita": "hasta el 28 de marzo del año 2014.",
+     "pagina": 4,
+     "ubicacion": "Cláusula segunda"
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "El término de duración de la presente prórroga será de diez (10) años contados a partir del 29 de marzo de 2004 hasta el 28 de marzo del año 2014.",
+     "pagina": 4,
+     "ubicacion": "Cláusula segunda"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000003",
+    "anio": "1994",
+    "relacion": "renueva",
+    "cita": "formalizar la prórroga del contrato de concesión No. 000003 del 28 de marzo de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3618",
+    "anio": "1993",
+    "relacion": "citado",
+    "cita": "Resolución No. 3618 de 1993, ordenó la apertura para el 8 de noviembre del mismo año, de la Licitación Pública No. 045 de 1993",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "078",
+    "anio": "1994",
+    "relacion": "citado",
+    "cita": "Resolución No. 078 del 22 de enero de 1994, el MINISTERIO DE COMUNICACIONES adjudicó la Licitación No: 045 de 1993",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "El operador celular se compromete a entregar un informe trimestral por red nacional al Ministerio de Comunicaciones indicando el desempeño del sistema hasta la fecha de presentación del informe.",
+     "pagina": 14,
+     "ubicacion": "Anexo Técnico, numeral 1.2.3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "El operador celular se compromete a entregar un informe trimestral por red nacional al Ministerio de Comunicaciones indicando el desempeño del sistema hasta la fecha de presentación del informe.",
+     "pagina": 14,
+     "ubicacion": "Anexo Técnico, numeral 1.2.3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Entrega de informe trimestral por red nacional al Ministerio de Comunicaciones indicando el desempeño del sistema y calidad del servicio.",
+     "cita": "El operador celular se compromete a entregar un informe trimestral por red nacional al Ministerio de Comunicaciones indicando el desempeño del sistema hasta la fecha de presentación del informe.",
+     "pagina": 14,
+     "ubicacion": "Anexo Técnico, numeral 1.2.3"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "trimestral",
+     "cita": "La presentación de la información en los formatos que enviará el Ministerio de Comunicaciones, se efectuará a más tardar a partir del tercer trimestre de 2004.",
+     "pagina": 15,
+     "ubicacion": "Anexo Técnico, numeral 1.2.3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Formalización de la prórroga por 10 años (del 29-03-2004 al 28-03-2014) del Contrato de Concesión 000003 de 1994 (Área Occidental) suscrito con BellSouth Colombia S.A. El valor pactado en el contrato modificatorio de 1997 fue de USD 16.623.000,00 ya pagado en 1997. El acto adopta además el Anexo Técnico con indicadores de calidad del servicio.",
+  "dudas": [
+   "No se especifican frecuencias exactas (MHz) en el cuerpo de la formalización ni en el anexo técnico.",
+   "El expediente del permiso no aparece explícitamente mencionado en el documento.",
+   "BellSouth Colombia S.A. no pertenece al catálogo cerrado de operadores (se asignó OTRO)."
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+table OpCat1
+	isHidden
+	lineageTag: 4368f131-c055-5863-b024-140f4fe7a827
+
+	column operador
+		dataType: string
+		lineageTag: 1bf15884-350b-5adc-b1cb-1f8c68559b1d
+		summarizeBy: none
+		sourceColumn: operador
+
+		annotation SummarizationSetBy = Automatic
+
+	partition OpCat1 = m
+		mode: import
+		source =
+				let
+				    Fuente = Table.SelectRows(BaseCalculada, each [tratamiento_permiso] = "Estado" and [operador] <> null),
+				    Ops = Table.Distinct(Table.SelectColumns(Fuente, {"operador"}))
+				in
+				    Ops
+
+	annotation PBI_ResultType = Table
+

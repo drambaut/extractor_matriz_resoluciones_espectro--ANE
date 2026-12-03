@@ -1,0 +1,242 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_18_2018_3954048.pdf",
+ "nombre_archivo": "Res_18_2018_3954048.pdf",
+ "md5": "6bc2ce298adf133461bc8059df0525af",
+ "paginas": 69,
+ "escaneado": true,
+ "procesado": "2026-11-24T12:40:53",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 30.1,
+  "tokens_entrada": 78733,
+  "tokens_salida": 1489,
+  "tokens_razonamiento": 3885,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000018",
+   "cita": "000018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-01-09",
+   "cita": "- 9 ENE 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se RESUELVE un RECURSO DE APELACIÓN contra la Resolución N° 23 del 12 de enero de 2017",
+   "cita": "Por ta cual se RESUELVE un RECURSO DE APELACIÓN contra la Resolución.\nN° 23 del 12 de enero de 2017",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por ta cual se RESUELVE un RECURSO DE APELACIÓN contra la Resolución.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Por ta cual se RESUELVE un RECURSO DE APELACIÓN contra la Resolución.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "1127",
+     "cita": "Investigación administrativa No. 1127",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "nit": {
+     "valor": "8300122566",
+     "cita": "NIT. 8300122566",
+     "pagina": 69,
+     "ubicacion": "pie de página"
+    },
+    "acto_relacionado": {
+     "valor": "23/2017",
+     "cita": "Resolución N° 23 del 12 de enero de 2017",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "23",
+    "anio": "2017",
+    "relacion": "resuelve recurso contra",
+    "cita": "Por ta cual se RESUELVE un RECURSO DE APELACIÓN contra la Resolución.\nN° 23 del 12 de enero de 2017",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2606",
+    "anio": "2017",
+    "relacion": "modifica",
+    "cita": "Que mediante Resolución No 2606 de 2017 se resuelve el recurso de reposición",
+    "pagina": 8
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "La Resolución 000018 del 9 de enero de 2018 resuelve el recurso de apelación de Colombia Telecomunicaciones S.A. E.S.P. (Movistar) contra la Resolución 23 de 2017. Modifica la sanción económica reduciéndola de 10.821 a 9.029 SMLMV por faltas en indicadores de calidad de red y de reporte de disponibilidad de elementos de red (Formato 25) durante 2014. No altera asignaciones, ni frecuencias, ni plazos del espectro.",
+  "dudas": []
+ }
+}

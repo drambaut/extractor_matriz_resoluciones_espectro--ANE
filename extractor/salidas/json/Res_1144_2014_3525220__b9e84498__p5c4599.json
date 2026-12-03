@@ -1,0 +1,363 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/MOVISTAR/Res_1144_2014_3525220.pdf",
+ "nombre_archivo": "Res_1144_2014_3525220.pdf",
+ "md5": "b9e844980654a084c36e615831223a91",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:26:26",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 22.2,
+  "tokens_entrada": 15777,
+  "tokens_salida": 3287,
+  "tokens_razonamiento": 2577,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 1144 DE 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "1144",
+   "cita": "1144",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-06-05",
+   "cita": "5 JUN 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifican las Tablas Nº 21 y N° 22 del ANEXO 8- OBLIGACIONES DE MIGRACION: COMANDO GENERAL DE LAS FUERZAS MILITARES, de que trata el artículo Décimo Cuarto -Condiciones de Migración - de la Resolución 2625 del 26 de julio de 2013",
+   "cita": "Por la cual se modifican las Tablas Nº 21 y N° 22 del ANEXO 8- OBLIGACIONES DE MIGRACION: COMANDO GENERAL DE LAS FUERZAS MILITARES, de que trata el artículo Décimo Cuarto -Condiciones de Migración - de la Resolución 2625 del 26 de julio de 2013",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "se modifican las Tablas Nº 21 y N° 22 del ANEXO 8- OBLIGACIONES DE MIGRACION",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "se modifican las Tablas Nº 21 y N° 22 del ANEXO 8- OBLIGACIONES DE MIGRACION: COMANDO GENERAL DE LAS FUERZAS MILITARES",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "fecha_efectos": {
+   "valor": "2014-06-05",
+   "cita": "La presente Resolución rige a partir de la fecha de su expedición.",
+   "pagina": 6,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "no afectan ni los cronogramas ni los costos de la migración de las redes del Comando General de las Fuerzas Militares",
+   "pagina": 2,
+   "ubicacion": "considerandos"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente: 12318",
+     "pagina": 6,
+     "ubicacion": "final del documento"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "otorgó a Colombia Telecomunicaciones S.A. E.S.P. un permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "Colombia Telecomunicaciones S.A. E.S.P.",
+     "cita": "Colombia Telecomunicaciones S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2625/2013",
+     "cita": "Resolución 2625 del 26 de julio de 2013, con la cual otorgó a Colombia Telecomunicaciones S.A. E.S.P. un permiso",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "2500 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1, Tabla 21"
+      },
+      "duplexacion": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "inferior_1_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_1_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_incluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "AWS",
+       "cita": "AWS",
+       "pagina": 3,
+       "ubicacion": "art. 1, Tabla 21"
+      },
+      "duplexacion": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "inferior_1_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_1_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_incluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2625",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "se modifican las Tablas Nº 21 y N° 22 del ANEXO 8... de que trata el artículo Décimo Cuarto -Condiciones de Migración - de la Resolución 2625 del 26 de julio de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "ANEXO 8 - OBLIGACIONES DE MIGRAÇIÓN: COMANDO GENERAL DE LAS FUERZAS MILITARES de la Resolución 449 de 2013.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "980",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "en especial de las que confiere... la Resolución 980 de 2014",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "OBLIGACIONES DE MIGRACION: COMANDO GENERAL DE LAS FUERZAS MILITARES",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "migración de los veintiséis enlaces de la Red Integrada de Comunicaciones (RIC) del Comando General de las Fuerzas Militares",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 02625/2013] Migración de 26 enlaces. Se ajusta la topología de los enlaces 1 y 11: el Enlace 1 cambia su destino a Escuela Naval por deterioro de torre BR2; el Enlace 11 cambia su origen a Turbaco PONAL por mal estado de shelter en Turbaco ETB.",
+     "cita": "modificación de la Topología para los enlaces 1 y 11 de la Tabla 21... Enlace 1... a la nueva ubicación Delicias dirección Escuela Naval... Enlace 11... a la nueva ubicación Turbaco PONAL dirección Cartagena",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": "26",
+     "cita": "migración de los veintiséis enlaces de la Red Integrada de Comunicaciones (RIC)",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "unidad": {
+     "valor": "Enlaces",
+     "cita": "veintiséis enlaces",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": "no afectan ni los cronogramas ni los costos de la migración",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica exclusivamente la topología (ubicación de sitios) de dos enlaces (1 y 11) dentro de las obligaciones de migración de la Red Integrada de Comunicaciones militar. El operador Movistar dio su consentimiento expreso indicando que los cambios no afectan cronogramas ni costos. No se modifican las frecuencias asignadas ni el plazo del permiso original.",
+  "dudas": [
+   "No se encontró el NIT de Colombia Telecomunicaciones S.A. E.S.P. en el texto.",
+   "El acto no especifica los rangos de frecuencia (MHz) de las bandas AWS y 2500 MHz mencionadas en las tablas de migración."
+  ]
+ }
+}

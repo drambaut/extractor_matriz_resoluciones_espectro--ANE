@@ -1,0 +1,324 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/05_TEMP_2018-2019/CLARO/Resolución 1575 de 2019.pdf",
+ "nombre_archivo": "Resolución 1575 de 2019.pdf",
+ "md5": "ee5518347ae98f6579397d6e0c060931",
+ "paginas": 9,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:29:04",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 20.6,
+  "tokens_entrada": 20556,
+  "tokens_salida": 3519,
+  "tokens_razonamiento": 1894,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 001575 DE 2019",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "001575",
+   "cita": "RESOLUCIÓN NÚMERO 001575",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-06-28",
+   "cita": "28 JUN 2019",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se OTORGA un permiso para el uso temporal del espectro radioeléctrico en la banda de 2500 MHz a COMUNICACIÓN CELULAR S.A. - COMCEL S.A. identificada con NIT 800.153.993-7, para la operación y prestación del servicio móvil terrestre.",
+   "cita": "Por la cual se OTORGA un permiso para el uso temporal del espectro radioeléctrico en la banda de 2500 MHz a COMUNICACIÓN CELULAR S.A. - COMCEL S.A. identificada con NIT 800.153.993-7, para la operación y prestación del servicio móvil terrestre.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTÍCULO PRIMERO. - OTORGAR PERMISO TEMPORAL. — Otorgar el permiso temporal para el uso del espectro radioeléctrico a COMUNICACION CELULAR S.A. - COMCEL S.A.",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar el permiso temporal para el uso del espectro radioeléctrico a COMUNICACION CELULAR S.A. - COMCEL S.A., identificada con NIT. 800153993-7, para dar continuidad a la operación y prestación de los servicios móviles terrestres",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 8,
+   "ubicacion": "art. 11"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "El valor total de la contraprestación económica por la utilización del espectro de que trata la presente Resolución equivale a la suma de UN MILLÓN OCHOCIENTOS VEINTICUATRO MIL SEISCIENTOS TREINTA Y CINCO DÓLARES AMERICANOS (USD 1.824.635)",
+   "pagina": 5,
+   "ubicacion": "art. 2"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "El valor total de la contraprestación económica por la utilización del espectro de que trata la presente Resolución equivale a la suma de UN MILLÓN OCHOCIENTOS VEINTICUATRO MIL SEISCIENTOS TREINTA Y CINCO DÓLARES AMERICANOS (USD 1.824.635)",
+   "pagina": 5,
+   "ubicacion": "art. 2"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": "Los costos en que incurra COMUNICACIÓN CELULAR S.A. - COMCEL S.A., por la ampliación de cobertura de que trata el presente articulo estarán a su cargo.",
+   "pagina": 6,
+   "ubicacion": "art. 3, parágrafo"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": "mediante el radicado No.953282 del 17 de diciembre de 2018 (...) solicitó la asignación directa de espectro",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": "a partir de la firmeza del presente acto administrativo",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "a partir de la firmeza del presente acto administrativo",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2019-12-31",
+     "cita": "hasta el 31 de diciembre de 2019 (inclusive).",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "a partir de la firmeza del presente acto administrativo, hasta el 31 de diciembre de 2019",
+     "cita": "a partir de la firmeza del presente acto administrativo, hasta el 31 de diciembre de 2019 (inclusive).",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "en el rango de frecuencias comprendido entre 2540 MHz a 2545 MHz pareado con 2660 MHz a 2665 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "2540",
+       "cita": "2540 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "2545",
+       "cita": "2545 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2660",
+       "cita": "2660 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2665",
+       "cita": "2665 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "10 Mhz de espectro (5 MHz x 2)",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "917",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "de conformidad con lo dispuesto en la Resolución 917 de 2015",
+    "pagina": 6
+   },
+   {
+    "numero_acto": "2410",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "modificada por las Resoluciones 2410 de 2015",
+    "pagina": 6
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "OBLIGACIONES DE COBERTURA. COMUNICACIÓN CELULAR S.A. - COMCEL S.A., debera poner en funcionamiento el servicio móvil terrestre IMT",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en las localidades listadas en el ANEXO de la presente Resolución",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "poner en funcionamiento el servicio móvil terrestre IMT en 10 localidades (veredas/corregimientos) de Norte de Santander",
+     "cita": "debera poner en funcionamiento el servicio móvil terrestre IMT en las localidades listadas en el ANEXO de la presente Resolución (...) independientemente del acaecimiento de la terminación anticipada del permiso temporal",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "10",
+     "cita": "ANEXO No. 1 - LISTADO DE LOCALIDADES A SER CUBIERTA (...) No. 1 al 10",
+     "pagina": 9,
+     "ubicacion": "Anexo 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "VEREDA, CORREGIMIENTO O SITIO",
+     "pagina": 9,
+     "ubicacion": "Anexo 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "ocho (8) meses siguientes a la firmeza",
+     "cita": "dentro de los ocho (8) meses siguientes a la firmeza del presente acto administrativo",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "Los costos en que incurra COMUNICACIÓN CELULAR S.A. - COMCEL S.A., por la ampliación de cobertura de que trata el presente articulo estarán a su cargo.",
+     "pagina": 6,
+     "ubicacion": "art. 3, parágrafo"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "PERMANENCIA Y MANTENIMIENTO DE LA COBERTURA ACTUAL",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "reducirá la cobertura del servicio con que cuenta a la fecha de firmeza",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "En ninguna circunstancia reducirá la cobertura del servicio con que cuenta a la fecha de firmeza ni la que desarrolle en virtud del permiso otorgado.",
+     "cita": "En ninguna circunstancia, COMUNICACIÓN CELULAR S.A. - COMCEL S.A. reducirá la cobertura del servicio con que cuenta a la fecha de firmeza de la presente Resolución, ni la que desarrolle en virtud del permiso otorgado mediante la misma",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Durante la vigencia del permiso",
+     "cita": "En ninguna circunstancia (...) reducirá la cobertura",
+     "pagina": 6,
+     "ubicacion": "art. 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Se otorga permiso temporal a COMCEL en la banda de 2500 MHz (10 MHz FDD) para asegurar continuidad hasta el 31/12/2019. Se fijan obligaciones de cobertura en 10 localidades de Norte de Santander con un plazo de ejecución de 8 meses. El valor total es de USD 1.824.635, cuyo monto en COP queda sujeto a la TRM a la fecha de firmeza.",
+  "dudas": [
+   "No se especifica un número de expediente único para el permiso en el texto, solo radicados de solicitud.",
+   "El valor total en COP no está definido ya que depende de una TRM futura (firmeza)."
+  ]
+ }
+}

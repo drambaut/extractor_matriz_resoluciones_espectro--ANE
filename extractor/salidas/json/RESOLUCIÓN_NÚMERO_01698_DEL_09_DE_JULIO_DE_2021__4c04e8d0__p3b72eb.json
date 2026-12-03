@@ -1,0 +1,400 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/PARTNERS/Modificaciones/RESOLUCIÓN NÚMERO 01698 DEL 09 DE JULIO DE 2021.pdf",
+ "nombre_archivo": "RESOLUCIÓN NÚMERO 01698 DEL 09 DE JULIO DE 2021.pdf",
+ "md5": "4c04e8d0dfe6d1f3ea576bc8922d882e",
+ "paginas": 10,
+ "escaneado": false,
+ "procesado": "2026-11-19T12:25:49",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 66.1,
+  "tokens_entrada": 18738,
+  "tokens_salida": 4037,
+  "tokens_razonamiento": 2360,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01698 DEL 09 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01698",
+   "cita": "RESOLUCIÓN NÚMERO 01698",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-07-09",
+   "cita": "09 DE JULIO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S con NIT 901.354.361-1, en contra de la Resolución No. 01042 del 4 de mayo de 2021",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S con NIT 901.354.361-1, en contra de la Resolución No. 01042 del 4 de mayo de 2021”.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "RESUELVE Artículo 1. Admisión del Recurso. Admitir el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S. con NIT 901.354.361-1, en contra de la Resolución No. 01042 del 4 de mayo de 2021. Artículo 2. Decisión. No reponer la Resolución 01042 del 4 de mayo de 2021",
+   "pagina": 6,
+   "ubicacion": "Artículos 1 y 2"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 000330 de 2020 de acuerdo con lo indicado en la parte considerativa de la presente Resolución, en el sentido de ampliar el plazo en lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades.",
+   "pagina": 6,
+   "ubicacion": "Artículo 4"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de su firmeza",
+   "pagina": 7,
+   "ubicacion": "Artículo 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000003",
+     "cita": "Expediente con Código: 99000003",
+     "pagina": 7,
+     "ubicacion": "Final del documento"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S con NIT 901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "01042/2021",
+     "cita": "en contra de la Resolución No. 01042 del 4 de mayo de 2021",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "bandas de 700 MHz, 1900 MHz y 2500 MHz",
+       "pagina": 4,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "723",
+       "cita": "723 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "733",
+       "cita": "733 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "778",
+       "cita": "778 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "788",
+       "cita": "788 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "veinte (20) MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "01042",
+    "anio": "2021",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución No. 01042 del 4 de mayo de 2021",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "00330",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Mediante la Resolución 000330 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones otorgó a PARTNERS TELECOM COLOMBIA S.A.S",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliar el plazo en lo concerniente a la obligación de ampliación de cobertura",
+     "pagina": 6,
+     "ubicacion": "Artículo 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Código Localidad 2708 Localidad CULEBRITA",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 01042] Ampliación de plazo para la obligación de ampliación de cobertura en la localidad Culebrita (González, Cesar).",
+     "cita": "2708 CULEBRITA GONZÁLEZ CESAR",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "CULEBRITA",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "ampliación de cobertura en las siguientes localidades",
+     "pagina": 6,
+     "ubicacion": "Artículo 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "3 meses",
+     "cita": "3 meses",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliar el plazo en lo concerniente a la obligación de ampliación de cobertura",
+     "pagina": 6,
+     "ubicacion": "Artículo 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Código Localidad 2812 Localidad BURBURA",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 01042] Ampliación de plazo para la obligación de ampliación de cobertura en la localidad Burbura (González, Cesar).",
+     "cita": "2812 BURBURA GONZÁLEZ CESAR",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "BURBURA",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "ampliación de cobertura en las siguientes localidades",
+     "pagina": 6,
+     "ubicacion": "Artículo 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "3 meses",
+     "cita": "3 meses",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliar el plazo en lo concerniente a la obligación de ampliación de cobertura",
+     "pagina": 6,
+     "ubicacion": "Artículo 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Código Localidad 2948 Localidad SANTA CRUZ",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 01042] Ampliación de plazo para la obligación de ampliación de cobertura en la localidad Santa Cruz (Sardinata, Norte de Santander).",
+     "cita": "2948 SANTA CRUZ SARDINATA NORTE DE SANTANDER",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "SANTA CRUZ",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "ampliación de cobertura en las siguientes localidades",
+     "pagina": 6,
+     "ubicacion": "Artículo 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "15 días",
+     "cita": "15 días",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliar el plazo en lo concerniente a la obligación de ampliación de cobertura",
+     "pagina": 6,
+     "ubicacion": "Artículo 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Código Localidad 3495 Localidad JERICO",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 01042] Ampliación de plazo para la obligación de ampliación de cobertura en la localidad Jericó (Sardinata, Norte de Santander).",
+     "cita": "3495 JERICO SARDINATA NORTE DE SANTANDER",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "JERICO",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "ampliación de cobertura en las siguientes localidades",
+     "pagina": 6,
+     "ubicacion": "Artículo 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "15 días",
+     "cita": "15 días",
+     "pagina": 6,
+     "ubicacion": "Artículo 4, Tabla"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve el recurso de reposición de PARTNERS (WOM) contra la Resolución 01042 de 2021. Confirma la decisión original pero modifica el Anexo I de la Resolución 00330 de 2020 ampliando plazos de cobertura para 4 localidades específicas debido a fuerza mayor por orden público y protestas sociales. No altera las frecuencias asignadas de 700 MHz ni la vigencia general del permiso.",
+  "dudas": [
+   "No se encontró fecha de ejecutoria ni constancia de firmeza, aunque se indica que rige desde su firmeza.",
+   "Las fechas de inicio y fin del permiso no constan expresamente en el texto, solo su duración de 20 años."
+  ]
+ }
+}

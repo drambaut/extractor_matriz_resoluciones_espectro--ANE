@@ -1,0 +1,213 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/02_CES_2024/Resolución número 05193 de 2024.pdf",
+ "nombre_archivo": "Resolución número 05193 de 2024.pdf",
+ "md5": "7d2c3fc780b41539ce823f5ebc56fa9a",
+ "paginas": 6,
+ "escaneado": false,
+ "procesado": "2026-10-19T22:10:17",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 61.3,
+  "tokens_entrada": 13544,
+  "tokens_salida": 2260,
+  "tokens_razonamiento": 1563,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 05193 DEL 13 DE DICIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "05193",
+   "cita": "RESOLUCIÓN NÚMERO 05193",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-12-13",
+   "cita": "13 DE DICIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se revoca la Resolución MinTIC 5159 del 11 de diciembre de 2024, por la cual se autorizó la cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP mediante Resolución MinTIC 332 del 20 de febrero de 2020 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL S.A. ESP – COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+   "cita": "“Por la cual se revoca la Resolución MinTIC 5159 del 11 de diciembre de 2024, por la cual se autorizó la cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP mediante Resolución MinTIC 332 del 20 de febrero de 2020",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Revocar y dejar sin efecto la Resolución MinTIC 5159 del 11 de diciembre de 2024",
+   "pagina": 3,
+   "ubicacion": "Art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Titular",
+   "cita": "se revoca la Resolución MinTIC 5159 del 11 de diciembre de 2024, por la cual se autorizó la cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_efectos": {
+   "valor": "2024-12-13",
+   "cita": "La presente Resolución rige a partir de la fecha de expedición.",
+   "pagina": 4,
+   "ubicacion": "Art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000001",
+     "cita": "Expediente: 99000001",
+     "pagina": 4,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.1"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.3"
+    },
+    "acto_relacionado": {
+     "valor": "5159/2024",
+     "cita": "Resolución MinTIC 5159 del 11 de diciembre de 2024",
+     "pagina": 3,
+     "ubicacion": "Art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2040-05-04",
+     "cita": "hasta el 4 de mayo de 2040",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.2"
+    },
+    "duracion_permiso": {
+     "valor": "veinte (20) años",
+     "cita": "por un término de veinte (20) años",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.1"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "rango de frecuencias de 703 MHz a 713 MHz pareado con 758 MHz a 768 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "inferior_1_mhz": {
+       "valor": "703",
+       "cita": "703 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "superior_1_mhz": {
+       "valor": "713",
+       "cita": "713 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "inferior_2_mhz": {
+       "valor": "758",
+       "cita": "758 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "superior_2_mhz": {
+       "valor": "768",
+       "cita": "768 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "veinte (20) MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "5159",
+    "anio": "2024",
+    "relacion": "revoca",
+    "cita": "Revocar y dejar sin efecto la Resolución MinTIC 5159 del 11 de diciembre de 2024",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "332",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP mediante Resolución MinTIC 332 del 20 de febrero de 2020",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto revoca la Resolución 5159 de 2024 que autorizaba la cesión del permiso 99000001 de Colombia Móvil (Tigo) a una Unión Temporal. La revocatoria se debe a que la resolución citaba un NIT erróneo (correspondiente a una UT distinta conformada para la subasta de 3500 MHz). Al anularse la cesión, el titular del permiso sigue siendo Colombia Móvil S.A. ESP bajo las condiciones originales.",
+  "dudas": [
+   "No se incluye la fecha de ejecutoria ya que no se aporta constancia de firmeza de este acto administrativo de revocatoria."
+  ]
+ }
+}

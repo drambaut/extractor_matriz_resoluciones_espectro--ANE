@@ -1,0 +1,529 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Recurso/Res  01287 de 20 de abril de 2022.pdf",
+ "nombre_archivo": "Res  01287 de 20 de abril de 2022.pdf",
+ "md5": "5bd35010cb573ad675c46e3f68e8c4fe",
+ "paginas": 13,
+ "escaneado": true,
+ "procesado": "2026-11-19T16:31:26",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 29.9,
+  "tokens_entrada": 20753,
+  "tokens_salida": 5215,
+  "tokens_razonamiento": 2644,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.953,
+  "completas": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [
+   4
+  ],
+  "omitidas": [
+   12,
+   13
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01287 DE 20 DE ABRIL DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01287",
+   "cita": "01287",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-04-20",
+   "cita": "20 DE ABRIL DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A., en contra de la Resolución 370 del 3 de febrero de 2022",
+   "cita": "\"Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A., en contra de la Resolución 370 del 3 de febrero de 2022\"",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Artículo 1. Admisión del Recurso. Admitir el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. en contra de la Resolución No. 370 del 3 de febrero de 2022.",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Artículo 2. Decisión. Modificar el artículo 2 de la Resolución 370 del 3 de febrero de 2022 conforme a la parte considerativa de la presente resolución, el cual quedará así:\r\n\"Artículo 2. Modificación. Modificar el Anexo / de la Resolución 331 del 20 de febrero de 2020\"",
+   "pagina": 8,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 10,
+   "ubicacion": "art. 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código 99000004",
+     "pagina": 10,
+     "ubicacion": "pie de firma"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "370/2022",
+     "cita": "en contra de la Resolución 370 del 3 de febrero de 2022",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "permiso para el acceso, uso y explotación de un (1) bloque de veinte (20) MHz en el rango de frecuencias 733 MHz a 743 MHz pareado con 788 MHz a 798 MHz, por el término de veinte (20) años.",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.1"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "370",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución 370 del 3 de febrero de 2022",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "otorgó a COMUNICACIÓN CELULAR S.A. COMCEL S.A., en adelante COMCEL S.A., permiso para el acceso, uso y explotación de un (1) bloque de veinte (20) MHz",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2329",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "mediante la Resolución 2329 del 9 de septiembre de 2021, el Ministerio por solicitud de COMCEL S.A., modificó el Anexo 1 de la Resolución 331 de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3447",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "mediante Resolución 3447 del 10 de diciembre de 2021... el Ministerio otorgó plazo adicional de 4 meses",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad LA ARGENTINA",
+     "pagina": 8,
+     "ubicacion": "art. 2.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 00370/2022] Cobertura móvil en la localidad 2830 LA ARGENTINA en reemplazo de 0875 EL RATON / TOLOBA ARRIBA.",
+     "cita": "La anterior localidad será reemplazada por la localidad LA ARGENTINA",
+     "pagina": 8,
+     "ubicacion": "art. 2.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "la localidad LA ARGENTINA",
+     "pagina": 8,
+     "ubicacion": "art. 2.1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "la localidad LA ARGENTINA",
+     "pagina": 8,
+     "ubicacion": "art. 2.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 5",
+     "cita": "Año 5",
+     "pagina": 8,
+     "ubicacion": "art. 2.1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad EL CHAPETON",
+     "pagina": 8,
+     "ubicacion": "art. 2.2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 00370/2022] Cobertura móvil en la localidad 2846 EL CHAPETON en reemplazo de 2677 SITIO NUEVO.",
+     "cita": "La anterior localidad será reemplazada por la localidad EL CHAPETON",
+     "pagina": 8,
+     "ubicacion": "art. 2.2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "la localidad EL CHAPETON",
+     "pagina": 8,
+     "ubicacion": "art. 2.2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "la localidad EL CHAPETON",
+     "pagina": 8,
+     "ubicacion": "art. 2.2"
+    },
+    "plazo_segun_acto": {
+     "valor": "2022-07-26",
+     "cita": "26 de julio de 2022",
+     "pagina": 9,
+     "ubicacion": "art. 2.2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad LA GUAJIRITA",
+     "pagina": 9,
+     "ubicacion": "art. 2.3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 00370/2022] Cobertura móvil en la localidad 2893 LA GUAJIRITA en reemplazo de 2065 SABANAS DEL YARI.",
+     "cita": "La anterior localidad será reemplazada por la localidad LA GUAJIRITA",
+     "pagina": 9,
+     "ubicacion": "art. 2.3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "la localidad LA GUAJIRITA",
+     "pagina": 9,
+     "ubicacion": "art. 2.3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "la localidad LA GUAJIRITA",
+     "pagina": 9,
+     "ubicacion": "art. 2.3"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 1",
+     "cita": "Año 1",
+     "pagina": 9,
+     "ubicacion": "art. 2.3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad LOS CHOCHOS",
+     "pagina": 9,
+     "ubicacion": "art. 2.4"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 00370/2022] Cobertura móvil en la localidad 2994 LOS CHOCHOS en reemplazo de 1908 EL SALADO.",
+     "cita": "La anterior localidad será reemplazada por la localidad LOS CHOCHOS",
+     "pagina": 9,
+     "ubicacion": "art. 2.4"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "la localidad LOS CHOCHOS",
+     "pagina": 9,
+     "ubicacion": "art. 2.4"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "la localidad LOS CHOCHOS",
+     "pagina": 9,
+     "ubicacion": "art. 2.4"
+    },
+    "plazo_segun_acto": {
+     "valor": "2022-07-12",
+     "cita": "12 de julio de 2022",
+     "pagina": 9,
+     "ubicacion": "art. 2.4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad LAS ENRRAMADAS",
+     "pagina": 9,
+     "ubicacion": "art. 2.5"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 00370/2022] Cobertura móvil en la localidad 3074 LAS ENRRAMADAS en reemplazo de 2069 LAURELES.",
+     "cita": "La anterior localidad será reemplazada por la localidad LAS ENRRAMADAS",
+     "pagina": 9,
+     "ubicacion": "art. 2.5"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "la localidad LAS ENRRAMADAS",
+     "pagina": 9,
+     "ubicacion": "art. 2.5"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "la localidad LAS ENRRAMADAS",
+     "pagina": 9,
+     "ubicacion": "art. 2.5"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 1",
+     "cita": "Año 1",
+     "pagina": 9,
+     "ubicacion": "art. 2.5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad LA RIVERITA",
+     "pagina": 10,
+     "ubicacion": "art. 2.6"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 00370/2022] Cobertura móvil en la localidad 3297 LA RIVERITA en reemplazo de 2036 BETANIA.",
+     "cita": "La anterior localidad será reemplazada por la localidad LA RIVERITA",
+     "pagina": 10,
+     "ubicacion": "art. 2.6"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "la localidad LA RIVERITA",
+     "pagina": 10,
+     "ubicacion": "art. 2.6"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "la localidad LA RIVERITA",
+     "pagina": 10,
+     "ubicacion": "art. 2.6"
+    },
+    "plazo_segun_acto": {
+     "valor": "2022-07-12",
+     "cita": "12 de julio de 2022",
+     "pagina": 10,
+     "ubicacion": "art. 2.6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad LAS PALMAS",
+     "pagina": 10,
+     "ubicacion": "art. 2.7"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 00370/2022] Cobertura móvil en la localidad 3389 LAS PALMAS en reemplazo de 2129 MORICHAL.",
+     "cita": "La anterior localidad será reemplazada por la localidad LAS PALMAS",
+     "pagina": 10,
+     "ubicacion": "art. 2.7"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "la localidad LAS PALMAS",
+     "pagina": 10,
+     "ubicacion": "art. 2.7"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "la localidad LAS PALMAS",
+     "pagina": 10,
+     "ubicacion": "art. 2.7"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 1",
+     "cita": "Año 1",
+     "pagina": 10,
+     "ubicacion": "art. 2.7"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición contra la Res. 370/2022, modificando las localidades de cobertura y ajustando sus plazos. Se otorgan ampliaciones de plazo de 2 y 3 meses para ciertas localidades basándose en el tiempo de respuesta del Ministerio. No hay cambios en frecuencias ni titularidad del permiso original (700 MHz de 2020).",
+  "dudas": [
+   "No se encontró el NIT del operador en las páginas proporcionadas.",
+   "No se menciona el Cuadro de Características Técnicas de Red (CCTR) en el texto.",
+   "La fecha de ejecutoria no consta expresamente, se indica que rige desde su firmeza."
+  ]
+ }
+}

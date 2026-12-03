@@ -1,0 +1,245 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 332/2022 Res 2470 del 18 de Julio de 2022 Resuelve Tec Repos Rs 1462 de 2022.pdf",
+ "nombre_archivo": "2022 Res 2470 del 18 de Julio de 2022 Resuelve Tec Repos Rs 1462 de 2022.pdf",
+ "md5": "3515902597cae2acc9e377df2c8c6e36",
+ "paginas": 16,
+ "escaneado": false,
+ "procesado": "2026-11-19T13:53:22",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 259.8,
+  "tokens_entrada": 24027,
+  "tokens_salida": 2854,
+  "tokens_razonamiento": 1236,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.88,
+  "completas": [
+   1,
+   2,
+   7,
+   11,
+   12,
+   13,
+   14
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   8,
+   9,
+   10
+  ],
+  "omitidas": [
+   15,
+   16
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02470 DE 18 DE JULIO DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "02470",
+   "cita": "RESOLUCIÓN NÚMERO 02470 DE 18 DE JULIO DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-07-18",
+   "cita": "18 DE JULIO DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, en contra de la Resolución 1462 del 5 de mayo de 2022",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, en contra de la Resolución 1462 del 5 de mayo de 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "ARTÍCULO 1. Admisión del recurso. Admitir el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. en contra de la Resolución n.º 1462 del 5 de mayo de 2022.",
+   "pagina": 12,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ARTÍCULO 2. Decisión. Modificar el artículo 2º de la Resolución 1462 del 5 de mayo de 2022, el cual quedará de la siguiente manera: “Artículo 2. Modificación. Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020, en el sentido de ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+   "pagina": 12,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000002",
+     "cita": "Expediente con Código 99000002",
+     "pagina": 13,
+     "ubicacion": "pág. 13"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "1462/2022",
+     "cita": "en contra de la Resolución 1462 del 5 de mayo de 2022",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1462",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "ARTÍCULO 1. Admisión del recurso. Admitir el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. en contra de la Resolución n.º 1462 del 5 de mayo de 2022.",
+    "pagina": 12
+   },
+   {
+    "numero_acto": "332",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Que mediante la Resolución 332 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones (en adelante el “Ministerio”), otorgó a COLOMBIA MÓVIL S.A. E.S.P. (en adelante el “operador” o el “recurrente”), identificada con NIT 830.114.921-1, permiso",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1288",
+    "anio": "2022",
+    "relacion": "citado",
+    "cita": "sí se resolvió a través de la Resolución 1288 del 20 de abril de 2022.",
+    "pagina": 10
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1462/2022] Ampliación del plazo de cobertura en 13 localidades del Anexo I de la Resolución 332 de 2020: 1414 El Saiza (hasta 04/11/2022), 1899 Badillo (hasta 04/11/2022), 1931 Hijua (hasta 04/11/2022), 1934 Charco Largo (hasta 04/11/2022), 2296 Tilata (hasta 04/11/2022), 2632 Buenos Aires Los Pinos (hasta 04/11/2022), 3507 San Lorenzo (hasta 04/09/2022), 0691 Callemar (hasta 04/11/2022), 1546 El Tigrillo (hasta 11/11/2022), 2027 La Union (hasta 11/11/2022), 1380 Nain (hasta 25/07/2022), 767 Oscurana (hasta 25/07/2022) y 1377 Kilometro 13 (hasta 25/07/2022).",
+     "cita": "Artículo 2. Modificación. Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020, en el sentido de ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "13",
+     "cita": "ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades: Código Localidad Municipio Departamento Latitud (DEC) Longitud (DEC) Plazo 1414 EL SAIZA ... 1377 KILOMETRO 13",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Plazos diferenciados entre el 25/07/2022 y el 11/11/2022 según localidad",
+     "cita": "Hasta el 04/11/2022 ... Hasta el 04/09/2022 ... Hasta el 11/11/2022 ... Hasta el 25/07/2022",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve el recurso de reposición interpuesto por Colombia Móvil S.A. E.S.P. contra la Resolución 1462 de 2022. Modifica el artículo 2 de la Resolución 1462 de 2022 para ampliar los plazos de ejecución de las obligaciones de cobertura en 13 localidades del Anexo I de la Resolución 332 de 2020. No modifica frecuencias ni vigencia del permiso de espectro.",
+  "dudas": []
+ }
+}

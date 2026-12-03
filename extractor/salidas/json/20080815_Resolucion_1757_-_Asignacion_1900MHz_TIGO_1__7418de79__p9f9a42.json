@@ -1,0 +1,257 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20080815 Resolucion 1757 - Asignacion 1900MHz TIGO 1.pdf",
+ "nombre_archivo": "20080815 Resolucion 1757 - Asignacion 1900MHz TIGO 1.pdf",
+ "md5": "7418de79cbd1ef0d2935424ecf44fc68",
+ "paginas": 3,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:17:02",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 34.6,
+  "tokens_entrada": 12866,
+  "tokens_salida": 1872,
+  "tokens_razonamiento": 5093,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 001757 DE 15 AGO. 2008",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "001757",
+   "cita": "RESOLUCIÓN NÚMERO 001757",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2008-08-15",
+   "cita": "15 AGO. 2008",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico a la Empresa COLOMBIA MÓVIL S.A. E.S.P., para la operación y prestación de los servicios de comunicación personal PCS.",
+   "cita": "Por la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico a la Empresa COLOMBIA MÓVIL S.A. E.S.P., para la operación y prestación de los servicios de comunicación personal PCS.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTICULO PRIMERO OTORGAMIENTO Y ASIGNACION. Otorgar permiso a la Empresa COLOMBIA MÓVIL S.A. E.S.P., para el uso de diez (10) MHz de espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "ARTICULO PRIMERO OTORGAMIENTO Y ASIGNACION. Otorgar permiso a la Empresa COLOMBIA MÓVIL S.A. E.S.P., para el uso de diez (10) MHz de espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su ejecutoria.",
+   "pagina": 3,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "El valor de la contraprestación inicial del espectro adicional, asignado a la Empresa COLOMBIA MÓVIL S.A. E.S.P., será fijado por parte del Ministerio de Comunicaciones conforme lo previsto en el Decreto 4234 de 2004.",
+   "pagina": 2,
+   "ubicacion": "art. 2"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "Empresa COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "Empresa COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "007, 008 y 009 de 2003",
+     "cita": "hasta la fecha de terminación de los contratos de concesión 007, 008 y 009 del 3 de febrero de 2003",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "hasta la fecha de terminación de los contratos de concesión 007, 008 y 009 del 3 de febrero de 2003",
+     "cita": "hasta la fecha de terminación de los contratos de concesión 007, 008 y 009 del 3 de febrero de 2003",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en los segmentos de 1890 MHz a 1895 MHz y de 1970 MHz a 1975 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "en los segmentos de 1890 MHz a 1895 MHz y de 1970 MHz a 1975 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1890",
+       "cita": "1890 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1895",
+       "cita": "1895 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1970",
+       "cita": "1970 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1975",
+       "cita": "1975 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "solicitó al Ministerio de Comunicaciones la asignación de espectro adicional de diez (10) MHz de ancho-de banda",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "en las redes de sus tres (3) áreas de concesión",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Todo el territorio nacional",
+       "cita": "atribuyó, en todo el territorio nacional, las bandas de frecuencias 1890 a 1895 MHz y 1970 a 1975 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "007",
+    "anio": "2003",
+    "relacion": "permiso original",
+    "cita": "contratos de concesión 007, 008 y 009 del 3 de febrero de 2003",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "008",
+    "anio": "2003",
+    "relacion": "permiso original",
+    "cita": "contratos de concesión 007, 008 y 009 del 3 de febrero de 2003",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "009",
+    "anio": "2003",
+    "relacion": "permiso original",
+    "cita": "contratos de concesión 007, 008 y 009 del 3 de febrero de 2003",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1667",
+    "anio": "2008",
+    "relacion": "citado",
+    "cita": "Resolución 1667 de 2008 atribuyó",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "La resolución otorga un permiso adicional de 10 MHz (en dos bloques FDD de 5 MHz) en la banda de 1900 MHz a Colombia Móvil S.A. E.S.P. para sus tres áreas de concesión. El plazo de uso está condicionado a la vigencia de los contratos de concesión 007, 008 y 009 de 2003. El valor de la contraprestación inicial no se define en el acto y se delega a una fijación posterior.",
+  "dudas": [
+   "El expediente numérico no está explícito en el texto.",
+   "El NIT del operador no aparece en el documento."
+  ]
+ }
+}

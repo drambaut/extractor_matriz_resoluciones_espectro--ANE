@@ -1,0 +1,265 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/PARTNERS AWS/Resolución número 02658 de 2024.pdf",
+ "nombre_archivo": "Resolución número 02658 de 2024.pdf",
+ "md5": "b4cd670411ecf57b834175efc96dcf53",
+ "paginas": 46,
+ "escaneado": false,
+ "procesado": "2026-10-19T22:33:16",
+ "version_instrucciones": "10d638",
+ "soportes": [
+  {
+   "archivo": "Constancia Ejecutoria Acto administrativo número 02658 de 2024.pdf",
+   "tipo": "constancia de firmeza"
+  }
+ ],
+ "etiquetas_paginas": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "constancia de firmeza: Constancia Ejecutoria Acto administrativo número 02658 de 2024.pdf, p. 1",
+  "constancia de firmeza: Constancia Ejecutoria Acto administrativo número 02658 de 2024.pdf, p. 2",
+  "constancia de firmeza: Constancia Ejecutoria Acto administrativo número 02658 de 2024.pdf, p. 3"
+ ],
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 42.6,
+  "tokens_entrada": 50434,
+  "tokens_salida": 2411,
+  "tokens_razonamiento": 2430,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02658 DEL 22 DE JULIO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "02658",
+   "cita": "RESOLUCIÓN NÚMERO 02658",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-07-22",
+   "cita": "22 DE JULIO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S., con NIT 901.354.361-1, en contra de la Resolución MinTIC 1056 del 3 de abril de 2024",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S., con NIT 901.354.361-1, en contra de la Resolución MinTIC 1056 del 3 de abril de 2024”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el artículo 4 de la Resolución MinTIC 1056 de 2024, el cual quedará así: “ARTÍCULO 4. Permanencia y mantenimiento de la cobertura actual. PARTNERS TELECOM COLOMBIA S.A.S. mantendrá la cobertura del servicio que ofrece dentro del territorio nacional a la fecha de firmeza”",
+   "pagina": 40,
+   "ubicacion": "Art. 4"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de su firmeza.",
+   "pagina": 41,
+   "ubicacion": "Art. 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "No se accede a la solicitado por las razones expuestas en el numeral 2.2.8 del presente acto administrativo. [En referencia a la reducción del valor]",
+   "pagina": 36,
+   "ubicacion": "Considerando 3.8"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12321",
+     "cita": "Expediente: 12321",
+     "pagina": 41,
+     "ubicacion": "Pie de firma"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "1056/2024",
+     "cita": "en contra de la Resolución MinTIC 1056 del 3 de abril de 2024",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2024-08-02",
+     "cita": "quedando en firme el día 02/08/2024",
+     "pagina": 44,
+     "ubicacion": "Constancia de Firmeza"
+    },
+    "inicio_permiso": {
+     "valor": "2023-12-20",
+     "cita": "por el término de dos (2) años, que se contarán desde el 20 de diciembre de 2023 hasta el 20 de diciembre de 2025.",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.3"
+    },
+    "fin_permiso": {
+     "valor": "2025-12-20",
+     "cita": "por el término de dos (2) años, que se contarán desde el 20 de diciembre de 2023 hasta el 20 de diciembre de 2025.",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.3"
+    },
+    "duracion_permiso": {
+     "valor": "dos (2) años",
+     "cita": "por el término de dos (2) años",
+     "pagina": 1,
+     "ubicacion": "Considerando 1.3"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "bandas de frecuencia de 1710 MHz a 1725 MHz pareado con 2110 MHz a 2125 MHz",
+       "pagina": 8,
+       "ubicacion": "Considerando 2.2.1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1710 MHz a 1725 MHz pareado con 2110 MHz a 2125 MHz",
+       "pagina": 8,
+       "ubicacion": "Considerando 2.2.1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1710",
+       "cita": "1710 MHz",
+       "pagina": 8,
+       "ubicacion": "Considerando 2.2.1"
+      },
+      "superior_1_mhz": {
+       "valor": "1725",
+       "cita": "1725 MHz",
+       "pagina": 8,
+       "ubicacion": "Considerando 2.2.1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2110",
+       "cita": "2110 MHz",
+       "pagina": 8,
+       "ubicacion": "Considerando 2.2.1"
+      },
+      "superior_2_mhz": {
+       "valor": "2125",
+       "cita": "2125 MHz",
+       "pagina": 8,
+       "ubicacion": "Considerando 2.2.1"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "por 30 MHz de espectro en la banda de AWS",
+       "pagina": 3,
+       "ubicacion": "Considerando 1.5.5"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1056",
+    "anio": "2024",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución MinTIC 1056 del 3 de abril de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2627",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "permiso para el uso del espectro radioeléctrico de que trata la Resolución MinTIC 2627 del 26 de julio de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto resuelve el recurso de reposición de WOM contra la resolución de renovación 1056/2024. El Ministerio negó la reducción del valor de la contraprestación (solicitada a 72 mil millones) y la mayoría de aclaraciones técnicas sobre el título primario de la asignación. Sin embargo, modificó el Artículo 2 para incluir la obligación de compartición de espectro (Ley 2294/2023) y el Artículo 4 para ajustar la redacción sobre el mantenimiento de la cobertura actual a la regulación de la CRC. Firmeza acreditada el 02/08/2024.",
+  "dudas": [
+   "Aunque el acto modifica el texto de obligaciones de cobertura y generales, no fija nuevas cantidades ni valores, por lo que no se listan registros en la hoja de obligaciones."
+  ]
+ }
+}

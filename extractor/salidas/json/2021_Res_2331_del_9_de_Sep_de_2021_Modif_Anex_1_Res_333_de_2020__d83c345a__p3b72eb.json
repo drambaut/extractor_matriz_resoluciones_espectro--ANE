@@ -1,0 +1,380 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 333/2021 Res 2331 del 9 de Sep de 2021 Modif Anex 1 Res 333 de 2020.pdf",
+ "nombre_archivo": "2021 Res 2331 del 9 de Sep de 2021 Modif Anex 1 Res 333 de 2020.pdf",
+ "md5": "d83c345a7563f99c1cb68603d58d407c",
+ "paginas": 8,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:42:20",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 51.7,
+  "tokens_entrada": 15053,
+  "tokens_salida": 3757,
+  "tokens_razonamiento": 4692,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02331 DEL 09 DE SEPTIEMBRE DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "02331",
+   "cita": "RESOLUCIÓN NÚMERO 02331 DEL 09 DE SEPTIEMBRE DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-09-09",
+   "cita": "RESOLUCIÓN NÚMERO 02331 DEL 09 DE SEPTIEMBRE DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo I de la Resolución 000333 del 20 de febrero de 2020",
+   "cita": "Por la cual se modifica el Anexo I de la Resolución 000333 del 20 de febrero de 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el Anexo I de la Resolución 000333 de 2020",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 000333 de 2020, en el sentido de reemplazar lo  \nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000002",
+     "cita": "Expediente con Código 99000002",
+     "pagina": 4,
+     "ubicacion": "firmas / expediente"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "000333/2020",
+     "cita": "Resolución 000333 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000333",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 000333 de 2020",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "01050",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "Resolución 01050 de 2021, por la cual se modificó el Anexo I de la Resolución 000333 de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "01766",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "Resolución 01766, por la cual el Ministerio de Tecnologías de la Información y las Comunicaciones resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Resolución 3078 de 2019",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "La anterior localidad será reemplazada por la localidad San Felipe",
+     "pagina": 3,
+     "ubicacion": "art. 1.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000333/2020 por 02331/2021] Reemplazo de la localidad 2090 CABILDO MISAK EL AGUILA por la localidad 1959 SAN FELIPE (Inírida, Guainía).",
+     "cita": "La anterior localidad será reemplazada por la localidad San Felipe",
+     "pagina": 3,
+     "ubicacion": "art. 1.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "1959 SAN FELIPE INÍRIDA GUAINÍA",
+     "pagina": 3,
+     "ubicacion": "art. 1.1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "la localidad San Felipe",
+     "pagina": 3,
+     "ubicacion": "art. 1.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 3",
+     "cita": "Año 3",
+     "pagina": 3,
+     "ubicacion": "art. 1.1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "La anterior localidad será reemplazada por la localidad La Asuncion",
+     "pagina": 3,
+     "ubicacion": "art. 1.2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000333/2020 por 02331/2021] Reemplazo de la localidad 0363 CERRITOS por la localidad 2002 LA ASUNCION (El Retorno, Guaviare).",
+     "cita": "La anterior localidad será reemplazada por la localidad La Asuncion",
+     "pagina": 3,
+     "ubicacion": "art. 1.2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "2002 LA ASUNCION EL RETORNO GUAVIARE",
+     "pagina": 4,
+     "ubicacion": "art. 1.2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "la localidad La Asuncion",
+     "pagina": 3,
+     "ubicacion": "art. 1.2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 2",
+     "cita": "Año 2",
+     "pagina": 4,
+     "ubicacion": "art. 1.2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ajustar el municipio a la que pertenece la siguiente localidad",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 0403 CARPINTERO PALOMAS",
+     "pagina": 4,
+     "ubicacion": "art. 2.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000333/2020 por 02331/2021] Ajuste del municipio de la localidad 0403 CARPINTERO PALOMAS a BARRANCOMINAS, Guainía.",
+     "cita": "0403 CARPINTERO PALOMAS BARRANCOMINAS GUAINÍA",
+     "pagina": 4,
+     "ubicacion": "art. 2.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Localidad 0403 CARPINTERO PALOMAS",
+     "pagina": 4,
+     "ubicacion": "art. 2.1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad 0403 CARPINTERO PALOMAS",
+     "pagina": 4,
+     "ubicacion": "art. 2.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 3",
+     "cita": "Año 3",
+     "pagina": 4,
+     "ubicacion": "art. 2.1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ajustar el municipio a la que pertenece la siguiente localidad",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 0482 CONCORDIA",
+     "pagina": 4,
+     "ubicacion": "art. 2.2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000333/2020 por 02331/2021] Ajuste del municipio de la localidad 0482 CONCORDIA a BARRANCOMINAS, Guainía.",
+     "cita": "0482 CONCORDIA BARRANCOMINAS GUAINÍA",
+     "pagina": 4,
+     "ubicacion": "art. 2.2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Localidad 0482 CONCORDIA",
+     "pagina": 4,
+     "ubicacion": "art. 2.2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad 0482 CONCORDIA",
+     "pagina": 4,
+     "ubicacion": "art. 2.2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 3",
+     "cita": "Año 3",
+     "pagina": 4,
+     "ubicacion": "art. 2.2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 02331 de 2021 modifica el Anexo I de la Resolución 000333 de 2020 (expediente 99000002 de Colombia Móvil S.A. ESP), reemplazando 2 localidades de ampliación de cobertura por presencia previa de servicios IMT (2090 Cabildo Misak El Águila por 1959 San Felipe, y 0363 Cerritos por 2002 La Asunción) y ajustando el municipio de otras 2 localidades (0403 Carpintero Palomas y 0482 Concordia a Barrancominas). No modifica la asignación de espectro, la vigencia del permiso ni los valores económicos.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,195 @@
+table Actos
+	lineageTag: 64a196de-dee5-5207-8803-5963da65cffe
+
+	column id_acto
+		dataType: string
+		lineageTag: 1d10053c-5e10-583c-b6bb-3c74f8af8d2c
+		summarizeBy: none
+		sourceColumn: id_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_acto
+		dataType: string
+		lineageTag: a932b91d-2979-5489-ba46-6c9d8834bffc
+		summarizeBy: none
+		sourceColumn: tipo_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column numero_acto
+		dataType: string
+		lineageTag: 5f8f0b9b-63b3-578e-9c49-528e184c068f
+		summarizeBy: none
+		sourceColumn: numero_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_acto
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 88c08e4d-a568-58ba-a520-5ae0079a01f4
+		summarizeBy: none
+		sourceColumn: fecha_acto
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column anio_acto
+		dataType: int64
+		formatString: 0
+		lineageTag: c79e775f-238c-50ca-8274-7ea4566cee68
+		summarizeBy: none
+		sourceColumn: anio_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio_texto
+		dataType: string
+		lineageTag: f715ef6d-5b02-5700-9615-d7ef5e5b1c81
+		summarizeBy: none
+		sourceColumn: anio_texto
+
+		annotation SummarizationSetBy = Automatic
+
+	column acto
+		dataType: string
+		lineageTag: d2dc0d90-ec65-51c8-80e5-7f9e38fc7339
+		summarizeBy: none
+		sourceColumn: acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column accion_acto
+		dataType: string
+		lineageTag: c8c3a0de-7066-58d4-ab2d-f13a6747ca22
+		summarizeBy: none
+		sourceColumn: accion_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column aspecto_afectado
+		dataType: string
+		lineageTag: 06a0e121-0842-540d-ae84-4d07cef38cd8
+		summarizeBy: none
+		sourceColumn: aspecto_afectado
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado_revision
+		dataType: string
+		lineageTag: d62c0ef0-3fc3-55ce-b2c9-452c145509a0
+		summarizeBy: none
+		sourceColumn: estado_revision
+
+		annotation SummarizationSetBy = Automatic
+
+	column operador
+		dataType: string
+		lineageTag: 23272441-4da1-5aff-a151-2b28a930d88b
+		summarizeBy: none
+		sourceColumn: operador
+
+		annotation SummarizationSetBy = Automatic
+
+	column banda
+		dataType: string
+		lineageTag: a0109b06-f1d1-52c8-b799-2504de657f94
+		summarizeBy: none
+		sourceColumn: banda
+
+		annotation SummarizationSetBy = Automatic
+
+	column registros
+		dataType: int64
+		formatString: 0
+		lineageTag: 9939e2ae-da99-5c4c-9aac-87332fd4aa61
+		summarizeBy: none
+		sourceColumn: registros
+
+		annotation SummarizationSetBy = Automatic
+
+	column contra_total_cop
+		dataType: double
+		formatString: #,0
+		lineageTag: db02e34f-99f7-5ceb-8358-6d9edd8a3978
+		summarizeBy: none
+		sourceColumn: contra_total_cop
+
+		annotation SummarizationSetBy = Automatic
+
+	column contra_pecuniaria_cop
+		dataType: double
+		formatString: #,0
+		lineageTag: 671863b0-c36f-5f26-854a-037083717b06
+		summarizeBy: none
+		sourceColumn: contra_pecuniaria_cop
+
+		annotation SummarizationSetBy = Automatic
+
+	column contra_obligaciones_cop
+		dataType: double
+		formatString: #,0
+		lineageTag: 9295fe54-b999-5ac9-9841-932e65f0bfa8
+		summarizeBy: none
+		sourceColumn: contra_obligaciones_cop
+
+		annotation SummarizationSetBy = Automatic
+
+	column contra_por_desagregar_cop
+		dataType: double
+		formatString: #,0
+		lineageTag: d7836cb9-75e2-56b9-a7ce-24627596ea36
+		summarizeBy: none
+		sourceColumn: contra_por_desagregar_cop
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Actos = m
+		mode: import
+		source =
+				let
+				    Agrupado = Table.Group(Ingreso, {"id_acto"}, {{"Filas", each _, type table}}),
+				    Datos = Table.AddColumn(Agrupado, "Datos", each
+				        let
+				            f = [Filas],
+				            p = Table.First(f),
+				            bandas = List.RemoveNulls(f[banda]),
+				            total = List.Max(f[contraprestacion_total_cop]),
+				            pec0 = List.Max(f[contraprestacion_pecuniaria_cop]),
+				            obl0 = List.Max(f[obligaciones_hacer_cop]),
+				            pec = if pec0 = null then 0 else pec0,
+				            obl = if obl0 = null then 0 else obl0,
+				            otorgaRenueva = List.Contains({"Otorga", "Renueva"}, p[accion_acto]),
+				            conValor = otorgaRenueva and total <> null and total > 0,
+				            anio = if p[fecha_acto] = null then null else Date.Year(p[fecha_acto]),
+				            tipo = if p[tipo_acto] = "Resolución" then "Res. " else if p[tipo_acto] = null then "" else p[tipo_acto] & " ",
+				            numero = if p[numero_acto] = null then "s/n" else p[numero_acto]
+				        in
+				            [
+				                tipo_acto = p[tipo_acto],
+				                numero_acto = p[numero_acto],
+				                fecha_acto = p[fecha_acto],
+				                anio_acto = anio,
+				                anio_texto = if anio = null then "Sin fecha" else Text.From(anio),
+				                acto = tipo & numero & (if anio = null then "" else "/" & Text.From(anio)),
+				                accion_acto = p[accion_acto],
+				                aspecto_afectado = p[aspecto_afectado],
+				                estado_revision = p[estado_revision],
+				                operador = p[operador],
+				                banda = if List.IsEmpty(bandas) then null else List.First(bandas),
+				                registros = Table.RowCount(f),
+				                contra_total_cop = if conValor then total else null,
+				                contra_pecuniaria_cop = if conValor then pec else null,
+				                contra_obligaciones_cop = if conValor then obl else null,
+				                contra_por_desagregar_cop = if conValor then List.Max({0, total - pec - obl}) else null
+				            ]),
+				    SinFilas = Table.RemoveColumns(Datos, {"Filas"}),
+				    Expandido = Table.ExpandRecordColumn(SinFilas, "Datos", {"tipo_acto","numero_acto","fecha_acto","anio_acto","anio_texto","acto","accion_acto","aspecto_afectado","estado_revision","operador","banda","registros","contra_total_cop","contra_pecuniaria_cop","contra_obligaciones_cop","contra_por_desagregar_cop"}),
+				    Tipos = Table.TransformColumnTypes(Expandido, {{"id_acto", type text}, {"tipo_acto", type text}, {"numero_acto", type text}, {"fecha_acto", type date}, {"anio_acto", Int64.Type}, {"anio_texto", type text}, {"acto", type text}, {"accion_acto", type text}, {"aspecto_afectado", type text}, {"estado_revision", type text}, {"operador", type text}, {"banda", type text}, {"registros", Int64.Type}, {"contra_total_cop", type number}, {"contra_pecuniaria_cop", type number}, {"contra_obligaciones_cop", type number}, {"contra_por_desagregar_cop", type number}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Exception
+

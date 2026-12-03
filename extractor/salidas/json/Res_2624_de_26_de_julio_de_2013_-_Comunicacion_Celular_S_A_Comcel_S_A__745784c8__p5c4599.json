@@ -1,0 +1,432 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/CLARO/Res 2624 de 26 de julio de 2013 - Comunicacion Celular S.A. Comcel S.A..pdf",
+ "nombre_archivo": "Res 2624 de 26 de julio de 2013 - Comunicacion Celular S.A. Comcel S.A..pdf",
+ "md5": "745784c80d5ffad9705c8caf144f1433",
+ "paginas": 22,
+ "escaneado": true,
+ "procesado": "2026-11-23T15:08:59",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 45.0,
+  "tokens_entrada": 29029,
+  "tokens_salida": 4767,
+  "tokens_razonamiento": 6775,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002624 DE 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "002624",
+   "cita": "002624",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-07-26",
+   "cita": "26 JUL 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga un permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico al interior de la banda de 2.500 MHz a 2.690 MHz para la operación y prestación de servicios móviles terrestres a Comunicación Celular S.A. Comcel S.A.",
+   "cita": "\"Por medio de la cual se otorga un permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico al interior de la banda de 2.500 MHz a 2.690 MHz para la operación y prestación de servicios móviles terrestres a Comunicación Celular S.A. Comcel S.A.\"",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTÍCULO PRIMERO.- Otorgar a Comunicación Celular S.A. Comcel S.A., con NIT 800153.993-1, permiso para el acceso, uso y explotación de 30 MHz de espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "ARTÍCULO PRIMERO.- Otorgar a Comunicación Celular S.A. Comcel S.A., con NIT 800153.993-1, permiso para el acceso, uso y explotación de 30 MHz de espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2013-07-26",
+   "cita": "ARTÍCULO DÉCIMO OCTAVO.- La presente resolución rige a partir de su expedición.",
+   "pagina": 22,
+   "ubicacion": "art. 18"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "119995866000",
+   "cita": "ARTÍCULO QUINTO.- VALOR.- El valor del espectro radioeléctrico asignado mediante la presente Resolución a Comunicación Celular S.A. Comcel S.A es de CIENTO DIECINUEVE MIL NOVECIENTOS NOVENTA Y CINCO MILLONES OCHOCIENTOS SESENTA Y SEIS MIL PESOS M/CTE ($119.995.866.000).",
+   "pagina": 3,
+   "ubicacion": "art. 5"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "119995866000",
+   "cita": "ARTÍCULO QUINTO.- VALOR.- El valor del espectro radioeléctrico asignado mediante la presente Resolución a Comunicación Celular S.A. Comcel S.A es de CIENTO DIECINUEVE MIL NOVECIENTOS NOVENTA Y CINCO MILLONES OCHOCIENTOS SESENTA Y SEIS MIL PESOS M/CTE ($119.995.866.000).",
+   "pagina": 3,
+   "ubicacion": "art. 5"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12323",
+     "cita": "Expediente: 12323",
+     "pagina": 22,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "Comunicación Celular S.A. Comcel S.A.",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "800.153.993-1",
+     "cita": "NIT 800153.993-1",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "ARTÍCULO SEGUNDO.- TÉRMINO DE DURACIÓN DEL PERMISO.- El término de duración del permiso será de diez (10) años, contados desde el momento en que se efectúe el pago de la contraprestación económica por el derecho al uso del espectro asignado y se apruebe la garantía de cumplimiento.",
+     "pagina": 2,
+     "ubicacion": "art. 2"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "2525 a 2540 MHz pareada con 2645 a 2660 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareada",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "2525",
+       "cita": "2525 a 2540 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "2540",
+       "cita": "2525 a 2540 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2645",
+       "cita": "2645 a 2660 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2660",
+       "cita": "2645 a 2660 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "30 MHz de espectro radioeléctrico",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "proceso de selección objetiva",
+    "cita": "Resolución 449 del 11 de marzo de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1103",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Resolución 1103 del 9 de mayo de 2013",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ARTICULO DUODECIMO.- OBLIGACIÓN DE DESPLIEGUE DE RED.- Comunicación Celular S.A. Comcel S.A. deberá demostrar que tiene red de acceso instalada con tecnologías que cumplan con las condiciones de servicio exigidas y poner en operación el servicio en todas las cabeceras municipales asignadas",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "cabeceras municipales",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "descripcion_obligacion": {
+     "valor": "Demostrar red de acceso instalada y poner en operación el servicio en 330 cabeceras municipales asignadas (numerales 331 a 660).",
+     "cita": "poner en operación el servicio en todas las cabeceras municipales asignadas en este artículo, antes del quinto año contado a partir de la ejecutoria de la presente Resolución.",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "cantidad_comprometida": {
+     "valor": "330",
+     "cita": "331 Cundinamarca Lenguazaque [...] 660 Guainia",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "cabeceras municipales",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "plazo_segun_acto": {
+     "valor": "antes del quinto año contado a partir de la ejecutoria de la presente Resolución",
+     "cita": "antes del quinto año contado a partir de la ejecutoria de la presente Resolución.",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "8-14"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "b. Cubrimiento San Andrés y Providencia Comunicación Celular S.A. Comcel S.A. deberá garantizar la prestación del servicio en San Andrés y Providencia",
+     "pagina": 14,
+     "ubicacion": "art. 12 lit. b"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "San Andrés y Providencia",
+     "pagina": 14,
+     "ubicacion": "art. 12 lit. b"
+    },
+    "descripcion_obligacion": {
+     "valor": "Garantizar la prestación del servicio en San Andrés y Providencia, priorizando estos sitios en su plan de expansión de cobertura.",
+     "cita": "Comunicación Celular S.A. Comcel S.A. deberá garantizar la prestación del servicio en San Andrés y Providencia, con tecnologías que cumplan con las condiciones de servicio exigidas en el este artículo, priorizando estos sitios en su plan de expansión de cobertura.",
+     "pagina": 14,
+     "ubicacion": "art. 12 lit. b"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "ARTÍCULO DÉCIMO TERCERO.- OBLIGACIÓN PENETRACIÓN DE INTERNET INALÁMBRICO.-",
+     "pagina": 15,
+     "ubicacion": "art. 13"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "estudiantes, directivos o docentes de educación básica y media en instituciones educativas públicas",
+     "pagina": 15,
+     "ubicacion": "art. 13 lit. a"
+    },
+    "descripcion_obligacion": {
+     "valor": "Garantizar un mínimo de 309.630 nuevos usuarios de planes comerciales de Internet inalámbrico social para estudiantes, directivos o docentes de educación básica y media en instituciones educativas públicas.",
+     "cita": "Comunicación Celular S.A. Comcel S.A. deberá garantizar un mínimo de trescientos nueve mil seiscientos treinta (309.630) nuevos usuarios del plan estructurado en cumplimiento de este artículo.",
+     "pagina": 17,
+     "ubicacion": "art. 13 lit. e"
+    },
+    "cantidad_comprometida": {
+     "valor": "309630",
+     "cita": "trescientos nueve mil seiscientos treinta (309.630) nuevos usuarios",
+     "pagina": 17,
+     "ubicacion": "art. 13 lit. e"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios",
+     "pagina": 17,
+     "ubicacion": "art. 13 lit. e"
+    },
+    "plazo_segun_acto": {
+     "valor": "a más tardar el 31 de julio de 2014",
+     "cita": "Comunicación Celular S.A. Comcel S.A. deberá cumplir esta obligación a más tardar el 31 de julio de 2014.",
+     "pagina": 17,
+     "ubicacion": "art. 13 lit. e"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "ARTÍCULO DÉCIMO CUARTO.- CONDICIONES DE MIGRACIÓN.-",
+     "pagina": 17,
+     "ubicacion": "art. 14"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "redes de la ARMADA NACIONAL DE COLOMBIA [...] y COMANDO GENERAL DE LAS FUERZAS MILITARES",
+     "pagina": 17,
+     "ubicacion": "art. 14"
+    },
+    "descripcion_obligacion": {
+     "valor": "Asumir en forma conjunta y solidaria la migración de las redes de la Armada Nacional de Colombia (asumiendo el 62,55% del costo) y del Comando General de las Fuerzas Militares (asumiendo el 16% del costo).",
+     "cita": "La migración de las redes de la ARMADA NACIONAL DE COLOMBIA será asumida en forma conjunta y solidaria por Comunicación Celular S.A. Comcel S.A. y DirecTV Colombia LTDA [...] asuma el 62,55% del costo",
+     "pagina": 17,
+     "ubicacion": "art. 14 lit. a"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución de otorgamiento de permiso de uso de espectro radioeléctrico a Comunicación Celular S.A. Comcel S.A. por 10 años para 30 MHz en la banda de 2500 MHz (2525-2540 MHz / 2645-2660 MHz) resultado de la subasta de la Resolución 449 de 2013. El valor asignado es de $119.995.866.000 COP (100% pecuniario). Se establecen obligaciones de despliegue de red en 330 cabeceras municipales, cobertura en San Andrés y Providencia, penetración de Internet inalámbrico a 309.630 usuarios al 31 de julio de 2014 y asunción del costo de migración de redes de la Armada (62,55%) y Fuerzas Militares (16%). Las fechas de inicio y fin del permiso dependen del pago y de la aprobación de las garantías.",
+  "dudas": [
+   "Las fechas de inicio y fin del permiso no se especifican de forma fija en el acto ya que el término de 10 años se cuenta a partir del pago de la contraprestación y aprobación de la garantía.",
+   "El ámbito geográfico no se califica expresamente como Nacional en el articulado de asignación principal, aunque el alcance del despliegue cubre cabeceras municipales en todo el territorio."
+  ]
+ }
+}

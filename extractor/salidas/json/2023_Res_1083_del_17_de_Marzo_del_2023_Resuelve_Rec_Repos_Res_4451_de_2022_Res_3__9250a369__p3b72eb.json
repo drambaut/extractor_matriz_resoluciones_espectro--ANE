@@ -1,0 +1,429 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 333/2023 Res 1083 del 17 de Marzo del 2023 Resuelve Rec Repos Res 4451 de 2022 Res 333.pdf",
+ "nombre_archivo": "2023 Res 1083 del 17 de Marzo del 2023 Resuelve Rec Repos Res 4451 de 2022 Res 333.pdf",
+ "md5": "9250a369225abf6c77edc6a39e6a694d",
+ "paginas": 16,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:58:09",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 72.6,
+  "tokens_entrada": 26374,
+  "tokens_salida": 4597,
+  "tokens_razonamiento": 6556,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.88,
+  "completas": [
+   1,
+   2,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   7
+  ],
+  "omitidas": [
+   16
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01083 DEL 17 DE MARZO DEL 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01083",
+   "cita": "RESOLUCIÓN NÚMERO 01083 DEL 17 DE MARZO DEL 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2023-03-17",
+   "cita": "RESOLUCIÓN NÚMERO 01083 DEL 17 DE MARZO DEL 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, en contra de la Resolución 4451 del 14 de diciembre de 2022",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, en contra de la Resolución 4451 del 14 de diciembre de 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, en contra de la Resolución 4451 del 14 de diciembre de 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 333 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+   "pagina": 10,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000002",
+     "cita": "Expediente: 99000002",
+     "pagina": 14,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "4451/2022",
+     "cita": "en contra de la Resolución 4451 del 14 de diciembre de 2022",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "veinte (20) años",
+     "cita": "por el término de veinte (20) años",
+     "pagina": 1,
+     "ubicacion": "numeral 1.1"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "4451",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución 4451 del 14 de diciembre de 2022",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "333",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Resolución 333 del 20 de febrero de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Resolución 3078 de 2019",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 4451/2022] Reemplazo de 9 localidades de cobertura de Año 3 (3711, 3712, 3713, 3714, 3715, 3717, 3718, 3720, 3721)",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: Código 3711 ORGANOS ... Hasta el 10/06/2023",
+     "pagina": 10,
+     "ubicacion": "art. 2, numerales 1-9"
+    },
+    "cantidad_comprometida": {
+     "valor": "9",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta el 10/06/2023",
+     "cita": "Hasta el 10/06/2023",
+     "pagina": 10,
+     "ubicacion": "art. 2, numeral 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 4451/2022] Reemplazo de 5 localidades de cobertura de Año 2 (3725, 3726, 3727, 3728, 3729)",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: Código 3725 LEJANIAS ... Tiempo Años Año 2",
+     "pagina": 12,
+     "ubicacion": "art. 2, numerales 10-14"
+    },
+    "cantidad_comprometida": {
+     "valor": "5",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 2",
+     "cita": "Año 2",
+     "pagina": 12,
+     "ubicacion": "art. 2, numeral 10"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 4451/2022] Reemplazo de la localidad 3529 por 3730 (Agua Caliente) de Año 2",
+     "cita": "15. Localidad 3529 (Doradas Bajas): ... La anterior localidad será reemplazada por la siguiente localidad: ... 3730 AGUA CALIENTE ... Plazo Hasta el 09/05/2023",
+     "pagina": 13,
+     "ubicacion": "art. 2, numeral 15"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "15. Localidad 3529 (Doradas Bajas):",
+     "pagina": 13,
+     "ubicacion": "art. 2, numeral 15"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta el 09/05/2023",
+     "cita": "Hasta el 09/05/2023",
+     "pagina": 13,
+     "ubicacion": "art. 2, numeral 15"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 4451/2022] Reemplazo de la localidad 2491 por 3737 (Méndez) de Año 2",
+     "cita": "16. Localidad 2491 (La Cidra): ... La anterior localidad será reemplazada por la siguiente localidad: ... 3737 MENDEZ ... Plazo Hasta el 23/09/2023",
+     "pagina": 13,
+     "ubicacion": "art. 2, numeral 16"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "16. Localidad 2491 (La Cidra):",
+     "pagina": 13,
+     "ubicacion": "art. 2, numeral 16"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta el 23/09/2023",
+     "cita": "Hasta el 23/09/2023",
+     "pagina": 14,
+     "ubicacion": "art. 2, numeral 16"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 4451/2022] Reemplazo de la localidad 1531 por 3739 (Versalles) de Año 2",
+     "cita": "17. Localidad 1531 (La Loma): ... La anterior localidad será reemplazada por la siguiente localidad: ... 3739 VERSALLES ... Plazo Hasta el 05/11/2023",
+     "pagina": 14,
+     "ubicacion": "art. 2, numeral 17"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "17. Localidad 1531 (La Loma):",
+     "pagina": 14,
+     "ubicacion": "art. 2, numeral 17"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta el 05/11/2023",
+     "cita": "Hasta el 05/11/2023",
+     "pagina": 14,
+     "ubicacion": "art. 2, numeral 17"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve el recurso de reposición interpuesto por Colombia Móvil S.A. E.S.P. contra la Resolución 4451 de 2022. Modifica el Anexo I de la Resolución 333 de 2020 (expediente 99000002), ajustando el listado y plazos para la sustitución de localidades de cobertura del permiso en la banda de 700 MHz, y revocando el reemplazo de 4 localidades que el operador logró poner en funcionamiento. No modifica frecuencias, ancho de banda, titularidad ni plazo global del permiso.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/RESOLUCIÓN GENERAL/articles-172476_Resolucion_3121.pdf",
+ "nombre_archivo": "articles-172476_Resolucion_3121.pdf",
+ "md5": "206b48c70d1eb97caedd2211615c8a6d",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:03:57",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 156.9,
+  "tokens_entrada": 15689,
+  "tokens_salida": 979,
+  "tokens_razonamiento": 7261,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": true,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "003121",
+   "cita": "003121",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-11-28",
+   "cita": "28 NOV 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el artículo 7, el articulo 21 y el artículo 23 de la Resolución 3078 de 2019",
+   "cita": "\"Por la cual se modifica el artículo 7, el articulo 21 y el artículo 23 de la Resolución 3078 de 2019\"",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "\"Por la cual se modifica el artículo 7, el articulo 21 y el artículo 23 de la Resolución 3078 de 2019\"",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "se hace necesario modificar el literal a) del articulo 23 de la Resolución 3078 de 2019, en el sentido de incorporar el mecanismo de actualización tecnológica por estación base existente como alterativa al mecanismo de huella de cobertura.",
+   "pagina": 2,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "Artículo 4. La presente Resolución rige a partir de su publicación.",
+   "pagina": 5,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "modifica",
+    "cita": "\"Por la cual se modifica el artículo 7, el articulo 21 y el artículo 23 de la Resolución 3078 de 2019\"",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Acto general de subasta que modifica las condiciones y requisitos de la Resolución 3078 de 2019 (apertura de la subasta de 700 MHz, 1900 MHz y 2500 MHz). Modifica los requisitos y plazos de constitución para personas jurídicas extranjeras no domiciliadas (arts. 7 y 21) y las obligaciones de actualización tecnológica y verificación de cobertura de la banda de 700 MHz (art. 23). No otorga ni modifica permisos individuales de uso de espectro; su registro corresponde a la hoja 04_Actos_Subastas.",
+  "dudas": []
+ }
+}

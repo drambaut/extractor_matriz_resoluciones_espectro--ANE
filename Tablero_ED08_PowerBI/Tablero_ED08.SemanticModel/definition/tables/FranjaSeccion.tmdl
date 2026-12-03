@@ -1,0 +1,65 @@
+table FranjaSeccion
+	isHidden
+	lineageTag: 877a6cd1-53d2-5e79-9813-8333a3fbab96
+
+	column banda
+		dataType: string
+		lineageTag: 18d13d1c-e641-5c97-9159-feb2cf716689
+		summarizeBy: none
+		sourceColumn: banda
+
+		annotation SummarizationSetBy = Automatic
+
+	column seccion
+		dataType: string
+		lineageTag: 5497adbd-83b3-5c63-994a-e61923a17947
+		summarizeBy: none
+		sourceColumn: seccion
+
+		annotation SummarizationSetBy = Automatic
+
+	column lo
+		dataType: double
+		formatString: 0.###
+		lineageTag: 2972ffff-8fb8-5cce-8a43-4b062d0b39b8
+		summarizeBy: none
+		sourceColumn: lo
+
+		annotation SummarizationSetBy = Automatic
+
+	column hi
+		dataType: double
+		formatString: 0.###
+		lineageTag: bde62e0b-844e-526a-bead-64ad735c68b6
+		summarizeBy: none
+		sourceColumn: hi
+
+		annotation SummarizationSetBy = Automatic
+
+	column etiqueta
+		dataType: string
+		lineageTag: 33d7fcf6-33dc-5bc7-aaf8-8a5b6d05bbc6
+		summarizeBy: none
+		sourceColumn: etiqueta
+
+		annotation SummarizationSetBy = Automatic
+
+	partition FranjaSeccion = m
+		mode: import
+		source =
+				let
+				    Fuente = Table.SelectRows(Franja, each [seccion] <> "gap"),
+				    Grupos = Table.Group(Fuente, {"banda", "seccion"}, {{"lo", each List.Min([f_lo]), type number}, {"hi", each List.Max([f_hi]), type number}}),
+				    Num = (n) => Number.ToText(n, "0.###", "es-CO"),
+				    TieneTdd = (b) => Table.RowCount(Table.SelectRows(Grupos, each [banda] = b and [seccion] = "tdd")) > 0,
+				    TieneFdd = (b) => Table.RowCount(Table.SelectRows(Grupos, each [banda] = b and [seccion] = "asc")) > 0,
+				    Etiqueta = Table.AddColumn(Grupos, "etiqueta", each
+				        let r = Num([lo]) & "–" & Num([hi]) in
+				        if [seccion] = "tdd" then (if TieneFdd([banda]) then "TDD " & r else "TDD · " & r & " MHz")
+				        else if TieneTdd([banda]) then (if [seccion] = "asc" then "FDD ↑ " & r else "FDD ↓ " & r)
+				        else (if [seccion] = "asc" then "Ascendente · " else "Descendente · ") & r & " MHz", type text)
+				in
+				    Etiqueta
+
+	annotation PBI_ResultType = Table
+

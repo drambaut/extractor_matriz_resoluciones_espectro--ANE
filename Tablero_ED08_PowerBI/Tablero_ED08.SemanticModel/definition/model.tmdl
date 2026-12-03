@@ -1,0 +1,37 @@
+model Model
+	culture: es-CO
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: es-CO
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Ingreso", "Actos", "Obligaciones", "BaseCalculada", "Subastas", "Operadores", "Bandas", "BandaEspectro", "ReglasTopes", "Cortes", "Anios", "EstadoCorte", "RutaMatriz", "Franja", "FranjaSeccion", "BandaModo", "OpCat1", "OpCat2", "OpCat3", "Hitos"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Ingreso
+ref table Actos
+ref table Obligaciones
+ref table BaseCalculada
+ref table Subastas
+ref table Operadores
+ref table Bandas
+ref table BandaEspectro
+ref table ReglasTopes
+ref table Cortes
+ref table Anios
+ref table EstadoCorte
+ref table Franja
+ref table FranjaSeccion
+ref table BandaModo
+ref table OpCat1
+ref table OpCat2
+ref table OpCat3
+ref table Hitos
+ref table Medidas
+
+

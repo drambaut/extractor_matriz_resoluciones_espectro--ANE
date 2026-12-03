@@ -1,0 +1,433 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/02_ASIGDIR_2010/TIGO/2010 04 16 Resolucion 443 - Asignacion 1900MHz TIGO.pdf",
+ "nombre_archivo": "2010 04 16 Resolucion 443 - Asignacion 1900MHz TIGO.pdf",
+ "md5": "c4cb8bf297c817ea0b4a014b6f76d8a3",
+ "paginas": 7,
+ "escaneado": false,
+ "procesado": "2026-11-24T21:20:32",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 26.4,
+  "tokens_entrada": 14993,
+  "tokens_salida": 4675,
+  "tokens_razonamiento": 2438,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCION NUMERO 000443",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000443",
+   "cita": "000443",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2010-04-16",
+   "cita": "16 ABR. 2010",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico, en la banda de 1900 MHz, a la Empresa COLOMBIA MOVIL S.A. E.S.P., para la operación y prestación del servicio móvil terrestre",
+   "cita": "Por medic de /a cu~i S8 otorga permiso para el usa de unas bandas de frecuenc;as del espeetro radioelfietrieo, en la banda de 1900 MHz, a la Empresa COLOMBIA MOVIL S.A. E.S.P., para la operaei6n y prestaei6n del servieio mavil terrestre",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTicULO PRIMERO.- OTORGAMIENTO 'II ASIGNACION. Otorgar permiso hasta or el termino de tres (3) anas para e ~ ,leceso, uso y explotaci6n del espectra radioelectrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar permiso hasta or el termino de tres (3) anas para e ~ ,leceso, uso y explotaci6n del espectra radioelectrico en las bandas 1855 MHz a 1860 MHz y de 1935 MHz a 1940 MHz a la empresa CQ~I;;JMBI~fJ;0V,IL SJA~esP'. Igualmente asignar dichas bandas para la prestaci6n del servicio m6vil terrestre.",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "EI valor del espectro radioelectricQ otorgado y asignado mediante la presente resoluci6n a la Empresa COLOMBIA MOVIL SA E.S.P., es equivalente a TRESCIENTOS SEIS MIL DOLARES (US $306.000) por MHz por ano, para un total de NUEVE MILLONES CIENTO OCHENTA MIL DOLARES (US $9.180.000)",
+   "pagina": 2,
+   "ubicacion": "art. 2"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "EI valor oel espectro asignado relerido en el articulo segundo de la presente resoluci6n, sera pagado por la Empresa COLOMBIA MOVIL SA E.S.P .. mediante el cumplimientci de una obligacion de hacer",
+   "pagina": 2,
+   "ubicacion": "art. 3"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": "EI valor oel espectro asignado relerido en el articulo segundo de la presente resoluci6n, sera pagado por la Empresa COLOMBIA MOVIL SA E.S.P .. mediante el cumplimientci de una obligacion de hacer consistente en · brindar cobertura con el servicio m6viJ terrestre",
+   "pagina": 2,
+   "ubicacion": "art. 3"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "Empresa COLOMBIA MOVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MOVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MOVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "3 años",
+     "cita": "por el termino de tres (3) anas",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en la banda de 1900 MHz",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1855 MHz a 1860 MHz y de 1935 MHz a 1940 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1855.0",
+       "cita": "1855 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1860.0",
+       "cita": "1860 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1935.0",
+       "cita": "1935 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1940.0",
+       "cita": "1940 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "asignar diez Megahertz (10 MHz) de espectro radioel<,ctrico",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "ambito_geografico": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_incluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "332",
+    "anio": "2007",
+    "relacion": "citado",
+    "cita": "Que la Resoluci6n No. 332 del 26 de enero de 2007 en su articulo 1° atribuy6 a titulo primario, las band as de frecuencias de 1850 a 1865 MHz, de 1930 a 1945 MHz",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3023",
+    "anio": "2009",
+    "relacion": "citado",
+    "cita": "Que la Resoluci6n No. 3023 del 17 de diciembre de 2009, estableci6 las condiciones, requisitos y determin6 el procedimiento para otorgar permisos para el uso del espectro radioelectrico en la banda de 1850 MHz a 1990 MHz",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "brindar cobertura con el servicio m6viJ terrestre a las areas del pais relacionadas en el Anexo No.1",
+     "pagina": 2,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "brindar cobertura con el servicio m6viJ terrestre a las areas del pais relacionadas en el Anexo No.1",
+     "pagina": 2,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Brindar cobertura con el servicio móvil terrestre a las áreas del país relacionadas en el Anexo No.1 (Phase II).",
+     "cita": "brindar cobertura con el servicio m6viJ terrestre a las areas del pais relacionadas en el Anexo No.1 que hace parte de la presente resoluci6n.",
+     "pagina": 2,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "54",
+     "cita": "54",
+     "pagina": 7,
+     "ubicacion": "Anexo 1, Tabla 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Areas de cubrlmlento para Offecer servlclos",
+     "pagina": 6,
+     "ubicacion": "Anexo 1, Tabla 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "nueve (09) meses contados a partir de la ejecutoria",
+     "cita": "en ningun caso debera sobrepasar el termino de nueve (09) meses contados a partir de la ejecutoria de la presente resoluci6n.",
+     "pagina": 3,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "6-7"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Cubrimiento prioritario de vias para ofrecer servicios 3G (UMTS)",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, Tabla 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera (sin categoría indicada)",
+     "cita": "carretera San Bernardo~ MoMos",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, Tabla 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cubrimiento prioritario de vías para ofrecer servicios 3G (UMTS) en los primeros seis (6) meses (Fase I).",
+     "cita": "TABLA No.2. Fase I. Cubrimiento prioritario de vias para ofrecer servicios 3G (UMTS) en los primeros seis (6) meses",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, Tabla 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "3",
+     "cita": "1 ... 2 ... 3",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, Tabla 2"
+    },
+    "unidad": {
+     "valor": "Secciones de carretera",
+     "cita": "carretera San Bernardo~ MoMos ... Los corrales (Lorica - Purisima)",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, Tabla 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "seis (6) meses",
+     "cita": "Para las areas del pais senaladas como prioritarias en el Anexo No. 1, el terminG S8 reducira a seis (6) meses",
+     "pagina": 3,
+     "ubicacion": "art. 3 parágrafo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "5"
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "facilitara que otro operador de Telefonfa M6vil comparta la infraestructura de estaciones base",
+     "pagina": 4,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "estaciones base instalada por ellos en virtud del cumplimiento de la obligacion de hacer",
+     "pagina": 4,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Compartición de infraestructura de estaciones base instaladas para cumplimiento de obligaciones de hacer y en municipios de menos de 7.500 habitantes.",
+     "cita": "la Empresa COLOMBIA M6vIL SA E.S.P., facilitara que otro operador de Telefonfa M6vil comparta la infraestructura de estaciones base instalada por ellos",
+     "pagina": 4,
+     "ubicacion": "art. 5"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Esta compartici6n debera atender 16 establecido en el articulo 2 de la l ey 1341 de 2009",
+     "pagina": 4,
+     "ubicacion": "art. 5"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "Esta compartici6n",
+     "pagina": 4,
+     "ubicacion": "art. 5"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "cancelar como contraprestacion periodica por acceso, usc y e~plotacio n del espectro radioelectrico asignado mediante la presente resoluci6n, el equivalente al cinco por ciento (5%) de los ingresos brutos",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "ingresos brutos",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "Pago de contraprestación periódica del 5% de los ingresos brutos.",
+     "cita": "debera cancelar como contraprestacion periodica por acceso, usc y e~plotacio n del espectro radioelectrico asignado mediante la presente resoluci6n, el equivalente al cinco por ciento (5%) de los ingresos brutos a favor del Fondo de Tecnologias de la Informacion y las Comunicaciones.",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "cantidad_comprometida": {
+     "valor": "5",
+     "cita": "cinco por ciento (5%)",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "por ciento",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "plazo_segun_acto": {
+     "valor": "periodica",
+     "cita": "debera cancelar como contraprestacion periodica",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto otorga a TIGO (Colombia Móvil) un permiso de 10 MHz en la banda de 1900 MHz (1855-1860 / 1935-1940) por 3 años. El valor total asignado es de $9.180.000 USD, pagaderos mediante obligaciones de hacer (cobertura en 54 localidades y 3 tramos de vía). No se registra valor en COP ya que depende de la TRM del día de expedición y no está calculado en el texto.",
+  "dudas": [
+   "No se dispone del expediente numérico del permiso en el texto.",
+   "El Anexo 1 tiene tablas cuyos nombres de municipios no son legibles en el OCR en la Fase I, aunque se identifican las carreteras y los números de fila de la Fase II.",
+   "La fecha de firmeza/ejecutoria no consta en el documento, por lo que las fechas de inicio y fin del permiso quedan pendientes."
+  ]
+ }
+}

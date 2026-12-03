@@ -1,0 +1,168 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 333/2020 Res 612 del 30 de marxo del 2020 Desestimiento Recurs Repos Res 333 de 2020.pdf",
+ "nombre_archivo": "2020 Res 612 del 30 de marxo del 2020 Desestimiento Recurs Repos Res 333 de 2020.pdf",
+ "md5": "7e2f02fb7abfdbac1b6656274db6798a",
+ "paginas": 2,
+ "escaneado": true,
+ "procesado": "2026-11-19T14:33:12",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 360.3,
+  "tokens_entrada": 11277,
+  "tokens_salida": 1650,
+  "tokens_razonamiento": 1149,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000612 DE 30 DE MARZO DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000612",
+   "cita": "RESOLUCIÓN NÚMERO 000612 DE 30 DE MARZO DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-03-30",
+   "cita": "30 DE MARZO DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se acepta el desistimiento del recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP. NIT 830.114.921-1 en contra de la Resolución 000333 del 20 de febrero de 2020",
+   "cita": "Por la cual se acepta el desistimiento del recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP. NIT 830.114.921-1 en contra de la Resolución 000333 del 20 de febrero de 2020",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "ARTÍCULO PRIMERO. Aceptar el desistimiento del recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP. NIT 830.114.921-1, en contra de la Resolución 333 del 20 de febrero de 2020.",
+   "pagina": 1,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO PRIMERO. Aceptar el desistimiento del recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP. NIT 830.114.921-1, en contra de la Resolución 333 del 20 de febrero de 2020.",
+   "pagina": 1,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO TERCERO. La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 2,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000002",
+     "cita": "Expediente con Código: 99000002",
+     "pagina": 2,
+     "ubicacion": "pie de página de firmas"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP.",
+     "cita": "COLOMBIA MÓVIL S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "000333/2020",
+     "cita": "Resolución 000333 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000333",
+    "anio": "2020",
+    "relacion": "resuelve recurso contra",
+    "cita": "Aceptar el desistimiento del recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP. NIT 830.114.921-1, en contra de la Resolución 333 del 20 de febrero de 2020.",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto acepta el desistimiento presentado por Colombia Móvil S.A. E.S.P. respecto del recurso de reposición interpuesto contra la Resolución 000333 de 2020 (asignación en 700 MHz). No modifica frecuencias, plazos, titular ni condiciones económicas del permiso otorgado. No genera nuevo estado de espectro.",
+  "dudas": []
+ }
+}

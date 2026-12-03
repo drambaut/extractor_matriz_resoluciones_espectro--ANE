@@ -1,0 +1,248 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_3788_2023.pdf",
+ "nombre_archivo": "Res_3788_2023.pdf",
+ "md5": "bc701e501e5389c47d3534774cfcd8c7",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:22:20",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 39.2,
+  "tokens_entrada": 21125,
+  "tokens_salida": 2306,
+  "tokens_razonamiento": 4627,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "003788",
+   "cita": "003788",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2023-10-17",
+   "cita": "17 OCT 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el artículo 4 de la Resolución 2803 del 19 de octubre de 2021",
+   "cita": "\"Por la cual se modifica el artículo 4 de la Resolución 2803 del 19 de octubre de 2021\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "modifica el artículo 4 de la Resolución 2803 del 19 de octubre de 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "mediante la asignación de obligaciones de hacer para ampliar cobertura",
+   "pagina": 4,
+   "ubicacion": "numeral 2.2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "pagina": 1,
+     "ubicacion": "numeral 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "pagina": 1,
+     "ubicacion": "numeral 1"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566 - 1",
+     "pagina": 1,
+     "ubicacion": "numeral 1"
+    },
+    "acto_relacionado": {
+     "valor": "2803/2021",
+     "cita": "Resolución 2803 del 19 de octubre de 2021",
+     "pagina": 1,
+     "ubicacion": "numeral 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2021-10-20",
+     "cita": "20 de octubre de 2021",
+     "pagina": 1,
+     "ubicacion": "numeral 1"
+    },
+    "fin_permiso": {
+     "valor": "2041-10-19",
+     "cita": "19 de octubre de 2041",
+     "pagina": 1,
+     "ubicacion": "numeral 1"
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "veinte (20) años",
+     "pagina": 1,
+     "ubicacion": "numeral 1"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2803",
+    "anio": "2021",
+    "relacion": "modifica",
+    "cita": "Resolución 2803 del 19 de octubre de 2021",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2143",
+    "anio": "2022",
+    "relacion": "citado",
+    "cita": "modificada por la Resolución 2143 del 17 de junio de 2022",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2715",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "Resolución 2715 del 22 de diciembre de 2020",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "2456",
+    "anio": "2023",
+    "relacion": "citado",
+    "cita": "Resolución 2456 del 7 de julio de 2023",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliar la cobertura y mejorar la conectividad del servicio de Telecomunicaciones Móviles Internacionales (IMT por sus siglas en inglés) en las zonas con situación de calamidad pública",
+     "pagina": 7,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT en las localidades y bajo las condiciones técnicas señaladas en el Anexo de esta Resolución",
+     "pagina": 9,
+     "ubicacion": "artículo 1, parágrafo 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue del servicio móvil terrestre IMT en 8 localidades de la zona de influencia del Volcán Nevado del Ruiz (El Gualí, El Águila, El Tulcán, La Leona, Fundadores, Nuevo Horizonte, El Tablazo, San Bernardo) como forma de pago parcial del 5% del Año 2 de contraprestación.",
+     "cita": "propuso el despliegue de ocho (8) sitios del listado remitido",
+     "pagina": 6,
+     "ubicacion": "numeral 2.2"
+    },
+    "cantidad_comprometida": {
+     "valor": "8",
+     "cita": "propuso el despliegue de ocho (8) sitios del listado remitido",
+     "pagina": 6,
+     "ubicacion": "numeral 2.2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Listado de localidades propuestos en la zona de emergencia del Nevado del Ruíz",
+     "pagina": 5,
+     "ubicacion": "Tabla 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Durante el primer trimestre de 2024",
+     "cita": "aquel que debe ser pagado durante el primer trimestre del año 2024",
+     "pagina": 9,
+     "ubicacion": "artículo 1, numeral 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "7"
+   }
+  ],
+  "observaciones": "Modifica la forma de pago de la contraprestación económica fija del año 2 (correspondiente al 5% del total de $555.136.796.060,54 COP establecido en la Res. 2803/2021) permitiendo su pago parcial mediante obligaciones de hacer para 8 localidades en zonas de emergencia por la alerta volcánica del Nevado del Ruiz. El valor específico en COP de las obligaciones dependerá del reconocimiento posterior de CAPEX y OPEX.",
+  "dudas": [
+   "No se menciona el número de expediente administrativo en el cuerpo del texto del documento.",
+   "El valor económico discriminado en pesos para las obligaciones de hacer no está fijado como suma cuantitativa final en esta resolución, sino sujeto a verificación previa de inversiones."
+  ]
+ }
+}

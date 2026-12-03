@@ -1,0 +1,192 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_1850_2016_3734282.pdf",
+ "nombre_archivo": "Res_1850_2016_3734282.pdf",
+ "md5": "65f635a69ee508d1f8fd2d225a3d0119",
+ "paginas": 15,
+ "escaneado": true,
+ "procesado": "2026-11-24T12:07:01",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 66.2,
+  "tokens_entrada": 19404,
+  "tokens_salida": 1544,
+  "tokens_razonamiento": 1893,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.553,
+  "completas": [
+   1,
+   2,
+   14,
+   15
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN No.•. 00' 1850",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "1850",
+   "cita": "00' 1850",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2016-09-30",
+   "cita": "30 SEP 2016",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se Resuelve una Investigación Administrativa",
+   "cita": "\"Por la cual se Resuelve una Investigación Administrativa\"",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "SANCIONAR a la empresa COLOMBIA TELECOMUNICACIONES S.A. ESP ... IMPONER una multa equivalente a cincuenta y un (51) salarios minimos legales mensuales vigentes",
+   "pagina": 14,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "SANCIONAR a la empresa COLOMBIA TELECOMUNICACIONES S.A. ESP ... IMPONER una multa equivalente a cincuenta y un (51) salarios minimos legales mensuales vigentes",
+   "pagina": 14,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de su ejecutoria",
+   "pagina": 15,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Código: 12300",
+     "pagina": 15,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "considerando primero"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "hoy denominada COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "considerando primero"
+    },
+    "nit": {
+     "valor": "830122566-1",
+     "cita": "NIT 830122566-1",
+     "pagina": 14,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "1537/2015",
+     "cita": "Pliego de Cargos mediante Auto No. 1537 del 15 de diciembre de 2015",
+     "pagina": 1,
+     "ubicacion": "considerando tercero"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "01",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "Contratos e Concesión Nos. 01, 02 y 03 de fecha 28 de marzo de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1537",
+    "anio": "2015",
+    "relacion": "resolve recurso contra",
+    "cita": "Auto No. 1537 del 15 de diciembre de 2015",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto resuelve una investigación administrativa sancionando a MOVISTAR con una multa de 51 SMMLV. La sanción se debe al reporte inexacto de información de tráfico (Formato 13) del 4Q de 2013. No se modifican ni asignan frecuencias de espectro ni se alteran plazos de vigencia de permisos.",
+  "dudas": [
+   "No se registra el valor exacto en COP de la multa ya que el acto la define en SMMLV (51 salarios mínimos).",
+   "Se indica que el acto rige desde la ejecutoria pero no se adjunta constancia de firmeza."
+  ]
+ }
+}

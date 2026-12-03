@@ -1,0 +1,356 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/MOVISTAR/Res_2750_2014_3539770.pdf",
+ "nombre_archivo": "Res_2750_2014_3539770.pdf",
+ "md5": "636b645dcc19ccb371a7a54cd7f523c7",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:29:24",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 141.2,
+  "tokens_entrada": 15156,
+  "tokens_salida": 3532,
+  "tokens_razonamiento": 2797,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCION NUMERO 002750",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002750",
+   "cita": "00Г 2750 RESOLUCION NUMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-10-10",
+   "cita": "10 OCT 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve recurso de reposicion contra la Resolucion 1399 del 27 de junio de 2014",
+   "cita": "Por la cual se resuelve recurso de reposicion contra la Resolucion 1399 del 27 de junio de 2014",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve recurso de reposicion contra la Resolucion 1399 del 27 de junio de 2014",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar los literales a) b) c) y d) y reponer el literal e) del articulo decimo tercero de la Resolucion 2625 de 2013",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución nge a partir de su firmeza",
+   "pagina": 5,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente 12318",
+     "pagina": 5,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "Colombia Telecomunicaciones S A ESP",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "razon_social": {
+     "valor": "Colombia Telecomunicaciones S.A. ESP",
+     "cita": "Colombia Telecomunicaciones S A ESP",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "1399/2014",
+     "cita": "recurso de reposicion contra la Resolucion 1399 del 27 de junio de 2014",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "AWS",
+       "cita": "espectro radioelectrico al interior de la banda de 1 725 MHz a 1 740 MHz pareada con 2 125 MHz a 2 140 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareada",
+       "pagina": 1,
+       "ubicacion": "considerando"
+      },
+      "inferior_1_mhz": {
+       "valor": "1725",
+       "cita": "1 725 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando"
+      },
+      "superior_1_mhz": {
+       "valor": "1740",
+       "cita": "1 740 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando"
+      },
+      "inferior_2_mhz": {
+       "valor": "2125",
+       "cita": "2 125 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando"
+      },
+      "superior_2_mhz": {
+       "valor": "2140",
+       "cita": "2 140 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "1 725 MHz a 1 740 MHz pareada con 2 125 MHz a 2 140 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "en el terntorio nacional",
+       "pagina": 2,
+       "ubicacion": "art. 1, literal a"
+      },
+      "territorios_incluidos": {
+       "valor": "Colombia",
+       "cita": "en el terntorio nacional",
+       "pagina": 2,
+       "ubicacion": "art. 1, literal a"
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1399",
+    "anio": "2014",
+    "relacion": "resuelve recurso contra",
+    "cita": "Por la cual se resuelve recurso de reposicion contra la Resolucion 1399 del 27 de junio de 2014",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2625",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "Modificar los literales a) b) c) y d) y reponer el literal e) del articulo decimo tercero de la Resolucion 2625 de 2013",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "423",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "modificada por... el articulo 7 de la Resolución 423 de 2014",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "4121",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "modificada por el articulo 3 de la Resolución 4121 de 2013",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "la Resolucion 449 de 2014 previo el cumplimiento de la obligación para el 31 de julio de 2014",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "la estructuración de ofertas comerciales que incluyan tanto el equipo terminal como la conectividad a Internet... beneficiarios finales adquirentes del plan comercial... Instituciones educativas publicas",
+     "pagina": 2,
+     "ubicacion": "art. 1, literales a, b y d"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "nuevos usuarios del plan estructurado",
+     "pagina": 4,
+     "ubicacion": "art. 1, literal e"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1399/2014] Garantizar un mínimo de 119.263 nuevos usuarios del plan estructurado (computador portátil, tableta o híbrido con conectividad HSPA+) dirigidos a estudiantes, docentes e instituciones públicas, con un cronograma de cumplimiento gradual.",
+     "cita": "Colombia Telecomunicaciones S A ESP debera garantızar un minımo de 119 263 nuevos usuarios del plan estructurado en cumplimiento de este articulo. Esta obligacion se entendera cumplida una vez se cumplan las siguientes condiciones... porcentajes: 10% a 30 de octubre de 2014",
+     "pagina": 4,
+     "ubicacion": "art. 1, literal e"
+    },
+    "cantidad_comprometida": {
+     "valor": "119263",
+     "cita": "un minımo de 119 263 nuevos usuarios",
+     "pagina": 4,
+     "ubicacion": "art. 1, literal e"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios",
+     "pagina": 4,
+     "ubicacion": "art. 1, literal e"
+    },
+    "plazo_segun_acto": {
+     "valor": "10% a 30 de octubre de 2014; 20% a 31 de diciembre de 2014; 50% a 28 de febrero de 2015; 100% a 31 de mayo de 2015",
+     "cita": "10% a 30 de octubre de 2014 20% a 31 de diciembre de 2014 50% a 28 de febrero de 2015 100% a 31 de mayo de 2015",
+     "pagina": 5,
+     "ubicacion": "art. 1, literal e"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "jornada de sensibilizacion",
+     "pagina": 4,
+     "ubicacion": "art. 1, literal d"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "usuaros finales de los terminales",
+     "pagina": 4,
+     "ubicacion": "art. 1, literal d"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue de una jornada de sensibilización dirigida a los usuarios finales con duración mínima de 4 horas (2 presenciales) sobre funcionamiento del terminal y seguridad digital.",
+     "cita": "Colombia Telecomunicaciones S A ESP debera garantızar el despliegue de una jornada de sensibilizacion dirıgıda a los usuaros finales de los terminales con una duracion minima de cuatro (4) horas (de las cuales por lo menos dos deben ser presenciales)",
+     "pagina": 4,
+     "ubicacion": "art. 1, literal d"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "una jornada de sensibilizacion",
+     "pagina": 4,
+     "ubicacion": "art. 1, literal d"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "jornada",
+     "pagina": 4,
+     "ubicacion": "art. 1, literal d"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve recurso de reposición interpuesto por Movistar contra la Res. 1399 de 2014. Modifica las condiciones y el cronograma de cumplimiento de la obligación de penetración de Internet (119.263 usuarios/terminales), estableciendo hitos de cumplimiento del 10%, 20%, 50% y 100% entre octubre de 2014 y mayo de 2015. No altera frecuencias ni el plazo total del permiso.",
+  "dudas": []
+ }
+}

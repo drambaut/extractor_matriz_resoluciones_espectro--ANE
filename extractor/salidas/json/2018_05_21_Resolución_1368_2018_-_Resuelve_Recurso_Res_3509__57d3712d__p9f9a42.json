@@ -1,0 +1,201 @@
+{
+ "archivo": "../Datos/04_2010_2011_Otros/01_ASIGDIR_2011/TIGO/2018 05 21 Resolución 1368 2018 - Resuelve Recurso Res 3509.pdf",
+ "nombre_archivo": "2018 05 21 Resolución 1368 2018 - Resuelve Recurso Res 3509.pdf",
+ "md5": "57d3712d767ccdee57ed2136033841f7",
+ "paginas": 16,
+ "escaneado": true,
+ "procesado": "2026-11-24T11:35:15",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 17.9,
+  "tokens_entrada": 21951,
+  "tokens_salida": 1904,
+  "tokens_razonamiento": 2378,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.867,
+  "completas": [
+   1,
+   2,
+   11,
+   12,
+   13,
+   15,
+   16
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "omitidas": [
+   14
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0001368 DE 2018",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0001368",
+   "cita": "0001368",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-05-21",
+   "cita": "21 MAY 2018",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición y en subsidio de apelación interpuesto por COLOMBIA MÓVIL S.A. E.S.P., identificada con NIT 830.114.921-1, contra la Resolución MinTIC N° 3509 del 29 de diciembre de 2017 (expediente con código 12301)",
+   "cita": "Por la cual se resuelve el recurso de reposición y en subsidio de apelación interpuesto por COLOMBIA MÓVIL S.A. E.S.P., identificada con NIT 830.114.921-1, contra la Resolución MinTIC N° 3509 del 29 de diciembre de 2017 (expediente con código 12301)",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve el recurso de reposición y en subsidio de apelación",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Confirmar en todas sus partes la Resolución 3509 del 29 de diciembre de 2017.",
+   "pagina": 12,
+   "ubicacion": "art. 3"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 12,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12301",
+     "cita": "expediente con código 12301",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "3509/2017",
+     "cita": "Resolución MinTIC N° 3509 del 29 de diciembre de 2017",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2011-10-20",
+     "cita": "por el término de diez años a partir del 20 de octubre de 2011 a Colombia Móvil S.A. E.S.P.",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "fin_permiso": {
+     "valor": "2021-10-19",
+     "cita": "por el término de diez años a partir del 20 de octubre de 2011",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "por el término de diez años",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3509",
+    "anio": "2017",
+    "relacion": "resuelve recurso contra",
+    "cita": "se resuelve el recurso de reposición y en subsidio de apelación interpuesto por COLOMBIA MÓVIL S.A. E.S.P... contra la Resolución MinTIC N° 3509 del 29 de diciembre de 2017",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2106",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "el Ministerio de Tecnologías de la Información y las Comunicaciones, otorgó permiso para el acceso, uso y explotación de cinco (5) MHz de espectro radioeléctrico... mediante Resolución 2106",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Mediante Resolución 1157 del 15 de junio de 2011, el Ministerio de Tecnologías de la Información y las Comunicaciones estableció las condiciones",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resuelve y confirma en todas sus partes la Resolución 3509 de 2017, la cual definió nuevas localidades para cubrir un saldo pendiente de las obligaciones de hacer del permiso de 1900 MHz (Res 2106/2011). El acto desestima las solicitudes del operador de fijar un valor de US$414.343 por localidad en este acto o permitir el pago en efectivo del saldo de forma inmediata.",
+  "dudas": [
+   "La fecha de ejecutoria de este acto no consta en el documento.",
+   "No se detallan las 8 localidades confirmadas, ya que el acto remite a la Resolución 3509/2017."
+  ]
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Res 1187 del 28 de junio de 2016.pdf",
+ "nombre_archivo": "Res 1187 del 28 de junio de 2016.pdf",
+ "md5": "447facb0d7b01134ae408e3f144f6877",
+ "paginas": 10,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:33:17",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 24.8,
+  "tokens_entrada": 19383,
+  "tokens_salida": 3128,
+  "tokens_razonamiento": 3425,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 1187 DE 2016",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "1187",
+   "cita": "RESOLUCIÓN NÚMERO 1187 DE 2016",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2016-06-28",
+   "cita": "28 JUN 2016",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se renueva el permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico, otorgado mediante Resolución 2261 de 2011 a la empresa COMUNICACIÓN CELULAR S.A - COMCEL S.A., para la operación y prestación del servicio móvil terrestre\"",
+   "cita": "Por la cual se renueva el permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico, otorgado mediante Resolución 2261 de 2011 a la empresa COMUNICACIÓN CELULAR S.A - COMCEL S.A., para la operación y prestación del servicio móvil terrestre\"",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar el permiso temporal para el uso del espectro radioeléctrico en el rango de frecuencias comprendido entre 1865 MHz a 1867.5 MHz y 1945 MHz a 1947.5 MHz",
+   "pagina": 5,
+   "ubicacion": "Art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "por el periodo comprendido entre el 1° de julio de 2016 y el 30 de junio de 2017.",
+   "pagina": 5,
+   "ubicacion": "Art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2016-07-01",
+   "cita": "por el periodo comprendido entre el 1° de julio de 2016 y el 30 de junio de 2017.",
+   "pagina": 5,
+   "ubicacion": "Art. 1"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "El valor de la contraprestación económica por la utilización del espectro de que trata la presente Resolución equivale a la suma de USD$2.606.689",
+   "pagina": 5,
+   "ubicacion": "Art. 2"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "USD$2.606.689... será calculado teniendo en cuenta la TRM correspondiente al 30 de junio de 2016.",
+   "pagina": 5,
+   "ubicacion": "Art. 2"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "empresa COMUNICACIÓN CELULAR S.A - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A - COMCEL S.A.",
+     "cita": "empresa COMUNICACIÓN CELULAR S.A - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT. 800153993",
+     "pagina": 10,
+     "ubicacion": "Notificación"
+    },
+    "acto_relacionado": {
+     "valor": "2261/2011",
+     "cita": "otorgado mediante Resolución 2261 de 2011",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2016-07-01",
+     "cita": "por el periodo comprendido entre el 1° de julio de 2016 y el 30 de junio de 2017.",
+     "pagina": 5,
+     "ubicacion": "Art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2017-06-30",
+     "cita": "por el periodo comprendido entre el 1° de julio de 2016 y el 30 de junio de 2017.",
+     "pagina": 5,
+     "ubicacion": "Art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "1 año",
+     "cita": "por el periodo comprendido entre el 1° de julio de 2016 y el 30 de junio de 2017.",
+     "pagina": 5,
+     "ubicacion": "Art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "bandas de frecuencias del espectro radioeléctrico... en el rango de frecuencias comprendido entre 1865 MHz a 1867.5 MHz y 1945 MHz a 1947.5 MHz",
+       "pagina": 1,
+       "ubicacion": "Título y Art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1865 MHz a 1867.5 MHz y 1945 MHz a 1947.5 MHz",
+       "pagina": 5,
+       "ubicacion": "Art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1865.0",
+       "cita": "1865 MHz",
+       "pagina": 5,
+       "ubicacion": "Art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "1867.5 MHz",
+       "pagina": 5,
+       "ubicacion": "Art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1945.0",
+       "cita": "1945 MHz",
+       "pagina": 5,
+       "ubicacion": "Art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "1947.5 MHz",
+       "pagina": 5,
+       "ubicacion": "Art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "5.0",
+       "cita": "USD$2.606.689. . . la cifra a pagar por parte de Comunicación Celular S.A. Comcel S.A, por MHz por año es de USD$2.606.689.",
+       "pagina": 4,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2261",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "otorgado mediante Resolución 2261 de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1340",
+    "anio": "2015",
+    "relacion": "renueva",
+    "cita": "teniendo como última renovación la establecida en la Resolución 1340 del 30 de junio de 2015",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "4105",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "Resolución N° 4105 del 31 de diciembre de 2014... se estableció la obligación de expandir la cobertura",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "165",
+    "anio": "2016",
+    "relacion": "modifica",
+    "cita": "modificada por la Resolución 165 del 8 de febrero de 2016 la cual quedó ejecutoriada el 4 de marzo de 2016, se modificaron los plazos establecidos",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "adecuar y ajustar su infraestructura para la ampliación de cobertura de su servicio",
+     "pagina": 5,
+     "ubicacion": "Art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "descritas en el Anexo I de la presente resolución",
+     "pagina": 5,
+     "ubicacion": "Art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ampliación de cobertura en 20 localidades descritas en el Anexo I (incluye corregimientos, veredas y resguardos indígenas en Antioquia, Bolívar, Caquetá, Casanare, Cauca, Chocó, Norte de Santander, Putumayo, Vaupés y Vichada).",
+     "cita": "ANEXO I LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 9,
+     "ubicacion": "Anexo I"
+    },
+    "cantidad_comprometida": {
+     "valor": "20",
+     "cita": "ANEXO I LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 9,
+     "ubicacion": "Anexo I"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 9,
+     "ubicacion": "Anexo I"
+    },
+    "plazo_segun_acto": {
+     "valor": "Un año",
+     "cita": "Plazo Máximo Un año",
+     "pagina": 9,
+     "ubicacion": "Anexo I"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto renueva el permiso temporal de 5 MHz (1900 MHz) a Claro por un año, hasta el 30 de junio de 2017. Fija una contraprestación de USD 2,606,689 pagaderos en dos cuotas (indexadas la segunda) y establece obligaciones de cobertura en 20 nuevas localidades (Anexo I). Menciona que la vigencia cesará si se adjudica el espectro en subasta antes del vencimiento.",
+  "dudas": [
+   "No se identifica un número de expediente único para el permiso IMT en el formato estándar; se registra el NIT y los antecedentes del permiso original.",
+   "El valor en COP de la contraprestación no está determinado en el acto pues depende de la TRM de una fecha futura (30 de junio de 2016)."
+  ]
+ }
+}

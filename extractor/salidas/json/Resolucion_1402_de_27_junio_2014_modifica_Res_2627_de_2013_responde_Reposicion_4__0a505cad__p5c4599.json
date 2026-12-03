@@ -1,0 +1,243 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/AVANTEL/Resolucion 1402 de 27 junio 2014 modifica Res 2627 de 2013 responde Reposicion 427 de 2014 Avantel.pdf",
+ "nombre_archivo": "Resolucion 1402 de 27 junio 2014 modifica Res 2627 de 2013 responde Reposicion 427 de 2014 Avantel.pdf",
+ "md5": "0a505cad963fa0bb3b323147ff1cbdbe",
+ "paginas": 9,
+ "escaneado": true,
+ "procesado": "2026-11-23T14:47:28",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 48.5,
+  "tokens_entrada": 17397,
+  "tokens_salida": 2283,
+  "tokens_razonamiento": 5967,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 1402 DE 2014",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "1402",
+   "cita": "RESOLUCIÓN NÚMERO 1402 DE 2014",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-06-27",
+   "cita": "27 JUN 2014",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución 2627 de 2013 y se resuelve el recurso de reposición interpuesto contra la Resolución 427 del 6 de marzo de 2014",
+   "cita": "Por la cual se modifica la Resolución 2627 de 2013 y se resuelve el recurso de reposición interpuesto contra la Resolución 427 del 6 de marzo de 2014",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se modifica la Resolución 2627 de 2013 y se resuelve el recurso de reposición interpuesto contra la Resolución 427 del 6 de marzo de 2014",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Objeto de la obligación de penetración de Internet inalámbrico",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2014-06-27",
+   "cita": "ARTÍCULO QUINTO.- La presente resolución rige a partir de su expedición.",
+   "pagina": 7,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12321",
+     "cita": "Expediente: 12321",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "AVANTEL",
+     "cita": "AVANTEL S.A.S",
+     "pagina": 3,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "Avantel S.A.S.",
+     "cita": "Avantel S.A.S.",
+     "pagina": 3,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "830016046",
+     "cita": "Nit o Cédula No. 830016046",
+     "pagina": 8,
+     "ubicacion": "anexo de notificación"
+    },
+    "acto_relacionado": {
+     "valor": "427/2014",
+     "cita": "Resolución 427 del 6 de marzo de 2014",
+     "pagina": 3,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "427",
+    "anio": "2014",
+    "relacion": "resuelve recurso contra",
+    "cita": "resuelve el recurso de reposición interpuesto contra la Resolución 427 del 6 de marzo de 2014",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "2627",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "se modifica la Resolución 2627 de 2013",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "anexo 9 de la Resolución 449 de 2013",
+    "pagina": 7
+   },
+   {
+    "numero_acto": "448",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "permisos otorgados en virtud de la Resolución 448 de 2013",
+    "pagina": 5
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Objeto de la obligación de penetración de Internet inalámbrico",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "estudiantes, directivos o docentes de educación básica y media en las instituciones educativas",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 427/2014] Avantel S.A.S deberá garantizar un mínimo de treinta mil (30.000) nuevos usuarios del plan estructurado en cumplimiento de este artículo.",
+     "cita": "Avantel S.A.S deberá garantizar un mínimo de treinta mil (30.000) nuevos usuarios del plan estructurado en cumplimiento de este artículo.",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "30000",
+     "cita": "treinta mil (30.000) nuevos usuarios",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "treinta mil (30.000) nuevos usuarios",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "A más tardar el 31 de julio de 2014 disponibilidad de equipos y a más tardar el 30 de octubre de 2014 habilitación a beneficiarios",
+     "cita": "A más tardar el 31 de julio de 2014, Avantel S.A.S. deberá garantizar la disponibilidad de entrega de los equipos terminales",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 1402 de 2014 resuelve el recurso de reposición interpuesto por Avantel S.A.S. contra la Resolución 427 de 2014 y modifica la Resolución 2627 de 2013. Corrige la meta de penetración de Internet inalámbrico fijándola en 30.000 nuevos usuarios y requiere un pago adicional de $98.311.471 por ajuste en la ocupación de segmentos (Anexo 9 de la Res. 449/2013). No modifica rangos de frecuencia ni vigencia del permiso. Firmeza pendiente de constancia propia.",
+  "dudas": []
+ }
+}

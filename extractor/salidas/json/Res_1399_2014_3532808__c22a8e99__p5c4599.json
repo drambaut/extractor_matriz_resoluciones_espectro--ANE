@@ -1,0 +1,278 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/MOVISTAR/Res_1399_2014_3532808.pdf",
+ "nombre_archivo": "Res_1399_2014_3532808.pdf",
+ "md5": "c22a8e99cc2873cc6c83cb62f1dc5e8a",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:27:03",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 36.8,
+  "tokens_entrada": 14040,
+  "tokens_salida": 2749,
+  "tokens_razonamiento": 3453,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 1399 DE 2014",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "1399",
+   "cita": "1399",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-06-27",
+   "cita": "27 JUN 2014",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifican las resoluciones 2625 de 2013 y 423 del 5 de marzo de 2014",
+   "cita": "Por la cual se modifican las resoluciones 2625 de 2013 y 423 del 5 de marzo de 2014",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar los literales a), b), c), d) y e), este último modificado por el artículo quinto de la Resolución 423 de 2014, del artículo décimo tercero de la Resolución 2625 de 2013",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "encontrando que la cifra a cobrar es de ciento sesenta y cuatro mil setecientos cuarenta y un millones ochenta y siete mil novecientos sesenta y un pesos M/CTE ($164.741.087.961)",
+   "pagina": 2,
+   "ubicacion": "Considerando"
+  },
+  "fecha_efectos": {
+   "valor": "2014-06-27",
+   "cita": "La presente resolución rige a partir de su expedición.",
+   "pagina": 5,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "164741087961",
+   "cita": "encontrando que la cifra a cobrar es de ciento sesenta y cuatro mil setecientos cuarenta y un millones ochenta y siete mil novecientos sesenta y un pesos M/CTE ($164.741.087.961)",
+   "pagina": 2,
+   "ubicacion": "Considerando"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente 12318",
+     "pagina": 5,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "Colombia Telecomunicaciones S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "razon_social": {
+     "valor": "Colombia Telecomunicaciones S.A. ESP",
+     "cita": "Colombia Telecomunicaciones S.A. ESP",
+     "pagina": 2,
+     "ubicacion": "Considerando"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2625/2013",
+     "cita": "mediante la Resolución 2625 de 2013 se otorgó permiso para el uso de unas bandas de ficcuencia del espectro radioeléctrico",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2625",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "la cual se modifican las resoluciones 2625 de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "423",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "y 423 del 5 de marzo de 2014",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "otorgados en virtud de la Resolución 449 de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Objeto de la obligación de penetración de Internet inalámbrico",
+     "pagina": 2,
+     "ubicacion": "art. 1 literal a"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "promover entre los proveedores de redes y servicios la estructuración de ofertas comerciales que incluyan tanto el equipo terminal como la conectividad a Internet",
+     "pagina": 2,
+     "ubicacion": "art. 1 literal a"
+    },
+    "descripcion_obligacion": {
+     "valor": "Plan comercial para masificación de Internet en población estudiantil y docente. Incluye equipo (portátil, tableta o híbrido) y conectividad por 36 meses con tecnología HSPA+.",
+     "cita": "El Plan deberá incluir un computador portátil, tableta o híbrido con una pantalla de mínimo 9,5 pulgadas, con el servicio de conectividad durante treinta y seis (36) meses a Internet inalámbrico",
+     "pagina": 4,
+     "ubicacion": "art. 1 literal d"
+    },
+    "cantidad_comprometida": {
+     "valor": "119263",
+     "cita": "Colombia Telecomunicaciones S.A. ESP. deberá garantizar un mínimo de 119.263 nuevos usuarios del plan estructurado",
+     "pagina": 4,
+     "ubicacion": "art. 1 literal e"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios",
+     "pagina": 4,
+     "ubicacion": "art. 1 literal e"
+    },
+    "plazo_segun_acto": {
+     "valor": "2014-10-30",
+     "cita": "A más tardar el 30 de octubre de 2014",
+     "pagina": 5,
+     "ubicacion": "art. 1 literal e"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "deberá pagar una suma adicional que actualizada en el IPC corresponde a un millón ochocientos cincuenta y tres mil doscientos treinta y seis pesos M/CTE ($1.853.236)",
+     "pagina": 2,
+     "ubicacion": "Considerando"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "correspondiente al ajuste en la ocupación de los segmentos asignados",
+     "pagina": 5,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Pago adicional por ajuste en el cálculo del valor inicial del espectro debido a errores en datos de población de San Pedro (Antioquia) y Cubarral (Meta).",
+     "cita": "correspondiente al ajuste en la ocupación de los segmentos asignados de que trata el anexo 9 de la Resolución 449 de 2013.",
+     "pagina": 5,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "pagar un valor",
+     "pagina": 5,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "valor",
+     "pagina": 5,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Dentro de los treinta (30) días calendario siguientes a la fecha de ejecutoria",
+     "cita": "Dentro de los treinta (30) días calendario siguientes a la fecha de ejecutoria de la presente resolución",
+     "pagina": 5,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1853236",
+     "cita": "$1.853.236",
+     "pagina": 2,
+     "ubicacion": "Considerando"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica la meta de penetración de Internet a 119.263 usuarios y corrige el valor de la contraprestación inicial del espectro AWS a $164.741.087.961 debido a un error en el cálculo poblacional. El operador debe pagar una suma adicional de $1.853.236 por este ajuste. No se modifican las frecuencias asignadas en la parte resolutiva.",
+  "dudas": []
+ }
+}

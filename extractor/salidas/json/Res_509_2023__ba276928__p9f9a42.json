@@ -1,0 +1,280 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_509_2023.pdf",
+ "nombre_archivo": "Res_509_2023.pdf",
+ "md5": "ba2769287dc0bdfe791e340cf0541e96",
+ "paginas": 51,
+ "escaneado": false,
+ "procesado": "2026-11-24T14:23:56",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 45.8,
+  "tokens_entrada": 52407,
+  "tokens_salida": 2756,
+  "tokens_razonamiento": 5032,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.683,
+  "completas": [
+   1,
+   2,
+   4,
+   5,
+   17,
+   36,
+   47,
+   48,
+   49,
+   50
+  ],
+  "extracto": [
+   3,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
+  ],
+  "omitidas": [
+   51
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00509 DEL 27 DE ENERO DE 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "00509",
+   "cita": "RESOLUCIÓN NÚMERO 00509 DEL 27 DE ENERO DE 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2023-01-27",
+   "cita": "27 DE ENERO DE 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P con NIT 830.122.566-1, en contra de la Resolución 3623 del 20 de octubre de 2022",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P con NIT 830.122.566-1, en contra de la Resolución 3623 del 20 de octubre de 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P con NIT 830.122.566-1, en contra de la Resolución 3623 del 20 de octubre de 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Reconocer parcialmente a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830.122.566-1, la suma de SETECIENTOS CUARENTA Y CINCO MILLONES QUINIENTOS CUATRO MIL CUATROCIENTOS NOVENTA Y SEIS PESOS MCTE ($745.504.496) como inversiones soportadas para dar cumplimiento a la obligación de hacer relacionada con la conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+   "pagina": 48,
+   "ubicacion": "art. 3 (modificatorio del art. 1 de la Res. 3623/2022)"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Expediente con código: 12300",
+     "pagina": 49,
+     "ubicacion": "firmas / pie de página"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT 830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "3623/2022",
+     "cita": "en contra de la Resolución 3623 del 20 de octubre de 2022",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3623",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución 3623 del 20 de octubre de 2022",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "Mediante la Resolución 2105 del 15 de septiembre de 2011, el Ministerio TIC otorgó a TELEFÓNICA MOVILES COLOMBIA SA, hoy COLOMBIA TELECOMUNICACIONES S.A. E.S.P un permiso",
+    "pagina": 5
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Mediante Resolución 1157 del 15 de junio de 2011, el Ministerio de Tecnologías de la Información y las Comunicaciones",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+     "pagina": 48,
+     "ubicacion": "art. 3 (modificatorio del art. 1 de la Res. 3623/2022)"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+     "pagina": 48,
+     "ubicacion": "art. 3 (modificatorio del art. 1 de la Res. 3623/2022)"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 3623/2022] Reconocimiento parcial de inversiones soportadas para dar cumplimiento a la obligación de hacer de conexión y prestación del servicio de Internet en instituciones educativas autorizadas (período 1 de enero a 19 de octubre de 2021 y repuestos 2015-2020), por valor total de $745.504.496 (Tráfico: $293.658.784, Mesa de Ayuda: $92.910.497, Mantenimiento: $219.508.171, Repuestos: $139.427.043).",
+     "cita": "Reconocer parcialmente a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830.122.566-1, la suma de SETECIENTOS CUARENTA Y CINCO MILLONES QUINIENTOS CUATRO MIL CUATROCIENTOS NOVENTA Y SEIS PESOS MCTE ($745.504.496) como inversiones soportadas para dar cumplimiento a la obligación de hacer relacionada con la conexión y prestación del servicio de Internet en las instituciones educativas autorizadas",
+     "pagina": 48,
+     "ubicacion": "art. 3 (modificatorio del art. 1 de la Res. 3623/2022)"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "745504496",
+     "cita": "$745.504.496",
+     "pagina": 48,
+     "ubicacion": "art. 3 (modificatorio del art. 1 de la Res. 3623/2022)"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 00509 del 27 de enero de 2023 resuelve el recurso de reposición interpuesto por Colombia Telecomunicaciones S.A. E.S.P. contra la Resolución 3623 de 2022. Modifica los artículos 1 y 3 de la Resolución 3623/2022, reconociendo un valor adicional de $49.901.305 en repuestos/reposiciones, para un total de $745.504.496 reconocido en inversiones de conectividad en instituciones educativas. Determina el saldo pendiente de pago en efectivo al Fondo Único TIC en $11.359.497.305 al 19 de octubre de 2021, sujeto a indexación por IPC hasta la fecha de pago. No altera bandas, rangos de frecuencia ni plazos del permiso de espectro.",
+  "dudas": []
+ }
+}

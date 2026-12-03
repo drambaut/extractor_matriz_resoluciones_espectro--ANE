@@ -1,0 +1,236 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Recurso/Res 00934 de 25 de marzo de 2022.pdf",
+ "nombre_archivo": "Res 00934 de 25 de marzo de 2022.pdf",
+ "md5": "974bb0bafc7fb7465e93f8d68a1fb92a",
+ "paginas": 9,
+ "escaneado": true,
+ "procesado": "2026-11-19T16:32:39",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 20.1,
+  "tokens_entrada": 18064,
+  "tokens_salida": 2385,
+  "tokens_razonamiento": 2345,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN-NÚMERO 00934 DE 25 DE MARZO DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "00934",
+   "cita": "RESOLUCIÓN-NÚMERO 00934 DE 25 DE MARZO DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-03-25",
+   "cita": "25 DE MARZO DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A., en contra de la Resolución 00061 del 11 de enero de 2022",
+   "cita": "\"Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A., en contra de la Resolución 00061 del 11 de enero de 2022\"",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A., en contra de la Resolución 00061 del 11 de enero de 2022",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Negar las pretensiones y solicitudes del recurso de reposición de conformidad con la parte considerativa de la presente Resolución y, en consecuencia, confirmar la Resolución No. 00061 del 11 de enero de 2022.",
+   "pagina": 6,
+   "ubicacion": "Art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 7,
+   "ubicacion": "Art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código 99000004",
+     "pagina": 7,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "00061/2022",
+     "cita": "en contra de la Resolución 00061 del 11 de enero de 2022",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "00061",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución 00061 del 11 de enero de 2022",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Mediante la Resolución 331 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones... otorgó a COMUNICACIÓN CELULAR S.A. COMCEL S.A.... permiso para el acceso, uso y explotación de un (1) bloque de veinte (20) MHz en el rango de frecuencias 733 MHz a 743 MHz",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1701",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "Mediante la Resolución 1701 del 9 de julio de 2021... se reemplazó la localidad 4429 CANO HONDO... por la localidad 1942 MANDÍ",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cumplimiento de la obligación de cobertura del servicio móvil terrestre IMT",
+     "pagina": 1,
+     "ubicacion": "Considerandos, numeral 1.4"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad 1942 MANDÍ, ubicada en el municipio de Mitú, departamento de Vaupés",
+     "pagina": 2,
+     "ubicacion": "Considerandos, numeral 1.5"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Confirmación de Resolución 061/2022] COMCEL S.A. solicitó ampliar de 6 a 12 meses el plazo para la localidad Mandí por consulta previa. El Ministerio confirma el plazo de 6 meses adicionales ya otorgado.",
+     "cita": "confirmar la Resolución No. 00061 del 11 de enero de 2022. ... el plazo otorgado mediante Resolución 00061 de 2022 correspondiente a 6 meses resulta suficiente para adelantar las actividades programadas",
+     "pagina": 6,
+     "ubicacion": "Consideraciones y Art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "localidad 1942 MANDÍ",
+     "pagina": 2,
+     "ubicacion": "Considerandos, numeral 1.6"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 2,
+     "ubicacion": "Considerandos, numeral 1.5"
+    },
+    "plazo_segun_acto": {
+     "valor": "seis (6) meses contados a partir de la firmeza de la Resolución 061 del 11 de enero de 2022",
+     "cita": "se otorgaron seis (6) meses como tiempo adicional para el cumplimiento de la obligación de ampliación de cobertura, contados a partir de la firmeza de la citada resolución [061 de 2022]",
+     "pagina": 4,
+     "ubicacion": "Consideraciones"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Acto que resuelve el recurso de reposición de COMCEL contra la Resolución 00061 de 2022. El Ministerio niega la pretensión de ampliar de 6 a 12 meses el plazo para la localidad Mandí (Vaupés), confirmando el plazo de 6 meses adicionales otorgado en el acto recurrido. No se modifican las condiciones técnicas de frecuencia ni los valores económicos del permiso original (Res. 331/2020).",
+  "dudas": []
+ }
+}

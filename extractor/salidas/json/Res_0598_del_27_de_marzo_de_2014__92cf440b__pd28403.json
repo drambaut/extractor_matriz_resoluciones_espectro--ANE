@@ -1,0 +1,347 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/CLARO 850_1900 MHz/Res 0598 del 27 de  marzo de 2014.pdf",
+ "nombre_archivo": "Res 0598 del 27 de  marzo de 2014.pdf",
+ "md5": "92cf440b0b6d875037138d007ba62833",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-10-19T16:29:58",
+ "version_instrucciones": "d28403",
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 38.6,
+  "tokens_entrada": 12679,
+  "tokens_salida": 3768,
+  "tokens_razonamiento": 2446,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "NESOLUCIÓN NÜMERO 0598 de 2014",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0598",
+   "cita": "NESOLUCIÓN NÜMERO 0598 de 2014",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-03-27",
+   "cita": "27 MAR 2014",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se prorroga el término de vigencia de las concesiones y del permiso para el uso del espectro radioeléctrico a Colombia Telecomunicaciones S.A. ESP.",
+   "cita": "prorroga el término de vigencia de las concesiones y del permiso para el uso del espectro radioeléctrico a Colombia Telecomunicaciones S.A. ESP.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Prorrogar el término de duración de las concesiones de que trata la Resolución 002 de 1994",
+   "pagina": 1,
+   "ubicacion": "Considerandos"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "Prorrogar el término de duración de las concesiones ... por un periodo de diez (10) años",
+   "pagina": 1,
+   "ubicacion": "Considerandos"
+  },
+  "fecha_efectos": {
+   "valor": "2014-03-29",
+   "cita": "a partir del 29 de marzo de 2014",
+   "pagina": 1,
+   "ubicacion": "Considerandos"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "1226190941014.50",
+   "cita": "@ $ 1.226.190.941.014,50 (UN BILLÓN DOSCIENTOS VEINTISÉIS MIL CIENTO NOVENTA MILLONES NOVECIENTOS CUARENTA Y UN MIL CATORCE PESOS CON CINCUENTA CENTAVOS)",
+   "pagina": 10,
+   "ubicacion": "art. 18"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "490476376405.80",
+   "cita": "el valor del componente pecuniario ... equivale al 40% ... es de CUATROCIENTOS NOVENTA MIL CUATROCIENTOS SETENTA Y SEIS MILLONES TRESCIENTOS SETENTA Y SEIS MIL CUATROCIENTOS CINCO PESOS CON OCHENTA CENTAVOS ($490.476.376.405,80)",
+   "pagina": 10,
+   "ubicacion": "art. 18"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "735714564608.70",
+   "cita": "El valor restante ... equivalente al 60% ... es de SETECIENTOS TREINTA Y CINCO MIL SETECIENTOS CATORCE MILLONES QUINIENTOS SESENTA Y CUATRO MIL SEISCIENTOS OCHO PESOS CON SETENTA CENTAVOS ($735.714.564.608,70)",
+   "pagina": 10,
+   "ubicacion": "art. 18"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "002/1994",
+     "cita": "concesiones de que trata la Resolución 002 de 1994",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "Colombia Telecomunicaciones S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "Colombia Telecomunicaciones S.A. ESP.",
+     "cita": "Colombia Telecomunicaciones S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "002/1994",
+     "cita": "Resolución 002 de 1994",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2014-03-29",
+     "cita": "a partir del 29 de marzo de 2014",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2024-03-28",
+     "cita": "hasta el 28 de marzo de 2024",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "por un periodo de diez (10) años",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "bandas de 824 a 835 MHz y 845 a 846,5 MHz ... y 869 a 880 MHz y 890 a 891,5 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "824 a 835 ... y 869 a 880",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "824.0",
+       "cita": "824 a 835 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "835.0",
+       "cita": "824 a 835 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "869.0",
+       "cita": "869 a 880 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "880.0",
+       "cita": "869 a 880 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "22.0",
+       "cita": "11 + 11 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "845 a 846,5 MHz ... y 890 a 891,5 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "845 a 846,5 MHz ... y 890 a 891,5 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "845.0",
+       "cita": "845 a 846,5 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "846.5",
+       "cita": "845 a 846,5 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "890.0",
+       "cita": "890 a 891,5 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "891.5",
+       "cita": "890 a 891,5 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "3.0",
+       "cita": "1,5 + 1,5 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "1850 a 1865 MHz y 1930 a 1945 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1850 a 1865 MHz y 1930 a 1945 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1850.0",
+       "cita": "1850 a 1865 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1865.0",
+       "cita": "1850 a 1865 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1930.0",
+       "cita": "1930 a 1945 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1945.0",
+       "cita": "1930 a 1945 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "30.0",
+       "cita": "15 + 15 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "002",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "concesiones de que trata la Resolución 002 de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2023",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "conforme a lo previsto en la Resolución 2023 de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "proyectos de conectividad en sedes educativas",
+     "pagina": 5,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "conectividad en sedes educativas",
+     "pagina": 5,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Proyectos de conectividad para sedes educativas del país como parte del 60% de la contraprestación.",
+     "cita": "proyectos de conectividad en sedes educativas",
+     "pagina": 5,
+     "ubicacion": "art. 5"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "sedes educativas",
+     "pagina": 5,
+     "ubicacion": "art. 5"
+    },
+    "plazo_segun_acto": {
+     "valor": "Durante la vigencia del permiso",
+     "cita": "durante el periodo de prórroga",
+     "pagina": 5,
+     "ubicacion": "art. 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": "735714564608.70",
+     "cita": "$735.714.564.608,70",
+     "pagina": 10,
+     "ubicacion": "art. 18"
+    }
+   }
+  ],
+  "observaciones": "Resolución de renovación de las concesiones de Movistar (Colombia Telecomunicaciones) por 10 años. Define el valor total de renovación en 1.22 billones de pesos, compuesto por un 40% pecuniario y un 60% en obligaciones de hacer (conectividad). Mantiene el uso de 55 MHz en las bandas de 850 MHz y 1900 MHz.",
+  "dudas": [
+   "La transcripción menciona Resolución 0597 en algunos encabezados de página, pero la Resolución 0598 es la que corresponde históricamente a Movistar y el título de la página 1 así lo indica.",
+   "No se encontró un número de CCTR específico en el formato estándar."
+  ]
+ }
+}

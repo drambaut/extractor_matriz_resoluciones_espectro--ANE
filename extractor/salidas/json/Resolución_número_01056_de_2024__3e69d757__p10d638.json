@@ -1,0 +1,227 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/PARTNERS AWS/Resolución número 01056 de 2024.pdf",
+ "nombre_archivo": "Resolución número 01056 de 2024.pdf",
+ "md5": "3e69d7579052eb34754074890bfe65b5",
+ "paginas": 32,
+ "escaneado": false,
+ "procesado": "2026-10-20T08:43:51",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 22.1,
+  "tokens_entrada": 47530,
+  "tokens_salida": 2837,
+  "tokens_razonamiento": 2505,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01056 DEL 03 DE ABRIL DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01056",
+   "cita": "RESOLUCIÓN NÚMERO 01056 DEL 03 DE ABRIL DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-04-03",
+   "cita": "Dada en Bogotá, D. C., a los tres (03) días del mes de abril de 2024",
+   "pagina": 30,
+   "ubicacion": "firma"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se renueva el permiso para uso del espectro radioeléctrico a PARTNERS TELECOM COLOMBIA S.A.S., con NIT 901.354.361-1, en las bandas de 1710 MHz a 1725 MHz pareado con las bandas 2110 MHz a 2125 MHz",
+   "cita": "“Por medio de la cual se renueva el permiso para uso del espectro radioeléctrico a PARTNERS TELECOM COLOMBIA S.A.S., con NIT 901.354.361-1, en las bandas de 1710 MHz a 1725 MHz pareado con las bandas 2110 MHz a 2125 MHz”",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "ARTÍCULO 1. Renovación del permiso. Renovar el permiso otorgado mediante Resolución MinTIC 2627 del 26 de julio de 2013, a AVANTEL S.A.S. hoy PARTNERS TELECOM COLOMBIA S.A.S.",
+   "pagina": 25,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "Renovar el permiso otorgado mediante Resolución MinTIC 2627 del 26 de julio de 2013... por el término de dos (2) años",
+   "pagina": 25,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO 11. Vigencia. La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 30,
+   "ubicacion": "art. 11"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28173 del 17/11/2023",
+   "cita": "Cuadro de Características Técnicas de la Red (CCTR) número 28173 del 17 de noviembre de 2023",
+   "pagina": 25,
+   "ubicacion": "art. 1"
+  },
+  "contraprestacion_total_cop": {
+   "valor": "88661924094",
+   "cita": "El valor total de la contraprestación económica por el acceso, uso y explotación del espectro radioeléctrico de que trata la presente Resolución equivale a la suma de OCHENTA Y OCHO MIL SEISCIENTOS SESENTA Y UN MILLONES NOVECIENTOS VEINTICUATRO MIL NOVENTA Y CUATRO PESOS M/CTE (COP$88.661.924.094)",
+   "pagina": 26,
+   "ubicacion": "art. 3"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "88661924094",
+   "cita": "la cual deberá pagar como contraprestación pecuniaria PARTNERS TELECOM COLOMBIA S.A.S., mediante un primer pago del 50% a más tardar el 31 de octubre de 2024 y un segundo pago del 50% a más tardar el 31 de octubre de 2025.",
+   "pagina": 26,
+   "ubicacion": "art. 3"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12321",
+     "cita": "Expediente: 12321",
+     "pagina": 30,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S. (en adelante, PARTNERS, PTC o el OPERADOR)",
+     "pagina": 1,
+     "ubicacion": "antecedente 1.6"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S., con NIT 901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "NIT 901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "2627/2013",
+     "cita": "Renovar el permiso otorgado mediante Resolución MinTIC 2627 del 26 de julio de 2013",
+     "pagina": 25,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2023-12-20",
+     "cita": "que se contarán desde el 20 de diciembre de 2023 hasta el 20 de diciembre de 2025.",
+     "pagina": 25,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2025-12-20",
+     "cita": "hasta el 20 de diciembre de 2025.",
+     "pagina": 25,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "dos (2) años",
+     "cita": "por el término de dos (2) años, que se contarán desde el 20 de diciembre de 2023",
+     "pagina": 25,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "en las bandas de frecuencia de 1710 MHz a 1725 MHz pareado con 2110 MHz a 2125 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado con",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1710",
+       "cita": "1710 MHz a 1725 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1725",
+       "cita": "1710 MHz a 1725 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2110",
+       "cita": "2110 MHz a 2125 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2125",
+       "cita": "2110 MHz a 2125 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "el MinTIC le otorgó a AVANTEL S.A.S. con NIT 830016046-1, permiso para el acceso, uso y explotación de 30 MHz",
+       "pagina": 1,
+       "ubicacion": "antecedente 1.2"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2627",
+    "anio": "2013",
+    "relacion": "renueva",
+    "cita": "Renovar el permiso otorgado mediante Resolución MinTIC 2627 del 26 de julio de 2013",
+    "pagina": 25
+   },
+   {
+    "numero_acto": "4256",
+    "anio": "2022",
+    "relacion": "citado",
+    "cita": "Mediante la Resolución MinTIC 4256 del 29 de noviembre de 2022, el Ministerio actualizó el nombre del titular",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3227",
+    "anio": "2023",
+    "relacion": "citado",
+    "cita": "aplicando las reglas de la Resolución MinTIC 3227 del 2023, “Por la cual se establece el factor de indexación”",
+    "pagina": 26
+   },
+   {
+    "numero_acto": "917",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "en los términos y condiciones establecidas en las Resoluciones MinTIC 917 de 2015",
+    "pagina": 27
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto renueva el permiso de la banda AWS (30 MHz) por un periodo corto de 2 años (2023-2025). La contraprestación es 100% pecuniaria por un total de $88.661.924.094, pagaderos en dos cuotas anuales. No se imponen nuevas obligaciones de hacer cuantificadas, solo se exige mantener la cobertura actual.",
+  "dudas": [
+   "No se incluye la constancia de firmeza, por lo que la fecha_ejecutoria y fecha_efectos quedan pendientes de soporte externo."
+  ]
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Resolucion_No__326 - Comunicación Celular S.A. Comcel S.A..pdf",
+ "nombre_archivo": "Resolucion_No__326 - Comunicación Celular S.A. Comcel S.A..pdf",
+ "md5": "7b0ae9347f2d93116b63e370145c4fdf",
+ "paginas": 11,
+ "escaneado": false,
+ "procesado": "2026-11-19T16:48:00",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 28.6,
+  "tokens_entrada": 24304,
+  "tokens_salida": 3312,
+  "tokens_razonamiento": 3413,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000325 DE 2020",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000326",
+   "cita": "RESOLUCIÓN NÚMERO 000326 DE 2020",
+   "pagina": 2,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-02-20",
+   "cita": "20 FEB 2020",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se OTORGA un permiso para el uso del espectro radioeléctrico a COMUNICACIÓN CELULAR S.A. COMCEL S.A. con NIT 800.153.993—7",
+   "cita": "'Por la cad se OTORGA un penniso para el uso del espectro radioeléctrico a COMUNICACIÓN CELULAR S.A. \nCOMCEL S.A. con NIT 800.153.993—7'.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "Otorgar permiso de uso del espectro radioeléctrico a nivel nacional a COMUNICACIÓN CELULAR S.A. COMCEL S. A. con NIT. 800.153.993— 7",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar permiso de uso del espectro radioeléctrico a nivel nacional",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2020-02-20",
+   "cita": "La presente resolución rige a partir de la fecha de su expedición.",
+   "pagina": 11,
+   "ubicacion": "art. 16"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "197824904101.00",
+   "cita": "El valor total de la contraprestación pecuniaria por el derecho de uso del espectro radioeléctrico equivale a la suma de CIENTO NOVENTA Y SIETE MIL OCHOCIENTOS VEINTICUATRO MILLONES NOVECIENTOS CUATRO MIL CIENTO UN PESOS (197.824.904.101,00 COP)",
+   "pagina": 4,
+   "ubicacion": "art. 3"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "197824904101.00",
+   "cita": "El valor total de la contraprestación pecuniaria por el derecho de uso del espectro radioeléctrico equivale a la suma de CIENTO NOVENTA Y SIETE MIL OCHOCIENTOS VEINTICUATRO MILLONES NOVECIENTOS CUATRO MIL CIENTO UN PESOS (197.824.904.101,00 COP)",
+   "pagina": 4,
+   "ubicacion": "art. 3"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000008",
+     "cita": "asignándole el expediente con código 99000008",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S. A.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993—7",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años, contados a partir de la f rmeza del presente acto administrativo",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "en la banda de 2500 MHz.",
+       "pagina": 2,
+       "ubicacion": "Considerando"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "rango de frecuencias 2545 MHz a 2550 MHz pareado con 2665 MHz a 2670 MHz.",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "2545",
+       "cita": "2545 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "2550",
+       "cita": "2550 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2665",
+       "cita": "2665 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2670",
+       "cita": "2670 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "un (1) bloque de diez (10) MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Resolución 3078 de 2019 declarando la apertura del proceso de subasta",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3121",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Resolución 3121 de 2019 que modifica la Resolución 3078",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Contraprestación pecuniaria",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "pago de la contraprestación pecuniaria",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cronograma de pagos de la contraprestación pecuniaria: 10% inicial (30 días desde firmeza), 5% anual desde el año 2 al 15, y 10% anual en los años 16 y 17.",
+     "cita": "Un primer pago en dinero equivalente al 10 %... AI segundo año... 5 %... Al décimo sexto año... 10 %",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "17 años",
+     "cita": "Al décimo séptimo año, contado desde la fecha de firmeza del presente acto administrativo",
+     "pagina": 5,
+     "ubicacion": "art. 3 num. xvi"
+    },
+    "valor_obligacion_cop": {
+     "valor": "197824904101.00",
+     "cita": "197.824.904.101,00 COP",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Realizar la resintonización de las frecuencias asignadas",
+     "pagina": 3,
+     "ubicacion": "art. 2 literal n"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "resintonización de las frecuencias asignadas",
+     "pagina": 3,
+     "ubicacion": "art. 2 literal n"
+    },
+    "descripcion_obligacion": {
+     "valor": "Realizar la resintonización de las frecuencias asignadas cuando el Ministerio lo solicite por reorganización del espectro.",
+     "cita": "Realizar la resintonización de las frecuencias asignadas, dentro de la misma banda, en el momento en que el Ministerio se lo solicite",
+     "pagina": 3,
+     "ubicacion": "art. 2 literal n"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Realizar la resintonización",
+     "pagina": 3,
+     "ubicacion": "art. 2 literal n"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "resintonización",
+     "pagina": 3,
+     "ubicacion": "art. 2 literal n"
+    },
+    "plazo_segun_acto": {
+     "valor": "Cuando el Ministerio lo solicite",
+     "cita": "en el momento en que el Ministerio se lo solicite",
+     "pagina": 3,
+     "ubicacion": "art. 2 literal n"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Acto administrativo que otorga un permiso de uso de espectro en la banda de 2500 MHz a Comcel (Claro) tras la subasta de 2019. Se asignan 10 MHz (5+5) por 20 años con una contraprestación de 197.824.904.101 COP íntegramente pecuniaria. El documento presenta una inconsistencia numérica en los encabezados (000325 en p. 1 y 000326 en el resto).",
+  "dudas": [
+   "El número del acto administrativo aparece como 000325 en la primera página y en la cuarta, pero como 000326 en los encabezados de las demás páginas y en el nombre del archivo. Se registra 000326 por prevalencia en el cuerpo del documento."
+  ]
+ }
+}

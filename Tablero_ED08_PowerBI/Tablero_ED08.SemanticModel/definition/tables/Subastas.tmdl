@@ -1,0 +1,115 @@
+table Subastas
+	lineageTag: 9c072496-a10e-5e90-9657-4e599b952c0d
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 9807d4f1-f1b3-58aa-80a4-5fa25705ad5a
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column banda_original
+		dataType: string
+		isHidden
+		lineageTag: 82835971-855e-58c4-918c-cf780e1ee54b
+		summarizeBy: none
+		sourceColumn: banda_original
+
+		annotation SummarizationSetBy = Automatic
+
+	column proveedor
+		dataType: string
+		lineageTag: 76eb2802-782f-5571-9c9c-05592bb9c2b9
+		summarizeBy: none
+		sourceColumn: proveedor
+
+		annotation SummarizationSetBy = Automatic
+
+	column valor_cop
+		dataType: double
+		formatString: #,0
+		lineageTag: 012e92d0-4763-57c7-8c62-5eb831c337d9
+		summarizeBy: none
+		sourceColumn: valor_cop
+
+		annotation SummarizationSetBy = Automatic
+
+	column mhz
+		dataType: double
+		formatString: #,0
+		lineageTag: 57317b0d-64a0-5045-88ec-95de55b68710
+		summarizeBy: none
+		sourceColumn: mhz
+
+		annotation SummarizationSetBy = Automatic
+
+	column duplexacion
+		dataType: string
+		lineageTag: 85aa00e8-2951-5408-9eb7-da014524f6ec
+		summarizeBy: none
+		sourceColumn: duplexacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_adjudicacion
+		dataType: string
+		lineageTag: 05644ae3-12f1-58a1-90c7-59b428461c03
+		summarizeBy: none
+		sourceColumn: id_adjudicacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_subasta
+		dataType: string
+		lineageTag: beb710f1-adba-544e-91d8-d661946df406
+		summarizeBy: none
+		sourceColumn: id_subasta
+
+		annotation SummarizationSetBy = Automatic
+
+	column banda
+		dataType: string
+		lineageTag: 6bf8c9be-7430-5530-bac3-8cc2b2fe0fc3
+		summarizeBy: none
+		sourceColumn: banda
+
+		annotation SummarizationSetBy = Automatic
+
+	column operador
+		dataType: string
+		lineageTag: 8bcd9ec2-2a46-5105-a18a-2d65b016d11a
+		summarizeBy: none
+		sourceColumn: operador
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio_texto
+		dataType: string
+		lineageTag: 8a1bb679-91ff-5375-819c-a46d0e896418
+		summarizeBy: none
+		sourceColumn: anio_texto
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Subastas = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents(RutaMatriz), true, true),
+				    Hoja = Origen{[Item="05_SubastasEspectro",Kind="Sheet"]}[Data],
+				    Columnas = Table.SelectColumns(Hoja, {"Año de Subasta","Banda","Proveedor","Valor de Licencia [COP]","Bloque [MHz]","Duplexación","id_adjudicacion","id_subasta"}, MissingField.UseNull),
+				    Nombres = Table.RenameColumns(Columnas, {{"Año de Subasta","anio"},{"Banda","banda_original"},{"Proveedor","proveedor"},{"Valor de Licencia [COP]","valor_cop"},{"Bloque [MHz]","mhz"},{"Duplexación","duplexacion"}}),
+				    Vacios = Table.ReplaceValue(Nombres, "", null, Replacer.ReplaceValue, Table.ColumnNames(Nombres)),
+				    ConDatos = Table.SelectRows(Vacios, each [anio] <> null),
+				    Tipos = Table.TransformColumnTypes(ConDatos, {{"anio", Int64.Type}, {"banda_original", type text}, {"proveedor", type text}, {"valor_cop", type number}, {"mhz", type number}, {"duplexacion", type text}, {"id_adjudicacion", type text}, {"id_subasta", type text}}, "en-US"),
+				    Banda = Table.AddColumn(Tipos, "banda", each let b = if [banda_original] = null then null else Text.Trim([banda_original]) in if b <> null and Text.StartsWith(b, "AWS") then "AWS" else b, type text),
+				    Reglas = {{"UT Tigo-Movistar", "UT TIGO-MOVISTAR"}, {"Tigo-ETB", "UT TIGO-ETB"}, {"(Claro)", "CLARO"}, {"(Tigo)", "TIGO"}, {"(Movistar)", "MOVISTAR"}, {"(WOM)", "WOM"}, {"Avantel", "AVANTEL"}, {"DirecTV", "DIRECTV"}, {"Telecall", "TELECALL"}, {"UNE EPM", "UNE EPM"}},
+				    Operador = Table.AddColumn(Banda, "operador", (r) => let p = if r[proveedor] = null then "" else r[proveedor], m = List.Select(Reglas, each Text.Contains(p, _{0}, Comparer.OrdinalIgnoreCase)) in if List.IsEmpty(m) then Text.Upper(Text.Trim(p)) else m{0}{1}, type text),
+				    AnioTexto = Table.AddColumn(Operador, "anio_texto", each Text.From([anio]), type text)
+				in
+				    AnioTexto
+
+	annotation PBI_ResultType = Exception
+

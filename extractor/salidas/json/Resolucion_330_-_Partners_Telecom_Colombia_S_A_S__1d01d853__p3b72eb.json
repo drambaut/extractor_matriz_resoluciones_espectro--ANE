@@ -1,0 +1,311 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/PARTNERS/Resolucion 330 - Partners Telecom Colombia S.A.S..pdf",
+ "nombre_archivo": "Resolucion 330 - Partners Telecom Colombia S.A.S..pdf",
+ "md5": "1d01d8533afa63ce70bc051be565f60c",
+ "paginas": 35,
+ "escaneado": false,
+ "procesado": "2026-11-19T13:24:12",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 261.0,
+  "tokens_entrada": 50756,
+  "tokens_salida": 2838,
+  "tokens_razonamiento": 10459,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.865,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   25,
+   26,
+   29,
+   30,
+   33,
+   34
+  ],
+  "extracto": [],
+  "omitidas": [
+   17,
+   24,
+   27,
+   28,
+   31,
+   32,
+   35
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000330 DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000330",
+   "cita": "000330",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-02-20",
+   "cita": "20 FEB 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se OTORGA un permiso para el uso del espectro radioeléctrico a PARTNERS TELECOM COLOMBIA S.A.S con NIT 901.354.361—1",
+   "cita": "'Por la cual se OTORGA un permiso para el uso del espectro radioeléctrico a PARTNERS TELECOM COLOMBIA S.A.S con NIT 901.354.361—1'",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "Otorgamiento de permiso de uso del espectro radioeléctrico.",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar permiso de uso del pectro radioeléctrico a nivel nacional a PARTNERS TELECOM COLOMBIA S.A.S. con NIT. 901.354.361-1 por el término de veinte (20) años",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2020-02-20",
+   "cita": "Vigencia. La presente resolución rige a partir de la fecha de su expedición.",
+   "pagina": 15,
+   "ubicacion": "art. 18"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000003",
+     "cita": "asignándole el expediente con código 99000003",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S con NIT 901.354.361—1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "NIT. 901.354.361-1",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años, contados a partir de la firmeza del presente acto administrativo",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "en el rango de frecuencias 723 MHz a 733 MHz pareado con 778 MHz a 788 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "723 MHz a 733 MHz pareado con 778 MHz a 788 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "723",
+       "cita": "723 MHz a 733 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "733",
+       "cita": "723 MHz a 733 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "778",
+       "cita": "778 MHz a 788 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "788",
+       "cita": "778 MHz a 788 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "un (1) bloque de veinte (20) MHz de espectro radioeléctrico",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "articulo 13 de la Resolución 3078 de 2019 modiñcada porla Resolución 3121 de 2019",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3121",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Resolución 3078 de 2019 modiñcada porla Resolución 3121 de 2019",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "917",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "Resoluciones 917 de 2015 y 1090 de 2016 del Ministerio",
+    "pagina": 7
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Obligaciones de ampliación de cobertura del servicio móvil en localidades.",
+     "pagina": 5,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT en las localidades y dentro de los plazos señalados en el ANEXO I",
+     "pagina": 5,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Puesta en funcionamiento del servicio móvil terrestre IMT en 674 localidades listadas en el Anexo I en el plazo de 1 año contado a partir de la firmeza del acto administrativo.",
+     "cita": "en la ampliación de cobertura del servicio móvil en seiscientos setenta y cuatro (674) localidades en un (1) año",
+     "pagina": 2,
+     "ubicacion": "considerando"
+    },
+    "cantidad_comprometida": {
+     "valor": "674",
+     "cita": "seiscientos setenta y cuatro (674) localidades",
+     "pagina": 2,
+     "ubicacion": "considerando"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "seiscientos setenta y cuatro (674) localidades",
+     "pagina": 2,
+     "ubicacion": "considerando"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 año contado a partir de la firmeza",
+     "cita": "en un (1) año",
+     "pagina": 2,
+     "ubicacion": "considerando"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución que otorga a Partners Telecom Colombia S.A.S. (WOM) un bloque de 20 MHz (2x10 MHz) en la banda de 700 MHz (723-733 / 778-788 MHz) por 20 años contados a partir de la firmeza, derivado de la subasta de 2019. Se cita una oferta de contraprestación económica total de 950.000.000.000 COP, con componente pecuniario de 380.000.000.000 COP y ampliación de cobertura en 674 localidades en 1 año. Los campos de valor económico quedan en null según regla 6 por no fijarse el total ni el componente de obligaciones en COP en la parte resolutiva (la garantía de cobertura se fijó en 841.152.000.000 COP). Fechas de inicio y fin de permiso pendientes de constancia de firmeza.",
+  "dudas": [
+   "No se incluye constancia de ejecutoria en el expediente, por lo cual fecha_ejecutoria, inicio_permiso y fin_permiso quedan en null."
+  ]
+ }
+}

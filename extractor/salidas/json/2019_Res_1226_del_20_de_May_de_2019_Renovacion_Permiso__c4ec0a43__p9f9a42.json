@@ -1,0 +1,349 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/02_ASIGDIR_2010/TIGO/2019 Res 1226 del 20 de May de 2019 Renovacion Permiso.pdf",
+ "nombre_archivo": "2019 Res 1226 del 20 de May de 2019 Renovacion Permiso.pdf",
+ "md5": "c4ec0a4399a02fbd39dcfaf4abb1d77d",
+ "paginas": 15,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:46:53",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 54.7,
+  "tokens_entrada": 25371,
+  "tokens_salida": 3758,
+  "tokens_razonamiento": 6014,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.902,
+  "completas": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14
+  ],
+  "extracto": [
+   3
+  ],
+  "omitidas": [
+   12,
+   15
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 001226 DE 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "001226",
+   "cita": "001226",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-05-20",
+   "cita": "20 MAY 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se RENUEVA un permiso para el uso del espectro radioeléctrico a COLOMBIA MÓVIL S.A. ESP NIT 830.114.921 - 1",
+   "cita": "Por la cual se RENUEVA un permiso para el uso del espectro radioeléctrico a COLOMBIA MÓVIL S.A. ESP NIT 830.114.921 - 1",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "ARTÍCULO PRIMERO. - RENOVACIÓN DEL PERMISO. - Renovar por diez (10) años, según lo solicitado por el PRST, el permiso otorgado mediante la Resolución 443 del 16 de abril de 2010 a COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "ARTÍCULO PRIMERO. - RENOVACIÓN DEL PERMISO. - Renovar por diez (10) años, según lo solicitado por el PRST, el permiso otorgado mediante la Resolución 443 del 16 de abril de 2010 a COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2019-05-21",
+   "cita": "desde el 21 de mayo de 2019 hasta el 20 de mayo de 2029 (inclusive).",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11079",
+     "cita": "Expediente con Código 11079",
+     "pagina": 9,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921 - 1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "443/2010",
+     "cita": "el permiso otorgado mediante la Resolución 443 del 16 de abril de 2010",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2019-05-21",
+     "cita": "desde el 21 de mayo de 2019 hasta el 20 de mayo de 2029 (inclusive).",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2029-05-20",
+     "cita": "desde el 21 de mayo de 2019 hasta el 20 de mayo de 2029 (inclusive).",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "Renovar por diez (10) años, según lo solicitado por el PRST",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "reorganización de espectro para la banda de 1900 MHz",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1882,5 MHz a 1887,5 MHz y de 1962,5 MHz a 1967,5 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1882.5",
+       "cita": "1882,5 MHz a 1887,5 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1887.5",
+       "cita": "1882,5 MHz a 1887,5 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1962.5",
+       "cita": "1962,5 MHz a 1967,5 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1967.5",
+       "cita": "1962,5 MHz a 1967,5 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "1882,5 MHz a 1887,5 MHz y de 1962,5 MHz a 1967,5 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "443",
+    "anio": "2010",
+    "relacion": "permiso original",
+    "cita": "otorgado mediante la Resolución 443 del 16 de abril de 2010",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "1247",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Resolución 1247 del 20 de mayo de 2013",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "837",
+    "anio": "2016",
+    "relacion": "citado",
+    "cita": "Resolución 837 del 19 de mayo de 2016",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2080",
+    "anio": "2018",
+    "relacion": "modifica",
+    "cita": "Resolución 2080 del 30 de julio de 2018",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT en las localidades seleccionadas por COLOMBIA MÓVIL S.A ESP del listado del ANEXO No. 1",
+     "pagina": 4,
+     "ubicacion": "art. 2.2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "completando mínimo cuarenta y cinco (45) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 2.2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Puesta en funcionamiento del servicio móvil terrestre IMT en mínimo 45 localidades del Anexo No. 1 (al menos una por departamento), reconociendo hasta $1.616.079.631 por localidad.",
+     "cita": "completando mínimo cuarenta y cinco (45) localidades... El valor por cada localidad del ANEXO 1 - OBLIGACIONES DE HACER... será hasta de MIL SEISCIENTOS DIECISÉIS MILLONES SETENTA Y NUEVE MIL SEISCIENTOS TREINTA Y UN PESOS MICTE ($ 1.616.079.631.00)",
+     "pagina": 5,
+     "ubicacion": "art. 2.2 y parágrafo 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "45",
+     "cita": "completando mínimo cuarenta y cinco (45) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 2.2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "completando mínimo cuarenta y cinco (45) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 2.2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Veinte (20) meses contados a partir de la firmeza del presente acto administrativo",
+     "cita": "El cumplimiento de las obligaciones de hacer, deberá darse dentro de los veinte (20) meses contados a partir de la firmeza del presente acto administrativo",
+     "pagina": 5,
+     "ubicacion": "art. 2.2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "10-11"
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "PERMANENCIA Y MANTENIMIENTO DE LA COBERTURA ACTUAL",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "En ninguna circunstancia, COLOMBIA MOVIL S.A ESP reducirá la cobertura del servicio con que cuenta a la fecha de firmeza de la presente Resolución",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Mantener la cobertura actual del servicio sin reducirla durante la vigencia del permiso renovado.",
+     "cita": "En ninguna circunstancia, COLOMBIA MOVIL S.A ESP reducirá la cobertura del servicio con que cuenta a la fecha de firmeza de la presente Resolución, ni la que desarrolle durante la vigencia del permiso renovado",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Durante la vigencia del permiso renovado",
+     "cita": "durante la vigencia del permiso renovado mediante la misma",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 001226 de 2019 renueva por 10 años (del 21 de mayo de 2019 al 20 de mayo de 2029) el permiso de uso de espectro IMT a Colombia Móvil S.A. ESP en la banda de 1900 MHz (1882.5-1887.5 MHz y 1962.5-1967.5 MHz), correspondiente al expediente 11079. El valor total de la contraprestación se establece en USD 66.949.800 (70% monetario en 5 pagos y hasta el 30% en obligaciones de hacer en al menos 45 localidades).",
+  "dudas": [
+   "No se especifican los valores definitivos de contraprestación en pesos colombianos (COP), ya que el acto establece la contraprestación en USD (66.949.800 USD) a liquidar según la TRM del 21 de mayo de 2019 e indexación TES Clase B.",
+   "No se incluye constancia de firmeza o ejecutoria del acto administrativo en el texto provisto."
+  ]
+ }
+}

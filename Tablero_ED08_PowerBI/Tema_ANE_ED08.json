@@ -1,0 +1,130 @@
+{
+  "name": "ANE ED08",
+  "dataColors": [
+    "#005a70",
+    "#0083a3",
+    "#c98a00",
+    "#3366cc",
+    "#d4572a",
+    "#13a3a3",
+    "#9aa5b1",
+    "#0b7d97",
+    "#f6b800",
+    "#2f855a",
+    "#b7791f",
+    "#c0392b"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1f2d3d",
+  "tableAccent": "#005a70",
+  "good": "#2f855a",
+  "neutral": "#b7791f",
+  "bad": "#c0392b",
+  "maximum": "#005a70",
+  "center": "#9fb3c8",
+  "minimum": "#e6f2f5",
+  "textClasses": {
+    "callout": {
+      "fontSize": 22,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1f2d3d"
+    },
+    "title": {
+      "fontSize": 11,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1f2d3d"
+    },
+    "header": {
+      "fontSize": 10,
+      "fontFace": "Segoe UI Semibold",
+      "color": "#1f2d3d"
+    },
+    "label": {
+      "fontSize": 9,
+      "fontFace": "Segoe UI",
+      "color": "#52667a"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "show": false
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#e9ecef"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "tableEx": {
+      "*": {
+        "columnHeaders": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#1f2d3d"
+              }
+            },
+            "backColor": {
+              "solid": {
+                "color": "#ffffff"
+              }
+            },
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ],
+        "values": [
+          {
+            "backColorSecondary": {
+              "solid": {
+                "color": "#fafbfc"
+              }
+            }
+          }
+        ],
+        "grid": [
+          {
+            "gridVertical": false,
+            "gridHorizontalColor": {
+              "solid": {
+                "color": "#edf0f3"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

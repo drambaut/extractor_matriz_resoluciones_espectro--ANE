@@ -1,0 +1,218 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/CLARO Concesion 1994-2005/19970130 Concesion 006 - Modificación 3 CELCARIBE Costa Atlántica.pdf",
+ "nombre_archivo": "19970130 Concesion 006 - Modificación 3 CELCARIBE Costa Atlántica.pdf",
+ "md5": "5bfd71498d065de7c892cc7a9b2ae1a1",
+ "paginas": 2,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:49:18",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 39.1,
+  "tokens_entrada": 12872,
+  "tokens_salida": 2353,
+  "tokens_razonamiento": 3987,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000006 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000006",
+   "cita": "CONTRATO DE CONCESIÓN No. 000006 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "1997-01-30",
+   "cita": "a los 30 días del mes de enero de 1997.",
+   "pagina": 2,
+   "ubicacion": "Cláusula Segunda"
+  },
+  "titulo_acto": {
+   "valor": "CONTRATO DE MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000006 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y LA EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+   "cita": "CONTRATO DE MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000006 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y LA EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "hemos convenido modificar el contrato de concesión para la prestación del Servicio de Telefonía Móvil Celular No. 000006 del 28 de marzo de 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "CLÁUSULA PRIMERA- La Cláusula Segunda del Contrato se modifica y sustituye en su totalidad por el siguiente texto: CLÁUSULA SEGUNDA.- DURACIÓN.-",
+   "pagina": 1,
+   "ubicacion": "Cláusula Primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+     "cita": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000006/1994",
+     "cita": "contrato de concesión para la prestación del Servicio de Telefonía Móvil Celular No. 000006 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "El término inicial de duración de la concesión objeto de este contrato es de diez (10) años, contados a partir de la fecha del perfeccionamiento del mismo.",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000006",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "contrato de concesión para la prestación del Servicio de Telefonía Móvil Celular No. 000006 del 28 de marzo de 1994",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "DÉCIMA NOVENA: OBLIGACIONES DEL CONCESIONARIO.- (...) 4. No cambiar, antes de tres (3) años contaros a partir de la fecha de suscripción del presente contrato, el operador u operadores que haya indicado en el momento de su inscripción en el registro",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "No cambiar, antes de tres (3) años contaros a partir de la fecha de suscripción del presente contrato, el operador u operadores que haya indicado en el momento de su inscripción en el registro",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "descripcion_obligacion": {
+     "valor": "Modificación de obligación de no cambiar el operador u operadores ni elementos esenciales evaluados en el registro durante los primeros 3 años del contrato, permitiendo cambios accionarios posteriores.",
+     "cita": "No cambiar, antes de tres (3) años contaros a partir de la fecha de suscripción del presente contrato, el operador u operadores que haya indicado en el momento de su inscripción en el registro, así como tampoco los demás elementos esenciales que hayan sido tomados en cuenta para efectos de la calificación",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "tres (3) años contados a partir de la fecha de suscripción del contrato",
+     "cita": "antes de tres (3) años contaros a partir de la fecha de suscripción del presente contrato",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modificación al Contrato de Concesión No. 000006 de 1994 suscrito con Celcaribe S.A. Modifica la Cláusula Segunda fija el término inicial de duración en 10 años y reglamenta las condiciones para la prórroga por 10 años adicionales (del 29 de marzo de 2004 al 29 de marzo de 2014) por una suma de US$ 9.525.000. También modifica la Cláusula Décima Novena sobre resticciones a cambios de operadores u elementos esenciales en los primeros 3 años.",
+  "dudas": [
+   "El valor asignado a la prórroga contractual está estipulado en dólares estadounidenses (US$ 9.525.000) a ser convertido a COP a la TRM de la fecha del primer pago, por lo cual no se especifica una cifra total en COP fija dentro del acto.",
+   "El acto administrativo no indica el número de expediente oficial del permiso."
+  ]
+ }
+}

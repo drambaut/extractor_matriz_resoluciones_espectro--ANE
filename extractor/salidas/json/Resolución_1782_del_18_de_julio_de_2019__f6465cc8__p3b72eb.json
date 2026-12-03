@@ -1,0 +1,518 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/05_TEMP_2018-2019/CLARO/Resolución 1782 del 18 de julio de 2019.pdf",
+ "nombre_archivo": "Resolución 1782 del 18 de julio de 2019.pdf",
+ "md5": "f6465cc8b8642cbdb5f9fa2db2f7b185",
+ "paginas": 12,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:29:31",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 27.4,
+  "tokens_entrada": 23800,
+  "tokens_salida": 5019,
+  "tokens_razonamiento": 2613,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 001782 DE 2019",
+   "pagina": 2,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "001782",
+   "cita": "001782",
+   "pagina": 2,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-07-18",
+   "cita": "18 JUL 2019",
+   "pagina": 2,
+   "ubicacion": "Sello de fecha"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se MODIFICA la Resolución 1801 del 29 de junio de 2018, que renovó a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., identificada con NIT. 800.153.993-7, un permiso para uso temporal de espectro radioeléctrico, para la operación y prestación del servicio móvil terrestre (Expediente con Código 11083)",
+   "cita": "Por la cual se MODIFICA la Resolución 1801 del 29 de junio de 2018, que renovó a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., identificada con NIT. 800.153.993-7, un permiso para uso temporal de espectro radioeléctrico, para la operación y prestación del servicio móvil terrestre (Expediente con Código 11083)",
+   "pagina": 2,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTÍCULO PRIMERO. MODIFÍCAR el articulo tercero y el ANEXO de la Resolución 1608 del 28 de junio de 2017 (...) ARTÍCULO TERCERO - MODIFÍCAR el articulo sexto y el ANEXO de la Resolución 1801 del 29 de junio de 2018",
+   "pagina": 11,
+   "ubicacion": "Artículos 1 y 3"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "en el sentido de ampliar el plazo para el cumplimiento de la obligación de cobertura para las localidades que se incluyen en el cuadro inserto a continuación",
+   "pagina": 11,
+   "ubicacion": "Artículo 3"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 12,
+   "ubicacion": "Artículo 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente con Código 11083",
+     "pagina": 2,
+     "ubicacion": "Título"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 2,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "1801/2018",
+     "cita": "Resolución 1801 del 29 de junio de 2018",
+     "pagina": 2,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1187",
+    "anio": "2016",
+    "relacion": "permiso original",
+    "cita": "mediante la Resolución 1187, se otorgó a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., un permiso para el uso temporal del espectro radioeléctrico",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1608",
+    "anio": "2017",
+    "relacion": "modifica",
+    "cita": "MODIFÍCAR el articulo tercero y el ANEXO de la Resolución 1608 del 28 de junio de 2017",
+    "pagina": 11
+   },
+   {
+    "numero_acto": "1801",
+    "anio": "2018",
+    "relacion": "modifica",
+    "cita": "MODIFÍCAR el articulo sexto y el ANEXO de la Resolución 1801 del 29 de junio de 2018",
+    "pagina": 11
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura",
+     "pagina": 11,
+     "ubicacion": "Artículo 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Corregimiento San Juan (Veredas San José - Granada)",
+     "pagina": 11,
+     "ubicacion": "Artículo 1, Tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1801/2018] Ampliación de plazo para cobertura en Corregimiento San Juan (Veredas San José - Granada)",
+     "cita": "Seis (6) meses a partir del 19 de julio de 2019",
+     "pagina": 11,
+     "ubicacion": "Artículo 1, Tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "1",
+     "pagina": 11,
+     "ubicacion": "Artículo 1, Tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LOCALIDAD",
+     "pagina": 11,
+     "ubicacion": "Artículo 1, Tabla"
+    },
+    "plazo_segun_acto": {
+     "valor": "6 meses a partir del 19 de julio de 2019",
+     "cita": "Seis (6) meses a partir del 19 de julio de 2019",
+     "pagina": 11,
+     "ubicacion": "Artículo 1, Tabla"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura",
+     "pagina": 11,
+     "ubicacion": "Artículo 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Corregimiento Nazareth (Veredas Taquesitos - Santa Rosa)",
+     "pagina": 11,
+     "ubicacion": "Artículo 1, Tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1801/2018] Ampliación de plazo para cobertura en Corregimiento Nazareth (Veredas Taquesitos - Santa Rosa)",
+     "cita": "Seis (6) meses a partir del 19 de julio de 2019",
+     "pagina": 11,
+     "ubicacion": "Artículo 1, Tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "2",
+     "pagina": 11,
+     "ubicacion": "Artículo 1, Tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LOCALIDAD",
+     "pagina": 11,
+     "ubicacion": "Artículo 1, Tabla"
+    },
+    "plazo_segun_acto": {
+     "valor": "6 meses a partir del 19 de julio de 2019",
+     "cita": "Seis (6) meses a partir del 19 de julio de 2019",
+     "pagina": 11,
+     "ubicacion": "Artículo 1, Tabla"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura",
+     "pagina": 11,
+     "ubicacion": "Artículo 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Puerto Silvania",
+     "pagina": 11,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1801/2018] Ampliación de plazo para cobertura en Puerto Silvania, Vaupés",
+     "cita": "Seis (6) meses",
+     "pagina": 11,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "1",
+     "pagina": 11,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LOCALIDAD",
+     "pagina": 11,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "plazo_segun_acto": {
+     "valor": "6 meses a partir de la firmeza",
+     "cita": "Seis (6) meses (...) plazo que se contarán a partir de la firmeza de la presente Resolución",
+     "pagina": 11,
+     "ubicacion": "Artículo 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura",
+     "pagina": 11,
+     "ubicacion": "Artículo 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Rio Mejicano",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1801/2018] Ampliación de plazo para cobertura en Rio Mejicano, Nariño",
+     "cita": "Cuatro (4) meses",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "2",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LOCALIDAD",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "plazo_segun_acto": {
+     "valor": "4 meses a partir de la firmeza",
+     "cita": "Cuatro (4) meses (...) plazo que se contarán a partir de la firmeza de la presente Resolución",
+     "pagina": 12,
+     "ubicacion": "Artículo 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura",
+     "pagina": 11,
+     "ubicacion": "Artículo 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Noanamito",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1801/2018] Ampliación de plazo para cobertura en Noanamito, Cauca",
+     "cita": "Doce meses (12) meses",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "3",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LOCALIDAD",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses a partir de la firmeza",
+     "cita": "Doce meses (12) meses (...) plazo que se contarán a partir de la firmeza de la presente Resolución",
+     "pagina": 12,
+     "ubicacion": "Artículo 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura",
+     "pagina": 11,
+     "ubicacion": "Artículo 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Vereda el Pepino",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1801/2018] Ampliación de plazo para cobertura en Vereda el Pepino, Putumayo",
+     "cita": "Tres (3) meses",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "4",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LOCALIDAD",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "plazo_segun_acto": {
+     "valor": "3 meses a partir de la firmeza",
+     "cita": "Tres (3) meses (...) plazo que se contarán a partir de la firmeza de la presente Resolución",
+     "pagina": 12,
+     "ubicacion": "Artículo 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura",
+     "pagina": 11,
+     "ubicacion": "Artículo 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "San Rafael",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1801/2018] Ampliación de plazo para cobertura en San Rafael, Córdoba",
+     "cita": "Dos (2) meses",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "5",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LOCALIDAD",
+     "pagina": 12,
+     "ubicacion": "Artículo 3, Tabla"
+    },
+    "plazo_segun_acto": {
+     "valor": "2 meses a partir de la firmeza",
+     "cita": "Dos (2) meses (...) plazo que se contarán a partir de la firmeza de la presente Resolución",
+     "pagina": 12,
+     "ubicacion": "Artículo 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución que modifica los plazos de obligaciones de cobertura móvil (localidades) asignadas a COMCEL mediante las resoluciones 1608/2017 y 1801/2018. No altera las frecuencias asignadas (1900 MHz temporal). Las ampliaciones de plazo van de 2 a 12 meses contados desde hilos específicos o la firmeza del acto.",
+  "dudas": [
+   "La fecha de expedición en texto dice 10 JUL 2019 pero el sello oficial de radicación es 18 JUL 2019; se usa la del sello oficial.",
+   "No se incluyen frecuencias en la tabla de segmentos por ser una modificación exclusiva de plazos de obligaciones de cobertura sin re-asignación de espectro en la parte resolutiva."
+  ]
+ }
+}

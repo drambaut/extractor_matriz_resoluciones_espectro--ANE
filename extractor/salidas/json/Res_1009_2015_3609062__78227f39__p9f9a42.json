@@ -1,0 +1,225 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_1009_2015_3609062.pdf",
+ "nombre_archivo": "Res_1009_2015_3609062.pdf",
+ "md5": "78227f39781ae5416412552b4eacdb71",
+ "paginas": 34,
+ "escaneado": true,
+ "procesado": "2026-11-24T11:49:46",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 20.7,
+  "tokens_entrada": 27909,
+  "tokens_salida": 1719,
+  "tokens_razonamiento": 2565,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.525,
+  "completas": [
+   1,
+   2,
+   33,
+   34
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO . n°r1009 DE 2015",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "1009",
+   "cita": "RESOLUCIÓN NÚMERO . n°r1009 DE 2015",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-05-28",
+   "cita": "28 MAY 2015",
+   "pagina": 1,
+   "ubicacion": "Sello de fecha de despacho"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se resuelve una investigación administrativa adelantada en contra de la empresa COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+   "cita": "\"Por medio de la cual se resuelve una investigación administrativa adelantada en contra de la empresa COLOMBIA TELECOMUNICACIONES S.A. E.S.P.\"",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "ARTÍCULO SEGUNDO: Sancionar con MULTA de trece mil seiscientos veintiocho (13628) salarios mínimos legales mensuales vigentes a COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+   "pagina": 33,
+   "ubicacion": "Art. 2"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO SEGUNDO: Sancionar con MULTA de trece mil seiscientos veintiocho (13628) salarios mínimos legales mensuales vigentes",
+   "pagina": 33,
+   "ubicacion": "Art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO SEXTO: La presente resolución rige a partir de su ejecutoria.",
+   "pagina": 34,
+   "ubicacion": "Art. 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Código 12300",
+     "pagina": 33,
+     "ubicacion": "Art. 2"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "Nit 830122566-1",
+     "pagina": 33,
+     "ubicacion": "Art. 2"
+    },
+    "acto_relacionado": {
+     "valor": "01377/2013",
+     "cita": "Auto No. 001377 de 22 de noviembre de 2013",
+     "pagina": 2,
+     "ubicacion": "Considerando Sexto"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "01377",
+    "anio": "2013",
+    "relacion": "resolvió investigación de",
+    "cita": "Auto No. 001377 de 22 de noviembre de 2013",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "3067",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Resolución CRC 3067 de 2011",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "103",
+    "anio": "2012",
+    "relacion": "citado",
+    "cita": "Circular 103 de 2012",
+    "pagina": 20
+   },
+   {
+    "numero_acto": "4000",
+    "anio": "2012",
+    "relacion": "citado",
+    "cita": "Resolución CRC 4000 de 2012",
+    "pagina": 28
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resolución de sanción de primera instancia. Impone una multa de 13628 SMMLV a MOVISTAR por incumplimiento en el reporte de disponibilidad de estaciones base. Declara no sancionable el cargo por indicadores de llamadas caídas debido a imposibilidad técnica de reporte.",
+  "dudas": [
+   "La sanción se define en salarios mínimos (SMMLV) y no se especifica el valor equivalente en COP en el texto del acto administrativo.",
+   "No se menciona la fecha exacta de firmeza (ejecutoria) en el documento analizado."
+  ]
+ }
+}

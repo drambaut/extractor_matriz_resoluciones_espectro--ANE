@@ -1,0 +1,183 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/PARTNERS/Resolución 732 de 2020 – Resuelve recurso R330.pdf",
+ "nombre_archivo": "Resolución 732 de 2020 – Resuelve recurso R330.pdf",
+ "md5": "1fe1a3c37c48cdedb29e68e3050ce57f",
+ "paginas": 16,
+ "escaneado": false,
+ "procesado": "2026-11-19T13:44:06",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 318.7,
+  "tokens_entrada": 24699,
+  "tokens_salida": 1519,
+  "tokens_razonamiento": 2352,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.873,
+  "completas": [
+   1,
+   2,
+   15,
+   16
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000732 DE 30 DE ABRIL DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000732",
+   "cita": "RESOLUCIÓN NÚMERO 000732 DE 30 DE ABRIL DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-04-30",
+   "cita": "RESOLUCIÓN NÚMERO 000732 DE 30 DE ABRIL DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA S.A.S. con NIT 901.354.361-1, contra la Resolución No. 330 de 20 de febrero de 2020",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por PARTNERS TELECOM COLOMBIA \nS.A.S. con NIT 901.354.361-1, contra la Resolución No. 330 de 20 de febrero de 2020”.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "ARTÍCULO 1. Negar las peticiones del recurrente y, en consecuencia, no reponer la misma, por las \n                                            \nrazones expuestas en la parte motiva.",
+   "pagina": 15,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO 2. Confirmar en todas sus partes la Resolución 330 de 2020.",
+   "pagina": 16,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000003",
+     "cita": "Expediente con Código: 99000003",
+     "pagina": 16,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "NIT 901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "330/2020",
+     "cita": "contra la Resolución No. 330 de 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "330",
+    "anio": "2020",
+    "relacion": "resuelve recurso contra",
+    "cita": "ARTÍCULO 2. Confirmar en todas sus partes la Resolución 330 de 2020.",
+    "pagina": 16
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resuelve el recurso de reposición presentado por Partners Telecom Colombia S.A.S. contra la Resolución 330 de 2020 (asignación de 20 MHz en 700 MHz). Niega las solicitudes del recurrente y confirma la resolución recurrida en todas sus partes. No genera un nuevo estado de espectro ni modifica las condiciones originales del permiso.",
+  "dudas": []
+ }
+}

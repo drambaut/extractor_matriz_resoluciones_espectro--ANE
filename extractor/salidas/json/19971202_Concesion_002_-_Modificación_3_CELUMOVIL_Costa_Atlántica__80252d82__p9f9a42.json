@@ -1,0 +1,233 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/MOVISTAR Concesion 1994-2005/19971202 Concesion 002 - Modificación 3 CELUMOVIL Costa Atlántica.pdf",
+ "nombre_archivo": "19971202 Concesion 002 - Modificación 3 CELUMOVIL Costa Atlántica.pdf",
+ "md5": "80252d820d8f6a1270c8e4976260ba87",
+ "paginas": 2,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:59:24",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 50.8,
+  "tokens_entrada": 12680,
+  "tokens_salida": 2407,
+  "tokens_razonamiento": 4894,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE MODIFICACION AL CONTRATO DE CONCESION TELEFONIA MOVIL CELULAR No. 000002 DEL 28 DE MARZO DE 1994 Y SUS CONTRATOS MODIFICATORIOS DE AGOSTO 18 DE 1995 Y ENERO 30 DE LA NACIÓN",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000002",
+   "cita": "CONTRATO DE MODIFICACION AL CONTRATO DE CONCESION TELEFONIA MOVIL CELULAR No. 000002",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "titulo_acto": {
+   "valor": "CONTRATO DE MODIFICACION AL CONTRATO DE CONCESION TELEFONIA MOVIL CELULAR No. 000002 DEL 28 DE MARZO DE 1994 Y SUS CONTRATOS MODIFICATORIOS DE AGOSTO 18 DE 1995 Y ENERO 30 DE 1997",
+   "cita": "CONTRATO DE MODIFICACION AL CONTRATO DE CONCESION TELEFONIA MOVIL CELULAR No. 000002 DEL 28 DE MARZO DE 1994 Y SUS CONTRATOS MODIFICATORIOS DE AGOSTO 18 DE 1995 Y ENERO 30 DE",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Cede",
+   "cita": "solicitó al Ministerio de Comunicaciones No. 148627, autorización para transferir la concesión a la sociedad que se creará por la fusión de los miembros de la Unión Temporal",
+   "pagina": 1,
+   "ubicacion": "Considerando d"
+  },
+  "aspecto_afectado": {
+   "valor": "Titular",
+   "cita": "Para todos los efectos legales y contractuales, Celumóvil S.A. es la parte contratista del contrato de concesión del servicio de telefonía móvil celebrado el 28 de marzo de 1994",
+   "pagina": 2,
+   "ubicacion": "Cláusula Primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "CELUMOVIL S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "CELUMOVIL S.A.",
+     "cita": "CELUMOVIL S.A., sociedad constituida por escritura pública número 0003359 otorgada el dia 23 de octubre de 1997 en la Notaría 35 del Circulo de Santafé de Bogotá, D.C.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000002/1994",
+     "cita": "contrato de concesión de telefonía móvil celular No. 000002 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "1994-03-28",
+     "cita": "el 28 de marzo de 1994",
+     "pagina": 2,
+     "ubicacion": "Cláusula Primera"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000002",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "hemos convenido modificar el contrato de concesión de telefonía móvil celular No. 000002 del 28 de marzo de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "Modificatorio",
+    "anio": "1995",
+    "relacion": "modifica",
+    "cita": "sus contratos modificatorios de agosto 18 de 1995",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "Modificatorio",
+    "anio": "1997",
+    "relacion": "modifica",
+    "cita": "enero 30 de 1997",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Celumóvil S.A. se obliga a modificar por su cuenta en lo referente al tomador las pólizas constituidas",
+     "pagina": 2,
+     "ubicacion": "Cláusula Cuarta"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "las pólizas constituidas en favor del Ministerio de Comunicaciones",
+     "pagina": 2,
+     "ubicacion": "Cláusula Cuarta"
+    },
+    "descripcion_obligacion": {
+     "valor": "Modificar las pólizas de garantía para reflejar el cambio de titular (tomador) tras la fusión.",
+     "cita": "Celumóvil S.A. se obliga a modificar por su cuenta en lo referente al tomador las pólizas constituidas en favor del Ministerio de Comunicaciones en aplicación de la Cláusula Vigésima Séptima del Contrato de Concesión número 000002 de marzo 28 de 1994.",
+     "pagina": 2,
+     "ubicacion": "Cláusula Cuarta"
+    },
+    "cantidad_comprometida": {
+     "valor": "1.0",
+     "cita": "El Concesionario debe presentar los anexos modificatorios dentro de los diez (10) dias siguientes a la firma del presente contrato.",
+     "pagina": 2,
+     "ubicacion": "Cláusula Cuarta"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "anexos modificatorios",
+     "pagina": 2,
+     "ubicacion": "Cláusula Cuarta"
+    },
+    "plazo_segun_acto": {
+     "valor": "dentro de los diez (10) dias siguientes a la firma del presente contrato",
+     "cita": "dentro de los diez (10) dias siguientes a la firma del presente contrato.",
+     "pagina": 2,
+     "ubicacion": "Cláusula Cuarta"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto formaliza la transferencia del contrato de concesión 000002 de 1994 (Red B, Costa Atlántica) desde la Unión Temporal a la nueva sociedad Celumóvil S.A. creada por fusión. No modifica las condiciones técnicas ni económicas originales, las cuales permanecen vigentes. El titular asume todos los derechos y obligaciones previos sin solución de continuidad.",
+  "dudas": [
+   "La fecha de firma del contrato está en blanco en el texto transcrito ('a los [vacio]'); se desconoce el día exacto por el documento, aunque el nombre del archivo sugiere 1997-12-02.",
+   "No se menciona un número de expediente administrativo con formato actual (p. ej. 99000XXX).",
+   "El operador Celumóvil S.A. se clasifica como OTRO al no estar explícitamente en el catálogo de siglas proporcionado."
+  ]
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20051006 Concesion 009 - Modificatorio 1 TIGO Anexo 2 y 4.pdf",
+ "nombre_archivo": "20051006 Concesion 009 - Modificatorio 1 TIGO Anexo 2 y 4.pdf",
+ "md5": "b2533fbe5b93d62c77613fb8c774cd8b",
+ "paginas": 19,
+ "escaneado": true,
+ "procesado": "2026-11-24T18:27:46",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 41.6,
+  "tokens_entrada": 21636,
+  "tokens_salida": 2646,
+  "tokens_razonamiento": 6339,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN No. 01 AL CONTRATO DE CONCESIÓN No. 00009 PARA LA PRESTACIÓN DEL SERVICIO PUBLICO DE COMUNICACIÓN PERSONAL -PCS-",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "00009",
+   "cita": "MODIFICACIÓN No. 01 AL CONTRATO DE CONCESIÓN No. 00009 PARA LA PRESTACIÓN DEL SERVICIO PUBLICO DE COMUNICACIÓN PERSONAL -PCS-",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": null,
+   "cita": "Marzo de 2005",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN No. 01 AL CONTRATO DE CONCESIÓN No. 00009 PARA LA PRESTACIÓN DEL SERVICIO PUBLICO DE COMUNICACIÓN PERSONAL -PCS- DEL 3 DE FEBRERO DE 2003",
+   "cita": "MODIFICACIÓN No. 01 AL CONTRATO DE CONCESIÓN No. 00009 PARA LA PRESTACIÓN DEL SERVICIO PUBLICO DE COMUNICACIÓN PERSONAL -PCS- DEL 3 DE FEBRERO DE 2003",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "MODIFICACIÓN No. 01 AL CONTRATO DE CONCESIÓN No. 00009 PARA LA PRESTACIÓN DEL SERVICIO PUBLICO DE COMUNICACIÓN PERSONAL -PCS-",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Garantías",
+   "cita": "El presente anexo técnico reemplaza el Anexo No. 4 AL CONTRATO DE CONCESIÓN - REQUISITOS MÍNIMOS DE CALIDAD DE SERVICIOS, asi como el numeral 4.23 de la cláusula cuarta del contrato de concesión.",
+   "pagina": 8,
+   "ubicacion": "encabezado del anexo 4"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "00009",
+     "cita": "CONTRATO DE CONCESIÓN No. 00009",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "Colombia Movil S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "Colombia Movil S.A. E.S.P.",
+     "cita": "Colombia Movil S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "00009/2003",
+     "cita": "CONTRATO DE CONCESIÓN No. 00009 PARA LA PRESTACIÓN DEL SERVICIO PUBLICO DE COMUNICACIÓN PERSONAL -PCS- DEL 3 DE FEBRERO DE 2003",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "00009",
+    "anio": "2003",
+    "relacion": "modifica",
+    "cita": "CONTRATO DE CONCESIÓN No. 00009 PARA LA PRESTACIÓN DEL SERVICIO PUBLICO DE COMUNICACIÓN PERSONAL -PCS- DEL 3 DE FEBRERO DE 2003",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "El operador de PCS se compromete a entregar un informe trimestral por red nacional al Ministerio de Comunicaciones, el último día del mes siguiente al trimestre vencido, Indicando el desempeño del sistema hasta la fecha de presentación del informe.",
+     "pagina": 14,
+     "ubicacion": "numeral 1.3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "El operador de PCS se compromete a entregar un informe trimestral por red nacional al Ministerio de Comunicaciones, el último día del mes siguiente al trimestre vencido, Indicando el desempeño del sistema hasta la fecha de presentación del informe.",
+     "pagina": 14,
+     "ubicacion": "numeral 1.3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Entregar informe trimestral por red nacional al Ministerio de Comunicaciones indicando el desempeño del sistema y la calidad del servicio.",
+     "cita": "El operador de PCS se compromete a entregar un informe trimestral por red nacional al Ministerio de Comunicaciones, el último día del mes siguiente al trimestre vencido, Indicando el desempeño del sistema hasta la fecha de presentación del informe.",
+     "pagina": 14,
+     "ubicacion": "numeral 1.3"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "el último día del mes siguiente al trimestre vencido",
+     "cita": "El operador de PCS se compromete a entregar un informe trimestral por red nacional al Ministerio de Comunicaciones, el último día del mes siguiente al trimestre vencido",
+     "pagina": 14,
+     "ubicacion": "numeral 1.3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Debe existir un plan para asegurar la continuidad del servicio incluyendo criterios para realizar medidas, la frecuencia de las mismas, acciones correctivas en caso de operación por debajo de los límites establecidos, etc.",
+     "pagina": 14,
+     "ubicacion": "numeral 1.2"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Debe existir un plan para asegurar la continuidad del servicio incluyendo criterios para realizar medidas, la frecuencia de las mismas, acciones correctivas en caso de operación por debajo de los límites establecidos, etc.",
+     "pagina": 14,
+     "ubicacion": "numeral 1.2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Contar con un plan de mantenimiento para asegurar la continuidad del servicio con procedimientos y políticas para rectificación de problemas.",
+     "cita": "Debe existir un plan para asegurar la continuidad del servicio incluyendo criterios para realizar medidas, la frecuencia de las mismas, acciones correctivas en caso de operación por debajo de los límites establecidos, etc. Este plan también debe incluir procedimientos y políticas para rectificación de problemas.",
+     "pagina": 14,
+     "ubicacion": "numeral 1.2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modificación 01 al Contrato de Concesión No. 00009 de Colombia Móvil S.A. E.S.P. (TIGO) que actualiza los Anexos 2 (Definiciones) y 4 (Requisitos Mínimos de Calidad de Servicios y Grado de Servicio). No asigna ni modifica rangos de espectro ni altera la vigencia del contrato. Define parámetros técnicos de calidad y periodicidad de informes de seguimiento.",
+  "dudas": [
+   "No se menciona el día exacto de emisión (solo 'Marzo de 2005')."
+  ]
+ }
+}

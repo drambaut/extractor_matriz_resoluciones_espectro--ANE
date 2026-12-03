@@ -1,0 +1,506 @@
+{
+ "archivo": "../Datos/10_2024_2025_Otros/01_REN_2024/CLARO 850_1900 MHz/Resolución número 02449 de 2024.pdf",
+ "nombre_archivo": "Resolución número 02449 de 2024.pdf",
+ "md5": "b59ae927011d5b11185ddaefb0cd046d",
+ "paginas": 109,
+ "escaneado": false,
+ "procesado": "2026-10-19T15:43:54",
+ "version_instrucciones": "36fc85",
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 42.2,
+  "tokens_entrada": 115032,
+  "tokens_salida": 6635,
+  "tokens_razonamiento": 3958,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02449 DEL 05 DE JULIO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "02449",
+   "cita": "RESOLUCIÓN NÚMERO 02449 DEL 05 DE JULIO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-07-05",
+   "cita": "Dada en Bogotá, D. C., a los cinco (05) días del mes de julio de 2024",
+   "pagina": 40,
+   "ubicacion": "Cierre"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se renueva el permiso para uso del espectro radioeléctrico a COMUNICACIÓN CELULAR S.A. COMCEL S.A., con NIT 800.153.993-7 en las bandas de 850 MHz y 1900 MHz",
+   "cita": "“Por medio de la cual se renueva el permiso para uso del espectro radioeléctrico a COMUNICACIÓN CELULAR S.A. COMCEL S.A., con NIT 800.153.993-7 en las bandas de 850 MHz y 1900 MHz”",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar el permiso otorgado a COMUNICACIÓN CELULAR S.A. - COMCEL S.A. (en adelante, COMCEL S.A.) identificado con NIT 800.153.993-7, mediante Resolución MinTIC 598 del 27 de marzo de 2014 incluidas sus modificaciones",
+   "pagina": 26,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Varios cambios del permiso",
+   "cita": "Renovar el permiso... por el término de veinte (20) años, que se contarán desde el 29 de marzo de 2024 hasta el 28 de marzo de 2044... El valor total de la contraprestación económica... equivale a la suma de UN BILLÓN SETECIENTOS SESENTA Y CINCO MIL OCHOCIENTOS TREINTA Y TRES MILLONES",
+   "pagina": 26,
+   "ubicacion": "art. 1 y 3"
+  },
+  "expediente": {
+   "valor": "12327",
+   "cita": "Expediente: 12327",
+   "pagina": 41,
+   "ubicacion": "Pie de página/Firmas"
+  },
+  "operador": {
+   "valor": "CLARO",
+   "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A., con NIT 800.153.993-7",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "razon_social": {
+   "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+   "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A. (en adelante, COMCEL S.A.) identificado con NIT 800.153.993-7",
+   "pagina": 26,
+   "ubicacion": "art. 1"
+  },
+  "nit": {
+   "valor": "800.153.993-7",
+   "cita": "NIT 800.153.993-7",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_ejecutoria": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28317 del 03/04/2024",
+   "cita": "Cuadro de Características Técnicas de la Red (CCTR) número 28317 del 3 de abril de 2024",
+   "pagina": 26,
+   "ubicacion": "art. 1"
+  },
+  "inicio_permiso": {
+   "valor": "2024-03-29",
+   "cita": "desde el 29 de marzo de 2024 hasta el 28 de marzo de 2044",
+   "pagina": 26,
+   "ubicacion": "art. 1"
+  },
+  "fin_permiso": {
+   "valor": "2044-03-28",
+   "cita": "desde el 29 de marzo de 2024 hasta el 28 de marzo de 2044",
+   "pagina": 26,
+   "ubicacion": "art. 1"
+  },
+  "duracion_permiso": {
+   "valor": "veinte (20) años",
+   "cita": "por el término de veinte (20) años, que se contarán desde el 29 de marzo de 2024 hasta el 28 de marzo de 2044",
+   "pagina": 26,
+   "ubicacion": "art. 1"
+  },
+  "contraprestacion_total_cop": {
+   "valor": "1765833724582",
+   "cita": "UN BILLÓN SETECIENTOS SESENTA Y CINCO MIL OCHOCIENTOS TREINTA Y TRES MILLONES SETECIENTOS VEINTICUATRO MIL QUINIENTOS OCHENTA Y DOS PESOS M/CTE ($1.765.833.724.582)",
+   "pagina": 27,
+   "ubicacion": "art. 3"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "1226190941014.50",
+   "cita": "UN BILLÓN DOSCIENTOS VEINTISEIS MIL CIENTO NOVENTA MILLONES NOVECIENTOS CUARENTA Y UN MIL CATORCE PESOS CON CINCUENTA CENTAVOS M/CTE ($1.226.190.941.014,50)",
+   "pagina": 27,
+   "ubicacion": "numeral 3.1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "539642783567.50",
+   "cita": "QUINIENTOS TREINTA Y NUEVE MIL SEISCIENTOS CUARENTA Y DOS MILLONES SETECIENTOS OCHENTA Y TRES MIL QUINIENTOS SESENTA Y SIETE PESOS CON CINCUENTA CENTAVOS M/CTE ($539.642.783.567,50)",
+   "pagina": 28,
+   "ubicacion": "numeral 3.2"
+  },
+  "actos_relacionados": [
+   {
+    "numero_acto": "598",
+    "anio": "2014",
+    "relacion": "renueva permiso otorgado por",
+    "afectado_directamente": true,
+    "cita": "Renovar el permiso otorgado a COMUNICACIÓN CELULAR S.A. - COMCEL S.A... mediante Resolución MinTIC 598 del 27 de marzo de 2014 incluidas sus modificaciones",
+    "pagina": 26
+   },
+   {
+    "numero_acto": "2081",
+    "anio": "2018",
+    "relacion": "citado",
+    "afectado_directamente": false,
+    "cita": "modificada por la Resolución MinTIC 2081 del 30 de julio de 2018",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "004",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "afectado_directamente": false,
+    "cita": "Mediante contratos 004, 005 y 006 del 28 de marzo de 1994 el Ministerio de Comunicaciones hoy Ministerio de Tecnologías de la Información y las Comunicaciones (en adelante MinTIC o el Ministerio) otorgó concesión",
+    "pagina": 1
+   }
+  ],
+  "segmentos": [
+   {
+    "situacion": "vigente_tras_acto",
+    "banda": {
+     "valor": "850 MHz",
+     "cita": "de 25 MHz en las bandas de frecuencia de 824,0 MHz a 836,5 MHz, de 869,0 MHz a 881,5 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "duplexacion": {
+     "valor": "FDD",
+     "cita": "824,0 MHz a 836,5 MHz, de 869,0 MHz a 881,5 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "inferior_1_mhz": {
+     "valor": "824",
+     "cita": "824,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "superior_1_mhz": {
+     "valor": "836.5",
+     "cita": "836,5 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "inferior_2_mhz": {
+     "valor": "869",
+     "cita": "869,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "superior_2_mhz": {
+     "valor": "881.5",
+     "cita": "881,5 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "mhz_declarados": {
+     "valor": "25",
+     "cita": "de 25 MHz en las bandas de frecuencia de 824,0 MHz a 836,5 MHz, de 869,0 MHz a 881,5 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "inicio_permiso": {
+     "valor": "2024-03-29",
+     "cita": "se contarán desde el 29 de marzo de 2024",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2044-03-28",
+     "cita": "hasta el 28 de marzo de 2044",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    }
+   },
+   {
+    "situacion": "vigente_tras_acto",
+    "banda": {
+     "valor": "1900 MHz",
+     "cita": "1850,0 MHz a 1852,5 MHz... 1930,0 MHz a 1932,5 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "duplexacion": {
+     "valor": "FDD",
+     "cita": "1850,0 MHz a 1852,5 MHz, 1855,0 MHz a 1860,0 MHz, 1930,0 MHz a 1932,5 MHz y 1935,0 MHz a 1940,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "inferior_1_mhz": {
+     "valor": "1850",
+     "cita": "1850,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "superior_1_mhz": {
+     "valor": "1852.5",
+     "cita": "1852,5 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "inferior_2_mhz": {
+     "valor": "1930",
+     "cita": "1930,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "superior_2_mhz": {
+     "valor": "1932.5",
+     "cita": "1932,5 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "mhz_declarados": {
+     "valor": "5",
+     "cita": "de 15 MHz en las bandas de frecuencia de 1850,0 MHz a 1852,5 MHz, 1855,0 MHz a 1860,0 MHz, 1930,0 MHz a 1932,5 MHz y 1935,0 MHz a 1940,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "inicio_permiso": {
+     "valor": "2024-03-29",
+     "cita": "se contarán desde el 29 de marzo de 2024",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2044-03-28",
+     "cita": "hasta el 28 de marzo de 2044",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    }
+   },
+   {
+    "situacion": "vigente_tras_acto",
+    "banda": {
+     "valor": "1900 MHz",
+     "cita": "1855,0 MHz a 1860,0 MHz... 1935,0 MHz a 1940,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "duplexacion": {
+     "valor": "FDD",
+     "cita": "1850,0 MHz a 1852,5 MHz, 1855,0 MHz a 1860,0 MHz, 1930,0 MHz a 1932,5 MHz y 1935,0 MHz a 1940,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "inferior_1_mhz": {
+     "valor": "1855",
+     "cita": "1855,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "superior_1_mhz": {
+     "valor": "1860",
+     "cita": "1860,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "inferior_2_mhz": {
+     "valor": "1935",
+     "cita": "1935,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "superior_2_mhz": {
+     "valor": "1940",
+     "cita": "1940,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "mhz_declarados": {
+     "valor": "10",
+     "cita": "de 15 MHz en las bandas de frecuencia de 1850,0 MHz a 1852,5 MHz, 1855,0 MHz a 1860,0 MHz, 1930,0 MHz a 1932,5 MHz y 1935,0 MHz a 1940,0 MHz",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "inicio_permiso": {
+     "valor": "2024-03-29",
+     "cita": "se contarán desde el 29 de marzo de 2024",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2044-03-28",
+     "cita": "hasta el 28 de marzo de 2044",
+     "pagina": 26,
+     "ubicacion": "art. 1"
+    }
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "proveer cobertura para la prestación de los servicios de las Telecomunicaciones Móviles Internacionales (IMT, por su sigla en inglés)... en los centros poblados asignados conforme a lo señalado en la Tabla 1 del Anexo IV",
+     "pagina": 29,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en los centros poblados asignados conforme a lo señalado en la Tabla 1 del Anexo IV",
+     "pagina": 29,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Proveer cobertura 4G LTE en 197 centros poblados listados en el Anexo IV, garantizando parámetros de calidad mínimos.",
+     "cita": "En total, se establecieron 197 Estaciones Base (en adelante, EB) para centros poblados... en un plazo máximo de 24 meses.",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A"
+    },
+    "cantidad_comprometida": {
+     "valor": "197",
+     "cita": "197",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A, Tabla 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Cantidad de obligaciones de hacer en centros poblados por EB",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A, Tabla 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Veinticuatro (24) meses contados a partir de la firmeza",
+     "cita": "Veinticuatro (24) meses... el plazo máximo de cumplimiento de dichas obligaciones es contado a partir de la firmeza del presente acto administrativo",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A"
+    },
+    "valor_obligacion_cop": {
+     "valor": "405738275254.39",
+     "cita": "CUATROCIENTOS CINCO MIL SETECIENTOS TREINTA Y OCHO MILLONES DOSCIENTOS SETENTA Y CINCO MIL DOSCIENTOS CINCUENTA Y CUATRO PESOS CON TREINTA Y NUEVE CENTAVOS M/CTE ($405.738.275.254,39)",
+     "pagina": 30,
+     "ubicacion": "art. 5"
+    }
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "deberá prestar cobertura para la prestación de los servicios de las Telecomunicaciones Móviles Internacionales (IMT, por sus siglas en inglés)... en las carreteras asignadas",
+     "pagina": 31,
+     "ubicacion": "art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera primaria",
+     "cita": "carreteras primarias y secundarias, todo esto, en un plazo máximo de 24 meses.",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A"
+    },
+    "descripcion_obligacion": {
+     "valor": "Prestar cobertura 4G LTE en 31 secciones de carreteras primarias mediante 59 estaciones base estimadas.",
+     "cita": "59 EB para desplegar en 31 secciones de carreteras primarias",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A"
+    },
+    "cantidad_comprometida": {
+     "valor": "31",
+     "cita": "31",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A, Tabla 1"
+    },
+    "unidad": {
+     "valor": "Secciones de carretera",
+     "cita": "Cantidad de obligaciones de hacer en carreteras primarias (Cantidad de Secciones / EB estimadas)",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A, Tabla 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Veinticuatro (24) meses contados a partir de la firmeza",
+     "cita": "Veinticuatro (24) meses... el plazo máximo de cumplimiento de dichas obligaciones es contado a partir de la firmeza del presente acto administrativo",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    }
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "deberá prestar cobertura... en las carreteras asignadas",
+     "pagina": 31,
+     "ubicacion": "art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera secundaria",
+     "cita": "carreteras primarias y secundarias, todo esto, en un plazo máximo de 24 meses.",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A"
+    },
+    "descripcion_obligacion": {
+     "valor": "Prestar cobertura 4G LTE en 26 secciones de carreteras secundarias mediante 72 estaciones base estimadas.",
+     "cita": "72 EB para 26 secciones de carreteras secundarias",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A"
+    },
+    "cantidad_comprometida": {
+     "valor": "26",
+     "cita": "26",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A, Tabla 1"
+    },
+    "unidad": {
+     "valor": "Secciones de carretera",
+     "cita": "Cantidad de obligaciones de hacer en carreteras secundarias (Cantidad de Secciones / EB estimadas)",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A, Tabla 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Veinticuatro (24) meses contados a partir de la firmeza",
+     "cita": "Veinticuatro (24) meses... el plazo máximo de cumplimiento de dichas obligaciones es contado a partir de la firmeza del presente acto administrativo",
+     "pagina": 42,
+     "ubicacion": "Anexo I, literal A"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    }
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "COMCEL S.A. deberá efectuar la actualización tecnológica de las estaciones base señaladas en el Anexo V",
+     "pagina": 32,
+     "ubicacion": "art. 7"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "actualización tecnológica de las estaciones base señaladas en el Anexo V",
+     "pagina": 32,
+     "ubicacion": "art. 7"
+    },
+    "descripcion_obligacion": {
+     "valor": "Efectuar la actualización tecnológica a mínimo 4G LTE en 6 estaciones base (Turbo Lomas, Don Diego, El Carmen Espectro, Vijagual Wilches, San Luis y Rio Mejicano).",
+     "cita": "modernizar las citadas EB a mínimo tecnología 4G... las restantes (6) EB indicadas en el Anexo I",
+     "pagina": 16,
+     "ubicacion": "Análisis del despacho"
+    },
+    "cantidad_comprometida": {
+     "valor": "6",
+     "cita": "las restantes (6) EB indicadas en el Anexo I",
+     "pagina": 16,
+     "ubicacion": "Análisis del despacho"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "Tabla 1. Estaciones Base sujetas de Actualización Tecnológica",
+     "pagina": 96,
+     "ubicacion": "Anexo V"
+    },
+    "plazo_segun_acto": {
+     "valor": "Doce (12) meses contados a partir de la firmeza",
+     "cita": "un plazo máximo prudente para cumplir con la obligación de actualización... es de doce (12) meses contados a partir de la firmeza del acto administrativo",
+     "pagina": 23,
+     "ubicacion": "Análisis del despacho"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    }
+   }
+  ],
+  "observaciones": "El acto renueva por 20 años el permiso de uso de espectro de COMCEL en las bandas de 850 MHz (25 MHz) y 1900 MHz (15 MHz). Fija una contraprestación de $1.76 billones COP, permitiendo pagar el 45% mediante obligaciones de cobertura en 197 localidades y 57 tramos de carretera. Incluye la obligación de actualizar tecnológicamente 6 estaciones base existentes a 4G LTE.",
+  "dudas": []
+ }
+}

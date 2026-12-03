@@ -1,0 +1,304 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/02_ASIGDIR_2010/TIGO/2016 Res 837 del 19 de Mayo de 2016 Renueva Espectro.pdf",
+ "nombre_archivo": "2016 Res 837 del 19 de Mayo de 2016 Renueva Espectro.pdf",
+ "md5": "286bbc07f5f45a62c5602f106c2e821a",
+ "paginas": 19,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:45:11",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 50.2,
+  "tokens_entrada": 25740,
+  "tokens_salida": 3191,
+  "tokens_razonamiento": 5596,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.989,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   18,
+   19
+  ],
+  "extracto": [],
+  "omitidas": [
+   17
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 005C837",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "00837",
+   "cita": "RESOLUCIÓN NÚMERO 005C837",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2016-05-19",
+   "cita": "19 MAY 2016",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se RENUEVA un permiso para el uso del espectro radioeléctrico a COLOMBIA MOVIL S.A. ESP NIT 830.114.921-1",
+   "cita": "\"Por la cual se RENUEVA un permiso para el uso del espectro radioeléctrico a COLOMBIA\nMOVIL S.A. ESP NIT 830.114.921-1\"",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar el permiso para el acceso, uso y explotación del espectro radioeléctrico en las bandas de frecuencia de 1855 MHz a 1860 MHz y de 1935 MHz a 1940 MHz, destinadas a la prestación del servicio móvil terrestre, a Colombia Móvil S.A. ESP, desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "Renovar el permiso para el acceso, uso y explotación del espectro radioeléctrico en las bandas de frecuencia de 1855 MHz a 1860 MHz y de 1935 MHz a 1940 MHz, destinadas a la prestación del servicio móvil terrestre, a Colombia Móvil S.A. ESP, desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2016-05-21",
+   "cita": "desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11079",
+     "cita": "expediente con código No. 11079",
+     "pagina": 15,
+     "ubicacion": "Resumen del documento"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "Colombia Móvil S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "Colombia Móvil S.A. ESP",
+     "cita": "Colombia Móvil S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "1247/2013",
+     "cita": "mediante Resolución 1247 del 20 de mayo de 2013, el Ministerio de Tecnologías de la Información y las Comunicaciones renovó el permiso para el acceso, uso y explotación del espectro radioeléctrico, otorgado mediante la Resolución 443 de 2010, hasta el 20 de mayo de 2016.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2016-05-21",
+     "cita": "desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2019-05-20",
+     "cita": "desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "banda de 1900 MHz",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "inferior_1_mhz": {
+       "valor": "1855",
+       "cita": "1855 MHz a 1860 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1860",
+       "cita": "1855 MHz a 1860 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1935",
+       "cita": "1935 MHz a 1940 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1940",
+       "cita": "1935 MHz a 1940 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "10 MHz de espectro radioeléctrico",
+       "pagina": 3,
+       "ubicacion": "considerandos"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "el espectro solicitado para la renovación fue entregado a nivel nacional a COLOMBIA MOVIL",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "443",
+    "anio": "2010",
+    "relacion": "permiso original",
+    "cita": "mediante Resolución 443 del 16 de abril de 2010, modificada por la Resolución 511 de 2010, el Ministerio de Tecnologías de la Información y las Comunicaciones otorgó permiso a Colombia Móvil S.A. ESP",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "511",
+    "anio": "2010",
+    "relacion": "modifica",
+    "cita": "modificada por la Resolución 511 de 2010",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1247",
+    "anio": "2013",
+    "relacion": "renueva",
+    "cita": "mediante Resolución 1247 del 20 de mayo de 2013, el Ministerio de Tecnologías de la Información y las Comunicaciones renovó el permiso",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura de su servicio en 24 localidades",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "24 localidades en las cuales se han identificado dificultades para la penetración de mercado móvil",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "descripcion_obligacion": {
+     "valor": "Adecuar y ajustar infraestructura para la ampliación de cobertura del servicio móvil terrestre en 24 localidades descritas en el Anexo I",
+     "cita": "Colombia Móvil S.A ESP deberá adecuar y ajustar su infraestructura para la ampliación de cobertura de su servicio en 24 localidades en las cuales se han identificado dificultades para la penetración de mercado móvil y que no cuentan con cobertura del servicio móvil terrestre descritas en el Anexo 1",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "cantidad_comprometida": {
+     "valor": "24",
+     "cita": "24 localidades",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "24 localidades",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "plazo_segun_acto": {
+     "valor": "Plazos específicos por localidad fijados en el Anexo I entre el 20/11/2016 y el 20/11/2017",
+     "cita": "dando cumplimiento a los plazos específicos establecidos dentro de dicho anexo",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "13"
+   }
+  ],
+  "observaciones": "La Resolución 00837 de 2016 renueva a Colombia Móvil S.A. ESP (TIGO) el permiso para el uso de 10 MHz (1855-1860 MHz / 1935-1940 MHz) en la banda de 1900 MHz a nivel nacional, por un período de 3 años contados del 21 de mayo de 2016 al 20 de mayo de 2019. El valor del espectro se fijó en USD 15.461.293 pagaderos en 3 cuotas indexadas con TES Clase B a la TRM del 20 de mayo de 2016. Se imponen obligaciones de ampliación de cobertura en 24 localidades (Anexo I) y requerimientos técnicos/operativos de calidad, localización de emergencias (ALI) y priorización de tráfico de voz.",
+  "dudas": [
+   "La fecha de firmeza/ejecutoria de la presente resolución no consta en el documento.",
+   "El valor total de la contraprestación está fijado en USD (USD 15.461.293) y no en COP, por lo cual los campos de contraprestación en COP quedan en null."
+  ]
+ }
+}

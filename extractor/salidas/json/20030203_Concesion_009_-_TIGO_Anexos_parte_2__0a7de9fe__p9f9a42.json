@@ -1,0 +1,228 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20030203 Concesion 009 - TIGO Anexos parte 2.pdf",
+ "nombre_archivo": "20030203 Concesion 009 - TIGO Anexos parte 2.pdf",
+ "md5": "0a7de9fed5cc0444babdbb4d0ce136f5",
+ "paginas": 46,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:48:35",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 42.9,
+  "tokens_entrada": 54988,
+  "tokens_salida": 1584,
+  "tokens_razonamiento": 5399,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS",
+   "pagina": 32,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "fecha_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "titulo_acto": {
+   "valor": "ANEXO NO. 7 DEL CONTRATO DE CONCESION CONTRATO DE FIDUCIA MERCANTIL IRREVOCABLE DE ADMINISTRACIÓN, INVERSIÓN Y PAGOS DEL VALOR POR TIEMPO",
+   "cita": "ANEXO NO. 7 DEL CONTRATO DE CONCESION CONTRATO DE FIDUCIA MERCANTIL IRREVOCABLE DE ADMINISTRACIÓN, INVERSIÓN Y PAGOS DEL VALOR POR TIEMPO",
+   "pagina": 32,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "ANEXO NO. 7 DEL CONTRATO DE CONCESION CONTRATO DE FIDUCIA MERCANTIL IRREVOCABLE DE ADMINISTRACIÓN, INVERSIÓN Y PAGOS DEL VALOR POR TIEMPO",
+   "pagina": 32,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ANEXO NO. 7 DEL CONTRATO DE CONCESION CONTRATO DE FIDUCIA MERCANTIL IRREVOCABLE DE ADMINISTRACIÓN, INVERSIÓN Y PAGOS DEL VALOR POR TIEMPO",
+   "pagina": 32,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A",
+     "pagina": 32,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A.",
+     "cita": "MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A",
+     "pagina": 32,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3202",
+    "anio": "2002",
+    "relacion": "citado",
+    "cita": "documento 3202 del 22 de octubre de 2002",
+    "pagina": 34
+   },
+   {
+    "numero_acto": "002",
+    "anio": "2002",
+    "relacion": "citado",
+    "cita": "licitación pública No. 002 de 2002",
+    "pagina": 34
+   },
+   {
+    "numero_acto": "12",
+    "anio": "1998",
+    "relacion": "citado",
+    "cita": "ACUERDO MUNICIPAL N° 12 DE 1998",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El documento contiene la parte 2 de los anexos del contrato de concesión PCS de Colombia Móvil S.A. (TIGO). Incluye estatutos de EPM (Acuerdo Municipal 12 de 1998), certificado de existencia de ETB, instructivo y plantilla del Formulario Único de Recaudo (Anexo 6), y la minuta proforma no diligenciada del Anexo 7 (Contrato de Fiducia Mercantil Irrevocable). No asigna frecuencias de espectro radioeléctrico ni fija valores económicos o fechas definitivas.",
+  "dudas": [
+   "El documento consiste en anexos y modelos en blanco (plantilla de contrato de fiducia mercantil con espacios sin llenar y formulario de recaudo sin autoliquidación), por lo cual no especifica el número formal del contrato, fechas de otorgamiento, valores definitivos en COP ni segmentos de espectro radioeléctrico."
+  ]
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/06_DEV_2025/Resolución MinTIC 04362 del 2025.pdf",
+ "nombre_archivo": "Resolución MinTIC 04362 del 2025.pdf",
+ "md5": "4925b380803d1c28b70b9d623dd239a7",
+ "paginas": 11,
+ "escaneado": false,
+ "procesado": "2026-10-20T09:21:20",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 129.1,
+  "tokens_entrada": 18357,
+  "tokens_salida": 3400,
+  "tokens_razonamiento": 1769,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 4362 DEL 20 DE OCTUBRE DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "4362",
+   "cita": "RESOLUCIÓN NÚMERO 4362 DEL 20 DE OCTUBRE DE 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2025-10-20",
+   "cita": "Dada en Bogotá, D. C., a los veinte (20) días del mes de octubre de 2025",
+   "pagina": 8,
+   "ubicacion": "art. 4"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se autoriza a COLOMBIA MOVIL S.A una devolución de espectro radioeléctrico en la banda de AWS en el rango de frecuencias de 1740 MHz a 1755 MHz pareado con 2140 MHz a 2155 MHz",
+   "cita": "“Por la cual se autoriza a COLOMBIA MOVIL S.A una devolución de espectro radioeléctrico en la banda de \nAWS en el rango de frecuencias de 1740 MHz a 1755 MHz pareado con 2140 MHz a 2155 MHz”",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Devuelve",
+   "cita": "ARTÍCULO 1. Autorización de la devolución de espectro radioeléctrico. Autorizar a COLOMBIA MÓVIL \nS.A. E.S.P. identificada con NIT 830114921-1, a partir de la firmeza del presente acto administrativo, la \ndevolución de los treinta (30) MHz del espectro radioeléctrico en la banda AWS",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Frecuencias",
+   "cita": "ARTÍCULO 1. Autorización de la devolución de espectro radioeléctrico. Autorizar a COLOMBIA MÓVIL \nS.A. E.S.P. identificada con NIT 830114921-1, a partir de la firmeza del presente acto administrativo, la \ndevolución de los treinta (30) MHz del espectro radioeléctrico en la banda AWS",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "a partir de la firmeza del presente acto administrativo, la \ndevolución de los treinta (30) MHz del espectro radioeléctrico en la banda AWS",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28614 del 15/11/2024",
+   "cita": "con el Cuadro de Características Técnicas de la Red (CCTR) número 28614 de fecha 15 de noviembre \nde 2024, para el expediente con código 12320, elaborado por la Agencia Nacional del Espectro (ANE)",
+   "pagina": 7,
+   "ubicacion": "art. 1"
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12320",
+     "cita": "para el expediente con código 12320, elaborado por la Agencia Nacional del Espectro (ANE)",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "Autorizar a COLOMBIA MÓVIL \nS.A. E.S.P. identificada con NIT 830114921-1, a partir de la firmeza del presente acto administrativo, la \ndevolución de los treinta (30) MHz del espectro radioeléctrico en la banda AWS",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "Autorizar a COLOMBIA MÓVIL \nS.A. E.S.P. identificada con NIT 830114921-1",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "830114921-1",
+     "cita": "identificada con NIT 830114921-1",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "5572/2024",
+     "cita": "cuyo permiso de uso fue renovado mediante la Resolución MinTIC 5572 del \n26 de diciembre de 2024 y su modificación",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "devuelto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "en la banda AWS en el rango de frecuencias de \n1740 MHz a 1755 MHz pareado con 2140 MHz a 2155 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "en el rango de frecuencias de \n1740 MHz a 1755 MHz pareado con 2140 MHz a 2155 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1740",
+       "cita": "en el rango de frecuencias de \n1740 MHz a 1755 MHz pareado con 2140 MHz a 2155 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1755",
+       "cita": "en el rango de frecuencias de \n1740 MHz a 1755 MHz pareado con 2140 MHz a 2155 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2140",
+       "cita": "en el rango de frecuencias de \n1740 MHz a 1755 MHz pareado con 2140 MHz a 2155 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2155",
+       "cita": "en el rango de frecuencias de \n1740 MHz a 1755 MHz pareado con 2140 MHz a 2155 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "la \ndevolución de los treinta (30) MHz del espectro radioeléctrico en la banda AWS",
+       "pagina": 7,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2623",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "otorgó a la UNIÓN TEMPORAL COLOMBIA MÓVIL - ETB permiso para el acceso, uso y \nexplotación de 30 MHz de espectro radioeléctrico para la operación de servicios de radiocomunicaciones \nmóviles terrestres en el rango de frecuencias de 1740 MHz a 1755 MHz pareada con 2140 MHz a 2155 MHz",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3806",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "Mediante la Resolución MinTIC 2623 del 26 de julio de 2013, modificada por la Resolución MinTIC 3806 del 27 \nde septiembre de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "0010",
+    "anio": "2022",
+    "relacion": "cede permiso otorgado por",
+    "cita": "Por medio de la Resolución MinTIC 0010 del 3 de enero de 2022, el Ministerio autorizó la cesión del permiso \nde uso del espectro radioeléctrico otorgado a la UNIÓN TEMPORAL COLOMBIA MÓVIL – ETB mediante la \nResolución MinTIC 2623 del 26 de julio de 2013 a favor de COLOMBIA MÓVIL S.A. E.S.P.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1055",
+    "anio": "2024",
+    "relacion": "renueva",
+    "cita": "A través de la Resolución MinTIC 1055 del 3 de abril de 2024, confirmada por la Resolución MinTIC 2200 del \n19 de junio de 2024, el Ministerio renovó el permiso otorgado por la Resolución MinTIC 2623 del 26 de julio de \n2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2200",
+    "anio": "2024",
+    "relacion": "resuelve recurso contra",
+    "cita": "confirmada por la Resolución MinTIC 2200 del \n19 de junio de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "5572",
+    "anio": "2024",
+    "relacion": "devuelve espectro de",
+    "cita": "cuyo permiso de uso fue renovado mediante la Resolución MinTIC 5572 del \n26 de diciembre de 2024 y su modificación",
+    "pagina": 7
+   },
+   {
+    "numero_acto": "1135",
+    "anio": "2025",
+    "relacion": "modifica",
+    "cita": "Resolución MinTIC 5572 del 26 de diciembre de 2024 modificada con la Resolución MinTIC 1135 \nde 2025",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2657",
+    "anio": "2024",
+    "relacion": "citado",
+    "cita": "El artículo 3 de la Resolución MinTIC 2657 de 2024 estableció el valor total de la contraprestación económica \nque deberá pagar TIGO",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto autoriza a COLOMBIA MÓVIL S.A. E.S.P. la devolución de 30 MHz (1740-1755 MHz / 2140-2155 MHz) en la banda AWS asociados al expediente 12320, a partir de la ejecutoria del acto. La devolución se realiza en el marco del acuerdo de compartición de red e infraestructura con Movistar condicionado por la SIC. No fija nuevas contraprestaciones económicas ni nuevas obligaciones de hacer; se deja constancia de que las obligaciones previas persisten y se ordena el ajuste de la póliza de cumplimiento.",
+  "dudas": [
+   "La fecha de ejecutoria no está acreditada en el documento, por lo que la fecha efectiva de la devolución queda pendiente de constancia de firmeza."
+  ]
+ }
+}

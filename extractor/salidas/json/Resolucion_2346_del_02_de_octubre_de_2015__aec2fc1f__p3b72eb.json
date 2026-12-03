@@ -1,0 +1,193 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Recursos/Resolucion 2346 del 02 de octubre de 2015.pdf",
+ "nombre_archivo": "Resolucion 2346 del 02 de octubre de 2015.pdf",
+ "md5": "aec2fc1fbc7f1fe4cb65386cfc58f740",
+ "paginas": 3,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:32:34",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 17.5,
+  "tokens_entrada": 11790,
+  "tokens_salida": 1705,
+  "tokens_razonamiento": 1700,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02346 DE 2015",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "2346",
+   "cita": "RESOLUCIÓN NÚMERO 02346",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-10-02",
+   "cita": "# 2 OCT 2015",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve un recurso de reposición contra la Resolución No 1340 del 30 de junio de 2015",
+   "cita": "en la cual se resuelve un recurso de reposición contra la Resolución No 1340 del 30 de junio de 2015",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "RESUELVE ARTÍCULO PRIMERO.- Rechazar el recurso de reposición interpuesto contra la Resolución No 1340 del 30 de junio de 2015",
+   "pagina": 3,
+   "ubicacion": "Artículo Primero"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO PRIMERO.- Rechazar el recurso de reposición interpuesto contra la Resolución No 1340 del 30 de junio de 2015, por las razones expuestas en la parte motiva de la presente resolución.",
+   "pagina": 3,
+   "ubicacion": "Artículo Primero"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTICULO TERCERO.- La presente Resolución rige a partir de su firmeza.",
+   "pagina": 3,
+   "ubicacion": "Artículo Tercero"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerando 1"
+    },
+    "razon_social": {
+     "valor": "Comunicación Celular S.A. Comcel S.A.",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "Considerando 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "1340/2015",
+     "cita": "recurso de reposición interpuesto contra la Resolución 1340 de 30 de junio de 2015",
+     "pagina": 2,
+     "ubicacion": "Consideraciones"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1340",
+    "anio": "2015",
+    "relacion": "resuelve recurso contra",
+    "cita": "recurso de reposición interpuesto contra la Resolución 1340 de 30 de junio de 2015",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "4105",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "las obligaciones de cobertura en dichas localidades fueron fijadas en la Resolución N° 4105 de 2014",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1261",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "permiso temporal para el uso de espectro radioeléctrico otorgado a Comunicación Celular S.A. Comcel S.A., mediante Resolución 1261 de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "879",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "modificada por la Resolución 879 de 2015",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto rechaza el recurso de reposición de Comcel contra la Resolución 1340 de 2015. El operador solicitaba modificar localidades y ampliar plazos de cobertura de la Res. 4105/2014, pero el Ministerio determina que tales motivos corresponden a un acto administrativo ya en firme y no al acto recurrido. No se generan cambios en el permiso ni en el espectro.",
+  "dudas": [
+   "No se menciona el número de expediente del permiso.",
+   "El número de resolución en el encabezado parece tener un dígito adicional o tachado, se registra como 2346 siguiendo la referencia del título."
+  ]
+ }
+}

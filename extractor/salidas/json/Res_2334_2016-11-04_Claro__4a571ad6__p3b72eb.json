@@ -1,0 +1,678 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/03_REN_2016/CLARO/Res 2334 2016-11-04 Claro.pdf",
+ "nombre_archivo": "Res 2334 2016-11-04 Claro.pdf",
+ "md5": "4a571ad6e22f85fa2c7bd73e4ca13592",
+ "paginas": 21,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:37:52",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 382.5,
+  "tokens_entrada": 24464,
+  "tokens_salida": 7162,
+  "tokens_razonamiento": 2630,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.922,
+  "completas": [
+   1,
+   2,
+   3,
+   8,
+   12,
+   13,
+   14,
+   15,
+   16,
+   18,
+   19
+  ],
+  "extracto": [
+   4,
+   5,
+   6,
+   7,
+   9,
+   10,
+   11
+  ],
+  "omitidas": [
+   17,
+   20,
+   21
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "2334",
+   "cita": ".*00 2334\nRESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2016-11-04",
+   "cita": ":- 4 NOV 2016",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifican las Resoluciones 4105 del 31 de diciembre de 2014 y 1340 del 30 de junio de 2015, que renovaron un permiso temporal para el uso del espectro radioeléctrico otorgado a COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+   "cita": "\"Por la cual se modifican las Resoluciones 4105 del 31 de diciembre de 2014 y 1340 del 30\nde junio de 2015, que renovaron un permiso temporal para el uso del espectro radioeléctrico\notorgado a COMUNICACIÓN CELULAR S.A. - COMCEL S.A.\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "se modifican las Resoluciones 4105 del 31 de diciembre de 2014 y 1340 del 30\nde junio de 2015",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "se realizarán las modificaciones de ampliación de plazo y cambio de\nlocalidad correspondientes a las obligaciones de cobertura establecidas en las Resoluciones 4105 de\n2014 y 1340 de 2015.",
+   "pagina": 12,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO SEXTO. - La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 14,
+   "ubicacion": "art. 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente: 11083",
+     "pagina": 14,
+     "ubicacion": "art. 6"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800153993-7",
+     "cita": "COMUNICACIÓN\nCELULAR COMCEL S.A. - COMCEL S.A., con NIT 800153993-7",
+     "pagina": 1,
+     "ubicacion": "antecedentes, num. 1"
+    },
+    "acto_relacionado": {
+     "valor": "4105/2014",
+     "cita": "Modificar el articulo 4 de la Resolución 4105 de 2014",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "4105",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Modificar el articulo 4 de la Resolución 4105 de 2014",
+    "pagina": 12
+   },
+   {
+    "numero_acto": "1340",
+    "anio": "2015",
+    "relacion": "modifica",
+    "cita": "Modificar la Resolución 1340 del 30 de junio de 2015",
+    "pagina": 12
+   },
+   {
+    "numero_acto": "2261",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "que se otorgó por parte del Ministerio de Tecnologías de la\nInformación y las Comunicaciones mediante Resolución 2261 del 3 de octubre de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2175",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "El articulo 2 de la Resolución 2175 del 23 de septiembre de 2015, modificó la Resolución 4105 de 2014",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "165",
+    "anio": "2016",
+    "relacion": "citado",
+    "cita": "recurso de reposición, el cual fue resuelto mediante la Resolución 165 del 8 de\nfebrero de 2016",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cumplimiento de la obligación de cobertura de servicio móvil terrestre",
+     "pagina": 12,
+     "ubicacion": "art. 1, parágrafo"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazando las localidades de Nasa La Playa, Buenaventura, Valle del Cauca y Carurú, Mitú, Vaupés",
+     "pagina": 12,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res. 1340/2015] Cobertura móvil en la nueva localidad La Sierra (Carmen de Bolívar, Bolívar) en reemplazo de Nasa La Playa (Buenaventura, Valle del Cauca)",
+     "cita": "Anterior Localidad - Municipio - Departamento -: Valle del Cauca - Buenaventura - Nasa La Playa | Nueva Localidad / Municipio / Departamento: Bolivar - Carmen de Bolívar • La Sierra | Nuevo Plazo: Hasta el 30 de diciembre de 2016",
+     "pagina": 12,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La Sierra",
+     "pagina": 12,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazando las localidades",
+     "pagina": 12,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta el 30 de diciembre de 2016",
+     "cita": "Hasta el 30 de diciembre de\n2016",
+     "pagina": 12,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cumplimiento de la obligación de cobertura de servicio móvil terrestre",
+     "pagina": 12,
+     "ubicacion": "art. 1, parágrafo"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazando las localidades de Nasa La Playa, Buenaventura, Valle del Cauca y Carurú, Mitú, Vaupés",
+     "pagina": 12,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res. 1340/2015] Cobertura móvil en Santo Domingo de Mesa y Caracolí Grande (Carmen de Bolívar, Bolívar, consideradas como una sola localidad) en reemplazo de Carurú (Mitú, Vaupés)",
+     "cita": "Anterior Localidad - Municipio - Departamento -: Vaupés - Mitú - Carurú | Nueva Localidad / Municipio / Departamento: Bolívar - Carmen de Bolívar - Santo Domingo de Mesa y Caracoli Grande | Nuevo Plazo: Hasta el 30 de diciembre de 2016",
+     "pagina": 12,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "se considera como una sola localidad del Carmen de Bolívar los sitios denominados Santo Domingo de Mesa y Caracolí Grande, de Carmen de Bolívar - Bolivar",
+     "pagina": 11,
+     "ubicacion": "considerandos, num. 6"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazando las localidades",
+     "pagina": 12,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta el 30 de diciembre de 2016",
+     "cita": "Hasta el 30 de diciembre de\n2016",
+     "pagina": 12,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura de servicio móvil terrestre establecidos en la Resolución 4105\ndel 31 de diciembre de 2014",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad: Unión Campesina - Pueblo Nuevo",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res. 4105/2014] Ampliación de plazo para cobertura móvil en la localidad Unión Campesina - Pueblo Nuevo (Abrego, Norte de Santander)",
+     "cita": "Departamento: Norte de Santander | Municipio: Abrego | Localidad: Unión Campesina - Pueblo Nuevo | Nuevo Plazo: 11 semanas, a partir de la firmeza de la presente resolución",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Unión Campesina - Pueblo\nNuevo",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "11 semanas a partir de la firmeza de la presente resolución",
+     "cita": "11 semanas, a partir de la firmeza de\nla presente resolución",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura de servicio móvil terrestre establecidos en la Resolución 4105\ndel 31 de diciembre de 2014",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad: Popales",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res. 4105/2014] Ampliación de plazo para cobertura móvil en la localidad Popales (Ayapel, Córdoba)",
+     "cita": "Departamento: Córdoba | Municipio: Ayapel | Localidad: Popales | Nuevo Plazo: 3 semanas, a partir de la firmeza de la presente resolución",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Popales",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "3 semanas a partir de la firmeza de la presente resolución",
+     "cita": "3 semanas, a partir de la firmeza de la\npresente resolución",
+     "pagina": 13,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura de servicio móvil terrestre establecido para las siguientes\nlocalidades",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad: Aspasica",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res. 1340/2015] Ampliación de plazo para cobertura móvil en la localidad Aspasica (La Playa, Norte de Santander)",
+     "cita": "Departamento: Norte de Santander | Municipio: La Playa | Localidad: Aspasica | Nuevo Plazo: 9 semanas, a partir de la firmeza de la presente resolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Aspasica",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "9 semanas a partir de la firmeza de la presente resolución",
+     "cita": "9 semanas, a partir\nde la presente\nresolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura de servicio móvil terrestre establecido para las siguientes\nlocalidades",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad: Carmaica",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res. 1340/2015] Ampliación de plazo para cobertura móvil en la localidad Carmaica (Carmen del Atrato, Chocó)",
+     "cita": "Departamento: Choco | Municipio: Carmen del Atrato | Localidad: Carmaica | Nuevo Plazo: 18 semanas, a partir de la firmeza de la presente resolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Carmaica",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "18 semanas a partir de la firmeza de la presente resolución",
+     "cita": "18 semanas, a\npartir de la firmeza\nde la presente\nresolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura de servicio móvil terrestre establecido para las siguientes\nlocalidades",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad: Calabazo",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res. 1340/2015] Ampliación de plazo para cobertura móvil en la localidad Calabazo (Valle del San Juan, Tolima)",
+     "cita": "Departamento: Tolima | Municipio: Valle del San Juan | Localidad: Calabazo | Nuevo Plazo: 13 semanas partir de la firmeza de la presente resolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Calabazo",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "13 semanas a partir de la firmeza de la presente resolución",
+     "cita": "13 semanas\npartir de la firmeza\nde la presente\nresolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura de servicio móvil terrestre establecido para las siguientes\nlocalidades",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad: Pitayó",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res. 1340/2015] Ampliación de plazo para cobertura móvil en la localidad Pitayó (Silvia, Cauca)",
+     "cita": "Departamento: Cauca | Municipio: Silvia | Localidad: Pitayó | Nuevo Plazo: 11 semanas, a partir de la firmeza de la presente resolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Pitayó",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "11 semanas a partir de la firmeza de la presente resolución",
+     "cita": "11 semanas, a\npartir de la firmeza\nde la presente\nresolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura de servicio móvil terrestre establecido para las siguientes\nlocalidades",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad: Mayasquer",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res. 1340/2015] Ampliación de plazo para cobertura móvil en la localidad Mayasquer (Ipiales, Nariño)",
+     "cita": "Departamento: Nariño | Municipio: Ipiales | Localidad: Mayasquer | Nuevo Plazo: 19 semanas, a partir de la firmeza de la presente resolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Mayasquer",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "19 semanas a partir de la firmeza de la presente resolución",
+     "cita": "19 semanas, a\npartir de la firmeza\nde la presente\nresolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura de servicio móvil terrestre establecido para las siguientes\nlocalidades",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad: Capilla Baja",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res. 1340/2015] Ampliación de plazo para cobertura móvil en la localidad Capilla Baja (Bucaramanga, Santander)",
+     "cita": "Departamento: Santander | Municipio: Bucaramanga | Localidad: Capilla Baja | Nuevo Plazo: 10 semanas, a partir de la firmeza de la presente resolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Capilla Baja",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 semanas a partir de la firmeza de la presente resolución",
+     "cita": "10 semanas, a\npartir de la firmeza\nde la presente\nresolución",
+     "pagina": 13,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 2334 del 4 de noviembre de 2016 modifica las condiciones de cobertura impuestas como condiciones de renovación del permiso temporal en las Resoluciones 4105 de 2014 y 1340 de 2015 a favor de COMUNICACIÓN CELULAR S.A. - COMCEL S.A. (Expediente 11083). Autoriza el reemplazo de 2 localidades de la Resolución 1340 de 2015 fijando plazo al 30 de diciembre de 2016, amplía el plazo para 2 localidades de la Resolución 4105 de 2014 y para 6 localidades de la Resolución 1340 de 2015 (en semanas a partir de la firmeza). No modifica el plazo del permiso ni rangos de frecuencias ni genera un nuevo estado de espectro. Firmeza pendiente de constancia.",
+  "dudas": []
+ }
+}

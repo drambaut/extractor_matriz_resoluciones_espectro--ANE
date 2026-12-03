@@ -1,0 +1,577 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/RESOLUCIÓN GENERAL/987 de 2013.pdf",
+ "nombre_archivo": "987 de 2013.pdf",
+ "md5": "dcf49076f228d2aa05352852789133ae",
+ "paginas": 33,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:44:41",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 28.2,
+  "tokens_entrada": 36687,
+  "tokens_salida": 5521,
+  "tokens_razonamiento": 2610,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": true,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000987 DE 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000987",
+   "cita": "000987",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-04-26",
+   "cita": "26 ABR 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución 449 de 2013, mediante la cual se establecen los requisitos y el procedimiento para otorgar permisos para el uso de hasta 225 MHz de espectro radioeléctrico en las bandas de 1.850 MHz a 1.990 MHz, 1.710 MHz a 1.755 MHz pareada con 2.110 MHz a 2.155 MHz y 2.500 MHz a 2.690 MHz para la operación y prestación del servicio móvil terrestre",
+   "cita": "Por la cual se modifica la Resolución 449 de 2013, mediante la cual se establecen los requisitos y el procedimiento para otorgar permisos para el uso de hasta 225 MHz de espectro radioeléctrico en las bandas de 1.850 MHz a 1.990 MHz, 1.710 MHz a 1.755 MHz pareada con 2.110 MHz a 2.155 MHz y 2.500 MHz a 2.690 MHz",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTÍCULO 1. OBJETO. La presente Resolución tiene por objeto modificar la Resolución 449 de 2013",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "requisitos y el procedimiento para otorgar permisos para el uso de hasta 225 MHz de espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de su publicación en el Diario Oficial.",
+   "pagina": 33,
+   "ubicacion": "art. 24"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "razon_social": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "449/2013",
+     "cita": "La presente Resolución tiene por objeto modificar la Resolución 449 de 2013",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10.0",
+     "cita": "será de diez (10) años, contados desde el momento en que se efectúe el pago de la contraprestación económica por el derecho al uso del espectro asignado y se apruebe la garantía de cumplimiento.",
+     "pagina": 17,
+     "ubicacion": "art. 10 (modifica art. 12 Res. 449)"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "AWS",
+       "cita": "1.710 MHz a 1.755 MHz pareada con 2.110 MHz a 2.155 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "nueve (9) segmentos pareados de 2 x 5 MHz",
+       "pagina": 20,
+       "ubicacion": "Anexo 3, B.1.a"
+      },
+      "inferior_1_mhz": {
+       "valor": "1710.0",
+       "cita": "1.710 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "superior_1_mhz": {
+       "valor": "1755.0",
+       "cita": "1.755 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "inferior_2_mhz": {
+       "valor": "2110.0",
+       "cita": "2.110 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "superior_2_mhz": {
+       "valor": "2155.0",
+       "cita": "2.155 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "mhz_declarados": {
+       "valor": "90.0",
+       "cita": "subastarán hasta 90 MHz en total",
+       "pagina": 20,
+       "ubicacion": "Anexo 3, B.1.a"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "servicio móvil terrestre en el territorio colombiano",
+       "pagina": 16,
+       "ubicacion": "art. 8 (modifica art. 10 Res. 449)"
+      },
+      "territorios_incluidos": {
+       "valor": "Colombia",
+       "cita": "territorio colombiano",
+       "pagina": 16,
+       "ubicacion": "art. 8"
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "2.500 MHz a 2.690 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "duplexacion": {
+       "valor": "Por verificar",
+       "cita": "Este bloque podrá ser pareado o no pareado, a elección del adjudicatario",
+       "pagina": 21,
+       "ubicacion": "Anexo 3, B.2.b"
+      },
+      "inferior_1_mhz": {
+       "valor": "2500.0",
+       "cita": "2.500 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "superior_1_mhz": {
+       "valor": "2690.0",
+       "cita": "2.690 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": "130.0",
+       "cita": "subastarán hasta 130 MHz",
+       "pagina": 21,
+       "ubicacion": "Anexo 3, B.2.a"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "territorio colombiano",
+       "pagina": 16,
+       "ubicacion": "art. 8"
+      },
+      "territorios_incluidos": {
+       "valor": "Colombia",
+       "cita": "territorio colombiano",
+       "pagina": 16,
+       "ubicacion": "art. 8"
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "1.850 MHz a 1.990 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "segmento pareado de 2 x 2.5 MHz",
+       "pagina": 22,
+       "ubicacion": "Anexo 3, B.3"
+      },
+      "inferior_1_mhz": {
+       "valor": "1850.0",
+       "cita": "1.850 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "superior_1_mhz": {
+       "valor": "1990.0",
+       "cita": "1.990 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": "5.0",
+       "cita": "subastarán 5 MHz en un (1) segmento pareado",
+       "pagina": 22,
+       "ubicacion": "Anexo 3, B.3"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "territorio colombiano",
+       "pagina": 16,
+       "ubicacion": "art. 8"
+      },
+      "territorios_incluidos": {
+       "valor": "Colombia",
+       "cita": "territorio colombiano",
+       "pagina": 16,
+       "ubicacion": "art. 8"
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "modificar la Resolución 449 de 2013",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "modalidad_sujeta_a_aprobacion",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "OBLIGACIONES DE MIGRACIÓN DE LA ARMADA NACIONAL DE COLOMBIA",
+     "pagina": 13,
+     "ubicacion": "art. 7 (modifica art. 8 Res. 449)"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Instalación y puesta en funcionamiento de las licencias solicitadas para el sitio maestro",
+     "pagina": 14,
+     "ubicacion": "Anexo 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "Migración de redes de la Armada: licencias, consolas, repetidoras en 30 sitios, móviles y portátiles.",
+     "cita": "Instalación y puesta en funcionamiento de las licencias solicitadas para el sitio maestro... tres (3) consolas MCC7500... repetidoras para treinta (30) sitios... sesenta (60) bases... ochocientos setenta y ocho (878) portátiles",
+     "pagina": 14,
+     "ubicacion": "Anexo 6"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "portátiles",
+     "pagina": 14,
+     "ubicacion": "Anexo 6"
+    },
+    "plazo_segun_acto": {
+     "valor": "término de los plazos respectivos",
+     "cita": "al término de los plazos respectivos, no se hayan cumplido las obligaciones",
+     "pagina": 13,
+     "ubicacion": "art. 7"
+    },
+    "valor_obligacion_cop": {
+     "valor": "94930000000.0",
+     "cita": "una suma equivalente a noventa y cuatro mil novecientos treinta millones de pesos colombianos ($94.930.000.000,00)",
+     "pagina": 14,
+     "ubicacion": "art. 7, 8.1"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "modalidad_sujeta_a_aprobacion",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "OBLIGACIONES DE MIGRACIÓN DE LA POLICÍA NACIONAL DE COLOMBIA",
+     "pagina": 13,
+     "ubicacion": "art. 7"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "Trescientas ochenta y cuatro (384) repetidoras instaladas y en funcionamiento",
+     "pagina": 14,
+     "ubicacion": "Anexo 7"
+    },
+    "descripcion_obligacion": {
+     "valor": "Migración de la Policía Nacional: 384 repetidoras, 498 bases nuevas y resintonización de 2007 bases.",
+     "cita": "Trescientas ochenta y cuatro (384) repetidoras instaladas y en funcionamiento... cuatrocientas noventa y ocho (498) bases nuevas... resintonización de dos mil siete (2007) bases",
+     "pagina": 14,
+     "ubicacion": "Anexo 7"
+    },
+    "cantidad_comprometida": {
+     "valor": "384.0",
+     "cita": "Trescientas ochenta y cuatro (384) repetidoras",
+     "pagina": 14,
+     "ubicacion": "Anexo 7"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "repetidoras",
+     "pagina": 14,
+     "ubicacion": "Anexo 7"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "94930000000.0",
+     "cita": "noventa y cuatro mil novecientos treinta millones de pesos colombianos ($94.930.000.000,00)",
+     "pagina": 14,
+     "ubicacion": "art. 7, 8.1"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "modalidad_sujeta_a_aprobacion",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "CONDICIONES DE DESPLIEGUE DE RED",
+     "pagina": 24,
+     "ubicacion": "Anexo 4, 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en todas las cabeceras municipales que le sean asignadas",
+     "pagina": 24,
+     "ubicacion": "Anexo 4, 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue de tecnologías 4G en cabeceras municipales según asignación.",
+     "cita": "tecnologías de 4G y poner en operación el servicio en todas las cabeceras municipales que le sean asignadas",
+     "pagina": 24,
+     "ubicacion": "Anexo 4, 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": "todas las cabeceras municipales",
+     "pagina": 24,
+     "ubicacion": "Anexo 4, 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "cabeceras municipales",
+     "pagina": 24,
+     "ubicacion": "Anexo 4, 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "5 años desde ejecutoria",
+     "cita": "antes del quinto año, contado a partir de la ejecutoria de la Resolución de asignación",
+     "pagina": 24,
+     "ubicacion": "Anexo 4, 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "modalidad_sujeta_a_aprobacion",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Meta de la obligación de la condición de penetración de Internet inalámbrico",
+     "pagina": 31,
+     "ubicacion": "Anexo 4, 4.e"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "nuevos usuarios del plan estructurado",
+     "pagina": 31,
+     "ubicacion": "Anexo 4, 4.e"
+    },
+    "descripcion_obligacion": {
+     "valor": "Meta de 500.000 nuevos usuarios de internet inalámbrico distribuida entre asignatarios.",
+     "cita": "Meta de quinientos mil (500.000) nuevos usuarios del plan estructurado",
+     "pagina": 31,
+     "ubicacion": "Anexo 4, 4.e"
+    },
+    "cantidad_comprometida": {
+     "valor": "500000.0",
+     "cita": "quinientos mil (500.000)",
+     "pagina": 31,
+     "ubicacion": "Anexo 4, 4.e"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios",
+     "pagina": 31,
+     "ubicacion": "Anexo 4, 4.e"
+    },
+    "plazo_segun_acto": {
+     "valor": "2014-07-31",
+     "cita": "El término para el cumplimento de esta obligación para todos los asignatarios será julio 31 de 2014.",
+     "pagina": 32,
+     "ubicacion": "Anexo 4, 4.e"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Acto general que modifica las reglas de la subasta de 4G (Res. 449/2013). Establece bloques en AWS, 2.5 GHz y 1.9 GHz. Fija valores base por segmento de 10 MHz (AWS: 35 mil millones, 2.5 GHz: 19 mil millones). Detalla obligaciones de migración de redes oficiales y metas de despliegue y penetración de internet para los futuros adjudicatarios.",
+  "dudas": [
+   "No se asignan permisos individuales ni se identifican expedientes específicos por ser un acto general de subasta.",
+   "Los valores de contraprestación final dependen de los resultados de la subasta."
+  ]
+ }
+}

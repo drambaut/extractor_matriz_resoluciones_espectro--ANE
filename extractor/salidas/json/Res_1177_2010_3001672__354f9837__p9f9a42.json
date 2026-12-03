@@ -1,0 +1,433 @@
+{
+ "archivo": "../Datos/02_2010_Subasta_2500/SUB2010/Res_1177_2010_3001672.pdf",
+ "nombre_archivo": "Res_1177_2010_3001672.pdf",
+ "md5": "354f983788faef55ee9d328518c2c447",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:20:37",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 39.1,
+  "tokens_entrada": 16059,
+  "tokens_salida": 4471,
+  "tokens_razonamiento": 5264,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 001177",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "001177",
+   "cita": "RESOLUCIÓN NÚMERO 001177",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2010-07-08",
+   "cita": "001177\n-8 JUL. 2010",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico, al interior de la banda de 2500 MHz a 2690 MHz, a la empresa UNE EPM TELECOMUNICACIONES S.A., para la operación y prestación de servicios de radiocomunicaciones móviles terrestres",
+   "cita": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico, al interior de la banda de 2500 MHz a 2690 MHz, a la empresa UNE EPM TELECOMUNICACIONES S.A., para la operación y prestación de servicios de radiocomunicaciones móviles terrestres",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico, al interior de la banda de 2500 MHz a 2690 MHz, a la empresa UNE EPM TELECOMUNICACIONES S.A.",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "ARTÍCULO SEGUNDO.- ASIGNACIÓN. Asignar a la empresa UNE EPM TELECOMUNICACIONES S.A., con NIT: 900092385-9, en segmentos pareados las bandas de frecuencias de 2500 MHz a 2525 MHz y de 2620 MHz a 2645 MHz",
+   "pagina": 4,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "80000000000",
+   "cita": "para un valor total de OCHOENTA MIL MILLONES DE PESOS COLOMBIANOS ($80.000.000.000.00) por diez (10) bloques de 5 MHz, por 10 años.",
+   "pagina": 4,
+   "ubicacion": "art. 4"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "80000000000",
+   "cita": "ARTÍCULO QUINTO.- FORMA DE PAGO. La empresa UNE EPM TELECOMUNICACIONES S.A. deberá realizar el pago de la suma establecida en el artículo 4 de la presente Resolución",
+   "pagina": 4,
+   "ubicacion": "art. 5"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "UNE",
+     "cita": "a la empresa UNE EPM TELECOMUNICACIONES S.A.",
+     "pagina": 2,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "UNE EPM TELECOMUNICACIONES S.A.",
+     "cita": "UNE EPM TELECOMUNICACIONES S.A.",
+     "pagina": 2,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "900092385-9",
+     "cita": "con NIT: 900092385-9",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "ARTÍCULO TERCERO.- TÉRMINO DE DURACIÓN DEL PERMISO: El término de duración del permiso será de diez (10) años.",
+     "pagina": 4,
+     "ubicacion": "art. 3"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "al interior de la banda de 2500 MHz a 2690 MHz",
+       "pagina": 2,
+       "ubicacion": "encabezado"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "en segmentos pareados las bandas de frecuencias de 2500 MHz a 2525 MHz y de 2620 MHz a 2645 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "2500",
+       "cita": "2500 MHz a 2525 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "2525",
+       "cita": "2500 MHz a 2525 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "2620",
+       "cita": "de 2620 MHz a 2645 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "2645",
+       "cita": "de 2620 MHz a 2645 MHz",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": "50",
+       "cita": "cincuenta (50) MHz de espectro radioeléctrico",
+       "pagina": 4,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "con área de servicio nacional",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "territorios_incluidos": {
+       "valor": "Nacional",
+       "cita": "con área de servicio nacional",
+       "pagina": 4,
+       "ubicacion": "art. 2"
+      },
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "250",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "La Resolución 250 de 19 de marzo de 2010 estableció las condiciones, los requisitos y procedimientos para otorgar permisos para el uso de hasta 60 MHz de espectro radioeléctrico en la banda de 2.500 MHz a 2.690 MHz.",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "469",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "Que la Resolución 469 de 22 de abril de 2010 modificó la Resolución 250 de 2010.",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "833",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "expidió la Resolución 833, por medio de la cual se modificó la Resolución 250 de 2010.",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ARTÍCULO SEXTO.- OBLIGACIÓN DE CUBRIMIENTO.",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "100 % de los municipios con población superior a 500.000 habitantes.",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "100 % de los municipios con población superior a 500.000 habitantes.",
+     "cita": "100 % de los municipios con población superior a 500.000 habitantes.",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "100 % de los municipios con población superior a 500.000 habitantes.",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "plazo_segun_acto": {
+     "valor": "En los primeros 14 meses",
+     "cita": "En los primeros 14 meses",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ARTÍCULO SEXTO.- OBLIGACIÓN DE CUBRIMIENTO.",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "80% de los municipios con población entre 250.000 y 500.000 habitantes.",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "80% de los municipios con población entre 250.000 y 500.000 habitantes.",
+     "cita": "80% de los municipios con población entre 250.000 y 500.000 habitantes.",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "80% de los municipios con población entre 250.000 y 500.000 habitantes.",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "plazo_segun_acto": {
+     "valor": "En los primeros 20 meses",
+     "cita": "En los primeros 20 meses",
+     "pagina": 5,
+     "ubicacion": "art. 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ARTÍCULO SEXTO.- OBLIGACIÓN DE CUBRIMIENTO.",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "80% de los municipios con población superior 100.000 y menor a 250.000 habitantes.",
+     "pagina": 5,
+     "ubicacion": "art. 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "80% de los municipios con población superior 100.000 y menor a 250.000 habitantes.",
+     "cita": "80% de los municipios con población superior 100.000 y menor a 250.000 habitantes.",
+     "pagina": 5,
+     "ubicacion": "art. 6"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "80% de los municipios con población superior 100.000 y menor a 250.000 habitantes.",
+     "pagina": 5,
+     "ubicacion": "art. 6"
+    },
+    "plazo_segun_acto": {
+     "valor": "En los primeros 24 meses",
+     "cita": "En los primeros 24 meses",
+     "pagina": 5,
+     "ubicacion": "art. 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ARTÍCULO SEXTO.- OBLIGACIÓN DE CUBRIMIENTO.",
+     "pagina": 4,
+     "ubicacion": "art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "100 % de las capitales de departamento.",
+     "pagina": 5,
+     "ubicacion": "art. 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "100 % de las capitales de departamento.",
+     "cita": "100 % de las capitales de departamento.",
+     "pagina": 5,
+     "ubicacion": "art. 6"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "100 % de las capitales de departamento.",
+     "pagina": 5,
+     "ubicacion": "art. 6"
+    },
+    "plazo_segun_acto": {
+     "valor": "En los primeros 30 meses",
+     "cita": "En los primeros 30 meses",
+     "pagina": 5,
+     "ubicacion": "art. 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Mediante la Resolución 001177 del 8 de julio de 2010, el MINTIC otorga a UNE EPM TELECOMUNICACIONES S.A. permiso por 10 años para 50 MHz en la banda de 2500 MHz (segmentos pareados FDD 2500-2525 MHz y 2620-2645 MHz) a nivel nacional, adjudicados en subasta. El valor del espectro es $80.000.000.000 COP, 100% pecuniario a pagar en el plazo indicado. No constan fecha de ejecutoria ni número de expediente.",
+  "dudas": [
+   "El número de expediente no figura en el texto de la resolución.",
+   "Las fechas exactas de inicio y fin del permiso dependen de la fecha de ejecutoria, la cual no consta en el documento."
+  ]
+ }
+}

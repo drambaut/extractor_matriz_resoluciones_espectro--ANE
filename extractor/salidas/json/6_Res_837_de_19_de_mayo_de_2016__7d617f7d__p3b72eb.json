@@ -1,0 +1,373 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/03_REN_2016/TIGO/6_Res_837 de 19 de mayo de 2016.pdf",
+ "nombre_archivo": "6_Res_837 de 19 de mayo de 2016.pdf",
+ "md5": "7d617f7df9042b79b7b7178a290fc453",
+ "paginas": 14,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:39:04",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 37.4,
+  "tokens_entrada": 23221,
+  "tokens_salida": 3843,
+  "tokens_razonamiento": 4804,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.001,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "extracto": [],
+  "omitidas": [
+   14
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "00837",
+   "cita": "RESOLUCIÓN NUMERO 00837",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2016-05-19",
+   "cita": "19 MAY 2016",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se RENUEVA un permiso para el uso del espectro radioeléctrico a COLOMBIA MOVIL S.A. ESP NIT 830.114.921-1",
+   "cita": "Por la cual se RENUEVA un permiso para el uso del espectro radioeléctrico a COLOMBIA MOVIL S.A. ESP NIT 830.114.921-1",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar el permiso para el acceso, uso y explotación del espectro radioeléctrico",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "Renovar el permiso para el acceso, uso y explotación del espectro radioeléctrico en las bandas de frecuencia de 1855 MHz a 1860 MHz y de 1935 MHz a 1940 MHz, destinadas a la prestación del servicio móvil terrestre, a Colombia Móvil S.A. ESP, desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2016-05-21",
+   "cita": "desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019 (inclusive)",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "Colombia Móvil S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "razon_social": {
+     "valor": "Colombia Móvil S.A. ESP",
+     "cita": "Colombia Móvil S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "acto_relacionado": {
+     "valor": "1247/2013",
+     "cita": "Resolución 1247 del 20 de mayo de 2013, el Ministerio de Tecnologías de la Información y las Comunicaciones renovó el permiso",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2016-05-21",
+     "cita": "desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019 (inclusive)",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2019-05-20",
+     "cita": "hasta el 20 de mayo de 2019 (inclusive)",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "3 años",
+     "cita": "desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019 (inclusive)",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "bandas de frecuencia de 1855 MHz a 1860 MHz y de 1935 MHz a 1940 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1855 MHz a 1860 MHz y de 1935 MHz a 1940 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1855",
+       "cita": "1855 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1860",
+       "cita": "1860 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1935",
+       "cita": "1935 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1940",
+       "cita": "1940 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "10 MHz de espectro radioeléctrico en las bandas de 1935 MHz a 1940 MHz y de 1855 MHz a 1860 MHz",
+       "pagina": 3,
+       "ubicacion": "considerando"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1247",
+    "anio": "2013",
+    "relacion": "renueva",
+    "cita": "Resolución 1247 del 20 de mayo de 2013, el Ministerio de Tecnologías de la Información y las Comunicaciones renovó el permiso",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "443",
+    "anio": "2010",
+    "relacion": "permiso original",
+    "cita": "Resolución 443 del 16 de abril de 2010, modificada por la Resolución 511 de 2010, el Ministerio de Tecnologías de la Información y las Comunicaciones otorgó permiso",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "adecuar y ajustar su infraestructura para la ampliación de cobertura de su servicio en 24 localidades",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "24 localidades",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "descripcion_obligacion": {
+     "valor": "Adecuar y ajustar infraestructura para ampliación de cobertura en 24 localidades descritas en el Anexo 1 con dificultades de penetración móvil",
+     "cita": "Colombia Móvil S.A ESP deberá adecuar y ajustar su infraestructura para la ampliación de cobertura de su servicio en 24 localidades en las cuales se han identificado dificultades para la penetración de mercado móvil y que no cuentan con cobertura del servicio móvil terrestre descritas en el Anexo 1",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "cantidad_comprometida": {
+     "valor": "24",
+     "cita": "24 localidades",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "24 localidades",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "plazo_segun_acto": {
+     "valor": "Según plazos específicos en el Anexo 1 (20/11/2016, 20/05/2017, 20/11/2017)",
+     "cita": "dando cumplimiento a los plazos específicos establecidos dentro de dicho anexo",
+     "pagina": 9,
+     "ubicacion": "art. 13"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "servicio de identificación y localización, a través de la entrega de la información disponible de identificación del número que origina la comunicación y de localización del equipo terminal móvil desde el cual se origina la comunicación a los CAE",
+     "pagina": 6,
+     "ubicacion": "art. 10"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "sistema de localización ALI",
+     "pagina": 7,
+     "ubicacion": "art. 10.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Implementación del sistema de localización geográfica de llamadas a centros de atención de emergencias (ALI)",
+     "cita": "La implementación del sistema de localización ALI en las redes de telefonía móvil establecida en este artículo, deberá realizarse por parte de Colombia Móvil S.A ESP como máximo en el término de doce (12) meses, contados a partir de la firmeza de la presente resolución.",
+     "pagina": 7,
+     "ubicacion": "art. 10.1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses contados a partir de la firmeza de la presente resolución",
+     "cita": "máximo en el término de doce (12) meses, contados a partir de la firmeza de la presente resolución",
+     "pagina": 7,
+     "ubicacion": "art. 10.1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "mecanismos técnicos necesarios para priorizar al nivel más alto las comunicaciones que se realicen entre los números de abonado o usuario definidos por la Unidad Nacional para la Gestión del Riesgo de Desastres - UNGRD",
+     "pagina": 8,
+     "ubicacion": "art. 11"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "priorización del tráfico de voz",
+     "pagina": 9,
+     "ubicacion": "art. 11"
+    },
+    "descripcion_obligacion": {
+     "valor": "Priorización de tráfico de voz para emergencias en favor de entidades de la UNGRD",
+     "cita": "La priorización del tráfico de voz establecida en este artículo se implementará en el término máximo de seis (6) meses contados a partir de la firmeza de la presente Resolución.",
+     "pagina": 9,
+     "ubicacion": "art. 11"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "6 meses contados a partir de la firmeza de la presente Resolución",
+     "cita": "término máximo de seis (6) meses contados a partir de la firmeza de la presente Resolución",
+     "pagina": 9,
+     "ubicacion": "art. 11"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto renueva el permiso de uso de espectro radioeléctrico en la banda de 1900 MHz (10 MHz FDD: 1855-1860 / 1935-1940 MHz) otorgado a Colombia Móvil S.A. ESP (TIGO) por un periodo de tres (3) años, del 21 de mayo de 2016 al 20 de mayo de 2019. La contraprestación fue fijada en USD 15.461.293 pagaderos en tres cuotas indexadas con la TRM del 20 de mayo de 2016. El acto establece obligaciones de cobertura en 24 localidades (Anexo 1), localización de emergencias (ALI) y priorización de voz para la UNGRD.",
+  "dudas": []
+ }
+}

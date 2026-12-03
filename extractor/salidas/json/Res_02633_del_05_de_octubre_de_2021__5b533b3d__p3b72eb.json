@@ -1,0 +1,230 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 02633 del 05 de octubre de 2021.pdf",
+ "nombre_archivo": "Res 02633 del 05 de octubre de 2021.pdf",
+ "md5": "5b533b3d3dbb00154a777b1476afa7a7",
+ "paginas": 10,
+ "escaneado": true,
+ "procesado": "2026-11-19T15:43:38",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 50.4,
+  "tokens_entrada": 18795,
+  "tokens_salida": 2192,
+  "tokens_razonamiento": 5134,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN-NÚMERO 02633 DEL 05 DE OCTUBRE DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "02633",
+   "cita": "RESOLUCIÓN-NÚMERO 02633 DEL 05 DE OCTUBRE DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-10-05",
+   "cita": "Dada en Bogotá, D. C., a los cinco (05) días del mes de octubre de 2021.",
+   "pagina": 7,
+   "ubicacion": "firmas"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo I de la Resolución 000331 del 20 de febrero de 2020",
+   "cita": "\"Por la cual se modifica el Anexo I de la Resolución 000331 del 20 de febrero de 2020\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTÍCULO 1. Modificación. Modificar el Anexo I de la Resolución 000331 de 2020, en el sentido de ampliar el plazo para el cumplimiento de la obligación de ampliación de cobertura para las siguientes localidades:",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ARTÍCULO 1. Modificación. Modificar el Anexo I de la Resolución 000331 de 2020, en el sentido de ampliar el plazo para el cumplimiento de la obligación de ampliación de cobertura para las siguientes localidades:",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código 99000004",
+     "pagina": 7,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "otorgó a COMUNICACION CELULAR S.A. COMCEL S.A., en adelante COMCEL S.A., permiso para el acceso, uso y explotación",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000331/2020",
+     "cita": "Modificar el Anexo I de la Resolución 000331 de 2020",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000331",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 000331 de 2020",
+    "pagina": 6
+   },
+   {
+    "numero_acto": "01107",
+    "anio": "2021",
+    "relacion": "modifica",
+    "cita": "el plazo adicional que le fue concedido mediante Resolución 01107 de 2021",
+    "pagina": 6
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura para las siguientes localidades:",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "obligación de ampliación de cobertura para las siguientes localidades:",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 001107/2021] Ampliación del plazo para el cumplimiento de la obligación de cobertura en 3 localidades del departamento del Caquetá (La Chipa Baja, Bolivia y La Maná) debido a situaciones de orden público.",
+     "cita": "ARTÍCULO 1. Modificación. Modificar el Anexo I de la Resolución 000331 de 2020, en el sentido de ampliar el plazo para el cumplimiento de la obligación de ampliación de cobertura para las siguientes localidades:",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "3",
+     "cita": "respecto a las localidades 1839 LA MANA, 343 LA CHIPA BAJA y 1291 BOLIVIA",
+     "pagina": 5,
+     "ubicacion": "consideraciones"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "obligación de ampliación de cobertura para las siguientes localidades:",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "4 meses a partir de la firmeza de la presente resolución",
+     "cita": "PLAZO EN MESES (A partir de la firmeza de la presente resolución) 4",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 02633 de 2021 modifica el Anexo I de la Resolución 000331 de 2020 (revisando lo dispuesto previamente en la Res. 01107 de 2021) al otorgar una prórroga de 4 meses contados desde la firmeza del presente acto para el despliegue de cobertura móvil en 3 localidades de Caquetá (La Chipa Baja, Bolivia y La Maná) por problemas probados de orden público. No modifica frecuencias, tope de espectro ni duración general del permiso. La fecha de firmeza del acto se encuentra pendiente de constancia.",
+  "dudas": []
+ }
+}

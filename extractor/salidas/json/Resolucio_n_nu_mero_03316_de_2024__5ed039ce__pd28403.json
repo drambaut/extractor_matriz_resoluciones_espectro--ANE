@@ -1,0 +1,303 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/CLARO 850_1900 MHz/Resolución número 03316 de 2024.pdf",
+ "nombre_archivo": "Resolución número 03316 de 2024.pdf",
+ "md5": "5ed039ce990e2466cc438e60104ee509",
+ "paginas": 33,
+ "escaneado": false,
+ "procesado": "2026-10-19T16:41:27",
+ "version_instrucciones": "d28403",
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 42.0,
+  "tokens_entrada": 37355,
+  "tokens_salida": 3580,
+  "tokens_razonamiento": 2859,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 03316 DEL 04 DE SEPTIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "03316",
+   "cita": "RESOLUCIÓN NÚMERO 03316 DEL 04 DE SEPTIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-09-04",
+   "cita": "RESOLUCIÓN NÚMERO 03316 DEL 04 DE SEPTIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A., con NIT 800.153.993-7, en contra de la Resolución MinTIC 02449 del 5 de julio de 2024",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A., con NIT 800.153.993-7, en contra de la Resolución MinTIC 02449 del 5 de julio de 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A., con NIT 800.153.993-7, en contra de la Resolución MinTIC 02449 del 5 de julio de 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar en el Literal A del Anexo I de la Resolución MinTIC 2449 de 2024 el plazo de cumplimiento y el plazo de entrega de los Informes semestrales de avance",
+   "pagina": 29,
+   "ubicacion": "art. 3"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "Expediente: 12327",
+     "pagina": 31,
+     "ubicacion": "pie de página de firmas"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A. (en adelante COMCEL o el operador)",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "02449/2024",
+     "cita": "en contra de la Resolución MinTIC 02449 del 5 de julio de 2024",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "02449",
+    "anio": "2024",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución MinTIC 02449 del 5 de julio de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "598",
+    "anio": "2014",
+    "relacion": "permiso original",
+    "cita": "Mediante la Resolución MinTIC 598 del 27 de marzo de 2014, el Ministerio de Tecnologías de la Información y las Comunicaciones, le renovó a COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2081",
+    "anio": "2018",
+    "relacion": "modifica",
+    "cita": "Mediante la Resolución MinTIC 2081 del 30 de julio de 2018, el Ministerio, debido a un proceso de reorganización del espectro radioeléctrico, modificó la Resolución MinTIC 598 de 2014",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "En la Tabla 1 se señala el plazo máximo en el que deben cumplirse las obligaciones de hacer listadas en las Tablas 1, 2 y 3 del Anexo IV para centros poblados y carreteras.",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "En total, se establecieron 197 Estaciones Base (en adelante, EB) para centros poblados",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Implementar obligaciones de hacer en centros poblados mediante 197 Estaciones Base en un plazo máximo de veintisiete (27) meses contados a partir de la firmeza del acto administrativo.",
+     "cita": "En total, se establecieron 197 Estaciones Base (en adelante, EB) para centros poblados, 59 EB para desplegar en 31 secciones de carreteras primarias y 72 EB para 26 secciones de carreteras secundarias. En total serán 328 EB para las obligaciones de hacer repartidas entre centros poblados, carreteras",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "197",
+     "cita": "En total, se establecieron 197 Estaciones Base (en adelante, EB) para centros poblados",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "En total, se establecieron 197 Estaciones Base (en adelante, EB) para centros poblados",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "Veintisiete (27) meses contados a partir de la firmeza del acto administrativo",
+     "cita": "todo esto, en un plazo máximo de 27 meses.",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    }
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "En la Tabla 1 se señala el plazo máximo en el que deben cumplirse las obligaciones de hacer listadas en las Tablas 1, 2 y 3 del Anexo IV para centros poblados y carreteras.",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera primaria",
+     "cita": "59 EB para desplegar en 31 secciones de carreteras primarias",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Desplegar infraestructura para obligaciones de hacer en carreteras primarias en 31 secciones (59 EB estimadas) en un plazo máximo de veintisiete (27) meses contados a partir de la firmeza del acto administrativo.",
+     "cita": "59 EB para desplegar en 31 secciones de carreteras primarias y 72 EB para 26 secciones de carreteras secundarias. En total serán 328 EB para las obligaciones de hacer repartidas entre centros poblados, carreteras primarias y secundarias, todo esto, en un plazo máximo de 27 meses.",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "31",
+     "cita": "59 EB para desplegar en 31 secciones de carreteras primarias",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Secciones de carretera",
+     "cita": "59 EB para desplegar en 31 secciones de carreteras primarias",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "Veintisiete (27) meses contados a partir de la firmeza del acto administrativo",
+     "cita": "todo esto, en un plazo máximo de 27 meses.",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    }
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "En la Tabla 1 se señala el plazo máximo en el que deben cumplirse las obligaciones de hacer listadas en las Tablas 1, 2 y 3 del Anexo IV para centros poblados y carreteras.",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera secundaria",
+     "cita": "72 EB para 26 secciones de carreteras secundarias",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Desplegar infraestructura para obligaciones de hacer en carreteras secundarias en 26 secciones (72 EB estimadas) en un plazo máximo de veintisiete (27) meses contados a partir de la firmeza del acto administrativo.",
+     "cita": "72 EB para 26 secciones de carreteras secundarias. En total serán 328 EB para las obligaciones de hacer repartidas entre centros poblados, carreteras primarias y secundarias, todo esto, en un plazo máximo de 27 meses.",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "26",
+     "cita": "72 EB para 26 secciones de carreteras secundarias",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Secciones de carretera",
+     "cita": "72 EB para 26 secciones de carreteras secundarias",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "Veintisiete (27) meses contados a partir de la firmeza del acto administrativo",
+     "cita": "todo esto, en un plazo máximo de 27 meses.",
+     "pagina": 30,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    }
+   }
+  ],
+  "observaciones": "Resuelve recurso de reposición interpuesto por COMCEL contra la Resolución 02449 de 2024. Modifica la fecha límite del primer pago dinerario fijándolo a más tardar el 30 de septiembre de 2024 y amplía el plazo de ejecución de las obligaciones de hacer de 24 a 27 meses contados a partir de la firmeza del acto administrativo. No altera frecuencias, bandas ni vigencia del permiso. Firmeza pendiente de constancia.",
+  "dudas": []
+ }
+}

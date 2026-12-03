@@ -1,0 +1,273 @@
+{
+ "archivo": "../Datos/04_2010_2011_Otros/01_ASIGDIR_2011/TIGO/2012 12 21 Resolución 3441 2012 - Modifica 2106.pdf",
+ "nombre_archivo": "2012 12 21 Resolución 3441 2012 - Modifica 2106.pdf",
+ "md5": "5b496db56ee7ff6be34bf86b07fa89a2",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-24T11:18:33",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 28.1,
+  "tokens_entrada": 16466,
+  "tokens_salida": 2513,
+  "tokens_razonamiento": 4765,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "003441",
+   "cita": "003441",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2012-12-21",
+   "cita": "21 DIC 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se modifica la Resolución 2106 del 15 de septiembre de 2011.",
+   "cita": "Por medio de la cual se modifica la Resolución 2106 del 15 de septiembre de 2011.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por medio de la cual se modifica la Resolución 2106 del 15 de septiembre de 2011.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "remplazando, algunas de las localidades alli establecidas",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12301",
+     "cita": "Expediente. 12301",
+     "pagina": 7,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "Colombia Móvil S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "razon_social": {
+     "valor": "Colombia Móvil S.A. ESP.",
+     "cita": "Colombia Móvil S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2106/2011",
+     "cita": "Resolución 2106 del 15 de septiembre de 2011",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2106",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "Por medio de la cual se modifica la Resolución 2106 del 15 de septiembre de 2011.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Resolución 1157 del 15 de junio de 2011",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "OBLIGACIÓN DE HACER",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "remplazando, algunas de las localidades alli establecidas",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2106/2011] Instalación y operación de infraestructura para la expansión de cobertura en 11 localidades (6 nuevas localidades: Agua de Dios, Tres Matas, Santa Isabel, Corregimiento de Caracol, Puerto de Nariño, Corregimiento Pesquera; y 5 mantenidas: Chorro de Lágrima, San Luis Beltrán, Altamira, Miravalles, Venturosa).",
+     "cita": "Modificar el Parágrafo 1 OBLIGACIÓN DE HACER del Artículo Quinto de la Resolución 2106 de 2011, remplazando, algunas de las localidades alli establecidas",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "11",
+     "cita": "Las siguientes localidades iniciales no serán remplazadas:",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "remplazando, algunas de las localidades alli establecidas",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses contados a partir de la ejecutoria de la presente resolución",
+     "cita": "El plazo para la ejecución de la obligación descrita en el presente articulo será del 12 meses contados a partir de la ejecutoria de la presente resolución",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "contratación de la interventoria de las obligaciones de hacer relativas a cobertura a localidades",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "contratación de la interventoria de las obligaciones de hacer relativas a cobertura a localidades",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Contratación de la interventoría de las obligaciones de hacer relativas a cobertura a localidades.",
+     "cita": "Otorgar a Colombia Móvil S.A. ESP un plazo adicional de dos meses para la contratación de la interventoria de las obligaciones de hacer relativas a cobertura a localidades",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "dos meses contados a partir de la fecha de ejecutoria de la presente resolución",
+     "cita": "plazo adicional de dos meses para la contratación de la interventoria de las obligaciones de hacer relativas a cobertura a localidades, previstas en el numeral 4 del artículo 16 de la Resolución 1157 del 15 de junio de 2011, contados a partir de la fecha de ejecutoria de la presente resolución.",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 003441 de 2012 modifica el Parágrafo 1 del Artículo Quinto de la Resolución 2106 de 2011 de Colombia Móvil S.A. ESP, reemplazando 6 localidades de cobertura móvil por 6 nuevas localidades y conservando 5 de las iniciales (total 11 localidades). Otorga un plazo de 12 meses desde la ejecutoria para ejecutar la cobertura y un plazo adicional de 2 meses desde la ejecutoria para contratar la interventoría. No afecta frecuencias asignadas ni la vigencia del permiso original.",
+  "dudas": []
+ }
+}

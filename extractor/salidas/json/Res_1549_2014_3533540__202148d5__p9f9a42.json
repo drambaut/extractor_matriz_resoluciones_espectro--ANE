@@ -1,0 +1,174 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_1549_2014_3533540.pdf",
+ "nombre_archivo": "Res_1549_2014_3533540.pdf",
+ "md5": "202148d57012f187139d2256fbfaf6b2",
+ "paginas": 8,
+ "escaneado": true,
+ "procesado": "2026-11-24T13:12:04",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 41.0,
+  "tokens_entrada": 19023,
+  "tokens_salida": 1531,
+  "tokens_razonamiento": 3448,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN No. .00F1549",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0001549",
+   "cita": "RESOLUCIÓN No. -0001549",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-07-10",
+   "cita": "10 JUL 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se rechaza por extemporáneo un recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P. contra la Resolución No. 512 de 17 de marzo de 2014",
+   "cita": "Por medio de la cual se rechaza por extemporáneo un recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P. contra la Resolución No. 512 de 17 de marzo de 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por medio de la cual se rechaza por extemporáneo un recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P. contra la Resolución No. 512 de 17 de marzo de 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "PRIMERO: RECHAZAR el recurso de reposición interpuesto por el doctor Emilio Santofimio Jaramillo, en calidad de apoderado de COLOMBIA TELECOMUNICACIONES S.A. ESP, con código 12300, contra la Resolución No. 512 de 17 de marzo de 2014",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "con código 12300",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 8,
+     "ubicacion": "pie de página"
+    },
+    "acto_relacionado": {
+     "valor": "512/2014",
+     "cita": "Resolución No. 512 de 17 de marzo de 2014",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "512",
+    "anio": "2014",
+    "relacion": "resuelve recurso contra",
+    "cita": "contra la Resolución No. 512 de 17 de marzo de 2014",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resolución que rechaza por extemporáneo el recurso de reposición interpuesto por Colombia Telecomunicaciones S.A. E.S.P. contra la Resolución No. 512 de 17 de marzo de 2014, la cual impuso una sanción administrativa pecuniaria por incumplimiento de parámetros de calidad en redes móviles. El acto no modifica condiciones, vigencia ni frecuencias del permiso de espectro.",
+  "dudas": []
+ }
+}

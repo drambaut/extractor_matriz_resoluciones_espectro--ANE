@@ -1,0 +1,384 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/03_REN_2016/TIGO/7_Res_1433 de 6 de agosto de 2016.pdf",
+ "nombre_archivo": "7_Res_1433 de 6 de agosto de 2016.pdf",
+ "md5": "944ed6d5f13726ca753d1436ad31dd62",
+ "paginas": 62,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:39:36",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 30.1,
+  "tokens_entrada": 53085,
+  "tokens_salida": 3453,
+  "tokens_razonamiento": 3596,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.821,
+  "completas": [
+   1,
+   2,
+   40,
+   51,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   52,
+   53,
+   54,
+   55
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÜMEROR3 1433 DE 2016",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "1433",
+   "cita": "RESOLUCIÓN NÜMEROR3 1433",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2016-08-08",
+   "cita": "- 8 AGO 2016",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por la empresa COLOMBIA MÓVIL S.A. ESP. NIT 830.114.921-1 contra la Resolución 000837 del 19 de mayo de 2016",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por la empresa COLOMBIA MÓVIL S.A. ESP. NIT 830.114.921-1 contra la Resolución 000837 del 19 de mayo de 2016",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por la empresa COLOMBIA MÓVIL S.A. ESP. NIT 830.114.921-1 contra la Resolución 000837 del 19 de mayo de 2016",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Varios cambios del permiso",
+   "cita": "Reponer la Resolución 000837 de 2016, en el sentido de modificar el articulo tercero... Reponer la Resolución 000837 de 2016, en el sentido de modificar el Anexo l",
+   "pagina": 56,
+   "ubicacion": "Artículos 1 y 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de su firmeza.",
+   "pagina": 61,
+   "ubicacion": "Art. 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "0837/2016",
+     "cita": "contra la Resolución 000837 del 19 de mayo de 2016",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2016-05-21",
+     "cita": "desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019 (inclusive).",
+     "pagina": 1,
+     "ubicacion": "Antecedentes"
+    },
+    "fin_permiso": {
+     "valor": "2019-05-20",
+     "cita": "desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019 (inclusive).",
+     "pagina": 1,
+     "ubicacion": "Antecedentes"
+    },
+    "duracion_permiso": {
+     "valor": "por un plazo de 3 años",
+     "cita": "por un plazo de 3 años, desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019 (inclusive).",
+     "pagina": 1,
+     "ubicacion": "Antecedentes"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en las bandas de frecuencia comprendidas entre 1855 MHz y 1860 MHz y de 1935 MHz y 1940 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedentes"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "entre 1855 MHz y 1860 MHz y de 1935 MHz y 1940 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedentes"
+      },
+      "inferior_1_mhz": {
+       "valor": "1855",
+       "cita": "1855 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedentes"
+      },
+      "superior_1_mhz": {
+       "valor": "1860",
+       "cita": "1860 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedentes"
+      },
+      "inferior_2_mhz": {
+       "valor": "1935",
+       "cita": "1935 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedentes"
+      },
+      "superior_2_mhz": {
+       "valor": "1940",
+       "cita": "1940 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedentes"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "de 10 MHz de espectro en esta banda",
+       "pagina": 46,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000837",
+    "anio": "2016",
+    "relacion": "resuelve recurso contra",
+    "cita": "contra la Resolución 000837 del 19 de mayo de 2016",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "443",
+    "anio": "2010",
+    "relacion": "permiso original",
+    "cita": "otorgó permiso a Colombia Móvil S.A. ESP (en adelante CM) para el acceso, uso y explotación del espectro radioeléctrico en las bandas de frecuencia comprendidas entre 1855 MHz y 1860 MHz, así como las comprendidas entre 1935 MHz y 1940 MHz",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1247",
+    "anio": "2013",
+    "relacion": "renovó",
+    "cita": "el Ministerio de Tecnologías de la Información y las Comunicaciones renovó a CM el permiso para el acceso, uso y explotación del espectro radioeléctrico, otorgado con la Resolución 443 del 16 de abril de 2010",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de cobertura establecidas en el artículo décimo tercero",
+     "pagina": 2,
+     "ubicacion": "Antecedentes"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 57,
+     "ubicacion": "Anexo I"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000837/2016] Ampliación de cobertura en 24 localidades específicas indicadas en el Anexo I.",
+     "cita": "ampliar su cobertura del servicio en 24 localidades del pais... las ajustará de tal manera que el despliegue se precise a las 24 localidades señaladas en el articulo décimo tercero del acto bajo examen.",
+     "pagina": 51,
+     "ubicacion": "Considerandos y Anexo I"
+    },
+    "cantidad_comprometida": {
+     "valor": "24",
+     "cita": "a veinticuatro (24) localidades conforme lo dispone el articulo décimo tercero de la Resolución 837 de 2016",
+     "pagina": 51,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "veinticuatro (24) localidades",
+     "pagina": 51,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "18 Meses",
+     "cita": "18 Meses (contado a partir de la firmeza del presente acto administrativo)",
+     "pagina": 57,
+     "ubicacion": "Anexo I"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "PLAN DE CALIDAD Y CONDICIONES DE CALIDAD EN CELDAS QUE GARANTIZAN LA AMPLIACIÓN DE LA COBERTURA",
+     "pagina": 56,
+     "ubicacion": "Art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "ZONAS DE INTERES ESPECIAL - PLAN DE CALIDAD",
+     "pagina": 58,
+     "ubicacion": "Anexo II"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000837/2016] Ejecutar actividades para mejorar la calidad del servicio en por lo menos 25 zonas de interés especial.",
+     "cita": "deberá ejecutar actividades orientadas a mejorar la calidad de los servicios que ofrece en por lo menos veinticinco (25) zonas de interés especial",
+     "pagina": 56,
+     "ubicacion": "Art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "25",
+     "cita": "veinticinco (25) zonas de interés especial",
+     "pagina": 56,
+     "ubicacion": "Art. 1"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "zonas de interés especial",
+     "pagina": 56,
+     "ubicacion": "Art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "60 días hábiles",
+     "cita": "Dichos planes de mejora deberán ejecutarse dentro de los sesenta (60) días hábiles siguientes, contados a partir de la fecha de entrega de la anterior información",
+     "pagina": 56,
+     "ubicacion": "Art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Acto que resuelve el recurso de reposición contra la Resolución 000837 de 2016. Modifica las obligaciones de cobertura reduciéndolas a 24 localidades y ajusta el plan de calidad a 25 zonas de interés. Ratifica la valoración económica (USD 15.461.280) y el uso del WACC establecida en el acto recurrido, rechazando las solicitudes del operador sobre estos puntos económicos.",
+  "dudas": [
+   "No se identifica un número de expediente de 8 dígitos; el documento se refiere a radicados de solicitud y de recurso."
+  ]
+ }
+}

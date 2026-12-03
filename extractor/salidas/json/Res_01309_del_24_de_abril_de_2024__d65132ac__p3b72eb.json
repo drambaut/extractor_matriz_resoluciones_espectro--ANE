@@ -1,0 +1,314 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 01309 del 24 de abril de 2024.pdf",
+ "nombre_archivo": "Res 01309 del 24 de abril de 2024.pdf",
+ "md5": "d65132ac5b490c4bca36ce5f5fff089d",
+ "paginas": 82,
+ "escaneado": true,
+ "procesado": "2026-11-19T15:38:54",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.7-flash",
+  "segundos": 539.8,
+  "tokens_entrada": 82328,
+  "tokens_salida": 2405,
+  "tokens_razonamiento": 4807,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.933,
+  "completas": [
+   1,
+   2,
+   4,
+   5,
+   9,
+   22,
+   23,
+   25,
+   32,
+   33,
+   35,
+   36,
+   38,
+   39,
+   40,
+   44,
+   48,
+   50,
+   55,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80
+  ],
+  "extracto": [
+   3,
+   6,
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   24,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   34,
+   37,
+   41,
+   42,
+   43,
+   45,
+   46,
+   47,
+   49,
+   51,
+   52,
+   53,
+   54,
+   56,
+   57
+  ],
+  "omitidas": [
+   81,
+   82
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01309 DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01309",
+   "cita": "RESOLUCIÓN NÚMERO 01309 DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-04-24",
+   "cita": "Dada en Bogotá, D.C., a los 24 días del mes de abril de 2024",
+   "pagina": 79,
+   "ubicacion": "art. 5"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo / de la Resolución 331 del 20 de febrero de 2020",
+   "cita": "\"Por la cual se modifica el Anexo / de la Resolución 331 del 20 de febrero de 2020\"",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades:",
+   "pagina": 61,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades:",
+   "pagina": 61,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 79,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente: 99000004",
+     "pagina": 79,
+     "ubicacion": "art. 5"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-",
+     "pagina": 1,
+     "ubicacion": "I. ANTECEDENTES"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-",
+     "cita": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-",
+     "pagina": 1,
+     "ubicacion": "I. ANTECEDENTES"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "I. ANTECEDENTES"
+    },
+    "acto_relacionado": {
+     "valor": "331/2020",
+     "cita": "Resolución 331 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades:",
+    "pagina": 61
+   },
+   {
+    "numero_acto": "825",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "el 11 de mayo de 2020, mediante la Resolución 825, el Ministerio resolvió el recurso de reposición interpuesto por COMUNICACIÓN CELULAR en contra de la Resolución 331 del 20 de febrero de 2020.",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Anexo IV de la Resolución 3078 de 2019 modificado por la Resolución 3121 de 2019.",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación por parte de COMUNICACIÓN CELULAR de desplegar y poner en funcionamiento el servicio móvil terrestre IMT en las localidades y dentro de los plazos señalados en el Anexo I",
+     "pagina": 1,
+     "ubicacion": "I. ANTECEDENTES"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 61,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de 49 localidades del Anexo I de la Resolución 331 de 2020 para la obligación de ampliación de cobertura móvil IMT por nuevas localidades disponibles en el listado priorizado y ordenado.",
+     "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 61,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 61,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses desde la firmeza de la presente Resolución",
+     "cita": "12 meses desde la firmeza de la presente Resolución",
+     "pagina": 61,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modifica el Anexo I de la Resolución 331 de 2020 (permiso asignado a COMCEL S.A. en banda 700 MHz), aprobando el reemplazo de 49 localidades de la obligación de ampliación de cobertura debido a inexistencia, duplicidad, presencia previa de cobertura IMT o situaciones de alteración de orden público (fuerza mayor). Para la mayoría de las nuevas localidades se establece un plazo de doce (12) meses contados a partir de la firmeza de la resolución; para las correspondientes al año 5 no se concedió prórroga. El acto no modifica frecuencias ni asigna nuevo espectro, no cambia la vigencia del permiso ni establece valores económicos propios en COP.",
+  "dudas": [
+   "El acto no totaliza en una cifra escrita en el texto resolutivo la cantidad global de localidades reemplazadas, aunque se detallan y numeran 49 sustituciones individuales en el artículo 1.",
+   "No se especifican valores monetarios individuales ni globales en COP para las obligaciones de cobertura modificadas."
+  ]
+ }
+}

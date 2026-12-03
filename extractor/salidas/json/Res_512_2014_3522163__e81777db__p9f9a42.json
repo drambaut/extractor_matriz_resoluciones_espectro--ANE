@@ -1,0 +1,208 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_512_2014_3522163.pdf",
+ "nombre_archivo": "Res_512_2014_3522163.pdf",
+ "md5": "e81777dbf06d74bf2a9fda8fc28a2df1",
+ "paginas": 48,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:24:29",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 32.4,
+  "tokens_entrada": 30041,
+  "tokens_salida": 1344,
+  "tokens_razonamiento": 3576,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.389,
+  "completas": [
+   1,
+   2,
+   47,
+   48
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   19,
+   20,
+   21,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46
+  ],
+  "omitidas": [
+   17,
+   18,
+   22,
+   23
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN No. 0000512",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0000512",
+   "cita": "RESOLUCIÓN No. 0000512",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-03-07",
+   "cita": "07 MAR 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se resuelve una investigación administrativa adelantada en contra de la empresa COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+   "cita": "Por medio de la cual se resuelve una investigación administrativa adelantada en contra de la empresa COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Por medio de la cual se resuelve una investigación administrativa adelantada en contra de la empresa COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTÍCULO SEGUNDO: Sancionar con MULTA de MIL DOSCIENTOS SESENTA Y SEIS (1.266) SALARIOS MÍNIMOS LEGALES MENSUALES VIGENTES a COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+   "pagina": 47,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Código 12300",
+     "pagina": 47,
+     "ubicacion": "art. 2"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "8301221566-1",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. con NIT 8301221566-1",
+     "pagina": 2,
+     "ubicacion": "considerando 5"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [],
+  "obligaciones": [],
+  "observaciones": "Resolución sancionatoria que resuelve una investigación administrativa en contra de Colombia Telecomunicaciones S.A. E.S.P., imponiendo una multa total de 1.266 SMLMV por incumplimiento de indicadores de calidad y reporte de información. El acto no otorga, modifica, renueva ni devuelce espectro radioeléctrico, por lo que no genera un nuevo estado de espectro.",
+  "dudas": []
+ }
+}

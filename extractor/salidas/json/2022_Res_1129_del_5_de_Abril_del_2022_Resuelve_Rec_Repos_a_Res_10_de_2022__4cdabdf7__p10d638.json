@@ -1,0 +1,211 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/TIGO AWS/2022 Res 1129 del 5 de Abril del 2022 Resuelve Rec Repos a Res 10 de 2022.pdf",
+ "nombre_archivo": "2022 Res 1129 del 5 de Abril del 2022 Resuelve Rec Repos a Res 10 de 2022.pdf",
+ "md5": "4cdabdf7630d8c1e64226fd3355cf55e",
+ "paginas": 5,
+ "escaneado": false,
+ "procesado": "2026-10-20T08:44:07",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 15.9,
+  "tokens_entrada": 11521,
+  "tokens_salida": 2085,
+  "tokens_razonamiento": 1502,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01129 DE 05 DE ABRIL DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01129",
+   "cita": "01129",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-04-05",
+   "cita": "05 DE ABRIL DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto en contra de la Resolución 10 del 3 enero de 2022",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto en contra de la Resolución 10 del 3 enero de 2022 “Por la cual se resuelve la solicitud de autorización de la cesión del permiso de uso del espectro radioeléctrico otorgado a la UNIÓN TEMPORAL COLOMBIA MÓVIL – ETB\"",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "ARTÍCULO 1. Admisibilidad del recurso de reposición. Rechazar por extemporáneo el recurso de reposición presentado por COLOMBIA MÓVIL S.A. ESP en contra de la Resolución 10 del 3 de enero de 2022",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Rechazar por extemporáneo el recurso de reposición presentado por COLOMBIA MÓVIL S.A. ESP en contra de la Resolución 10 del 3 de enero de 2022, de conformidad con lo expuesto en la parte motiva de este acto administrativo.",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 3,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12320",
+     "cita": "expediente con código 12320",
+     "pagina": 1,
+     "ubicacion": "Antecedente I.2"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Antecedente I.2"
+    },
+    "acto_relacionado": {
+     "valor": "10/2022",
+     "cita": "Resolución 10 del 3 de enero de 2022",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2023-12-02",
+     "cita": "hasta el 2 de diciembre de 2023",
+     "pagina": 1,
+     "ubicacion": "Antecedente I.2"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "AWS",
+       "cita": "rango de frecuencias 1.740 MHz a 1.755 MHz pareada con 2.140 MHz a 2.155 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedente I.2"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareada",
+       "pagina": 1,
+       "ubicacion": "Antecedente I.2"
+      },
+      "inferior_1_mhz": {
+       "valor": "1740",
+       "cita": "1.740 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedente I.2"
+      },
+      "superior_1_mhz": {
+       "valor": "1755",
+       "cita": "1.755 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedente I.2"
+      },
+      "inferior_2_mhz": {
+       "valor": "2140",
+       "cita": "2.140 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedente I.2"
+      },
+      "superior_2_mhz": {
+       "valor": "2155",
+       "cita": "2.155 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedente I.2"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "30 MHz de espectro radioeléctrico",
+       "pagina": 1,
+       "ubicacion": "Antecedente I.2"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "10",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución 10 del 3 de enero de 2022",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "2623",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "otorgado a la UNIÓN TEMPORAL COLOMBIA MÓVIL – ETB mediante Resolución 2623 del 26 de julio de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "La resolución rechaza por extemporáneo el recurso de reposición (presentado como solicitud de aclaración) interpuesto por Colombia Móvil contra la Resolución 10 de 2022. Al no admitirse el recurso, se mantiene en firme la decisión de autorizar la cesión del permiso AWS del expediente 12320 a favor de Colombia Móvil. El acto no modifica frecuencias ni plazos del permiso original.",
+  "dudas": []
+ }
+}

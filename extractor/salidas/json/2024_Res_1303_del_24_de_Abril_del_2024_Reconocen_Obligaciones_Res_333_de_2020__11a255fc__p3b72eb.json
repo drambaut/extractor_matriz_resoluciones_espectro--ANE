@@ -1,0 +1,275 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 333/2024 Res 1303 del 24 de Abril del 2024 Reconocen Obligaciones Res 333 de 2020.pdf",
+ "nombre_archivo": "2024 Res 1303 del 24 de Abril del 2024 Reconocen Obligaciones Res 333 de 2020.pdf",
+ "md5": "11a255fc35af0ce3a8e9364794d5892f",
+ "paginas": 14,
+ "escaneado": false,
+ "procesado": "2026-11-19T15:00:09",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 59.1,
+  "tokens_entrada": 24596,
+  "tokens_salida": 2827,
+  "tokens_razonamiento": 6197,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.888,
+  "completas": [
+   1,
+   2,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [
+   3,
+   4
+  ],
+  "omitidas": [
+   11,
+   12,
+   13,
+   14
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01303  DEL 24 DE ABRIL DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01303",
+   "cita": "RESOLUCIÓN NÚMERO 01303  DEL 24 DE ABRIL DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-04-24",
+   "cita": "24 DE ABRIL DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de COLOMBIA MÓVIL S.A. E.S.P., asignadas mediante la Resolución Número 333 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+   "cita": "Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de COLOMBIA MÓVIL S.A. E.S.P., asignadas mediante la Resolución Número 333 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000001",
+     "cita": "Expediente: 99000001",
+     "pagina": 9,
+     "ubicacion": "pie de pagina"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 2,
+     "ubicacion": "antecedentes"
+    },
+    "acto_relacionado": {
+     "valor": "333/2020",
+     "cita": "Resolución Número 333 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2020-05-22",
+     "cita": "la fecha inicial de vigencia del permiso concedido se contabiliza a partir del veintidós (22) de mayo de dos mil veinte (2020)",
+     "pagina": 2,
+     "ubicacion": "antecedentes"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por un término de veinte (20) años",
+     "pagina": 2,
+     "ubicacion": "antecedentes"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "333",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Resolución Número 333 del 20 de febrero de 2020",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "noventa y cuatro (94) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento de reducción por concepto de CAPEX para 94 localidades asignadas mediante la Resolución 333 de 2020.",
+     "cita": "Reconocer la suma de TREINTA Y DOS MIL CINCUENTA Y SIETE MILLONES QUINIENTOS SESENTA Y NUEVE MIL SEISCIENTOS CINCUENTA Y DOS PESOS CON TREINTA CENTAVOS ($32.057.569.652,30) M/CTE a COLOMBIA MÓVIL S.A. E.S.P., identificada con NIT 830.114.921-1, por concepto de cumplimiento de noventa y cuatro (94) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "94",
+     "cita": "noventa y cuatro (94) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "noventa y cuatro (94) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "24257124135.66",
+     "cita": "$24.257.124.135,66",
+     "pagina": 5,
+     "ubicacion": "considerandos"
+    },
+    "paginas_tabla": "5-8"
+   },
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "noventa y cuatro (94) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento de reducción por concepto de OPEX para 94 localidades asignadas mediante la Resolución 333 de 2020.",
+     "cita": "Reconocer la suma de TREINTA Y DOS MIL CINCUENTA Y SIETE MILLONES QUINIENTOS SESENTA Y NUEVE MIL SEISCIENTOS CINCUENTA Y DOS PESOS CON TREINTA CENTAVOS ($32.057.569.652,30) M/CTE a COLOMBIA MÓVIL S.A. E.S.P., identificada con NIT 830.114.921-1, por concepto de cumplimiento de noventa y cuatro (94) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "94",
+     "cita": "noventa y cuatro (94) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "noventa y cuatro (94) localidades",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "7800445516.64",
+     "cita": "$7.800.445.516,64",
+     "pagina": 5,
+     "ubicacion": "considerandos"
+    },
+    "paginas_tabla": "5-8"
+   }
+  ],
+  "observaciones": "La Resolución 01303 de 2024 reconoce a Colombia Móvil S.A. E.S.P. el cumplimiento de obligaciones de ampliación de cobertura en 94 localidades (88 del año 2 y 6 del año 3) asignadas en la Resolución 333 de 2020. El monto total reconocido suma COP 32.057.569.652,30, compuesto por CAPEX por COP 24.257.124.135,66 y OPEX por COP 7.800.445.516,64. Este acto no modifica las frecuencias ni los plazos del permiso del expediente 99000001.",
+  "dudas": []
+ }
+}

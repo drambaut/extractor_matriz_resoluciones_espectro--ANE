@@ -1,0 +1,169 @@
+table Ingreso
+	lineageTag: 3b4619ab-137e-5e60-9be4-a6d54521c5c1
+
+	column id_registro
+		dataType: string
+		lineageTag: 0fe93cb4-073c-59ae-9322-0f7c446878ee
+		summarizeBy: none
+		sourceColumn: id_registro
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_acto
+		dataType: string
+		lineageTag: 5e2a1920-5a66-5c41-a150-c1715f0fab1d
+		summarizeBy: none
+		sourceColumn: id_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column tipo_acto
+		dataType: string
+		lineageTag: 52442abc-a5ca-55cc-96f8-ba2d73d7ae03
+		summarizeBy: none
+		sourceColumn: tipo_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column numero_acto
+		dataType: string
+		lineageTag: 9ead20d8-1d4d-5ee7-87a9-d539f01561f3
+		summarizeBy: none
+		sourceColumn: numero_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_acto
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 7fe91ab4-22d1-58b5-947a-c049be162e4f
+		summarizeBy: none
+		sourceColumn: fecha_acto
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column accion_acto
+		dataType: string
+		lineageTag: d7b4253f-4f05-5e52-9d58-0ab5957bdc32
+		summarizeBy: none
+		sourceColumn: accion_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column operador
+		dataType: string
+		lineageTag: 0cb2a8af-f9a5-527e-bf2f-838b490db12b
+		summarizeBy: none
+		sourceColumn: operador
+
+		annotation SummarizationSetBy = Automatic
+
+	column banda
+		dataType: string
+		lineageTag: 860b0f12-a221-51bc-a3fa-94c2273937ef
+		summarizeBy: none
+		sourceColumn: banda
+
+		annotation SummarizationSetBy = Automatic
+
+	column duplexacion
+		dataType: string
+		lineageTag: c77adb0c-5689-5fcd-beec-1644a5166bd1
+		summarizeBy: none
+		sourceColumn: duplexacion
+
+		annotation SummarizationSetBy = Automatic
+
+	column inferior_1_mhz
+		dataType: double
+		lineageTag: f332bfc0-3796-5fbc-a880-233c219a2b31
+		summarizeBy: none
+		sourceColumn: inferior_1_mhz
+
+		annotation SummarizationSetBy = Automatic
+
+	column superior_1_mhz
+		dataType: double
+		lineageTag: d1d1bbcf-e367-5b6a-9221-e756b1ab29ac
+		summarizeBy: none
+		sourceColumn: superior_1_mhz
+
+		annotation SummarizationSetBy = Automatic
+
+	column inferior_2_mhz
+		dataType: double
+		lineageTag: 65e2b719-cb87-576f-9755-be52a7b52a69
+		summarizeBy: none
+		sourceColumn: inferior_2_mhz
+
+		annotation SummarizationSetBy = Automatic
+
+	column superior_2_mhz
+		dataType: double
+		lineageTag: 9d6ebc3f-8a2d-529c-be42-18fef0c02824
+		summarizeBy: none
+		sourceColumn: superior_2_mhz
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado_revision
+		dataType: string
+		lineageTag: a744221c-ffd7-5ecd-a9a6-c627e06f759c
+		summarizeBy: none
+		sourceColumn: estado_revision
+
+		annotation SummarizationSetBy = Automatic
+
+	column aspecto_afectado
+		dataType: string
+		lineageTag: 435d56ed-4189-5c51-90cf-ca999fda3b63
+		summarizeBy: none
+		sourceColumn: aspecto_afectado
+
+		annotation SummarizationSetBy = Automatic
+
+	column contraprestacion_total_cop
+		dataType: double
+		formatString: #,0
+		lineageTag: 49fce749-3adb-5b90-9b48-88bba89459b5
+		summarizeBy: none
+		sourceColumn: contraprestacion_total_cop
+
+		annotation SummarizationSetBy = Automatic
+
+	column contraprestacion_pecuniaria_cop
+		dataType: double
+		formatString: #,0
+		lineageTag: 6cfc248d-25c6-53d9-a78c-1225a0ac3838
+		summarizeBy: none
+		sourceColumn: contraprestacion_pecuniaria_cop
+
+		annotation SummarizationSetBy = Automatic
+
+	column obligaciones_hacer_cop
+		dataType: double
+		formatString: #,0
+		lineageTag: 977549b1-bdb1-5a07-99bf-09bffc67344f
+		summarizeBy: none
+		sourceColumn: obligaciones_hacer_cop
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Ingreso = m
+		mode: import
+		source =
+				let
+				    Origen = Excel.Workbook(File.Contents(RutaMatriz), true, true),
+				    Hoja = Origen{[Item="01_Ingreso",Kind="Sheet"]}[Data],
+				    Columnas = Table.SelectColumns(Hoja, {"id_registro","id_acto","tipo_acto","numero_acto","fecha_acto","accion_acto","operador","banda","duplexacion","inferior_1_mhz","superior_1_mhz","inferior_2_mhz","superior_2_mhz","estado_revision","aspecto_afectado","contraprestacion_total_cop","contraprestacion_pecuniaria_cop","obligaciones_hacer_cop"}, MissingField.UseNull),
+				    Vacios = Table.ReplaceValue(Columnas, "", null, Replacer.ReplaceValue, Table.ColumnNames(Columnas)),
+				    ConDatos = Table.SelectRows(Vacios, each [id_registro] <> null),
+				    Tipos = Table.TransformColumnTypes(ConDatos, {{"id_registro", type text}, {"id_acto", type text}, {"tipo_acto", type text}, {"numero_acto", type text}, {"fecha_acto", type date}, {"accion_acto", type text}, {"operador", type text}, {"banda", type text}, {"duplexacion", type text}, {"inferior_1_mhz", type number}, {"superior_1_mhz", type number}, {"inferior_2_mhz", type number}, {"superior_2_mhz", type number}, {"estado_revision", type text}, {"aspecto_afectado", type text}, {"contraprestacion_total_cop", type number}, {"contraprestacion_pecuniaria_cop", type number}, {"obligaciones_hacer_cop", type number}}, "en-US"),
+				    Limpio = Table.TransformColumns(Tipos, {{"id_registro", Text.Trim, type text}, {"id_acto", Text.Trim, type text}, {"operador", each if _ = null then null else Text.Upper(Text.Trim(_)), type text}, {"banda", each if _ = null then null else (if Text.StartsWith(Text.Trim(_), "AWS") then "AWS" else Text.Trim(_)), type text}})
+				in
+				    Limpio
+
+	annotation PBI_ResultType = Table
+

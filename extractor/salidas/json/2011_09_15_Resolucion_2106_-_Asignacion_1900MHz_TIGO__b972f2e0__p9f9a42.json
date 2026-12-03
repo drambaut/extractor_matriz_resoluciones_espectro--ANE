@@ -1,0 +1,339 @@
+{
+ "archivo": "../Datos/04_2010_2011_Otros/01_ASIGDIR_2011/TIGO/2011 09 15 Resolucion 2106 - Asignacion 1900MHz TIGO.pdf",
+ "nombre_archivo": "2011 09 15 Resolucion 2106 - Asignacion 1900MHz TIGO.pdf",
+ "md5": "b972f2e0b2e30dea67575764f6c6ae30",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-24T09:37:05",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 249.7,
+  "tokens_entrada": 15107,
+  "tokens_salida": 3727,
+  "tokens_razonamiento": 3460,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002106",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "002106",
+   "cita": "RESOLUCIÓN NÚMERO 002106",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2011-09-15",
+   "cita": "15 SET. 2011",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias de espectro radioeléctrico al interior de la banda de 1850 MHz a 1990 MHz, a la Empresa COLOMBIA MOVIL S.A. ESP, para la operación y prestación de servicios móviles terrestres.",
+   "cita": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias de espectro radioeléctrico al interior de la banda de 1850 MHz a 1990 MHz, a la Empresa COLOMBIA MOVIL S.A. ESP, para la operación y prestación de servicios móviles terrestres.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTÍCULO PRIMERO. OTORGAMIENTO Y ASIGNACIÓN. Otorgar y asignar a COLOMBIA MÓVIL S.A. ESP permiso para el uso de espectro radioeléctrico",
+   "pagina": 3,
+   "ubicacion": "Art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "ARTÍCULO PRIMERO. OTORGAMIENTO Y ASIGNACIÓN. Otorgar y asignar a COLOMBIA MÓVIL S.A. ESP permiso para el uso de espectro radioeléctrico",
+   "pagina": 3,
+   "ubicacion": "Art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO DÉCIMO SEGUNDO. VIGENCIA. La presente Resolución rige a partir de la fecha de su ejecutoria.",
+   "pagina": 5,
+   "ubicacion": "Art. 12"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "ARTÍCULO CUARTO VALOR. El valor del espectro radioeléctrico otorgado y asignado en la presente resolución a COLOMBIA MOVIL S.A. ESP. es equivalente a DIECISÉIS MILLONES NOVENTA Y NUEVE MIL NOVECIENTOS NOVENTA Y NUEVE DOLARES AMERICANOS (USD 16 099.999)",
+   "pagina": 3,
+   "ubicacion": "Art. 4"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "ARTÍCULO QUINTO. FORMA DE PAGO. El cincuenta (50%) por ciento del valor correspondiente al resultado de la subasta previsto en el articulo cuarto de la presente Resolución, será pagado a favor del Fondo",
+   "pagina": 3,
+   "ubicacion": "Art. 5"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": "El otro cincuenta (50%) por ciento, se pagará mediante el cumplimiento de las obligaciones de hacer, en los términos establecidos en la Resolución 1157 de 2011.",
+   "pagina": 4,
+   "ubicacion": "Art. 5"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MOVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MOVIL S.A. ESP",
+     "cita": "COLOMBIA MOVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "rige a partir de la fecha de su ejecutoria",
+     "pagina": 5,
+     "ubicacion": "Art. 12"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": "por diez (10) años",
+     "pagina": 3,
+     "ubicacion": "Art. 4"
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "por diez (10) años.",
+     "pagina": 3,
+     "ubicacion": "Art. 4"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "al interior de la banda de 1850 MHz a 1990 MHz",
+       "pagina": 1,
+       "ubicacion": "Título"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Segmento AA de 1850 MHz a 1852.5MHz y de 1930 MHz a 1932.5MHz.",
+       "pagina": 3,
+       "ubicacion": "Art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1850",
+       "cita": "1850 MHz",
+       "pagina": 3,
+       "ubicacion": "Art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1852.5",
+       "cita": "1852.5MHz",
+       "pagina": 3,
+       "ubicacion": "Art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1930",
+       "cita": "1930 MHz",
+       "pagina": 3,
+       "ubicacion": "Art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1932.5",
+       "cita": "1932.5MHz",
+       "pagina": 3,
+       "ubicacion": "Art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "por bloque pareado de 2x2.5MHz (5MHz)",
+       "pagina": 3,
+       "ubicacion": "Art. 4"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "área de servicio nacional",
+       "pagina": 3,
+       "ubicacion": "Art. 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Todo el territorio nacional",
+       "cita": "área de servicio nacional",
+       "pagina": 3,
+       "ubicacion": "Art. 1"
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "mediante la Resolución 1157 del 15 de junio de 2011, el Ministerio de Tecnologías de la Información y las Comunicaciones estableció las condiciones, requisitos y el procedimiento para otorgar permisos",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1438",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "mediante la Resolución 1438 del 2 de agosto de 2010, el Ministerio de Tecnologías de la Información y las Comunicaciones atribuyó, a titulo primario... las bandas de frecuencias",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "instalación y operación de infraestructura para la expansión de cobertura de la red móvil",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en las siguientes localidades:",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Instalación y operación de infraestructura de red móvil en 14 localidades específicas de los departamentos de Antioquia, Santander, Valle del Cauca, Cauca y Vichada.",
+     "cita": "instalación y operación de infraestructura para la expansión de cobertura de la red móvil... en las siguientes localidades: SANTA ISABEL, CHORRO DE LAGRIMA, MIRAVALLIS, MITA, FILO TURBAY, SURATA, LA TULA, SAN LOS BELTRAN, ALFONSO LOPEZ (BALSITAS), LA PALESTINA, VENTUROSA, PANTANILLO, ALTAMIRA, LA GUAYANA",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "14",
+     "cita": "en las siguientes localidades: [Lista de 14 localidades]",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en las siguientes localidades:",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "En los plazos y términos establecidos en la Resolución 1157 de 2011",
+     "cita": "en los plazos y términos establecidos en la Resolución 1157 de 2011.",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "El otro cincuenta (50%) por ciento, se pagará mediante el cumplimiento de las obligaciones de hacer",
+     "pagina": 4,
+     "ubicacion": "Art. 5"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "deberá suministrar la conexión y prestación del servicio de internet en las instituciones educativas que determine el Ministerio",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "en las instituciones educativas que determine el Ministerio de Tecnologías de la Información y las Comunicaciones",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Conexión y prestación del servicio de internet en instituciones educativas según determinación del Ministerio.",
+     "cita": "Igualmente COLOMBIA MÓVIL S.A. ESP deberá suministrar la conexión y prestación del servicio de internet en las instituciones educativas que determine el Ministerio",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": "que determine el Ministerio",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "en las instituciones educativas",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "En los términos de la Resolución 001157 del 15 de junio de 2011",
+     "cita": "en los términos de la Resolución 001157 del 15 de junio de 2011.",
+     "pagina": 4,
+     "ubicacion": "Art. 5 Par. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "El otro cincuenta (50%) por ciento, se pagará mediante el cumplimiento de las obligaciones de hacer",
+     "pagina": 4,
+     "ubicacion": "Art. 5"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto otorga a TIGO (Colombia Móvil) un permiso nacional de 5 MHz (2x2.5) en la banda de 1900 MHz tras subasta pública. El valor asignado es USD 16.099.999 (Art. 4), pagadero 50% en efectivo y 50% en obligaciones de hacer (cobertura en 14 localidades y conectividad escolar). Existe una discrepancia entre la tabla de antecedentes (USD 16.094.949) y el artículo resolutivo 4 (USD 16.099.999); se extrae el valor del artículo resolutivo.",
+  "dudas": [
+   "No se identifica NIT de la empresa ni código de expediente en el documento.",
+   "El valor está expresado en USD, no en COP, por lo que los campos económicos en COP se dejan nulos.",
+   "La fecha de ejecutoria no consta en el documento, por lo que las fechas exactas de inicio y fin quedan pendientes."
+  ]
+ }
+}

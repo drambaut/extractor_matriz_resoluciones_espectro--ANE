@@ -1,0 +1,234 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/MOVISTAR Concesion 1994-2005/20020201 Concesion 003 - Modificación 3 BELLSOUTH Occidente.pdf",
+ "nombre_archivo": "20020201 Concesion 003 - Modificación 3 BELLSOUTH Occidente.pdf",
+ "md5": "05c1684f992ed3db83ee2f859528a7c6",
+ "paginas": 3,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:00:51",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 19.5,
+  "tokens_entrada": 12420,
+  "tokens_salida": 2155,
+  "tokens_razonamiento": 2328,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO No. 000003",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000003",
+   "cita": "CONTRATO No. 000003",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2002-02-01",
+   "cita": "01 FEB 2002",
+   "pagina": 3,
+   "ubicacion": "Sello de firma"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN AL CONTRATO DE CONCESION DE TELEFONIA MOVIL CELULAR No 000003 DEL 28 DE MARZO DE 1994 Y SUS CONTRATOS MODIFICATORIOS.",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESION DE TELEFONIA MOVIL CELULAR No 000003 DEL 28 DE MARZO DE 1994 Y SUS CONTRATOS MODIFICATORIOS.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "hemos convenido modificar el contrato de concesión de telefonía móvil celular No 000003 del 28 de marzo de 1994 y sus contratos modificatorios",
+   "pagina": 1,
+   "ubicacion": "Preámbulo"
+  },
+  "aspecto_afectado": {
+   "valor": "Titular",
+   "cita": "Para efectos legales y contractuales, BELLSOUTH COLOMBIA S.A. es la parte contratista del contrato de concesión del servicio de telefonía móvil celular No 000003",
+   "pagina": 2,
+   "ubicacion": "Cláusula Primera"
+  },
+  "fecha_efectos": {
+   "valor": "2002-02-01",
+   "cita": "Para constancia se firma el presente contrato en Bogotá D.C., a los .01 FEB 2002",
+   "pagina": 3,
+   "ubicacion": "Pie de firma"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "BELLSOUTH COLOMBIA S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "BELLSOUTH COLOMBIA S.A.",
+     "cita": "BELLSOUTH COLOMBIA S.A., antes CELUMOVIL S.A.",
+     "pagina": 1,
+     "ubicacion": "Comparecencia"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000003/1994",
+     "cita": "contrato de concesión de telefonía móvil celular No 000003 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Preámbulo"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000003",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "modificar el contrato de concesión de telefonía móvil celular No 000003 del 28 de marzo de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "Sin número",
+    "anio": "1995",
+    "relacion": "modifica",
+    "cita": "sus contratos modificatorios de agosio 28 de 1995",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "Sin número",
+    "anio": "1997",
+    "relacion": "modifica",
+    "cita": "y enero 30 de 1997",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "se obliga a modificar el nombre del tomador de las pólizas constituidas a favor del MINISTERIO DE COMUNICACIONES",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "pólizas constituidas a favor del MINISTERIO DE COMUNICACIONES",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "descripcion_obligacion": {
+     "valor": "Modificar el nombre del tomador de las pólizas de garantía para reflejar la nueva razón social del concesionario.",
+     "cita": "BELLSOUTH COLOMBIA S.A. se obliga a modificar el nombre del tomador de las pólizas constituidas a favor del MINISTERIO DE COMUNICACIONES en cumplimiento Vigésima Séptima del contrato de concesión número 000003 de marzo 28",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "15 días",
+     "cita": "dentro de los quince (15) días siguientes a la suscripción del presente contrato.",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Contrato modificatorio que formaliza el cambio de titularidad de la concesión 000003 de 1994 (Red B Área Occidental) a favor de BELLSOUTH COLOMBIA S.A. Esto ocurre tras la fusión por absorción de COCELCO S.A. por parte de CELUMOVIL S.A. y el cambio de nombre de esta última. El acto mantiene vigentes todas las condiciones técnicas y económicas originales del permiso.",
+  "dudas": [
+   "No se menciona el número de NIT de la sociedad BELLSOUTH COLOMBIA S.A.",
+   "No se menciona un número de expediente administrativo específico (ej. 1xxxxx).",
+   "El catálogo de operadores no incluye explícitamente a BELLSOUTH, por lo que se usó 'OTRO'."
+  ]
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/DIRECTV/Res 1401 de 27 de junio de 2014.pdf",
+ "nombre_archivo": "Res 1401 de 27 de junio de 2014.pdf",
+ "md5": "392a9789b1a081375bf7316fe0e3a722",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:24:33",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 20.6,
+  "tokens_entrada": 15104,
+  "tokens_salida": 2331,
+  "tokens_razonamiento": 3071,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCION NUMERO 1401",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "1401",
+   "cita": "1401",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-06-27",
+   "cita": "27 JUN 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución 2026 del 20 de julio de 2013 y se resuelve el recurso de reposición interpuesto contra la Resolución 424 del 5 de marzo de 2014",
+   "cita": "Por la cual se modifica la Resolución 2026 del 20 de julio de 2013 y se resuelve el recurso de reposición interpuesto contra la Resolución 424 del 5 de marzo de 2014",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "resuelve el recurso de reposición interpuesto contra la Resolución 424 del 5 de marzo de 2014",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "solicitaron la modificación de las resoluciones particulares, en aras de facilitar la comunicación y el éxito de este proyecto.",
+   "pagina": 1,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": "2014-06-27",
+   "cita": "ARTÍCULO QUINTO.- La presente resolución rige a partir de su expedición",
+   "pagina": 5,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "135100043498",
+   "cita": "encontrando que la cifra a cobrar es de cieno treinta y cinco mil trecientos millones cuarenta y tres mil cuatrocientos noventa y ocho pesos M/CTE ($135.100.043.498)",
+   "pagina": 2,
+   "ubicacion": "considerandos"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12322",
+     "cita": "Código: 12322",
+     "pagina": 6,
+     "ubicacion": "notificación"
+    },
+    "operador": {
+     "valor": "DIRECTV",
+     "cita": "DIRECTV COLOMBIA LTDA",
+     "pagina": 6,
+     "ubicacion": "notificación"
+    },
+    "razon_social": {
+     "valor": "DIRECTV COLOMBIA LTDA",
+     "cita": "DIRECTV COLOMBIA LTDA",
+     "pagina": 6,
+     "ubicacion": "notificación"
+    },
+    "nit": {
+     "valor": "805006014",
+     "cita": "NIT. 805006014",
+     "pagina": 6,
+     "ubicacion": "notificación"
+    },
+    "acto_relacionado": {
+     "valor": "2026/2013",
+     "cita": "la Resolución 2026 de 2013 se otorgó permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico al interior de la banda de 2.500 MHz",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2026",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "Por la cual se modifica la Resolución 2026 del 20 de julio de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "424",
+    "anio": "2014",
+    "relacion": "resuelve recurso contra",
+    "cita": "se resuelve el recurso de reposición interpuesto contra la Resolución 424 del 5 de marzo de 2014",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "permisos otorgados en virtud de la Resolución 449 de 2013",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de penetración de Internet inalámbrico",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "La obligación de penetración de Internet inalámbrico está orientada a promover entre los proveedores de redes y servicios la estructuración de ofertas comerciales",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 424/2014] Ofrecer plan comercial que incluya equipo terminal (portátil, tableta o híbrido) y conectividad por 36 meses con velocidades HSPA+. Repositorio de contenidos educativos y jornada de sensibilización de 3 horas presenciales y 2 virtuales.",
+     "cita": "El Plan deberá incluir un computador portátil, tableta o híbrido... con el servicio de conectividad durante treinta y seis (36) meses a Internet inalámbrica... jornada de sensibilización dirigida a los usuarios finales",
+     "pagina": 3,
+     "ubicacion": "art. 1 literal d"
+    },
+    "cantidad_comprometida": {
+     "valor": "50000",
+     "cita": "DirecTV Colombia LTDA deberá garantizar un mínimo de cincuenta mil (50.000) nuevos usuarios del plan estructurado en cumplimiento de este artículo",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios del plan",
+     "pagina": 4,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "30 de octubre de 2014",
+     "cita": "II. A más tardar el 30 de octubre de 2014 Directv Colombia Ltda. deberá haber entregado el equipo terminal al usuario final",
+     "pagina": 4,
+     "ubicacion": "art. 2 numeral II"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve recurso de reposición modificando la meta de penetración de internet de 502.000 a 50.000 usuarios y corrigiendo el valor del pago inicial del espectro de 135.180.890.043 a 135.100.043.498 COP por errores en el censo de población. Reconoce un saldo a favor de 80.849.445 COP. No modifica el plazo del permiso ni las frecuencias.",
+  "dudas": [
+   "La resolución menciona un saldo a favor de 80.849.445 pesos derivado de la corrección del valor total, pero no especifica la distribución entre componente pecuniario y obligaciones de hacer."
+  ]
+ }
+}

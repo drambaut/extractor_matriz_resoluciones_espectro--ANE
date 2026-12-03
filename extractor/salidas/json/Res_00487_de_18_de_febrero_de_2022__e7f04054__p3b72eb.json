@@ -1,0 +1,236 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 00487 de 18 de febrero de 2022.pdf",
+ "nombre_archivo": "Res 00487 de 18 de febrero de 2022.pdf",
+ "md5": "e7f04054d63b3de1bd5c3d0dffa6ae99",
+ "paginas": 9,
+ "escaneado": true,
+ "procesado": "2026-11-19T15:21:56",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 66.5,
+  "tokens_entrada": 17139,
+  "tokens_salida": 2230,
+  "tokens_razonamiento": 3681,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00487 DE 18 DE FEBRERO DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "00487",
+   "cita": "RESOLUCIÓN NÚMERO 00487 DE 18 DE FEBRERO DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-02-18",
+   "cita": "18 DE FEBRERO DE 2022",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo / de la Resolución 331 del 20 de febrero de 2020",
+   "cita": "\"Por la cual se modifica el Anexo / de la Resolución 331 del 20 de febrero de 2020\"",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de ampliar el plazo para el cumplimiento de la obligación de ampliación de cobertura",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ampliar el plazo para el cumplimiento de la obligación de ampliación de cobertura para las siguientes localidades:",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO 5. Vigencia. La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 7,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código 99000004",
+     "pagina": 7,
+     "ubicacion": "al final"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 7,
+     "ubicacion": "art. 3"
+    },
+    "razon_social": {
+     "valor": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "numeral 1.1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "331/2020",
+     "cita": "Resolución 331 del 20 de febrero de 2020",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de ampliar el plazo para el cumplimiento de la obligación de ampliación de cobertura",
+    "pagina": 6
+   },
+   {
+    "numero_acto": "2633",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "Mediante Resolución 2633 del 5 de octubre de 2021, en atención a la solicitud presentada por COMCEL S.A. el Ministerio otorgó cuatro (4) meses de plazo adicional para el cumplimiento de la obligación de ampliación de cobertura",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1107",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "Mediante la Resolución 1107 del 12 de mayo de 2021, en atención a la solicitud presentada por COMCEL S.A., este Ministerio modificó el Anexo I de la Resolución 331 de 2020",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura para las siguientes localidades:",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidades",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2633/2021] Ampliación del plazo en 4 meses contados a partir de la firmeza del acto para el cumplimiento de la obligación de cobertura en 3 localidades del departamento de Caquetá: 343 La Chipa Baja y 1291 Bolivia (municipio de Puerto Rico) y 1839 La Mana (municipio de Solano).",
+     "cita": "ampliar el plazo para el cumplimiento de la obligación de ampliación de cobertura para las siguientes localidades: ... 343 LA CHIPA BAJA ... 1291 BOLIVIA ... 1839 LA MANA",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "3",
+     "cita": "tres (3) localidades",
+     "pagina": 5,
+     "ubicacion": "numeral 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "4 meses a partir de la firmeza de la presente resolución",
+     "cita": "PLAZO EN MESES (A partir de la firmeza de la presente resolución)",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 00487 de 2022 modifica el Anexo I de la Resolución 331 de 2020 otorgando un plazo adicional de 4 meses a partir de su firmeza para la puesta en servicio de 3 localidades en Caquetá (La Chipa Baja, Bolivia y La Mana) a favor de COMCEL S.A. No modifica espectro ni plazos del permiso general. La firmeza de esta resolución no consta en el documento.",
+  "dudas": []
+ }
+}

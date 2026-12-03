@@ -1,0 +1,268 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/02_ASIGDIR_2010/TIGO/2019 Res 1934 del 5 de Agosto de 2019 Resuelve Recur Repos Res 1226 de 2019 Res 443.pdf",
+ "nombre_archivo": "2019 Res 1934 del 5 de Agosto de 2019 Resuelve Recur Repos Res 1226 de 2019 Res 443.pdf",
+ "md5": "fc6226bd81876313528f4910f5d7a5e8",
+ "paginas": 47,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:47:45",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 51.6,
+  "tokens_entrada": 52857,
+  "tokens_salida": 2597,
+  "tokens_razonamiento": 5493,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.811,
+  "completas": [
+   1,
+   2,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "-CONTINUACIÓN DE LA RESOLUCIÓN NUMERO 001934",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "001934",
+   "cita": "-CONTINUACIÓN DE LA RESOLUCIÓN NUMERO 001934",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-08-05",
+   "cita": "5 AGO 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP, NIT 830.114.921-1, contra la Resolución 1226 del 20 de mayo de 2019",
+   "cita": "\"Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP, NIT 830.114.921-1, contra la Resolución 1226 del 20 de mayo de 2019\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el numeral 2.2 del artículo segundo de la Resolución 1226 del 20 de mayo de 2019",
+   "pagina": 42,
+   "ubicacion": "art. 3"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO SÉPTIMO - La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 46,
+   "ubicacion": "art. 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12337",
+     "cita": "Fe de Erratas: Para todos los efectos, se corrige el número del Expediente, cuyo Código quedará así: 12337.",
+     "pagina": 46,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "1226/2019",
+     "cita": "contra la Resolución 1226 del 20 de mayo de 2019",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2019-05-21",
+     "cita": "desde el 21 de mayo de 2019 hasta el 20 de mayo de 2029 (inclusive)",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "fin_permiso": {
+     "valor": "2029-05-20",
+     "cita": "hasta el 20 de mayo de 2029 (inclusive)",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "renovar por el término de diez (10) años",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1226",
+    "anio": "2019",
+    "relacion": "resuelve recurso contra",
+    "cita": "contra la Resolución 1226 del 20 de mayo de 2019",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "443",
+    "anio": "2010",
+    "relacion": "permiso original",
+    "cita": "mediante la Resolución 443 del 16 de abril de 2010, modificada por la Resolución 511 de 2010, el Ministerio de Tecnologías de la Información y las Comunicaciones otorgó permiso a COLOMBIA MÓVIL S.A. ESP",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT en las localidades seleccionadas por COLOMBIA MÓVIL S.A ESP del listado del ANEXO No. 1",
+     "pagina": 42,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "completando mínimo cuarenta y cinco (45) localidades",
+     "pagina": 42,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1226/2019] Puesta en funcionamiento del servicio móvil terrestre IMT en mínimo 45 localidades del Anexo 1 (al menos una por departamento), informadas dentro de 20 días hábiles y aprobadas por MinTIC.",
+     "cita": "puesta en funcionamiento del servicio móvil terrestre IMT en las localidades seleccionadas por COLOMBIA MÓVIL S.A ESP del listado del ANEXO No. 1 - OBLIGACIONES DE HACER... deberán contemplar al menos una localidad por departamento, completando mínimo cuarenta y cinco (45) localidades",
+     "pagina": 42,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "45",
+     "cita": "completando mínimo cuarenta y cinco (45) localidades",
+     "pagina": 42,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "completando mínimo cuarenta y cinco (45) localidades",
+     "pagina": 42,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "20 meses contados a partir de la firmeza del Acto Administrativo que apruebe las 45 localidades escogidas por el operador (15 en 8 meses, 30 en 14 meses, 45 en 20 meses)",
+     "cita": "Contado a partir de la firmeza de Acto Administrativo que apruebe las 45 localidades escogidas por el operador... Quince (15) Ocho (8) meses Treinta (30) Catorce (14) meses Cuarenta y cinco (45) Veinte (20) meses",
+     "pagina": 43,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "El valor por cada localidad del ANEXO 1 - OBLIGACIONES DE HACER... será hasta de MIL SEISCIENTOS DIECISÉIS MILLONES SETENTA Y NUEVE MIL SEISCIENTOS TREINTA Y UN PESOS M/CTE ($ 1.616.079.631.00)",
+     "pagina": 43,
+     "ubicacion": "art. 3 parágrafo 1"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución que resuelve el recurso de reposición interpuesto por Colombia Móvil S.A. ESP (TIGO) contra la Resolución 1226 de 2019. Modifica el esquema de pagos pecuniarios del 70% de la contraprestación (distribuyéndolo en un pago inicial del 25% y 9 pagos anuales del 5%) y ajusta el cómputo del plazo para ejecutar las 45 localidades de obligaciones de hacer (8, 14 y 20 meses contados desde la firmeza del acto administrativo que apruebe las localidades seleccionadas). Mantiene el tope máximo de reconocimiento por localidad en $1.616.079.631,00 y corrige el municipio de la localidad Montañitas a Yumbo en el Anexo 1. No altera las frecuencias ni la vigencia del permiso.",
+  "dudas": []
+ }
+}

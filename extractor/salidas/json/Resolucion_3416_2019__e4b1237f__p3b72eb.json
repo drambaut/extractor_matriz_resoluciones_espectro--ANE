@@ -1,0 +1,299 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/05_TEMP_2018-2019/CLARO/Resolucion 3416_2019.pdf",
+ "nombre_archivo": "Resolucion 3416_2019.pdf",
+ "md5": "e4b1237f5bce583c37cb3b4728277451",
+ "paginas": 9,
+ "escaneado": true,
+ "procesado": "2026-11-19T18:02:41",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 30.6,
+  "tokens_entrada": 20796,
+  "tokens_salida": 2978,
+  "tokens_razonamiento": 3482,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 003416 DE 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "003416",
+   "cita": "RESOLUCIÓN NÚMERO 003416 DE 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-12-26",
+   "cita": "26 DIC 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se renueva un permiso de uso temporal del espectro radioeléctrico otorgado a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., mediante la Resolución 1575 de 2019",
+   "cita": "\"Por la cual se renueva un permiso de uso temporal del espectro radioeléctrico otorgado a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., mediante la Resolución 1575 de 2019\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar desde el 1 de enero de 2020 y hasta el 20 de febrero de 2020 (inclusive) el permiso temporal para el uso del espectro radioeléctrico otorgado mediante la Resolución 1575 de 2019",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "Renovar desde el 1 de enero de 2020 y hasta el 20 de febrero de 2020 (inclusive) el permiso temporal para el uso del espectro radioeléctrico",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2020-01-01",
+   "cita": "Renovar desde el 1 de enero de 2020",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente con Código 11083",
+     "pagina": 9,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT. 800153993-7",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "1575/2019",
+     "cita": "Resolución 1575 de 2019",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2020-01-01",
+     "cita": "Renovar desde el 1 de enero de 2020",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2020-02-20",
+     "cita": "hasta el 20 de febrero de 2020 (inclusive)",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "banda de 2500 MHz",
+       "pagina": 4,
+       "ubicacion": "considerando"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "2540 MHz a 2545 MHz pareado con 2660 MHz a 2665 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "2540",
+       "cita": "2540 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "2545",
+       "cita": "2545 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2660",
+       "cita": "2660 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2665",
+       "cita": "2665 MHz",
+       "pagina": 5,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "10 MHz en la banda de 2500 MHz",
+       "pagina": 2,
+       "ubicacion": "considerando"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1575",
+    "anio": "2019",
+    "relacion": "renueva",
+    "cita": "otorgado mediante la Resolución 1575 de 2019",
+    "pagina": 5
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Resolución 3078 de 2019",
+    "pagina": 5
+   },
+   {
+    "numero_acto": "3121",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Resolución 3121 del 28 de noviembre de 2019",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "917",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "Resolución 917 de 2015",
+    "pagina": 7
+   },
+   {
+    "numero_acto": "2410",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "Resoluciones 2410 de 2015",
+    "pagina": 7
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ARTÍCULO 3. OBLIGACIONES DE COBERTURA",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "dos (2) localidades",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Poner en funcionamiento el servicio móvil terrestre IMT en dos (2) localidades informadas por la Dirección de Industria de Comunicaciones",
+     "cita": "COMUNICACION CELULAR S.A. - COMCEL S.A., deberá poner en funcionamiento el servicio móvil terrestre IMT en dos (2) localidades, dentro de los ocho (8) meses siguientes a la firmeza del presente acto administrativo",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "2",
+     "cita": "dos (2) localidades",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "dos (2) localidades",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "ocho (8) meses siguientes a la firmeza del presente acto administrativo",
+     "cita": "dentro de los ocho (8) meses siguientes a la firmeza del presente acto administrativo",
+     "pagina": 6,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto renueva el permiso temporal de uso de espectro radioeléctrico otorgado a COMUNICACIÓN CELULAR S.A. - COMCEL S.A. en la banda de 2500 MHz (10 MHz FDD: 2540-2545 / 2660-2665 MHz), desde el 1 de enero de 2020 hasta el 20 de febrero de 2020. Se fija un valor total de contraprestación en USD (USD 520,540) pagadero en COP según la TRM del 01 de enero de 2020 e indexado con TES Clase B, por lo que no se fija un valor en COP en el texto. Se impone la obligación de cobertura en 2 localidades dentro de los 8 meses siguientes a la firmeza.",
+  "dudas": [
+   "No se especificó un valor de contraprestación total en moneda COP puesto que la resolución lo expresa en USD 520,540 a liquidad con la TRM vigente al 1 de enero de 2020.",
+   "La fecha de firmeza/ejecutoria no consta expresamente en el documento y queda pendiente de constancia."
+  ]
+ }
+}

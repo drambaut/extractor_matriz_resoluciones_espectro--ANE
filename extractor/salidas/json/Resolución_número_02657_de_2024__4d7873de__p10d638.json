@@ -1,0 +1,302 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/MOVISTAR 850_1900 MHz/Resolución número 02657 de 2024.pdf",
+ "nombre_archivo": "Resolución número 02657 de 2024.pdf",
+ "md5": "4d7873de532cb8edfc1c15cf3c34295a",
+ "paginas": 44,
+ "escaneado": false,
+ "procesado": "2026-10-19T22:31:56",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 44.3,
+  "tokens_entrada": 48492,
+  "tokens_salida": 3782,
+  "tokens_razonamiento": 3312,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02657 DEL 22 DE JULIO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "02657",
+   "cita": "RESOLUCIÓN NÚMERO 02657 DEL 22 DE JULIO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-07-22",
+   "cita": "22 DE JULIO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se renueva el permiso para uso del espectro radioeléctrico a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC con NIT 830.122.566-1 en las bandas de 850 MHz y 1900 MHz",
+   "cita": "“Por medio de la cual se renueva el permiso para uso del espectro radioeléctrico a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC con NIT 830.122.566-1 en las bandas de 850 MHz y 1900 MHz”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar el permiso otorgado a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC (en adelante, TELEFÓNICA MOVISTAR) identificado con NIT 830.122.566-1, mediante Resolución MinTIC 597 del 27 de marzo de 2014",
+   "pagina": 25,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "por el término de dieciocho (18) meses, que se contarán desde el 29 de marzo de 2024 hasta el 28 de septiembre de 2025.",
+   "pagina": 25,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2024-03-29",
+   "cita": "se contarán desde el 29 de marzo de 2024 hasta el 28 de septiembre de 2025.",
+   "pagina": 25,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28318 del 04/04/2024",
+   "cita": "Cuadro de Características Técnicas de la Red (CCTR) número 28318 del 4 de abril de 2024",
+   "pagina": 25,
+   "ubicacion": "art. 1"
+  },
+  "contraprestacion_total_cop": {
+   "valor": "132437529344",
+   "cita": "CIENTO TREINTA Y DOS MIL CUATROCIENTOS TREINTA Y SIETE MILLONES QUINIENTOS VEINTINUEVE MIL TRESCIENTOS CUARENTA Y CUATRO PESOS M/CTE ($132.437.529.344)",
+   "pagina": 27,
+   "ubicacion": "art. 3"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "132437529344",
+   "cita": "El cien por ciento (100%) del valor total de la contraprestación económica y que equivale a la suma de CIENTO TREINTA Y DOS MIL CUATROCIENTOS TREINTA Y SIETE MILLONES QUINIENTOS VEINTINUEVE MIL TRESCIENTOS CUARENTA Y CUATRO PESOS M/CTE ($132.437.529.344), será pagado como contraprestación pecuniaria.",
+   "pagina": 27,
+   "ubicacion": "num. 3.1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12326",
+     "cita": "Expediente: 12326",
+     "pagina": 32,
+     "ubicacion": "Final del documento"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT 830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "597/2014",
+     "cita": "mediante Resolución MinTIC 597 del 27 de marzo de 2014",
+     "pagina": 25,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2024-03-29",
+     "cita": "desde el 29 de marzo de 2024",
+     "pagina": 25,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2025-09-28",
+     "cita": "hasta el 28 de septiembre de 2025.",
+     "pagina": 25,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "dieciocho (18) meses",
+     "cita": "por el término de dieciocho (18) meses",
+     "pagina": 25,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "de 25 MHz en las bandas de frecuencia de 836,5 MHz a 849 MHz, de 881,5 MHz a 894 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "de 836,5 MHz a 849 MHz, de 881,5 MHz a 894 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "836.5",
+       "cita": "836,5 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "849",
+       "cita": "849 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "881.5",
+       "cita": "881,5 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "894",
+       "cita": "894 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "25",
+       "cita": "de 25 MHz en las bandas de frecuencia de 836,5 MHz a 849 MHz, de 881,5 MHz a 894 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "de 15 MHz en las bandas de frecuencia de 1875,0 MHz a 1882,5 MHz y de 1955,0 MHz a 1962,5 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "de 1875,0 MHz a 1882,5 MHz y de 1955,0 MHz a 1962,5 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1875.0",
+       "cita": "1875,0 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1882.5",
+       "cita": "1882,5 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1955.0",
+       "cita": "1955,0 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1962.5",
+       "cita": "1962,5 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "15",
+       "cita": "de 15 MHz en las bandas de frecuencia de 1875,0 MHz a 1882,5 MHz y de 1955,0 MHz a 1962,5 MHz",
+       "pagina": 25,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "597",
+    "anio": "2014",
+    "relacion": "renueva",
+    "cita": "mediante Resolución MinTIC 597 del 27 de marzo de 2014",
+    "pagina": 25
+   },
+   {
+    "numero_acto": "2079",
+    "anio": "2018",
+    "relacion": "modifica",
+    "cita": "mediante la Resolución MinTIC 2079 del 30 de julio de 2018, el Ministerio, debido a un proceso de reorganización del espectro radioeléctrico cambió las frecuencias y modificó el artículo primero y segundo de la Resolución 597 de 2014",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "TELEFÓNICA MOVISTAR deberá efectuar la actualización tecnológica de las estaciones base señaladas en el Anexo III",
+     "pagina": 28,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "de las estaciones base señaladas en el Anexo III",
+     "pagina": 28,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Actualización tecnológica a mínimo tecnología 4G LTE en 4 estaciones base específicas (UB524, UB668, GB856, GL255) para mejorar indicadores de calidad y cobertura.",
+     "cita": "TELEFÓNICA MOVISTAR deberá implementar mínimo tecnología 4G LTE para la actualización tecnológica. Con dicha implementación TELEFÓNICA MOVISTAR deberá cumplir como mínimo con los siguientes valores objetivo",
+     "pagina": 33,
+     "ubicacion": "Anexo I, num. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "4",
+     "cita": "identificaron cuatro (4) EB (ver Tabla 1 del Anexo III) sin sectores con tecnología 4G LTE, siendo entonces dichas EB sujetas de la obligación de actualización tecnológica",
+     "pagina": 14,
+     "ubicacion": "num. 3.4"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "identificaron cuatro (4) EB (ver Tabla 1 del Anexo III)",
+     "pagina": 14,
+     "ubicacion": "num. 3.4"
+    },
+    "plazo_segun_acto": {
+     "valor": "2024-12-16",
+     "cita": "El cumplimiento de la obligación de actualización tecnológica deberá cumplirse a más tardar el dieciséis (16) de diciembre de 2024.",
+     "pagina": 35,
+     "ubicacion": "Anexo I, num. 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "No obstante que el operador solicitó valorar estas obligaciones, el Ministerio no las incluyó como pago parcial.",
+     "pagina": 16,
+     "ubicacion": "num. 3.6.i"
+    },
+    "paginas_tabla": "42"
+   }
+  ],
+  "observaciones": "Renovación del permiso IMT de Movistar en las bandas de 850 MHz (25 MHz) y 1900 MHz (15 MHz) por 18 meses, hasta el 28 de septiembre de 2025. Se fija una contraprestación de $132.437.529.344 pagadera 100% en dinero en dos cuotas. Se impone la actualización tecnológica de 4 estaciones base a 4G LTE con plazo a diciembre de 2024.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/CLARO 850_1900 MHz/Modificatoria/Res 0884 del 15 de mayo de 2015.pdf",
+ "nombre_archivo": "Res 0884 del 15 de mayo de 2015.pdf",
+ "md5": "b98d5289e6a2329c9def31ebbf77d494",
+ "paginas": 8,
+ "escaneado": true,
+ "procesado": "2026-10-19T16:33:29",
+ "version_instrucciones": "d28403",
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 144.8,
+  "tokens_entrada": 13585,
+  "tokens_salida": 4266,
+  "tokens_razonamiento": 5305,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO CSC884 DE 2015",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0884",
+   "cita": "RESOLUCIÓN NÚMERO CSC884 DE 2015",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-05-15",
+   "cita": "15 MAY 2015",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se modifica la Resolución 598 de 2014.",
+   "cita": "Por medio de la cual se modifica la Resolución 598 de 2014.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "se modifica la Resolución 598 de 2014.",
+   "pagina": 1,
+   "ubicacion": "considerandos"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "se hace necesario modificar el numeral 5.1 y el parágrafo del artículo debisto do la Resolución N° 598 do 2014, aclarando las fechas de pago de la contraprestación Económica",
+   "pagina": 3,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": "2015-05-25",
+   "cita": "ARTÍCULO CUARTO.- La presente Rosolución rige a partir de la fecha de su firmcza.",
+   "pagina": 6,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "286609760000",
+   "cita": "Doscientos uchenta y sois mil sciscientos nucve millones setecientos sesenta mil pesos ($286.609.760.000)",
+   "pagina": 1,
+   "ubicacion": "considerandos"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "150000000000",
+   "cita": "ciento cincuenta mil millones de pesos ($150.000.000.000) se pagarían dentro de los trcinta (30) días calendario siguientes a la cjccuroria",
+   "pagina": 1,
+   "ubicacion": "considerandos"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "136609760000",
+   "cita": "la suma de $136.609.760.000, se pague mediante obligaciones de hacer",
+   "pagina": 4,
+   "ubicacion": "art. 1, parágrafo 1"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "Código: 12327",
+     "pagina": 7,
+     "ubicacion": "notificación"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "Comunicación Celular S.A. Comcel S.A.",
+     "cita": "Comunicación Celular S.A. Comcel S.A.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "800153993",
+     "cita": "NIT. 800153993",
+     "pagina": 7,
+     "ubicacion": "notificación"
+    },
+    "acto_relacionado": {
+     "valor": "598/2014",
+     "cita": "se modifica la Resolución 598 de 2014.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2015-05-25",
+     "cita": "quedando en firme el día 25/05/2015",
+     "pagina": 8,
+     "ubicacion": "constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": "2014-03-29",
+     "cita": "período comprendido entro el 29 de marzo de 2014 y el 28 de marzo do 2024",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fin_permiso": {
+     "valor": "2024-03-28",
+     "cita": "período comprendido entro el 29 de marzo de 2014 y el 28 de marzo do 2024",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "período comprendido entro el 29 de marzo de 2014 y el 28 de marzo do 2024",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "bandas de 824.040 MHz. a 825.000 MIz... 869.040 MHz a 870.000 MIlz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "824.040 MHz. a 825.000 MIz... 869.040 MHz a 870.000 MIlz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "824.04",
+       "cita": "824.040 MHz.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "825.0",
+       "cita": "825.000 MIz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "869.04",
+       "cita": "869.040 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "870.0",
+       "cita": "870.000 MIlz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "825.030 MHz a 834.990 MHz... 870.030 MHz. a 879.990 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "825.030 MHz a 834.990 MHz... 870.030 MHz. a 879.990 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "825.03",
+       "cita": "825.030 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "834.99",
+       "cita": "834.990 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "870.03",
+       "cita": "870.030 MHz.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "879.99",
+       "cita": "879.990 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "845.010 MHz a 846.480 MIz... 890.010 MHz a 891.480 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "845.010 MHz a 846.480 MIz... 890.010 MHz a 891.480 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "845.01",
+       "cita": "845.010 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "846.48",
+       "cita": "846.480 MIz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "890.01",
+       "cita": "890.010 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "891.48",
+       "cita": "891.480 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "1877,5 MHz a 1885 MIlz y do 1957,5 MHz a 1965 MHz.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1877,5 MHz a 1885 MIlz y do 1957,5 MHz a 1965 MHz.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1877.5",
+       "cita": "1877,5 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1885.0",
+       "cita": "1885 MIlz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1957.5",
+       "cita": "1957,5 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1965.0",
+       "cita": "1965 MHz.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "598",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Por medio de la cual se modifica la Resolución 598 de 2014.",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "se pague mediante obligaciones de hacer... sin perjuicio de que Comunicación Celular S.A. Comcel S.A. pueda pagar en dinero",
+     "pagina": 4,
+     "ubicacion": "art. 1, parágrafo 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "deberá pagar la suma trimestral de $3.794.715.556 a partir de 2015",
+     "pagina": 4,
+     "ubicacion": "art. 1, parágrafo 1, literal a"
+    },
+    "descripcion_obligacion": {
+     "valor": "Pago de saldo de contraprestación mediante cuotas trimestrales de $3.794.715.556 en caso de no aprobación de proyectos de obligaciones de hacer o decisión de pago en dinero.",
+     "cita": "deberá pagar la suma trimestral de $3.794.715.556 a partir de 2015 en las mismas fechas en que so autoliquida la contraprestación periódica, provista en el artículo 36 de la Ley 1341 de 2009. aplicando como parámetro de indexación los Títulos de Tesorería TES a largo plazo.",
+     "pagina": 4,
+     "ubicacion": "art. 1, parágrafo 1, literal a"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Trimestral a partir de 2015",
+     "cita": "deberá pagar la suma trimestral de $3.794.715.556 a partir de 2015",
+     "pagina": 4,
+     "ubicacion": "art. 1, parágrafo 1, literal a"
+    },
+    "valor_obligacion_cop": {
+     "valor": "3794715556",
+     "cita": "$3.794.715.556",
+     "pagina": 4,
+     "ubicacion": "art. 1, parágrafo 1, literal a"
+    }
+   }
+  ],
+  "observaciones": "Modifica las condiciones de pago de la renovación de Comcel (CLARO) otorgada por Res. 598/2014. El saldo de $136.609.760.000 puede pagarse mediante ODH o dinero; si no se aprueban proyectos, se pagan cuotas trimestrales de $3.794.715.556. Amplía a un año el plazo para definir criterios de ODH.",
+  "dudas": [
+   "El Art. 1 de la resolución dice 'Modificar el articulo S', lo cual parece ser un error tipográfico para referirse al Artículo 5."
+  ]
+ }
+}

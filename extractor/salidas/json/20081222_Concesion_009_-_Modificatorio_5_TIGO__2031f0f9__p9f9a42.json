@@ -1,0 +1,250 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20081222 Concesion 009 - Modificatorio 5 TIGO.pdf",
+ "nombre_archivo": "20081222 Concesion 009 - Modificatorio 5 TIGO.pdf",
+ "md5": "2031f0f94af15f83dc9e14de511e639b",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:18:50",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 42.8,
+  "tokens_entrada": 14830,
+  "tokens_salida": 2488,
+  "tokens_razonamiento": 3460,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN NÚMERO 5 AL CONTRATO DE CONCESIÓN N° 0009 SUSCRITO EL 3 DE FEBRERO DE 2003 ENTRE LA NACIÓN - MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL SA ESP",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0009",
+   "cita": "MODIFICACIÓN NÚMERO 5 AL CONTRATO DE CONCESIÓN N° 0009",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2008-12-22",
+   "cita": "22 DIC. 2008",
+   "pagina": 5,
+   "ubicacion": "pie de firma"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN NÚMERO 5 AL CONTRATO DE CONCESIÓN N° 0009 SUSCRITO EL 3 DE FEBRERO DE 2003 ENTRE LA NACIÓN - MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL SA ESP",
+   "cita": "MODIFICACIÓN NÚMERO 5 AL CONTRATO DE CONCESIÓN N° 0009 SUSCRITO EL 3 DE FEBRERO DE 2003 ENTRE LA NACIÓN - MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL SA ESP",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Hemos decidido celebrar la presente modificación N° 5 al Contrato Estatal de Concesión No 0009",
+   "pagina": 1,
+   "ubicacion": "párrafo previo a consideraciones"
+  },
+  "aspecto_afectado": {
+   "valor": "Garantías",
+   "cita": "involucrar a la sociedad MILLICOM SPAIN, SL Sociedad Unipersonal, en el cumplimiento incondicional y solidario de todas y cada una de las obligaciones que al Concesionario se le imponen en el Contrato.",
+   "pagina": 3,
+   "ubicacion": "considerando (r)"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL SA ESP",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL SA ESP",
+     "cita": "COLOMBIA MÓVIL SA ESP",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "0009/2003",
+     "cita": "Contrato Estatal de Concesión No 0009",
+     "pagina": 1,
+     "ubicacion": "consideraciones"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "0009",
+    "anio": "2003",
+    "relacion": "permiso original",
+    "cita": "Contratos Estatales de Concesión N° 0007, 0008 y 0009 del 3 de febrero de 2003",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "0007",
+    "anio": "2003",
+    "relacion": "citado",
+    "cita": "Contratos Estatales de Concesión N° 0007, 0008 y 0009 del 3 de febrero de 2003",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "0008",
+    "anio": "2003",
+    "relacion": "citado",
+    "cita": "Contratos Estatales de Concesión N° 0007, 0008 y 0009 del 3 de febrero de 2003",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "857",
+    "anio": "2002",
+    "relacion": "citado",
+    "cita": "Resolución N° 857 del 3 de julio de 2002, procedió a abrir la Licitación Pública N° 002 de 2002",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "034",
+    "anio": "2003",
+    "relacion": "citado",
+    "cita": "Resolución N° 034 del 20 de enero de 2003, el Ministerio adjudicó la Licitación N° 002 de 2002",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "asumen con el Concesionario de manera incondicional y solidaria el cumplimiento de todas y cada una de las obligaciones que al Concesionario se le imponen en este Contrato.",
+     "pagina": 4,
+     "ubicacion": "cláusula trigésima cuarta"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "asumen con el Concesionario de manera incondicional y solidaria el cumplimiento de todas y cada una de las obligaciones",
+     "pagina": 4,
+     "ubicacion": "cláusula trigésima cuarta"
+    },
+    "descripcion_obligacion": {
+     "valor": "Asunción de responsabilidad solidaria de MILLICOM SPAIN, SL Sociedad Unipersonal para el cumplimiento de las obligaciones del Contrato 0009 de 2003.",
+     "cita": "asumen con el Concesionario de manera incondicional y solidaria el cumplimiento de todas y cada una de las obligaciones que al Concesionario se le imponen en este Contrato.",
+     "pagina": 4,
+     "ubicacion": "cláusula trigésima cuarta"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "asumen con el Concesionario de manera incondicional y solidaria el cumplimiento de todas y cada una de las obligaciones que al Concesionario se le imponen en este Contrato.",
+     "pagina": 4,
+     "ubicacion": "cláusula trigésima cuarta"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "cláusula TRIGÉSIMA CUARTA del Contrato",
+     "pagina": 3,
+     "ubicacion": "cláusula primera"
+    },
+    "plazo_segun_acto": {
+     "valor": "mientras dure la solidaridad",
+     "cita": "Las personas referidas no podrán, mientras dure la solidaridad, transferir sus acciones en el Concesionario sin haber obtenido el consentimiento previo y escrito del Ministerio.",
+     "pagina": 4,
+     "ubicacion": "cláusula trigésima cuarta"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica la cláusula de solidaridad del contrato de concesión 0009 de 2003. Incluye a MILLICOM SPAIN, SL Sociedad Unipersonal como responsable solidario junto con EPM y ETB. No hay cambios en frecuencias ni en la vigencia del permiso.",
+  "dudas": [
+   "No se menciona el NIT de Colombia Móvil SA ESP.",
+   "No se identifica un número de expediente administrativo con el formato 910xxxxxx.",
+   "El acto no establece una fecha de efectos específica, por lo que se asume la fecha de firma ante la falta de una cláusula de vigencia posterior."
+  ]
+ }
+}

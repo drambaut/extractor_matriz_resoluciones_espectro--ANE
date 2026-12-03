@@ -1,0 +1,269 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_3511_2017_3943253.pdf",
+ "nombre_archivo": "Res_3511_2017_3943253.pdf",
+ "md5": "dbe81c071029c5518d8cc1a14aa8f763",
+ "paginas": 12,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:20:09",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 34.7,
+  "tokens_entrada": 19947,
+  "tokens_salida": 2865,
+  "tokens_razonamiento": 4839,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0003511 DE 2017",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0003511",
+   "cita": "RESOLUCIÓN NÚMERO 0003511 DE 2017",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2017-12-29",
+   "cita": "12.9.DIC 2017",
+   "pagina": 7,
+   "ubicacion": "firmas"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se definen nuevas localidades para que COLOMBIA TELECOMUNICACIONES S.A. E.S.P., con NIT. 830.122.566-1, cumpla con la instalación y operación de infraestructura, para la expansión de cobertura de la red móvil como pago parcial por el derecho al uso del espectro radioeléctrico, para la operación del servicio de radiocomunicaciones, bajo el expediente con código 12300; en el marco de las Resoluciones 1157 y 2105 de 2011.",
+   "cita": "Por la cual se definen nuevas localidades para que COLOMBIA TELECOMUNICACIONES S.A. E.S.P., con NIT. 830.122.566-1, cumpla con la instalación y operación de infraestructura, para la expansión de cobertura de la red móvil como pago parcial por el derecho al uso del espectro radioeléctrico, para la operación del servicio de radiocomunicaciones, bajo el expediente con código 12300; en el marco de las Resoluciones 1157 y 2105 de 2011.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Se definen nuevas localidades para que COLOMBIA TELECOMUNICACIONES S.A. E.S.P., con NIT. 830.122.566-1, cumpla con su instalación y operación de infraestructura, para la expansión de cobertura de la red móvil bajo los plazos y términos que aquí se establecen",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "expansión de cobertura de la red móvil como pago parcial por el derecho al uso del espectro radioeléctrico",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": "2017-12-29",
+   "cita": "ARTÍCULO SEXTO: La presente resolución rige a partir de su expedición.",
+   "pagina": 7,
+   "ubicacion": "art. 6"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "bajo el expediente con código 12300",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "2105/2011",
+     "cita": "Resolución 2105 del 15 de septiembre de 2011",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Mediante Resolución 1157 del 15 de junio de 2011, el Ministerio de Tecnologías de la Información y las Comunicaciones - MINTIC- estableció las condiciones",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "mediante Resolución 2105, el Ministerio de Tecnologías de la información y las Comunicaciones - MINTIC-, otorgó permiso para el acceso, uso y explotación de quince (15) MHz de espectro radioeléctrico",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "896",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "mediante Resolución 896 se reemplazaron por el Ministerio veinte (20) localidades",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2374",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "mediante Resolución 2374 se modificó la Resolución 896 de 2012",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "3525",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "Resolución 3525 de 2015, reconociendo parcialmente el cumplimiento a 30 de noviembre de 2015",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "2921",
+    "anio": "2016",
+    "relacion": "citado",
+    "cita": "Resolución 2921 de 2016, reconociendo parcialmente el cumplimiento de obligaciones de hacer",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "3352",
+    "anio": "2017",
+    "relacion": "citado",
+    "cita": "Resolución 3352 de 2017, reconociendo parcialmente a COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+    "pagina": 5
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "instalación y operación de infraestructura, para la expansión de cobertura de la red móvil",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Se definen nuevas localidades para que COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Instalación y operación de infraestructura para la expansión de cobertura de la red móvil en 20 nuevas localidades definidas en la tabla del Artículo Primero.",
+     "cita": "Se definen nuevas localidades para que COLOMBIA TELECOMUNICACIONES S.A. E.S.P., con NIT. 830.122.566-1, cumpla con su instalación y operación de infraestructura, para la expansión de cobertura de la red móvil bajo los plazos y términos que aquí se establecen",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "20",
+     "cita": "Se definen nuevas localidades para que COLOMBIA TELECOMUNICACIONES S.A. E.S.P., con NIT. 830.122.566-1, cumpla con su instalación y operación de infraestructura",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Se definen nuevas localidades",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses contados a partir de la firmeza de la presente resolución",
+     "cita": "El plazo para la instalación y operación de infraestructura de las localidades que trata el presente articulo se contaran a partir de la firmeza de la presente resolución.",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 0003511 de 2017 define 20 nuevas localidades para que Colombia Telecomunicaciones S.A. E.S.P. cumpla con la instalación y operación de infraestructura para la expansión de cobertura móvil como pago parcial por el uso del espectro del expediente 12300 (otorgado mediante Resolución 2105 de 2011). Cada localidad tiene un plazo de ejecución de 12 meses contados a partir de la firmeza del acto. No modifica frecuencias ni el plazo del permiso.",
+  "dudas": [
+   "El acto administrativo no especifica el valor en COP individual ni el total asignado a las 20 nuevas localidades."
+  ]
+ }
+}

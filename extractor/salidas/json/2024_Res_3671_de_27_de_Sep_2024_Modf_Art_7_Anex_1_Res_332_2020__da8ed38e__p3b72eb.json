@@ -1,0 +1,428 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 332/2024 Res 3671 de 27 de Sep 2024 Modf Art 7 Anex 1 Res 332 2020.pdf",
+ "nombre_archivo": "2024 Res 3671 de 27 de Sep 2024 Modf Art 7 Anex 1 Res 332 2020.pdf",
+ "md5": "da8ed38e49d12555b33892afab2188e8",
+ "paginas": 114,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:27:10",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 46.4,
+  "tokens_entrada": 110733,
+  "tokens_salida": 3582,
+  "tokens_razonamiento": 6906,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.855,
+  "completas": [
+   1,
+   2,
+   12,
+   45,
+   83,
+   84,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112,
+   113
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   85
+  ],
+  "omitidas": [
+   114
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 03671 DEL 27 DE SEPTIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "03671",
+   "cita": "RESOLUCIÓN NÚMERO 03671 DEL 27 DE SEPTIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-09-27",
+   "cita": "RESOLUCIÓN NÚMERO 03671 DEL 27 DE SEPTIEMBRE DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el artículo 7 y el Anexo I de la Resolución 332 del 20 de febrero de 2020, se viabiliza el acogimiento al régimen de garantías establecido en la Resolución MinTIC 4121 de 2023, que modificó la Resolución MinTIC 917 de 2015, a COLOMBIA MÓVIL S.A. E.S.P., se señalan los plazos y condiciones en que debe constituir y presentar las garantías en el marco del permiso para uso del espectro radioeléctrico otorgado mediante la Resolución 332 de 2020",
+   "cita": "Por la cual se modifica el artículo 7 y el Anexo I de la Resolución 332 del 20 de febrero de 2020, se viabiliza el acogimiento al régimen de garantías establecido en la Resolución MinTIC 4121 de 2023, que modificó la Resolución MinTIC 917 de 2015, a COLOMBIA MÓVIL S.A. E.S.P., se señalan los plazos y condiciones en que debe constituir y presentar las garantías en el marco del permiso para uso del espectro radioeléctrico otorgado mediante la Resolución 332 de 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTÍCULO 1. Modificación. Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020",
+   "pagina": 87,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+   "pagina": 87,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "Artículo 8. Vigencia. La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 112,
+   "ubicacion": "art. 8"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000001",
+     "cita": "Expediente: 99000001",
+     "pagina": 112,
+     "ubicacion": "p. 112"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P. (en adelante COLOMBIA MÓVIL), identificada con NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "acto_relacionado": {
+     "valor": "332/2020",
+     "cita": "otorgado mediante la Resolución 332 de 2020",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "por el término de veinte (20) años",
+     "cita": "por el término de veinte (20) años.",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "rango de frecuencias 703 MHz a 713 MHz pareado con 758 MHz a 768 MHz",
+       "pagina": 104,
+       "ubicacion": "art. 3, num. 7.1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "703 MHz a 713 MHz pareado con 758 MHz a 768 MHz",
+       "pagina": 104,
+       "ubicacion": "art. 3, num. 7.1"
+      },
+      "inferior_1_mhz": {
+       "valor": "703",
+       "cita": "703 MHz a 713 MHz",
+       "pagina": 104,
+       "ubicacion": "art. 3, num. 7.1"
+      },
+      "superior_1_mhz": {
+       "valor": "713",
+       "cita": "703 MHz a 713 MHz",
+       "pagina": 104,
+       "ubicacion": "art. 3, num. 7.1"
+      },
+      "inferior_2_mhz": {
+       "valor": "758",
+       "cita": "758 MHz a 768 MHz",
+       "pagina": 104,
+       "ubicacion": "art. 3, num. 7.1"
+      },
+      "superior_2_mhz": {
+       "valor": "768",
+       "cita": "758 MHz a 768 MHz",
+       "pagina": 104,
+       "ubicacion": "art. 3, num. 7.1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "bloque de veinte (20) MHz",
+       "pagina": 104,
+       "ubicacion": "art. 3, num. 7.1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "332",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020",
+    "pagina": 87
+   },
+   {
+    "numero_acto": "4121",
+    "anio": "2023",
+    "relacion": "citado",
+    "cita": "Viabilizar el acogimiento al régimen de garantías establecido en la Resolución 4121 de 2023",
+    "pagina": 103
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 87,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 87,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reemplazo de 43 localidades del Anexo I de la Resolución 332 de 2020 por 43 nuevas localidades del listado remanente.",
+     "cita": "Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 87,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "43",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 87,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 87,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses desde la firmeza de esta Resolución",
+     "cita": "12 meses desde la firmeza de esta Resolución",
+     "pagina": 87,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "87-103"
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P. se obliga a presentar para análisis y aprobación del MinTIC, dentro de los veinte (20) días calendario siguientes a la firmeza de la presente Resolución, una garantía de cumplimiento",
+     "pagina": 103,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "garantía de cumplimiento conforme a las siguientes condiciones",
+     "pagina": 103,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Presentación y constitución de la garantía de cumplimiento por tramos conforme al régimen de la Resolución MinTIC 4121 de 2023 para amparar el permiso otorgado en la Resolución 332 de 2020.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P. se obliga a presentar para análisis y aprobación del MinTIC, dentro de los veinte (20) días calendario siguientes a la firmeza de la presente Resolución, una garantía de cumplimiento",
+     "pagina": 103,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "una garantía de cumplimiento",
+     "pagina": 103,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "una garantía de cumplimiento",
+     "pagina": 103,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "veinte (20) días calendario siguientes a la firmeza de la presente Resolución",
+     "cita": "dentro de los veinte (20) días calendario siguientes a la firmeza de la presente Resolución",
+     "pagina": 103,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 03671 de 2024 modifica el Anexo I de la Resolución 332 de 2020, autorizando el reemplazo de 43 localidades de ampliación de cobertura por 43 nuevas localidades con un plazo de ejecución de 12 meses a partir de la firmeza del acto. Asimismo, viabiliza el acogimiento de Colombia Móvil S.A. E.S.P. al nuevo régimen de garantías por tramos de 4 años establecido en la Resolución MinTIC 4121 de 2023, modificando para ello el artículo 7 de la Resolución 332 de 2020.",
+  "dudas": []
+ }
+}

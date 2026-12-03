@@ -1,0 +1,266 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/PARTNERS/Actuaciones/Resolución número 02412 de 2024.pdf",
+ "nombre_archivo": "Resolución número 02412 de 2024.pdf",
+ "md5": "50b413a22b9db29b18f6590ed827948e",
+ "paginas": 16,
+ "escaneado": false,
+ "procesado": "2026-11-19T11:15:03",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 335.8,
+  "tokens_entrada": 24516,
+  "tokens_salida": 2656,
+  "tokens_razonamiento": 1505,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02412 DEL 3 DE JULIO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "02412",
+   "cita": "RESOLUCIÓN NÚMERO 02412",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-07-03",
+   "cita": "3 DE JULIO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se da por terminada una actuación administrativa en contra de “PARTNERS TELECOM COLOMBIA S.A.S.”",
+   "cita": "“Por la cual se da por terminada una actuación administrativa en contra de “PARTNERS TELECOM COLOMBIA S.A.S.”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Dar por terminada la actuación identificada con BDI 4838 de 2023, iniciada mediante las solicitudes de explicaciones con radicado 222064969 de 30 de junio de 2022 y 222118836 de 17 de noviembre de 2022, en contra de PARTNERS TELECOM COLOMBIA S.A.S.",
+   "pagina": 13,
+   "ubicacion": "art. 2"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "acreditó el cumplimiento de la obligación de ampliación de cobertura prevista en la Resolución 3078 de 2019 y en la Resolución 330 de 2020",
+   "pagina": 13,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "la presente Resolución rige a partir de su firmeza",
+   "pagina": 14,
+   "ubicacion": "art. 8"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000003",
+     "cita": "número de expediente 99000003",
+     "pagina": 1,
+     "ubicacion": "Considerando Primero"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "NIT 901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "Considerando Primero"
+    },
+    "acto_relacionado": {
+     "valor": "0330/2020",
+     "cita": "Mediante Resolución 330 de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones (en adelante MinTIC o este Ministerio) otorgó a PARTNERS TELECOM COLOMBIA S.A.S. (en adelante PARTNERS o PTC) con NIT 901.354.361-1",
+     "pagina": 1,
+     "ubicacion": "Considerando Primero"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "permiso para el uso del espectro radioeléctrico por el término de veinte (20) años",
+     "pagina": 1,
+     "ubicacion": "Considerando Primero"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "0330",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Mediante Resolución 330 de 2020... otorgó a PARTNERS TELECOM COLOMBIA S.A.S. ... permiso para el uso del espectro radioeléctrico",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "01947",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "Dar por cumplida la medida conminatoria impuesta en el artículo 5° de la Resolución 01947 del 31 de mayo de 2024",
+    "pagina": 13
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "de conformidad con lo previsto en las resoluciones MinTIC 3078 de 2019",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "cumplimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "acreditó el cumplimiento de la obligación de ampliación de cobertura",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "San Pedro de Guajaray, municipio de Medina, Cundinamarca",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Acreditación de cumplimiento de ampliación de cobertura en la localidad Código 3351 - San Pedro de Guajaray.",
+     "cita": "Código de Localidad 3351. San Pedro de Guajaray, municipio de Medina, Cundinamarca.",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "en las siguientes dos localidades",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "cumplimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "acreditó el cumplimiento de la obligación de ampliación de cobertura",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Malambo, municipio de Guaduas, Cundinamarca",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Acreditación de cumplimiento de ampliación de cobertura en la localidad Código 3536 - Malambo.",
+     "cita": "Código de Localidad 3536. Malambo, municipio de Guaduas, Cundinamarca.",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "en las siguientes dos localidades",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 02412 de 2024 da por cumplida la medida conminatoria de la Res. 01947 de 2024. Reconoce que WOM acreditó el cumplimiento de cobertura en 2 localidades (San Pedro de Guajaray y Malambo) mediante informes técnicos del 2024. Archiva la investigación administrativa BDI 4838 de 2023 sin modificar el permiso original de 2020.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,298 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/04_CES_2025/Resolución MinTIC 02412 del 2025.pdf",
+ "nombre_archivo": "Resolución MinTIC 02412 del 2025.pdf",
+ "md5": "410f67f956a0f8c7cb1df841b13b400d",
+ "paginas": 17,
+ "escaneado": false,
+ "procesado": "2026-10-20T08:57:32",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 112.4,
+  "tokens_entrada": 25575,
+  "tokens_salida": 3297,
+  "tokens_razonamiento": 13047,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02412  DEL 17 de JUNIO DEL 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "02412",
+   "cita": "RESOLUCIÓN NÚMERO 02412  DEL 17 de JUNIO DEL 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2025-06-17",
+   "cita": "RESOLUCIÓN NÚMERO 02412  DEL 17 de JUNIO DEL 2025",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve la solicitud de autorización de cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP mediante Resolución MinTIC 549 del 2 de febrero de 2023 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+   "cita": "“Por la cual se resuelve la solicitud de autorización de cesión del permiso de uso del espectro radioeléctrico otorgado a COLOMBIA MÓVIL S.A. ESP mediante Resolución MinTIC 549 del 2 de febrero de 2023 a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES”",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Cede",
+   "cita": "AUTORIZAR la CESIÓN del permiso para el acceso, uso y explotación de un bloque de 40 MHz de espectro radioeléctrico",
+   "pagina": 13,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Titular",
+   "cita": "AUTORIZAR la CESIÓN del permiso para el acceso, uso y explotación de un bloque de 40 MHz de espectro radioeléctrico para la operación de servicios de radiocomunicaciones móviles terrestres en el territorio nacional (...) a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+   "pagina": 13,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "desde la firmeza del presente acto administrativo y hasta el 2 de febrero de 2043",
+   "pagina": 13,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28764 del 29/04/2025",
+   "cita": "Cuadro de Características Técnicas de la Red – CCTR No. 28764 del 29 de abril de 2025",
+   "pagina": 13,
+   "ubicacion": "art. 1, parágrafo"
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12410",
+     "cita": "expediente con código 12410",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "UT TIGO-MOVISTAR",
+     "cita": "a favor de la UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+     "cita": "UNIÓN TEMPORAL COLOMBIA MÓVIL – COLOMBIA TELECOMUNICACIONES",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "901.844.241-9",
+     "cita": "identificada con NIT 901.844.241-9",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "549/2023",
+     "cita": "Resolución MinTIC 549 del 2 de febrero de 2023",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "desde la firmeza del presente acto administrativo y hasta el 2 de febrero de 2043",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2043-02-02",
+     "cita": "hasta el 2 de febrero de 2043",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "hasta el 2 de febrero de 2043",
+     "cita": "desde la firmeza del presente acto administrativo y hasta el 2 de febrero de 2043",
+     "pagina": 13,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "un bloque de 40 MHz de espectro radioeléctrico en la banda de 1900 MHz",
+       "pagina": 11,
+       "ubicacion": "numeral 2.1.12"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "rango de frecuencias de 1890 MHz a 1895 MHz, de 1970 MHz a 1975 MHz",
+       "pagina": 13,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1890",
+       "cita": "1890 MHz a 1895 MHz",
+       "pagina": 13,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1895",
+       "cita": "1890 MHz a 1895 MHz",
+       "pagina": 13,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1970",
+       "cita": "de 1970 MHz a 1975 MHz",
+       "pagina": 13,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1975",
+       "cita": "de 1970 MHz a 1975 MHz",
+       "pagina": 13,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "un bloque de 40 MHz de espectro radioeléctrico en la banda de 1900 MHz",
+       "pagina": 11,
+       "ubicacion": "numeral 2.1.12"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "de 1895 a 1910 MHz y de 1975 MHz a 1990 MHz",
+       "pagina": 13,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1895",
+       "cita": "de 1895 a 1910 MHz",
+       "pagina": 13,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1910",
+       "cita": "de 1895 a 1910 MHz",
+       "pagina": 13,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1975",
+       "cita": "de 1975 MHz a 1990 MHz",
+       "pagina": 13,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1990",
+       "cita": "de 1975 MHz a 1990 MHz",
+       "pagina": 13,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "549",
+    "anio": "2023",
+    "relacion": "cede permiso otorgado por",
+    "cita": "Resolución MinTIC 549 del 2 de febrero de 2023",
+    "pagina": 13
+   },
+   {
+    "numero_acto": "2701",
+    "anio": "2023",
+    "relacion": "modifica",
+    "cita": "modificada por las Resoluciones MinTIC 2701 de 2023",
+    "pagina": 13
+   },
+   {
+    "numero_acto": "3182",
+    "anio": "2023",
+    "relacion": "modifica",
+    "cita": "3182 de 2023",
+    "pagina": 13
+   },
+   {
+    "numero_acto": "3758",
+    "anio": "2023",
+    "relacion": "modifica",
+    "cita": "3758 de 2023",
+    "pagina": 13
+   },
+   {
+    "numero_acto": "3966",
+    "anio": "2023",
+    "relacion": "modifica",
+    "cita": "3966 de 2023",
+    "pagina": 13
+   },
+   {
+    "numero_acto": "4224",
+    "anio": "2023",
+    "relacion": "modifica",
+    "cita": "4224 de 2023",
+    "pagina": 13
+   },
+   {
+    "numero_acto": "1718",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "1718 de 2024",
+    "pagina": 13
+   },
+   {
+    "numero_acto": "4910",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "y 4910 de 2024",
+    "pagina": 13
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Autoriza la cesión del permiso de uso de espectro radioeléctrico en la banda de 1900 MHz (40 MHz) del expediente 12410, otorgado a Colombia Móvil S.A. ESP mediante la Resolución 549 de 2023, a favor de la Unión Temporal Colombia Móvil – Colombia Telecomunicaciones. La cesión rige desde la firmeza del acto hasta el 2 de febrero de 2043. El cesionario asume los diecisiete pagos pecuniarios pendientes a partir de 2026 y las obligaciones vigentes del permiso; la firmeza queda pendiente de acreditación.",
+  "dudas": []
+ }
+}

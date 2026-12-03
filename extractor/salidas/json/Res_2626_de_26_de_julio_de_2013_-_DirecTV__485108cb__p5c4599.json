@@ -1,0 +1,457 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/DIRECTV/Res 2626 de 26 de julio de 2013 - DirecTV.pdf",
+ "nombre_archivo": "Res 2626 de 26 de julio de 2013 - DirecTV.pdf",
+ "md5": "485108cb2c5e635fd2f155ae485f8cb5",
+ "paginas": 18,
+ "escaneado": true,
+ "procesado": "2026-11-23T15:10:55",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 36.4,
+  "tokens_entrada": 25617,
+  "tokens_salida": 4914,
+  "tokens_razonamiento": 4520,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002626 DE 2 6 JUL 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002626",
+   "cita": "002626",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-07-26",
+   "cita": "2 6 JUL 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga un permiso para el uso de unas bandas de Canfrecuencia del espectro radioeléctrico al interior de la banda de 2.500 MHz a 2.690 MHz para la operación y prestación de servicios móviles terrestres a DirecTV Colombia LTDA \"",
+   "cita": "Por medio de la cual se otorga un permiso para el uso de unas bandas de Canfrecuencia del espectro radioeléctrico al interior de la banda de 2.500 MHz a 2.690 MHz para la operación y prestación de servicios móviles terrestres a DirecTV Colombia LTDA \"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTÍCULO PRIMERO.- Otorgar a DirecTV Colombia LTDA, con NIT 805.006.014-0, permiso para el acceso, uso y explotación de 70 MHz de espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "ARTÍCULO PRIMERO.- Otorgar a DirecTV Colombia LTDA, con NIT 805.006.014-0, permiso para el acceso, uso y explotación de 70 MHz de espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2013-07-26",
+   "cita": "ARTÍCULO DÉCIMO SEXTO.- La presente resolución rige a partir de su expedición.",
+   "pagina": 17,
+   "ubicacion": "art. 16"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "149421654000",
+   "cita": "El valor del espectro radioeléctrico asignado mediante la presente Resolución a DirecTV Colombia LTDA es de CIENTO CUATROCIENTOS VEINTIÚN MILLONES CUARENTA Y NUEVE MIL SEISCIENTOS CINCUENTA Y CUATRO MIL PESOS M/CTE ($149.421.654.000).",
+   "pagina": 3,
+   "ubicacion": "art. 5"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "149421654000",
+   "cita": "El valor del espectro radioeléctrico asignado mediante la presente Resolución a DirecTV Colombia LTDA es de CIENTO CUATROCIENTOS VEINTIÚN MILLONES CUARENTA Y NUEVE MIL SEISCIENTOS CINCUENTA Y CUATRO MIL PESOS M/CTE ($149.421.654.000).",
+   "pagina": 3,
+   "ubicacion": "art. 5"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12322",
+     "cita": "Expediente: 12322",
+     "pagina": 17,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "DIRECTV",
+     "cita": "DirecTV Colombia LTDA",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "DirecTV Colombia LTDA",
+     "cita": "DirecTV Colombia LTDA",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "805.006.014-0",
+     "cita": "805.006.014-0",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "449/2013",
+     "cita": "Resolución 449 de 2013",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años, contados desde el momento en que se efectúe el pago de la contraprestación económica por el derecho al uso del espectro asignado y se apruebe la garantía de cumplimiento.",
+     "cita": "diez (10) años, contados desde el momento en que se efectúe el pago de la contraprestación económica por el derecho al uso del espectro asignado y se apruebe la garantía de cumplimiento.",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "2.560 MHz a 2.615 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "TDD",
+       "cita": "tecnología de acceso TDD",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "2560",
+       "cita": "2.560 MHz a 2.615 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "2615",
+       "cita": "2.560 MHz a 2.615 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": "55",
+       "cita": "55MHz contiguos comprendidos entre los segmentos de 2.560 MHz a 2.615 MHz",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "2.675 MHz a 2.690 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "TDD",
+       "cita": "tecnología de acceso TDD",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "2675",
+       "cita": "2.675 MHz a 2.690 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "2690",
+       "cita": "2.675 MHz a 2.690 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": "15",
+       "cita": "70 MHz de espectro radioeléctrico",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "Resolución 449 del 11 de marzo de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "818",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "modificada por las resoluciones 818, 987, 1013 y 1212 de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "987",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "modificada por las resoluciones 818, 987, 1013 y 1212 de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1013",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "modificada por las resoluciones 818, 987, 1013 y 1212 de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1212",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "modificada por las resoluciones 818, 987, 1013 y 1212 de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1103",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Resolución 1103 del 9 de mayo de 2013",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "ARTÍCULO DÉCIMO.- OBLIGACIÓN DE DESPLIEGUE DE RED.- DirecTV Colombia LTDA deberá demostrar que tiene red de acceso instalada con tecnologías que cumplan con las condiciones de servicio exigidas y poner en operación el servicio en todas las cabeceras municipales asignadas en este artículo",
+     "pagina": 7,
+     "ubicacion": "art. 10"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Las cabeceras municipales en que DirecTV Colombia LTDA deberá cumplir con la condición de despliegue de red serán las siguientes",
+     "pagina": 8,
+     "ubicacion": "art. 10 lit. a"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue de red de acceso en 57 cabeceras municipales especificadas en el listado del artículo 10, con demostración de mínimo 20% el primer año, 40% el segundo, 60% el tercero y 80% el cuarto año.",
+     "cita": "En estos sitios DirecTV Colombia Ltda. deberá demostrar que tiene red de acceso nstalada con tecnologías que cumplan con las condiciones de servicio exigidas el este artículo y poner en operación el servicio antes del quinto año",
+     "pagina": 8,
+     "ubicacion": "art. 10 lit. a"
+    },
+    "cantidad_comprometida": {
+     "valor": "57",
+     "cita": "57",
+     "pagina": 8,
+     "ubicacion": "art. 10 lit. a"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "cabeceras municipales",
+     "pagina": 8,
+     "ubicacion": "art. 10 lit. a"
+    },
+    "plazo_segun_acto": {
+     "valor": "antes del quinto (5) año, contado a partir de la ejecutoria de la presente Resolución",
+     "cita": "antes del quinto (5) año, contado a partir de la ejecutoria de la presente Resolución",
+     "pagina": 7,
+     "ubicacion": "art. 10"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ARTÍCULO UNDÉCIMO.- OBLIGACIÓN PENETRACIÓN DE INTERNET INALÁMBRICO",
+     "pagina": 9,
+     "ubicacion": "art. 11"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "DirecTV Colombia LTDA deberá garantizar un mínimo de cincuenta mil (50.000) nuevos usuarios del plan estructurado en cumplimiento de este artículo.",
+     "pagina": 11,
+     "ubicacion": "art. 11 lit. e"
+    },
+    "descripcion_obligacion": {
+     "valor": "Garantizar un mínimo de 50.000 nuevos usuarios del plan estructurado de Internet inalámbrico social para estudiantes, directivos o docentes de instituciones educativas públicas.",
+     "cita": "DirecTV Colombia LTDA deberá garantizar un mínimo de cincuenta mil (50.000) nuevos usuarios del plan estructurado en cumplimiento de este artículo.",
+     "pagina": 11,
+     "ubicacion": "art. 11 lit. e"
+    },
+    "cantidad_comprometida": {
+     "valor": "50000",
+     "cita": "cincuenta mil (50.000)",
+     "pagina": 11,
+     "ubicacion": "art. 11 lit. e"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios",
+     "pagina": 11,
+     "ubicacion": "art. 11 lit. e"
+    },
+    "plazo_segun_acto": {
+     "valor": "a más tardar el 31 de julio de 2014",
+     "cita": "a más tardar el 31 de julio de 2014",
+     "pagina": 11,
+     "ubicacion": "art. 11 lit. e"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "ARTÍCULO DUODÉCIMO.- CONDICIONES DE MIGRACIÓN",
+     "pagina": 12,
+     "ubicacion": "art. 12"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "redes de la ARMADA NACIONAL DE COLOMBIA",
+     "pagina": 12,
+     "ubicacion": "art. 12 lit. a"
+    },
+    "descripcion_obligacion": {
+     "valor": "Asumir en forma conjunta y solidaria el 37.45% del costo de migración de las redes de la Armada Nacional y el 19.39% del costo de migración de las redes del Comando General de las Fuerzas Militares.",
+     "cita": "DirecTV Colombia LTDA asuma el 37,45% del costo de la migración y Comunicación Celular S.A. Comcel S.A. el restante 62,55%.",
+     "pagina": 12,
+     "ubicacion": "art. 12 lit. a"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución de otorgamiento de permiso de espectro radioeléctrico en la banda de 2500 MHz (70 MHz en bloques de 55 MHz y 15 MHz TDD) a DirecTV Colombia LTDA tras la subasta regulada por la Resolución 449 de 2013. El valor total ofertado por el espectro es de COP 149.421.654.000, con un primer pago de COP 135.360.893.043 debido a descuentos por ocupación de espectro. El permiso tiene una duración de 10 años contados a partir del pago de la contraprestación y la aprobación de la garantía.",
+  "dudas": [
+   "La fecha de ejecutoria del acto y las fechas exactas de inicio y fin del permiso no figuran en el documento pues dependen del pago efectivo y la aprobación de la garantía."
+  ]
+ }
+}

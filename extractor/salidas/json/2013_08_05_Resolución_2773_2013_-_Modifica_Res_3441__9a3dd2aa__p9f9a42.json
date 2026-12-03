@@ -1,0 +1,296 @@
+{
+ "archivo": "../Datos/04_2010_2011_Otros/01_ASIGDIR_2011/TIGO/2013 08 05 Resolución 2773 2013 - Modifica Res 3441.pdf",
+ "nombre_archivo": "2013 08 05 Resolución 2773 2013 - Modifica Res 3441.pdf",
+ "md5": "9a3dd2aa52e5548fd5ed143f512aeb8b",
+ "paginas": 2,
+ "escaneado": true,
+ "procesado": "2026-11-24T10:47:55",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 112.9,
+  "tokens_entrada": 12382,
+  "tokens_salida": 2699,
+  "tokens_razonamiento": 2597,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02773",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002773",
+   "cita": "RESOLUCIÓN NÚMERO 02773",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-08-05",
+   "cita": "5 AGO 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se modifica la Resolución 3441 del 21 de diciembre de 2012.",
+   "cita": "Por medio de la cual se modifica la Resolución 3441 del 21 de diciembre de 2012.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el artículo primero de la Resolución 3441 de 2012",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "remplazando algunas de las localidades allí establecidas",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2013-08-05",
+   "cita": "La presente Resolución rige a partir de la fecha de su expedición.",
+   "pagina": 2,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12301",
+     "cita": "Expediente: 12301",
+     "pagina": 2,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP.",
+     "cita": "COLOMBIA MÓVIL S.A. ESP.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "3441/2012",
+     "cita": "Resolución 3441 de 2012",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "banda de 1.850 a 1.990 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Segmento AA de 1.850 MHz a 1.852,5 MHz y de 1.930 MHz a 1.932,5 MHz.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1850",
+       "cita": "1.850 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1852.5",
+       "cita": "1.852,5 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1930",
+       "cita": "1.930 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1932.5",
+       "cita": "1.932,5 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "5 MHz de espectro radioeléctrico",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "con área de servicios nacional",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "territorios_incluidos": {
+       "valor": "Colombia",
+       "cita": "con área de servicios nacional",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3441",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "Por medio de la cual se modifica la Resolución 3441 del 21 de diciembre de 2012.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2106",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "el Ministerio de Tecnologias de la Información y las Comunicaciones expidió la Resolución 2106, por medio de la cual se otorgó a la empresa Colombia Móvil S.A. ESP., permiso",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "mediante la Resolución 1157 del 15 de junio de 2011, el Ministerio de Tecnologias de la información y las Comunicaciones estableció las condiciones",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de hacer - localidades",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidades nuevas",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 3441/2012] Reemplazo de localidades obligatorias por Matagrande, El Placer y Güérima, todas en el municipio de Cumaribo, departamento del Vichada.",
+     "cita": "remplazando algunas de las localidades allí establecidas, asi: [...] Matagrande [...] Vichada [...] Cumaribo [...] El Placer [...] Vichada [...] Cumaribo [...] Güérima [...] Vichada [...] Cumaribo",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "3",
+     "cita": "Localidades nuevas",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidades nuevas",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses contados a partir de la ejecutoria de la presente resolución",
+     "cita": "El plazo para la ejecución de la obligación descrita en el presente articulo será de 12 meses contados a partir de la ejecutoria de la presente resolución",
+     "pagina": 2,
+     "ubicacion": "art. 1 parágrafo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica el listado de localidades de las obligaciones de hacer para el permiso de 1900 MHz de Colombia Móvil. Reemplaza 3 localidades en Casanare y Arauca que ya tenían cobertura por 3 nuevas en Cumaribo, Vichada. No altera frecuencias ni el plazo general del permiso.",
+  "dudas": [
+   "El acto cita la Resolución 3441 como del 21 de diciembre en la página 1 y del 22 de diciembre en el encabezado de la página 2.",
+   "No se registra la fecha de ejecutoria ya que el acto solo establece el plazo a partir de dicho hito."
+  ]
+ }
+}

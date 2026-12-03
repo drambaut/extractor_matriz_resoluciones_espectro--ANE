@@ -1,0 +1,652 @@
+table Medidas
+	lineageTag: 9a4b4d34-1612-5d69-8245-7d023f6b7455
+
+	measure 'Total actos' = COUNTROWS(Actos)
+		formatString: #,0
+		displayFolder: Resumen
+		lineageTag: 77b82a32-402e-56af-a00f-1704df348161
+
+	measure 'Total registros' = COUNTROWS(Ingreso)
+		formatString: #,0
+		displayFolder: Resumen
+		lineageTag: 65b9f09e-bb5b-5adc-82f6-61d6bf6c9562
+
+	measure 'Total obligaciones' = COUNTROWS(Obligaciones)
+		formatString: #,0
+		displayFolder: Resumen
+		lineageTag: d492d487-4604-5a1f-8138-7699c71fd010
+
+	measure 'Valor subastas texto' = "$" & FORMAT(DIVIDE(SUM(Subastas[valor_cop]), 1E12), "#,0.00") & " billones"
+		displayFolder: Resumen
+		lineageTag: c4fc09af-6393-5df3-be58-5b1185682c2c
+
+	measure 'Rango años subasta' = FORMAT(MIN(Subastas[anio]), "0") & " – " & FORMAT(MAX(Subastas[anio]), "0") & " · COP"
+		displayFolder: Resumen
+		lineageTag: 55af5851-afa2-55ee-a1ef-917895499bc1
+
+	measure 'Actos validados' = CALCULATE(COUNTROWS(Actos), Actos[estado_revision] = "Validado") + 0
+		formatString: #,0
+		displayFolder: Resumen
+		lineageTag: 01a7bcf2-28bd-5c96-bb69-6151552b6dfa
+
+	measure 'Actos validados texto' = FORMAT([Actos validados], "#,0") & " de " & FORMAT([Total actos], "#,0")
+		displayFolder: Resumen
+		lineageTag: 0bfc4d7e-6d77-5f52-a803-0be7503d5d6e
+
+	measure 'Actos en revisión texto' = FORMAT([Total actos] - [Actos validados], "#,0") & " en revisión u observados"
+		displayFolder: Resumen
+		lineageTag: 2cbcf8fe-bdc8-5eef-ac1f-d20a6e33d61c
+
+	measure 'Color operador' = SELECTEDVALUE(Operadores[color], "#9aa5b1")
+		displayFolder: Colores
+		lineageTag: 8bc48bc3-70f4-5ce0-94ce-899ee3177959
+
+	measure 'Subastas registradas' = DISTINCTCOUNT(Subastas[id_subasta]) + 0
+		formatString: #,0
+		displayFolder: Subastas
+		lineageTag: 51fe8f37-0c0c-5740-bbb4-44e201f16c94
+
+	measure 'Años subasta texto' = CONCATENATEX(VALUES(Subastas[anio]), FORMAT(Subastas[anio], "0"), ", ", Subastas[anio], ASC)
+		displayFolder: Subastas
+		lineageTag: e1b0fae2-4790-543b-b0eb-91c30cdd7c51
+
+	measure Adjudicaciones = COUNTROWS(Subastas)
+		formatString: #,0
+		displayFolder: Subastas
+		lineageTag: 4139489b-b527-5c57-8869-56efe92efccc
+
+	measure 'MHz adjudicados' = SUM(Subastas[mhz])
+		formatString: #,0
+		displayFolder: Subastas
+		lineageTag: 6b01e6a4-af20-5e5b-9ecf-e5bea90fc970
+
+	measure 'MHz adjudicados texto' = FORMAT(SUM(Subastas[mhz]), "#,0") & " MHz"
+		displayFolder: Subastas
+		lineageTag: 1ac7b38f-fa83-598d-b1ec-4a55ab67975f
+
+	measure 'Valor licencias (mm)' = DIVIDE(SUM(Subastas[valor_cop]), 1E9)
+		formatString: #,0.0
+		displayFolder: Subastas
+		lineageTag: 5d2cd716-d91b-5c3b-9141-b002c8f27f7d
+
+	measure 'Valor licencias texto' = "$" & FORMAT(DIVIDE(SUM(Subastas[valor_cop]), 1E12), "#,0.00") & " billones"
+		displayFolder: Subastas
+		lineageTag: daf74c33-5bec-5cd5-b106-6569608ecf17
+
+	measure 'Contraprestación (mm)' = DIVIDE(SUM(Actos[contra_total_cop]), 1E9)
+		formatString: #,0.0
+		displayFolder: Contraprestación
+		lineageTag: c3ea0e7f-8632-537a-98f1-4717b5fb656a
+
+	measure 'Pecuniaria (mm)' = DIVIDE(SUM(Actos[contra_pecuniaria_cop]), 1E9)
+		formatString: #,0.0
+		displayFolder: Contraprestación
+		lineageTag: 88eae301-a435-55c7-9d7b-1e3fa13a1d3c
+
+	measure 'Obligaciones de hacer (mm)' = DIVIDE(SUM(Actos[contra_obligaciones_cop]), 1E9)
+		formatString: #,0.0
+		displayFolder: Contraprestación
+		lineageTag: 83e2da41-1d35-556f-9701-8a2f153f0172
+
+	measure 'Por desagregar (mm)' = DIVIDE(SUM(Actos[contra_por_desagregar_cop]), 1E9)
+		formatString: #,0.0
+		displayFolder: Contraprestación
+		lineageTag: 4b66686f-62a8-5f71-9858-c22ceab3f8d2
+
+	measure 'Contraprestación texto' = "$" & FORMAT(DIVIDE(SUM(Actos[contra_total_cop]), 1E12), "#,0.00") & " billones"
+		displayFolder: Contraprestación
+		lineageTag: 78bb5b3a-1048-5497-b71b-b856fa522494
+
+	measure 'Pecuniaria texto' = "$" & FORMAT(DIVIDE(SUM(Actos[contra_pecuniaria_cop]), 1E12), "#,0.00") & " billones"
+		displayFolder: Contraprestación
+		lineageTag: d0450f08-ec48-530d-b410-35056db69db2
+
+	measure 'Obligaciones de hacer texto' = "$" & FORMAT(DIVIDE(SUM(Actos[contra_obligaciones_cop]), 1E12), "#,0.00") & " billones"
+		displayFolder: Contraprestación
+		lineageTag: 7d954b09-e8bc-5d48-869b-124d2b524612
+
+	measure 'Por desagregar texto' = "$" & FORMAT(DIVIDE(SUM(Actos[contra_por_desagregar_cop]), 1E12), "#,0.00") & " billones"
+		displayFolder: Contraprestación
+		lineageTag: 9c8acc06-72c7-51fb-afd8-c1badd32f755
+
+	measure 'Contraprestación componentes' = SUM(Actos[contra_pecuniaria_cop]) + SUM(Actos[contra_obligaciones_cop]) + SUM(Actos[contra_por_desagregar_cop])
+		formatString: #,0
+		displayFolder: Contraprestación
+		lineageTag: bd3a9b17-6a8f-5b71-9a4a-335170901e20
+
+	measure 'Actos con contraprestación texto' = FORMAT(CALCULATE(COUNTROWS(Actos), NOT ISBLANK(Actos[contra_total_cop])) + 0, "#,0") & " actos que otorgan o renuevan"
+		displayFolder: Contraprestación
+		lineageTag: e9a53fa3-2790-5707-b6ae-87a42940c8ef
+
+	measure 'Pecuniaria % texto' = FORMAT(DIVIDE(SUM(Actos[contra_pecuniaria_cop]), [Contraprestación componentes], 0), "0.0 %") & " del total"
+		displayFolder: Contraprestación
+		lineageTag: be455f32-84da-5b7d-bee2-3749256c6d97
+
+	measure 'Obligaciones de hacer % texto' = FORMAT(DIVIDE(SUM(Actos[contra_obligaciones_cop]), [Contraprestación componentes], 0), "0.0 %") & " del total"
+		displayFolder: Contraprestación
+		lineageTag: 45119608-0b28-5579-a416-8556cd8822af
+
+	measure 'Actos incompletos texto' = FORMAT(CALCULATE(COUNTROWS(Actos), Actos[contra_por_desagregar_cop] > 1) + 0, "#,0") & " actos con registro económico incompleto"
+		displayFolder: Contraprestación
+		lineageTag: 9750a609-6788-5511-92f8-020935303558
+
+	measure 'Fecha de corte' = VAR s = SELECTEDVALUE(Cortes[fecha]) RETURN IF(ISBLANK(s), TODAY(), s)
+		formatString: dd/mm/yyyy
+		displayFolder: Espectro al corte
+		lineageTag: debaad03-57cf-5155-bc55-036861606f31
+
+	measure 'MHz vigentes' = VAR d = [Fecha de corte] VAR V = FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d)) RETURN SUMX(SUMMARIZE(V, BaseCalculada[operador], BaseCalculada[banda], BaseCalculada[inferior_1_mhz], BaseCalculada[superior_1_mhz], BaseCalculada[inferior_2_mhz]), CALCULATE(MAX(BaseCalculada[mhz_segmento])))
+		formatString: #,0.#
+		displayFolder: Espectro al corte
+		lineageTag: 2985c98e-928d-5c58-9de4-8ca0ff3115cb
+
+	measure 'MHz vigentes texto' = VAR v = [MHz vigentes] + 0 RETURN FORMAT(v, IF(v = INT(v), "#,0", "#,0.0")) & " MHz"
+		displayFolder: Espectro al corte
+		lineageTag: a32dfeaa-9ccd-5948-8bb8-ef422df1d4ac
+
+	measure 'MHz validados' = VAR d = [Fecha de corte] VAR V = FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d) && BaseCalculada[estado_revision] = "Validado") RETURN SUMX(SUMMARIZE(V, BaseCalculada[operador], BaseCalculada[banda], BaseCalculada[inferior_1_mhz], BaseCalculada[superior_1_mhz], BaseCalculada[inferior_2_mhz]), CALCULATE(MAX(BaseCalculada[mhz_segmento]))) + 0
+		formatString: #,0.#
+		displayFolder: Espectro al corte
+		lineageTag: b9b447f4-e20a-54f0-bdd2-af456f64060f
+
+	measure 'MHz validados texto' = VAR v = [MHz validados] + 0 RETURN FORMAT(v, IF(v = INT(v), "#,0", "#,0.0")) & " MHz"
+		displayFolder: Espectro al corte
+		lineageTag: acae23e3-e96f-5f57-95f8-712cfb61e2bb
+
+	measure 'Bloques vigentes' = VAR d = [Fecha de corte] RETURN COUNTROWS(SUMMARIZE(FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d)), BaseCalculada[operador], BaseCalculada[banda], BaseCalculada[inferior_1_mhz], BaseCalculada[superior_1_mhz], BaseCalculada[inferior_2_mhz]))
+		formatString: #,0
+		displayFolder: Espectro al corte
+		lineageTag: 5e8e4b1a-dc95-5c9c-88bf-8de088b3fb4a
+
+	measure 'Bloques validados' = VAR d = [Fecha de corte] RETURN COUNTROWS(SUMMARIZE(FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d) && BaseCalculada[estado_revision] = "Validado"), BaseCalculada[operador], BaseCalculada[banda], BaseCalculada[inferior_1_mhz], BaseCalculada[superior_1_mhz], BaseCalculada[inferior_2_mhz])) + 0
+		formatString: #,0
+		displayFolder: Espectro al corte
+		lineageTag: 787fc47c-5e71-51d5-bd0e-e7dd8b60a9fc
+
+	measure 'Bloques por verificar' = COUNTROWS(SUMMARIZE(FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && ISBLANK(BaseCalculada[inicio_estado])), BaseCalculada[operador], BaseCalculada[banda], BaseCalculada[inferior_1_mhz], BaseCalculada[superior_1_mhz], BaseCalculada[inferior_2_mhz])) + 0
+		formatString: #,0
+		displayFolder: Espectro al corte
+		lineageTag: aa17ed08-2a90-5cf7-8e9a-af1374db2b19
+
+	measure 'Próximo vencimiento' = VAR d = [Fecha de corte] RETURN MINX(FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d) && NOT ISBLANK(BaseCalculada[fin_permiso]) && BaseCalculada[fin_permiso] > d), BaseCalculada[fin_permiso])
+		formatString: dd/mm/yyyy
+		displayFolder: Espectro al corte
+		lineageTag: a445f4b4-0d5f-583e-ac23-d3d6d68057a7
+
+	measure 'Próximo vencimiento texto' = IF(ISBLANK([Próximo vencimiento]), "Sin fecha registrada", FORMAT([Próximo vencimiento], "dd mmm yyyy"))
+		displayFolder: Espectro al corte
+		lineageTag: 8ec44b6f-aaf4-50e3-b13c-338eb755738a
+
+	measure 'Próximo vencimiento detalle' = VAR d = [Fecha de corte] VAR f = [Próximo vencimiento] RETURN IF(ISBLANK(f), "Fin del permiso pendiente de cómputo", CONCATENATEX(DISTINCT(SELECTCOLUMNS(FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d) && BaseCalculada[fin_permiso] = f), "t", BaseCalculada[operador] & " · " & BaseCalculada[banda])), [t], ", "))
+		displayFolder: Espectro al corte
+		lineageTag: c4c15d02-7eb2-5484-aa17-06caeddda158
+
+	measure 'Estados al corte' = VAR d = [Fecha de corte] VAR E = FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado") RETURN SWITCH(SELECTEDVALUE(EstadoCorte[estado]), "Vigente al corte", COUNTROWS(FILTER(E, NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d))), "Aún no inicia", COUNTROWS(FILTER(E, NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] > d)), "Terminado o reemplazado", COUNTROWS(FILTER(E, NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && NOT ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) && BaseCalculada[fin_efectivo_exclusivo] <= d)), "Vigencia por verificar (sin inicio)", COUNTROWS(FILTER(E, ISBLANK(BaseCalculada[inicio_estado]))))
+		formatString: #,0
+		displayFolder: Espectro al corte
+		lineageTag: 8fbf401d-952f-56ad-b49b-676a12ee8229
+
+	measure 'Color estado corte' = SWITCH(SELECTEDVALUE(EstadoCorte[estado]), "Vigente al corte", "#2f855a", "Aún no inicia", "#0b7d97", "Terminado o reemplazado", "#9fb3c8", "#b7791f")
+		displayFolder: Colores
+		lineageTag: 821b827f-efea-5130-96a3-243d8be26a64
+
+	measure 'Color operador estado' = SELECTEDVALUE(BaseCalculada[color], "#9aa5b1")
+		displayFolder: Colores
+		lineageTag: a36f1523-3b67-5f01-8b99-78e2b24c4adf
+
+	measure 'MHz del bloque al corte' = VAR d = [Fecha de corte] RETURN IF(COUNTROWS(FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d))) > 0, MAX(BaseCalculada[mhz_segmento]))
+		formatString: #,0.#
+		displayFolder: Espectro al corte
+		lineageTag: 1eaf5980-7899-5ee1-b957-8274d5778631
+
+	measure 'Estado por verificar' = IF(COUNTROWS(FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && ISBLANK(BaseCalculada[inicio_estado]))) > 0, MAX(BaseCalculada[mhz_segmento]))
+		formatString: #,0.#
+		displayFolder: Espectro al corte
+		lineageTag: b1f64c19-f37f-5d1e-86a9-7d2d11c8f83b
+
+	measure 'Fecha regla aplicable' = VAR d = [Fecha de corte] RETURN MAXX(FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] <= d), ReglasTopes[fecha_vigencia])
+		formatString: dd/mm/yyyy
+		displayFolder: Topes
+		lineageTag: 15edac35-9345-5828-b506-60f2753caf74
+
+	measure 'Regla aplicable' = VAR f = [Fecha regla aplicable] RETURN IF(ISBLANK(f), "Sin regla al corte", CONCATENATEX(DISTINCT(SELECTCOLUMNS(FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = f), "a", ReglasTopes[acto_fuente])), [a], ", "))
+		displayFolder: Topes
+		lineageTag: 568bfe93-4d43-5de0-a1b3-b7126785bd5f
+
+	measure 'Tope cat 1' = CALCULATE(MAX(ReglasTopes[tope_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1))
+		formatString: #,0
+		displayFolder: Topes
+		lineageTag: 835e7b69-df43-5cf1-8ab3-6c05fbac625f
+
+	measure 'MHz cat 1' = VAR lo = CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)) VAR hi = CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)) RETURN IF(ISBLANK(lo) || NOT ([MHz vigentes] > 0), BLANK(), VAR d = [Fecha de corte] VAR V = FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d) && BaseCalculada[inferior_1_mhz] >= lo && BaseCalculada[inferior_1_mhz] < hi) RETURN SUMX(SUMMARIZE(V, BaseCalculada[operador], BaseCalculada[banda], BaseCalculada[inferior_1_mhz], BaseCalculada[superior_1_mhz], BaseCalculada[inferior_2_mhz]), CALCULATE(MAX(BaseCalculada[mhz_segmento]))) + 0)
+		formatString: #,0.#
+		displayFolder: Topes
+		lineageTag: cc92e547-622e-54cf-84f8-e73482e2601e
+
+	measure 'Tope cat 1 (operador)' = IF([MHz vigentes] > 0, [Tope cat 1])
+		formatString: #,0
+		displayFolder: Topes
+		lineageTag: 1de2db48-39e6-5213-91f9-8a584ef3552a
+
+	measure 'Margen cat 1' = IF([MHz vigentes] > 0 && NOT ISBLANK([Tope cat 1]), [Tope cat 1] - [MHz cat 1])
+		formatString: #,0.#
+		displayFolder: Topes
+		lineageTag: 47abfdb0-3933-54bb-99e2-da8e3527d227
+
+	measure 'Categoría 1 texto' = VAR c = CALCULATE(MAX(ReglasTopes[categoria_historica]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)) RETURN IF(ISBLANK(c), "Sin categoría 1 en la regla aplicable", c & " · tope " & FORMAT([Tope cat 1], "#,0") & " MHz · " & FORMAT(CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)), "#,0") & "–" & FORMAT(CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)), "#,0") & " MHz")
+		displayFolder: Topes
+		lineageTag: e832f518-0de9-5c47-9eb7-da731eb93085
+
+	measure 'Tope cat 2' = CALCULATE(MAX(ReglasTopes[tope_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2))
+		formatString: #,0
+		displayFolder: Topes
+		lineageTag: f3373be4-c68a-59b7-9155-05149d868c7c
+
+	measure 'MHz cat 2' = VAR lo = CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)) VAR hi = CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)) RETURN IF(ISBLANK(lo) || NOT ([MHz vigentes] > 0), BLANK(), VAR d = [Fecha de corte] VAR V = FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d) && BaseCalculada[inferior_1_mhz] >= lo && BaseCalculada[inferior_1_mhz] < hi) RETURN SUMX(SUMMARIZE(V, BaseCalculada[operador], BaseCalculada[banda], BaseCalculada[inferior_1_mhz], BaseCalculada[superior_1_mhz], BaseCalculada[inferior_2_mhz]), CALCULATE(MAX(BaseCalculada[mhz_segmento]))) + 0)
+		formatString: #,0.#
+		displayFolder: Topes
+		lineageTag: 5ee3ff66-ada3-55b8-9026-77c7364a5002
+
+	measure 'Tope cat 2 (operador)' = IF([MHz vigentes] > 0, [Tope cat 2])
+		formatString: #,0
+		displayFolder: Topes
+		lineageTag: 58822bb3-4300-5317-a5cd-a4b2370b359a
+
+	measure 'Margen cat 2' = IF([MHz vigentes] > 0 && NOT ISBLANK([Tope cat 2]), [Tope cat 2] - [MHz cat 2])
+		formatString: #,0.#
+		displayFolder: Topes
+		lineageTag: e8dcc431-5d2c-5313-8545-d7bea8b11ad3
+
+	measure 'Categoría 2 texto' = VAR c = CALCULATE(MAX(ReglasTopes[categoria_historica]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)) RETURN IF(ISBLANK(c), "Sin categoría 2 en la regla aplicable", c & " · tope " & FORMAT([Tope cat 2], "#,0") & " MHz · " & FORMAT(CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)), "#,0") & "–" & FORMAT(CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)), "#,0") & " MHz")
+		displayFolder: Topes
+		lineageTag: 03f41ab6-e0d2-5210-84ff-03c3e51c9f50
+
+	measure 'Tope cat 3' = CALCULATE(MAX(ReglasTopes[tope_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3))
+		formatString: #,0
+		displayFolder: Topes
+		lineageTag: 4aa5ce79-be5e-5fd4-924a-14dda707cfb1
+
+	measure 'MHz cat 3' = VAR lo = CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3)) VAR hi = CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3)) RETURN IF(ISBLANK(lo) || NOT ([MHz vigentes] > 0), BLANK(), VAR d = [Fecha de corte] VAR V = FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d) && BaseCalculada[inferior_1_mhz] >= lo && BaseCalculada[inferior_1_mhz] < hi) RETURN SUMX(SUMMARIZE(V, BaseCalculada[operador], BaseCalculada[banda], BaseCalculada[inferior_1_mhz], BaseCalculada[superior_1_mhz], BaseCalculada[inferior_2_mhz]), CALCULATE(MAX(BaseCalculada[mhz_segmento]))) + 0)
+		formatString: #,0.#
+		displayFolder: Topes
+		lineageTag: 6b80135f-e2ab-5992-9670-f81de4f0f04f
+
+	measure 'Tope cat 3 (operador)' = IF([MHz vigentes] > 0, [Tope cat 3])
+		formatString: #,0
+		displayFolder: Topes
+		lineageTag: 8208e550-69bd-5776-b914-faeefa20d5fe
+
+	measure 'Margen cat 3' = IF([MHz vigentes] > 0 && NOT ISBLANK([Tope cat 3]), [Tope cat 3] - [MHz cat 3])
+		formatString: #,0.#
+		displayFolder: Topes
+		lineageTag: 34b0f72a-d447-5e38-a806-f8f1a815952f
+
+	measure 'Categoría 3 texto' = VAR c = CALCULATE(MAX(ReglasTopes[categoria_historica]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3)) RETURN IF(ISBLANK(c), "Sin categoría 3 en la regla aplicable", c & " · tope " & FORMAT([Tope cat 3], "#,0") & " MHz · " & FORMAT(CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3)), "#,0") & "–" & FORMAT(CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3)), "#,0") & " MHz")
+		displayFolder: Topes
+		lineageTag: a2a853aa-187a-5f31-ab28-c09cbae1f796
+
+	measure 'Ocupación máxima' = MAXX(VALUES(BaseCalculada[operador]), MAX(MAX(DIVIDE([MHz cat 1], [Tope cat 1]), DIVIDE([MHz cat 2], [Tope cat 2])), DIVIDE([MHz cat 3], [Tope cat 3])))
+		formatString: 0 %
+		displayFolder: Topes
+		lineageTag: c217d9e6-135c-5cdd-bad6-8513b83b4959
+
+	measure 'Ocupación máxima texto' = IF(ISBLANK([Ocupación máxima]), "Sin regla aplicable", FORMAT([Ocupación máxima], "0 %"))
+		displayFolder: Topes
+		lineageTag: 52f942d6-f073-5a83-a5af-55c8f9a889c1
+
+	measure 'Ocupación máxima detalle' = VAR m = [Ocupación máxima] RETURN IF(ISBLANK(m), " ", CONCATENATEX(FILTER(VALUES(BaseCalculada[operador]), MAX(MAX(DIVIDE([MHz cat 1], [Tope cat 1]), DIVIDE([MHz cat 2], [Tope cat 2])), DIVIDE([MHz cat 3], [Tope cat 3])) = m), BaseCalculada[operador], ", "))
+		displayFolder: Topes
+		lineageTag: 1be89c6c-1757-57d3-b465-7077738fd47a
+
+	measure 'Operadores en tope' = COUNTROWS(FILTER(VALUES(BaseCalculada[operador]), [MHz cat 1] >= [Tope cat 1] && NOT ISBLANK([Tope cat 1]) && [MHz cat 1] > 0 || [MHz cat 2] >= [Tope cat 2] && NOT ISBLANK([Tope cat 2]) && [MHz cat 2] > 0 || [MHz cat 3] >= [Tope cat 3] && NOT ISBLANK([Tope cat 3]) && [MHz cat 3] > 0)) + 0
+		formatString: #,0
+		displayFolder: Topes
+		lineageTag: 8034f990-47af-5653-8a45-bec09915faad
+
+	measure 'MHz vigentes al cierre' = VAR d = MAX(Anios[fecha_corte]) VAR primero = MIN(BaseCalculada[fecha_acto]) RETURN IF(ISBLANK(primero) || YEAR(d) < YEAR(primero), BLANK(), VAR V = FILTER(BaseCalculada, BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d)) RETURN SUMX(SUMMARIZE(V, BaseCalculada[operador], BaseCalculada[banda], BaseCalculada[inferior_1_mhz], BaseCalculada[superior_1_mhz], BaseCalculada[inferior_2_mhz]), CALCULATE(MAX(BaseCalculada[mhz_segmento]))) + 0)
+		formatString: #,0.#
+		displayFolder: Línea de tiempo
+		lineageTag: 6860e466-74c5-5289-bd05-7e9c64bb7b0a
+
+	measure Permisos = DISTINCTCOUNT(BaseCalculada[id_permiso])
+		formatString: #,0
+		displayFolder: Línea de tiempo
+		lineageTag: b390fde6-8dae-5a78-a7d5-666bc8334fe8
+
+	measure 'Actos en el historial' = DISTINCTCOUNT(BaseCalculada[id_acto])
+		formatString: #,0
+		displayFolder: Línea de tiempo
+		lineageTag: bb82b495-a6c9-53cf-afe4-29e35ec29953
+
+	measure 'Periodo del historial' = IF(ISBLANK(MIN(BaseCalculada[fecha_acto])), " ", "Del " & FORMAT(MIN(BaseCalculada[fecha_acto]), "dd/mm/yyyy") & " al " & FORMAT(MAX(BaseCalculada[fecha_acto]), "dd/mm/yyyy"))
+		displayFolder: Línea de tiempo
+		lineageTag: a0928405-1af2-5d7f-8532-22a78a545be2
+
+	measure 'Estados registrados' = CALCULATE(COUNTROWS(BaseCalculada), BaseCalculada[tratamiento_permiso] = "Estado") + 0
+		formatString: #,0
+		displayFolder: Línea de tiempo
+		lineageTag: 5feff163-fff1-5c3e-91ed-0f9b57037522
+
+	measure 'Antecedentes y cierres' = CALCULATE(COUNTROWS(BaseCalculada), BaseCalculada[tratamiento_permiso] IN {"Antecedente", "Cierre"}) + 0
+		formatString: #,0
+		displayFolder: Línea de tiempo
+		lineageTag: 33f363d7-66c1-581e-96a2-5611d205a02e
+
+	measure 'Registros del historial' = COUNTROWS(BaseCalculada)
+		formatString: #,0
+		displayFolder: Línea de tiempo
+		lineageTag: 54dfcc47-d00d-5ff1-932f-c649ec0e1e86
+
+	measure 'Bloques vigentes (tarjeta)' = [Bloques vigentes] + 0
+		formatString: #,0
+		displayFolder: Espectro al corte
+		lineageTag: 9ca20df4-b616-5914-b2a4-e34e9f73e320
+
+	measure 'Datos espectro' = VAR estados = CALCULATE(COUNTROWS(BaseCalculada), BaseCalculada[tratamiento_permiso] = "Estado") VAR hayOperador = ISCROSSFILTERED(Operadores) || ISFILTERED(BaseCalculada[operador]) || ISFILTERED(BaseCalculada[grupo]) RETURN IF(hayOperador, estados, estados)
+		formatString: #,0
+		displayFolder: Filtros
+		lineageTag: b426a8ce-44e7-51f7-b930-ca6ed859fdbd
+
+	measure 'Corte texto' = IF(ISBLANK([Fecha de corte]), BLANK(), DAY([Fecha de corte]) & " " & SWITCH(MONTH([Fecha de corte]), 1, "ene", 2, "feb", 3, "mar", 4, "abr", 5, "may", 6, "jun", 7, "jul", 8, "ago", 9, "sep", 10, "oct", 11, "nov", "dic") & " " & YEAR([Fecha de corte]))
+		lineageTag: da426898-75a0-5333-9ff6-65a9fa4cea5b
+		displayFolder: Vistas de la propuesta
+
+	measure 'Inicio subtítulo' = "Corte " & [Corte texto] & " · registros de la matriz con fecha acreditada (03_Base_Calculada)"
+		lineageTag: b66c55d4-d13e-5af1-8ae7-00415c47dcf9
+		displayFolder: Vistas de la propuesta
+
+	measure 'Inicio vencimiento detalle' = "próximo vencimiento · " & [Próximo vencimiento detalle]
+		lineageTag: 2e5dfb54-4dba-57a9-983c-00e3d961f26d
+		displayFolder: Vistas de la propuesta
+
+	measure 'Banda seleccionada' = IF(HASONEVALUE(BandaEspectro[banda]), VALUES(BandaEspectro[banda]))
+		lineageTag: a335c9df-19e4-565a-b09e-e86eb776e65e
+		displayFolder: Vistas de la propuesta
+
+	measure 'Modo banda seleccionada' = VAR b = [Banda seleccionada] RETURN IF(ISBLANK(b), BLANK(), CONCATENATEX(DISTINCT(SELECTCOLUMNS(FILTER(ALL(BaseCalculada), BaseCalculada[banda] = b && BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[duplexacion])), "m", BaseCalculada[duplexacion])), [m], " + "))
+		lineageTag: 2a1f54d3-5df1-5a2b-9d77-8b782a01addc
+		displayFolder: Vistas de la propuesta
+
+	measure 'Inicio resumen título' = VAR b = [Banda seleccionada] RETURN IF(ISBLANK(b), "Resumen · seleccione una banda en la distribución por banda", "Resumen · " & b & " · " & [Modo banda seleccionada] & " · corte " & [Corte texto])
+		lineageTag: a14f6d27-7d6b-56f4-be08-e583efeba023
+		displayFolder: Vistas de la propuesta
+
+	measure 'Inicio resumen MHz' = IF(ISBLANK([Banda seleccionada]), BLANK(), [MHz vigentes texto])
+		lineageTag: 4fe0857b-042d-5c30-b22e-1b909bd91e36
+		displayFolder: Vistas de la propuesta
+
+	measure 'Inicio resumen detalle' = IF(ISBLANK([Banda seleccionada]), BLANK(), "registrados vigentes · " & FORMAT([Bloques vigentes] + 0, "0") & " bloques")
+		lineageTag: 5c6214e5-46a8-509e-aafe-bf8593b46506
+		displayFolder: Vistas de la propuesta
+
+	measure 'Inicio bloques título' = IF(ISBLANK([Banda seleccionada]), BLANK(), "Bloques al corte")
+		lineageTag: 22884f2c-a54e-52f7-8338-310c82b24430
+		displayFolder: Vistas de la propuesta
+
+	measure 'Franja visible inicio' = IF(NOT ISBLANK([Banda seleccionada]), 1)
+		lineageTag: 35a54347-ac1d-5e8c-bd15-f4be35a02bf4
+		displayFolder: Vistas de la propuesta
+
+	measure 'Franja mínimo' = VAR v = MIN(Franja[f_lo]) RETURN IF(ISBLANK([Banda seleccionada]) || ISBLANK(v), BLANK(), FORMAT(v, "0.###"))
+		lineageTag: 5ad3a08a-1ce8-57dc-9c85-d9d2005c80d4
+		displayFolder: Vistas de la propuesta
+
+	measure 'Franja máximo' = VAR v = MAX(Franja[f_hi]) RETURN IF(ISBLANK([Banda seleccionada]) || ISBLANK(v), BLANK(), FORMAT(v, "0.###"))
+		lineageTag: 226f12be-dfdb-5f60-98aa-9dd797d811a2
+		displayFolder: Vistas de la propuesta
+
+	measure 'Corte se conserva' = "El corte " & [Corte texto] & " se conserva al abrir el detalle"
+		lineageTag: ddcca9dd-6848-5f6e-afb1-7fad5ef01841
+		displayFolder: Vistas de la propuesta
+
+	measure 'Franja valor' = 1
+		lineageTag: 45e0a845-c647-5d88-b6e2-0138417011a8
+		displayFolder: Vistas de la propuesta
+
+	measure 'Color franja' = VAR sec = SELECTEDVALUE(Franja[seccion]) VAR f = SELECTEDVALUE(Franja[f_mid]) VAR b = SELECTEDVALUE(Franja[banda]) VAR d = [Fecha de corte] VAR R = FILTER(ALLSELECTED(BaseCalculada), BaseCalculada[tratamiento_permiso] = "Estado" && BaseCalculada[banda] = b && SWITCH(sec, "asc", BaseCalculada[duplexacion] = "FDD" && BaseCalculada[inferior_1_mhz] <= f && BaseCalculada[superior_1_mhz] > f, "desc", BaseCalculada[duplexacion] = "FDD" && BaseCalculada[inferior_2_mhz] <= f && BaseCalculada[superior_2_mhz] > f, "tdd", BaseCalculada[duplexacion] = "TDD" && BaseCalculada[inferior_1_mhz] <= f && BaseCalculada[superior_1_mhz] > f, FALSE())) VAR V = FILTER(R, NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d)) VAR P = FILTER(R, ISBLANK(BaseCalculada[inicio_estado]) && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d)) VAR op = MAXX(TOPN(1, V, BaseCalculada[inicio_estado], DESC), BaseCalculada[operador]) RETURN IF(sec = "gap", "#ffffff", IF(NOT ISBLANK(op), SWITCH(op, "CLARO", "#8ed5cc", "UT TIGO-MOVISTAR", "#d2b0eb", "MOVISTAR", "#f3d089", "WOM", "#9ebaf1", "TELECALL", "#b4dda1", "TIGO", "#f2b5b5", "#a9b3c4"), IF(COUNTROWS(P) > 0, "#fff1d6", "#e3e8ed")))
+		lineageTag: 9681a98a-52f4-5712-abb0-bf35f297cf2f
+		displayFolder: Vistas de la propuesta
+
+	measure 'Color franja fondo gris' = IF(SELECTEDVALUE(Franja[seccion]) = "gap", "#f4f7fa", [Color franja])
+		lineageTag: d741bd8d-da40-5b1a-ac3a-8f7fc084e706
+		displayFolder: Vistas de la propuesta
+
+	measure 'Sección etiqueta' = SELECTEDVALUE(FranjaSeccion[etiqueta])
+		lineageTag: 4c085312-a7b2-5c3d-a448-9305d79d219d
+		displayFolder: Vistas de la propuesta
+
+	measure 'Sel registro' = VAR sec = SELECTEDVALUE(Franja[seccion]) VAR f = SELECTEDVALUE(Franja[f_mid]) VAR b = SELECTEDVALUE(Franja[banda]) VAR d = [Fecha de corte] VAR R = FILTER(ALLSELECTED(BaseCalculada), BaseCalculada[tratamiento_permiso] = "Estado" && BaseCalculada[banda] = b && SWITCH(sec, "asc", BaseCalculada[duplexacion] = "FDD" && BaseCalculada[inferior_1_mhz] <= f && BaseCalculada[superior_1_mhz] > f, "desc", BaseCalculada[duplexacion] = "FDD" && BaseCalculada[inferior_2_mhz] <= f && BaseCalculada[superior_2_mhz] > f, "tdd", BaseCalculada[duplexacion] = "TDD" && BaseCalculada[inferior_1_mhz] <= f && BaseCalculada[superior_1_mhz] > f, FALSE())) VAR V = FILTER(R, NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d)) VAR P = FILTER(R, ISBLANK(BaseCalculada[inicio_estado]) && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d)) VAR r1 = MAXX(TOPN(1, V, BaseCalculada[inicio_estado], DESC), BaseCalculada[id_registro]) VAR r2 = MAXX(TOPN(1, P, BaseCalculada[fecha_acto], DESC), BaseCalculada[id_registro]) RETURN IF(ISBLANK(sec) || sec = "gap", BLANK(), IF(NOT ISBLANK(r1), r1, r2))
+		lineageTag: 6e21ab96-acc2-53c2-b571-2ab2fa045544
+		displayFolder: Vistas de la propuesta
+
+	measure 'Ficha titular' = VAR r = [Sel registro] VAR t = LOOKUPVALUE(BaseCalculada[razon_social], BaseCalculada[id_registro], r) RETURN IF(ISBLANK(r), "Seleccione un tramo en las franjas", IF(ISBLANK(t), LOOKUPVALUE(BaseCalculada[operador], BaseCalculada[id_registro], r), t))
+		lineageTag: 735ce20e-b521-5594-b52c-f09c10a04eec
+		displayFolder: Vistas de la propuesta
+
+	measure 'Ficha línea' = VAR r = [Sel registro] RETURN IF(ISBLANK(r), BLANK(), LOOKUPVALUE(BaseCalculada[banda], BaseCalculada[id_registro], r) & " · " & LOOKUPVALUE(BaseCalculada[duplexacion], BaseCalculada[id_registro], r) & " · " & LOOKUPVALUE(BaseCalculada[frecuencias], BaseCalculada[id_registro], r) & " MHz")
+		lineageTag: 52290bcb-5335-5c17-ab5f-3bc5ff2c8516
+		displayFolder: Vistas de la propuesta
+
+	measure 'Ficha acto vigente' = VAR r = [Sel registro] RETURN IF(ISBLANK(r), BLANK(), LOOKUPVALUE(BaseCalculada[acto], BaseCalculada[id_registro], r) & " · " & LOWER(LOOKUPVALUE(BaseCalculada[accion_acto], BaseCalculada[id_registro], r)))
+		lineageTag: 97c57b66-f40d-5880-8769-56a4d8211cf3
+		displayFolder: Vistas de la propuesta
+
+	measure 'Ficha acto original' = VAR r = [Sel registro] VAR p = LOOKUPVALUE(BaseCalculada[id_permiso], BaseCalculada[id_registro], r) VAR o = TOPN(1, FILTER(ALL(BaseCalculada), BaseCalculada[id_permiso] = p && BaseCalculada[accion_acto] = "Otorga"), BaseCalculada[fecha_acto], ASC) VAR a = MAXX(o, BaseCalculada[acto]) VAR f = MAXX(o, BaseCalculada[fecha_acto]) RETURN IF(ISBLANK(r), BLANK(), IF(ISBLANK(a), "Otorgamiento no registrado en la matriz", a & " · " & IF(ISBLANK(f), BLANK(), DAY(f) & " " & SWITCH(MONTH(f), 1, "ene", 2, "feb", 3, "mar", 4, "abr", 5, "may", 6, "jun", 7, "jul", 8, "ago", 9, "sep", 10, "oct", 11, "nov", "dic") & " " & YEAR(f))))
+		lineageTag: 3d8320c4-abcc-50de-94fe-0f2e0563503d
+		displayFolder: Vistas de la propuesta
+
+	measure 'Ficha fecha efectiva' = VAR r = [Sel registro] VAR f = LOOKUPVALUE(BaseCalculada[inicio_estado], BaseCalculada[id_registro], r) RETURN IF(ISBLANK(r), BLANK(), IF(ISBLANK(f), "Por verificar", IF(ISBLANK(f), BLANK(), DAY(f) & " " & SWITCH(MONTH(f), 1, "ene", 2, "feb", 3, "mar", 4, "abr", 5, "may", 6, "jun", 7, "jul", 8, "ago", 9, "sep", 10, "oct", 11, "nov", "dic") & " " & YEAR(f))))
+		lineageTag: 1abf9fbb-daae-50cb-a231-3bc9cad1cebf
+		displayFolder: Vistas de la propuesta
+
+	measure 'Ficha vencimiento' = VAR r = [Sel registro] VAR f = LOOKUPVALUE(BaseCalculada[fin_permiso], BaseCalculada[id_registro], r) RETURN IF(ISBLANK(r), BLANK(), IF(ISBLANK(f), "Por verificar", IF(ISBLANK(f), BLANK(), DAY(f) & " " & SWITCH(MONTH(f), 1, "ene", 2, "feb", 3, "mar", 4, "abr", 5, "may", 6, "jun", 7, "jul", 8, "ago", 9, "sep", 10, "oct", 11, "nov", "dic") & " " & YEAR(f))))
+		lineageTag: e852338c-cc6a-50a3-bcb5-84b7d843543a
+		displayFolder: Vistas de la propuesta
+
+	measure 'Ficha expediente' = VAR r = [Sel registro] VAR e = LOOKUPVALUE(BaseCalculada[expediente], BaseCalculada[id_registro], r) RETURN IF(ISBLANK(r), BLANK(), IF(ISBLANK(e), "Sin expediente en la matriz", e))
+		lineageTag: 47fff429-2519-5c59-8bcc-103108d844dc
+		displayFolder: Vistas de la propuesta
+
+	measure 'Ficha obligación' = VAR r = [Sel registro] VAR p = LOOKUPVALUE(BaseCalculada[id_permiso], BaseCalculada[id_registro], r) VAR A = CALCULATETABLE(VALUES(BaseCalculada[id_acto]), ALL(BaseCalculada), BaseCalculada[id_permiso] = p) VAR O = FILTER(ALL(Obligaciones), Obligaciones[id_acto] IN A && NOT ISBLANK(Obligaciones[cantidad_comprometida]) && Obligaciones[unidad] IN {"Localidades", "Estaciones", "Sedes", "Secciones de carretera"}) RETURN IF(ISBLANK(r), BLANK(), IF(COUNTROWS(O) = 0, "Sin obligaciones con cantidad en la matriz", CONCATENATEX(SUMMARIZE(O, Obligaciones[unidad], "q", SUM(Obligaciones[cantidad_comprometida])), FORMAT([q], "#,0") & " " & LOWER(Obligaciones[unidad]), ", ") & " comprometidas"))
+		lineageTag: 051dbe74-9391-5d60-b304-cdc3b640a50e
+		displayFolder: Vistas de la propuesta
+
+	measure 'Ficha revisión' = VAR r = [Sel registro] VAR c = LOOKUPVALUE(BaseCalculada[referencia_cctr], BaseCalculada[id_registro], r) RETURN IF(ISBLANK(r), BLANK(), LOOKUPVALUE(BaseCalculada[estado_revision], BaseCalculada[id_registro], r) & IF(ISBLANK(c), "", " · CCTR " & c))
+		lineageTag: 5eed7617-5fe9-51f8-a13b-f3ecdd0488a3
+		displayFolder: Vistas de la propuesta
+
+	measure 'Ficha historial' = VAR p = LOOKUPVALUE(BaseCalculada[id_permiso], BaseCalculada[id_registro], [Sel registro]) RETURN IF(NOT ISBLANK(p) && SELECTEDVALUE(BaseCalculada[id_permiso]) = p, 1)
+		lineageTag: 461d3149-5d44-5a59-9174-2c0112fb220e
+		displayFolder: Vistas de la propuesta
+
+	measure 'Asignados banda' = CALCULATE([MHz vigentes], TREATAS(VALUES(BandaModo[banda]), BaseCalculada[banda]), TREATAS(VALUES(BandaModo[modo]), BaseCalculada[duplexacion]))
+		lineageTag: b70002e9-3ca3-5321-81a6-5cef386c7877
+		displayFolder: Vistas de la propuesta
+
+	measure 'Bandas selección texto' = IF(HASONEVALUE(BandaModo[banda]) && HASONEVALUE(BandaModo[modo]) && ISFILTERED(BandaModo[banda]), SELECTEDVALUE(BandaModo[banda]) & " " & SELECTEDVALUE(BandaModo[modo]) & " seleccionada: el detalle se abre con el mismo corte (" & [Corte texto] & ")", "Seleccione una banda en la tabla: el detalle se abre con el mismo corte (" & [Corte texto] & ")")
+		lineageTag: 295517d7-6cf7-5da6-969b-62a0e580d37d
+		displayFolder: Vistas de la propuesta
+
+	measure 'Bandas botón' = IF(HASONEVALUE(BandaModo[banda]) && ISFILTERED(BandaModo[banda]), "Ver bloques de " & SELECTEDVALUE(BandaModo[banda]) & " →", "Ver bloques por banda →")
+		lineageTag: 3369724b-9854-5f54-becc-13a230100f10
+		displayFolder: Vistas de la propuesta
+
+	measure 'Cat 1 título' = VAR lo = CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)) VAR hi = CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)) VAR nom = CALCULATE(MAX(ReglasTopes[categoria_historica]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)) RETURN IF(ISBLANK(nom), "Sin categoría 1 en la regla aplicable", IF(ISBLANK(nom), BLANK(), IF(CONTAINSSTRING(nom, ". "), MID(nom, SEARCH(". ", nom) + 2, 100), nom)))
+		lineageTag: 67816713-9868-5056-ad86-8f4daef57f16
+		displayFolder: Vistas de la propuesta
+
+	measure 'Cat 1 subtítulo' = VAR lo = CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)) VAR hi = CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)) VAR nom = CALCULATE(MAX(ReglasTopes[categoria_historica]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)) RETURN IF(ISBLANK(lo), BLANK(), IF(ISBLANK(lo), BLANK(), IF(lo = 0, "< " & FORMAT(hi / 1000, "0") & " GHz", FORMAT(lo / 1000, "0") & "–" & FORMAT(hi / 1000, "0") & " GHz")) & " · tope " & FORMAT([Tope cat 1], "#,0") & " MHz")
+		lineageTag: 282c8805-7299-5ff9-a42a-d31f96549f06
+		displayFolder: Vistas de la propuesta
+
+	measure 'MHz cat 1 (op)' = CALCULATE([MHz cat 1], TREATAS(VALUES(OpCat1[operador]), BaseCalculada[operador]))
+		lineageTag: 21f651ee-f5bf-5ac8-9e86-355dd4f25130
+		displayFolder: Vistas de la propuesta
+
+	measure 'Tope cat 1 (op)' = IF([MHz cat 1 (op)] > 0, [Tope cat 1])
+		lineageTag: 95ea9e30-0118-5749-841e-fcace6d3c484
+		displayFolder: Vistas de la propuesta
+
+	measure 'Cat 2 título' = VAR lo = CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)) VAR hi = CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)) VAR nom = CALCULATE(MAX(ReglasTopes[categoria_historica]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)) RETURN IF(ISBLANK(nom), "Sin categoría 2 en la regla aplicable", IF(ISBLANK(nom), BLANK(), IF(CONTAINSSTRING(nom, ". "), MID(nom, SEARCH(". ", nom) + 2, 100), nom)))
+		lineageTag: a76555c5-ff19-5b05-b053-9ac4291c7227
+		displayFolder: Vistas de la propuesta
+
+	measure 'Cat 2 subtítulo' = VAR lo = CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)) VAR hi = CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)) VAR nom = CALCULATE(MAX(ReglasTopes[categoria_historica]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)) RETURN IF(ISBLANK(lo), BLANK(), IF(ISBLANK(lo), BLANK(), IF(lo = 0, "< " & FORMAT(hi / 1000, "0") & " GHz", FORMAT(lo / 1000, "0") & "–" & FORMAT(hi / 1000, "0") & " GHz")) & " · tope " & FORMAT([Tope cat 2], "#,0") & " MHz")
+		lineageTag: 181210de-ca15-5fba-ac70-9f752a750054
+		displayFolder: Vistas de la propuesta
+
+	measure 'MHz cat 2 (op)' = CALCULATE([MHz cat 2], TREATAS(VALUES(OpCat2[operador]), BaseCalculada[operador]))
+		lineageTag: de647ed5-a51c-5d22-a69a-cf6237cf2e8b
+		displayFolder: Vistas de la propuesta
+
+	measure 'Tope cat 2 (op)' = IF([MHz cat 2 (op)] > 0, [Tope cat 2])
+		lineageTag: dc060684-890d-533b-9693-41e029832d16
+		displayFolder: Vistas de la propuesta
+
+	measure 'Cat 3 título' = VAR lo = CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3)) VAR hi = CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3)) VAR nom = CALCULATE(MAX(ReglasTopes[categoria_historica]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3)) RETURN IF(ISBLANK(nom), "Sin categoría 3 en la regla aplicable", IF(ISBLANK(nom), BLANK(), IF(CONTAINSSTRING(nom, ". "), MID(nom, SEARCH(". ", nom) + 2, 100), nom)))
+		lineageTag: 9af97a38-fbce-5cee-9eee-b3421ffec884
+		displayFolder: Vistas de la propuesta
+
+	measure 'Cat 3 subtítulo' = VAR lo = CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3)) VAR hi = CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3)) VAR nom = CALCULATE(MAX(ReglasTopes[categoria_historica]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3)) RETURN IF(ISBLANK(lo), BLANK(), IF(ISBLANK(lo), BLANK(), IF(lo = 0, "< " & FORMAT(hi / 1000, "0") & " GHz", FORMAT(lo / 1000, "0") & "–" & FORMAT(hi / 1000, "0") & " GHz")) & " · tope " & FORMAT([Tope cat 3], "#,0") & " MHz")
+		lineageTag: 99b8a43b-0d40-5bc6-be39-1630b1a873e0
+		displayFolder: Vistas de la propuesta
+
+	measure 'MHz cat 3 (op)' = CALCULATE([MHz cat 3], TREATAS(VALUES(OpCat3[operador]), BaseCalculada[operador]))
+		lineageTag: ae529e05-a94f-5d97-945d-53d3f839e6e2
+		displayFolder: Vistas de la propuesta
+
+	measure 'Tope cat 3 (op)' = IF([MHz cat 3 (op)] > 0, [Tope cat 3])
+		lineageTag: 059a682f-8d3d-567d-a8da-52e3a7ede368
+		displayFolder: Vistas de la propuesta
+
+	measure 'Topes detalle título' = VAR cat = SWITCH(TRUE(), ISFILTERED(OpCat1[operador]) && HASONEVALUE(OpCat1[operador]), 1, ISFILTERED(OpCat2[operador]) && HASONEVALUE(OpCat2[operador]), 2, ISFILTERED(OpCat3[operador]) && HASONEVALUE(OpCat3[operador]), 3, BLANK()) VAR op = SWITCH(cat, 1, SELECTEDVALUE(OpCat1[operador]), 2, SELECTEDVALUE(OpCat2[operador]), 3, SELECTEDVALUE(OpCat3[operador])) VAR lo = SWITCH(cat, 1, CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)), 2, CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)), 3, CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3))) VAR hi = SWITCH(cat, 1, CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 1)), 2, CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 2)), 3, CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = 3))) VAR nom = SWITCH(cat, 1, [Cat 1 título], 2, [Cat 2 título], 3, [Cat 3 título]) RETURN IF(ISBLANK(cat), "Detalle · seleccione un operador en una de las gráficas", "Detalle · " & op & " · " & nom & " (" & IF(ISBLANK(lo), BLANK(), IF(lo = 0, "< " & FORMAT(hi / 1000, "0") & " GHz", FORMAT(lo / 1000, "0") & "–" & FORMAT(hi / 1000, "0") & " GHz")) & ") · corte " & [Corte texto])
+		lineageTag: c4050a48-ef59-5e1f-8242-85e65d3f41bd
+		displayFolder: Vistas de la propuesta
+
+	measure 'Topes detalle MHz' = VAR cat = SWITCH(TRUE(), ISFILTERED(OpCat1[operador]) && HASONEVALUE(OpCat1[operador]), 1, ISFILTERED(OpCat2[operador]) && HASONEVALUE(OpCat2[operador]), 2, ISFILTERED(OpCat3[operador]) && HASONEVALUE(OpCat3[operador]), 3, BLANK()) VAR op = SWITCH(cat, 1, SELECTEDVALUE(OpCat1[operador]), 2, SELECTEDVALUE(OpCat2[operador]), 3, SELECTEDVALUE(OpCat3[operador])) VAR m = SWITCH(cat, 1, CALCULATE([MHz cat 1], TREATAS({op}, BaseCalculada[operador])), 2, CALCULATE([MHz cat 2], TREATAS({op}, BaseCalculada[operador])), 3, CALCULATE([MHz cat 3], TREATAS({op}, BaseCalculada[operador]))) RETURN IF(ISBLANK(cat), BLANK(), FORMAT(m + 0, "#,0.#") & " MHz")
+		lineageTag: e12bf0e6-9272-5d2b-aeb4-ff12cc47a0a0
+		displayFolder: Vistas de la propuesta
+
+	measure 'Topes detalle desglose' = VAR cat = SWITCH(TRUE(), ISFILTERED(OpCat1[operador]) && HASONEVALUE(OpCat1[operador]), 1, ISFILTERED(OpCat2[operador]) && HASONEVALUE(OpCat2[operador]), 2, ISFILTERED(OpCat3[operador]) && HASONEVALUE(OpCat3[operador]), 3, BLANK()) VAR op = SWITCH(cat, 1, SELECTEDVALUE(OpCat1[operador]), 2, SELECTEDVALUE(OpCat2[operador]), 3, SELECTEDVALUE(OpCat3[operador])) VAR lo = CALCULATE(MAX(ReglasTopes[frecuencia_min_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = cat)) VAR hi = CALCULATE(MAX(ReglasTopes[frecuencia_max_MHz]), FILTER(ALL(ReglasTopes), ReglasTopes[fecha_vigencia] = [Fecha regla aplicable] && ReglasTopes[ranura] = cat)) VAR d = [Fecha de corte] VAR V = FILTER(ALL(BaseCalculada), BaseCalculada[tratamiento_permiso] = "Estado" && NOT ISBLANK(BaseCalculada[inicio_estado]) && BaseCalculada[inicio_estado] <= d && (ISBLANK(BaseCalculada[fin_efectivo_exclusivo]) || BaseCalculada[fin_efectivo_exclusivo] > d) && BaseCalculada[operador] = op && BaseCalculada[inferior_1_mhz] >= lo && BaseCalculada[inferior_1_mhz] < hi) VAR B = SUMMARIZE(V, BaseCalculada[banda], BaseCalculada[inferior_1_mhz], BaseCalculada[superior_1_mhz], BaseCalculada[inferior_2_mhz], "m", MAX(BaseCalculada[mhz_segmento])) VAR PB = GROUPBY(B, BaseCalculada[banda], "t", SUMX(CURRENTGROUP(), [m])) RETURN IF(ISBLANK(cat), BLANK(), IF(COUNTROWS(PB) = 0, "Sin bloques vigentes en la categoría", CONCATENATEX(PB, BaseCalculada[banda] & ": " & FORMAT([t], "#,0.#"), " + ")))
+		lineageTag: 9df9dd1c-0f0c-5613-a8fe-e43d24ccc861
+		displayFolder: Vistas de la propuesta
+
+	measure 'Topes detalle tope' = VAR cat = SWITCH(TRUE(), ISFILTERED(OpCat1[operador]) && HASONEVALUE(OpCat1[operador]), 1, ISFILTERED(OpCat2[operador]) && HASONEVALUE(OpCat2[operador]), 2, ISFILTERED(OpCat3[operador]) && HASONEVALUE(OpCat3[operador]), 3, BLANK()) VAR op = SWITCH(cat, 1, SELECTEDVALUE(OpCat1[operador]), 2, SELECTEDVALUE(OpCat2[operador]), 3, SELECTEDVALUE(OpCat3[operador])) VAR t = SWITCH(cat, 1, [Tope cat 1], 2, [Tope cat 2], 3, [Tope cat 3]) RETURN IF(ISBLANK(cat), BLANK(), FORMAT(t, "#,0") & " MHz")
+		lineageTag: cb25552c-09d2-575c-9058-2cfcd2380fa9
+		displayFolder: Vistas de la propuesta
+
+	measure 'Topes detalle regla' = VAR cat = SWITCH(TRUE(), ISFILTERED(OpCat1[operador]) && HASONEVALUE(OpCat1[operador]), 1, ISFILTERED(OpCat2[operador]) && HASONEVALUE(OpCat2[operador]), 2, ISFILTERED(OpCat3[operador]) && HASONEVALUE(OpCat3[operador]), 3, BLANK()) VAR op = SWITCH(cat, 1, SELECTEDVALUE(OpCat1[operador]), 2, SELECTEDVALUE(OpCat2[operador]), 3, SELECTEDVALUE(OpCat3[operador])) RETURN IF(ISBLANK(cat), BLANK(), "tope · " & [Regla aplicable])
+		lineageTag: 6c84efbf-5217-5d8c-9e58-8de8c932cfa3
+		displayFolder: Vistas de la propuesta
+
+	measure 'Topes detalle margen' = VAR cat = SWITCH(TRUE(), ISFILTERED(OpCat1[operador]) && HASONEVALUE(OpCat1[operador]), 1, ISFILTERED(OpCat2[operador]) && HASONEVALUE(OpCat2[operador]), 2, ISFILTERED(OpCat3[operador]) && HASONEVALUE(OpCat3[operador]), 3, BLANK()) VAR op = SWITCH(cat, 1, SELECTEDVALUE(OpCat1[operador]), 2, SELECTEDVALUE(OpCat2[operador]), 3, SELECTEDVALUE(OpCat3[operador])) VAR m = SWITCH(cat, 1, CALCULATE([MHz cat 1], TREATAS({op}, BaseCalculada[operador])), 2, CALCULATE([MHz cat 2], TREATAS({op}, BaseCalculada[operador])), 3, CALCULATE([MHz cat 3], TREATAS({op}, BaseCalculada[operador]))) VAR t = SWITCH(cat, 1, [Tope cat 1], 2, [Tope cat 2], 3, [Tope cat 3]) RETURN IF(ISBLANK(cat), BLANK(), FORMAT(t - m, "#,0.#") & " MHz")
+		lineageTag: d82f7620-33c1-5beb-ae65-b46089f1562e
+		displayFolder: Vistas de la propuesta
+
+	measure 'Topes botón' = VAR cat = SWITCH(TRUE(), ISFILTERED(OpCat1[operador]) && HASONEVALUE(OpCat1[operador]), 1, ISFILTERED(OpCat2[operador]) && HASONEVALUE(OpCat2[operador]), 2, ISFILTERED(OpCat3[operador]) && HASONEVALUE(OpCat3[operador]), 3, BLANK()) VAR op = SWITCH(cat, 1, SELECTEDVALUE(OpCat1[operador]), 2, SELECTEDVALUE(OpCat2[operador]), 3, SELECTEDVALUE(OpCat3[operador])) VAR m = SWITCH(cat, 1, CALCULATE([MHz cat 1], TREATAS({op}, BaseCalculada[operador])), 2, CALCULATE([MHz cat 2], TREATAS({op}, BaseCalculada[operador])), 3, CALCULATE([MHz cat 3], TREATAS({op}, BaseCalculada[operador]))) RETURN IF(ISBLANK(cat), "Ver bloques y actos →", "Ver actos que suman " & FORMAT(m + 0, "#,0.#") & " MHz →")
+		lineageTag: 2f02ef2e-919d-5e26-99cc-f6dcdb308891
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito x' = MIN(Hitos[anio])
+		lineageTag: e487d3f6-3949-5389-bcdf-ee6306a22806
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito x número' = MIN(Hitos[anio]) - 0.3
+		lineageTag: 911303c3-a36d-5e94-b395-046a8c2a7f7c
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito x nombre' = MIN(Hitos[anio]) - 0.6
+		lineageTag: 7ead38a6-3d7c-51d8-8a8f-e8658fb57390
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito y' = MIN(Hitos[y])
+		lineageTag: 1cc7d405-550d-5538-a359-d8d0b140c29d
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito y nombre' = MIN(Hitos[y]) + 15
+		lineageTag: 0192f1a3-2171-5e7e-8641-6915790fc18d
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito tamaño' = 1
+		lineageTag: ef9d7376-11bf-560c-86e0-0038a60d815c
+		displayFolder: Vistas de la propuesta
+
+	measure 'Línea subtítulo' = VAR A = FILTER(ALL(Hitos), Hitos[capa] = "acto") RETURN COUNTROWS(A) & " actos de la matriz (" & MINX(A, Hitos[anio]) & "–" & MAXX(A, Hitos[anio]) & ") e hitos de proceso"
+		lineageTag: f243a7b9-8fcc-50b9-9eb8-c246820f12b0
+		displayFolder: Vistas de la propuesta
+
+	measure 'Sin fecha · Asignación y subastas' = VAR A = FILTER(ALLSELECTED(Hitos), Hitos[capa] = "acto" && Hitos[tipo] = "Asignación y subastas") VAR s = COUNTROWS(FILTER(A, Hitos[sin_inicio])) RETURN IF(COUNTROWS(A) = 0, BLANK(), FORMAT(s + 0, "0") & " de " & COUNTROWS(A))
+		lineageTag: 0cbf4875-9e66-5760-a68a-0de50a90c1e5
+		displayFolder: Vistas de la propuesta
+
+	measure 'Sin fecha · Renovación' = VAR A = FILTER(ALLSELECTED(Hitos), Hitos[capa] = "acto" && Hitos[tipo] = "Renovación") VAR s = COUNTROWS(FILTER(A, Hitos[sin_inicio])) RETURN IF(COUNTROWS(A) = 0, BLANK(), FORMAT(s + 0, "0") & " de " & COUNTROWS(A))
+		lineageTag: 46916fe6-fa0c-5fb7-b64a-698dc1f641fa
+		displayFolder: Vistas de la propuesta
+
+	measure 'Sin fecha · Modificación' = VAR A = FILTER(ALLSELECTED(Hitos), Hitos[capa] = "acto" && Hitos[tipo] = "Modificación") VAR s = COUNTROWS(FILTER(A, Hitos[sin_inicio])) RETURN IF(COUNTROWS(A) = 0, BLANK(), FORMAT(s + 0, "0") & " de " & COUNTROWS(A))
+		lineageTag: 642a5986-1f2a-52e5-941e-d21c23128758
+		displayFolder: Vistas de la propuesta
+
+	measure 'Sin fecha · Cesión' = VAR A = FILTER(ALLSELECTED(Hitos), Hitos[capa] = "acto" && Hitos[tipo] = "Cesión") VAR s = COUNTROWS(FILTER(A, Hitos[sin_inicio])) RETURN IF(COUNTROWS(A) = 0, BLANK(), FORMAT(s + 0, "0") & " de " & COUNTROWS(A))
+		lineageTag: b79f036c-f57c-5da5-82eb-09862c9fbda7
+		displayFolder: Vistas de la propuesta
+
+	measure 'Sin fecha · Devolución y terminación' = VAR A = FILTER(ALLSELECTED(Hitos), Hitos[capa] = "acto" && Hitos[tipo] = "Devolución y terminación") VAR s = COUNTROWS(FILTER(A, Hitos[sin_inicio])) RETURN IF(COUNTROWS(A) = 0, BLANK(), FORMAT(s + 0, "0") & " de " & COUNTROWS(A))
+		lineageTag: 984570ab-1270-5a23-a8b8-1cd1c47b3ed1
+		displayFolder: Vistas de la propuesta
+
+	measure 'Sin fecha · Recursos y otros' = VAR A = FILTER(ALLSELECTED(Hitos), Hitos[capa] = "acto" && Hitos[tipo] = "Recursos y otros") VAR s = COUNTROWS(FILTER(A, Hitos[sin_inicio])) RETURN IF(COUNTROWS(A) = 0, BLANK(), FORMAT(s + 0, "0") & " de " & COUNTROWS(A))
+		lineageTag: 2079b265-fc75-5531-84b7-d4f4972e0f07
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito título' = VAR n = COUNTROWS(FILTER(Hitos, Hitos[capa] = "acto")) VAR sel = ISFILTERED(Hitos[etiqueta]) VAR capa = SELECTEDVALUE(Hitos[capa]) VAR t = SELECTEDVALUE(Hitos[tipo]) VAR a = SELECTEDVALUE(Hitos[anio]) VAR num = SELECTEDVALUE(Hitos[numero_acto]) VAR f = SELECTEDVALUE(Hitos[fecha_acto]) RETURN IF(NOT sel, "Hito seleccionado · elija un círculo en la línea de tiempo", IF(capa = "norma" || capa = "subasta", "Hito seleccionado · " & t & " · " & SUBSTITUTE(SUBSTITUTE(SELECTEDVALUE(Hitos[etiqueta]), UNICHAR(8203), ""), UNICHAR(8204), "") & " · " & a, IF(n = 1, "Hito seleccionado · " & t & " · Res. MinTIC " & num & " del " & IF(ISBLANK(f), BLANK(), DAY(f) & " " & SWITCH(MONTH(f), 1, "ene", 2, "feb", 3, "mar", 4, "abr", 5, "may", 6, "jun", 7, "jul", 8, "ago", 9, "sep", 10, "oct", 11, "nov", "dic") & " " & YEAR(f)), t & " · " & a & " · " & n & " actos")))
+		lineageTag: 8d2350d9-800e-5a63-b5bb-82e07c396bd5
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito chip' = VAR n = COUNTROWS(FILTER(Hitos, Hitos[capa] = "acto")) VAR sel = ISFILTERED(Hitos[etiqueta]) RETURN IF(sel && n = 1, SELECTEDVALUE(Hitos[id_registro]) & " · " & LOWER(SELECTEDVALUE(Hitos[estado_revision])), BLANK())
+		lineageTag: d86d7235-929f-52a4-bb42-6a6553fb8139
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito cambio 1' = VAR n = COUNTROWS(FILTER(Hitos, Hitos[capa] = "acto")) VAR sel = ISFILTERED(Hitos[etiqueta]) RETURN IF(NOT sel || n = 0, BLANK(), IF(n = 1, "•  " & SELECTEDVALUE(Hitos[aspecto_afectado]) & IF(ISBLANK(SELECTEDVALUE(Hitos[accion_acto])), "", " (" & LOWER(SELECTEDVALUE(Hitos[accion_acto])) & ")"), "•  " & CONCATENATEX(TOPN(4, FILTER(Hitos, Hitos[capa] = "acto"), Hitos[fecha_acto], ASC), Hitos[acto], ", ") & IF(n > 4, " …", "")))
+		lineageTag: e34b131a-19f2-5d98-a3b4-900aae6491e9
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito cambio 2' = VAR n = COUNTROWS(FILTER(Hitos, Hitos[capa] = "acto")) VAR sel = ISFILTERED(Hitos[etiqueta]) VAR fr = SELECTEDVALUE(Hitos[frecuencias]) RETURN IF(NOT sel || n <> 1, BLANK(), IF(ISBLANK(fr), "•  Sin bloque de frecuencias en el registro", "•  Bloque " & fr & " MHz · " & SELECTEDVALUE(Hitos[banda])))
+		lineageTag: 0b284293-6c05-5df0-af5c-6482b00115d2
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito cambio 3' = VAR n = COUNTROWS(FILTER(Hitos, Hitos[capa] = "acto")) VAR sel = ISFILTERED(Hitos[etiqueta]) VAR f = SELECTEDVALUE(Hitos[fin_permiso]) RETURN IF(NOT sel || n <> 1, BLANK(), "•  " & IF(ISBLANK(f), "Fin del permiso por verificar", "Vigencia del permiso hasta " & IF(ISBLANK(f), BLANK(), DAY(f) & " " & SWITCH(MONTH(f), 1, "ene", 2, "feb", 3, "mar", 4, "abr", 5, "may", 6, "jun", 7, "jul", 8, "ago", 9, "sep", 10, "oct", 11, "nov", "dic") & " " & YEAR(f))))
+		lineageTag: 01388493-9f33-56e7-962f-f678f2cff0a2
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito antes' = VAR n = COUNTROWS(FILTER(Hitos, Hitos[capa] = "acto")) VAR sel = ISFILTERED(Hitos[etiqueta]) RETURN IF(sel && n = 1 && SELECTEDVALUE(Hitos[accion_acto]) = "Cede", COALESCE(SELECTEDVALUE(Hitos[titular_antes]), "No registrado en la matriz"), "—")
+		lineageTag: 6ea213de-a12b-5b30-98e9-14ef3ea6f35a
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito después' = VAR n = COUNTROWS(FILTER(Hitos, Hitos[capa] = "acto")) VAR sel = ISFILTERED(Hitos[etiqueta]) RETURN IF(sel && n = 1 && SELECTEDVALUE(Hitos[accion_acto]) = "Cede", COALESCE(SELECTEDVALUE(Hitos[razon_social]), SELECTEDVALUE(Hitos[operador])), "—")
+		lineageTag: 8a6b7272-42a0-5ec8-82b9-9117cd4b35e1
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito respaldo' = VAR n = COUNTROWS(FILTER(Hitos, Hitos[capa] = "acto")) VAR sel = ISFILTERED(Hitos[etiqueta]) VAR c = SELECTEDVALUE(Hitos[referencia_cctr]) VAR p = SELECTEDVALUE(Hitos[pagina_soporte]) RETURN IF(sel && n = 1, SELECTEDVALUE(Hitos[acto]) & IF(ISBLANK(p), "", " · " & p) & IF(ISBLANK(c), "", " · CCTR " & c), BLANK())
+		lineageTag: f0f7cc70-2d12-57a3-b624-eeb9a4004d7c
+		displayFolder: Vistas de la propuesta
+
+	measure 'Hito fechas' = VAR n = COUNTROWS(FILTER(Hitos, Hitos[capa] = "acto")) VAR sel = ISFILTERED(Hitos[etiqueta]) VAR e = SELECTEDVALUE(Hitos[inicio_estado]) VAR j = SELECTEDVALUE(Hitos[fecha_ejecutoria]) RETURN IF(sel && n = 1, "Fecha efectiva y ejecutoria: " & IF(ISBLANK(e) && ISBLANK(j), "por verificar", IF(ISBLANK(e), "efectiva por verificar", "efectiva " & IF(ISBLANK(e), BLANK(), DAY(e) & " " & SWITCH(MONTH(e), 1, "ene", 2, "feb", 3, "mar", 4, "abr", 5, "may", 6, "jun", 7, "jul", 8, "ago", 9, "sep", 10, "oct", 11, "nov", "dic") & " " & YEAR(e))) & " · " & IF(ISBLANK(j), "ejecutoria por verificar", "ejecutoria " & IF(ISBLANK(j), BLANK(), DAY(j) & " " & SWITCH(MONTH(j), 1, "ene", 2, "feb", 3, "mar", 4, "abr", 5, "may", 6, "jun", 7, "jul", 8, "ago", 9, "sep", 10, "oct", 11, "nov", "dic") & " " & YEAR(j)))), BLANK())
+		lineageTag: 8ace4670-12fe-5da7-985d-93a04f4944f5
+		displayFolder: Vistas de la propuesta
+
+	column Columna
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 91b5bcbe-bdc6-5cf8-a166-e18a76cf3b5b
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Columna]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Medidas = calculated
+		mode: import
+		source = ROW("Columna", 1)
+

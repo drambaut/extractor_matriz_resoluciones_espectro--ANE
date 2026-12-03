@@ -1,0 +1,4 @@
+expression RutaMatriz = "C:\ED08\MatrizCampos_ED08_v5.xlsx" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 72c41a57-5826-5c68-b2c3-3b2f52e34f19
+
+	annotation PBI_ResultType = Text

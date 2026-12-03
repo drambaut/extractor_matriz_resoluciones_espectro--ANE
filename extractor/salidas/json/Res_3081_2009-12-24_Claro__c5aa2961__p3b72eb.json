@@ -1,0 +1,314 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Res 3081 2009-12-24 Claro.pdf",
+ "nombre_archivo": "Res 3081 2009-12-24 Claro.pdf",
+ "md5": "c5aa29612e27c3a431b3cca38c7ac13c",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:34:54",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 22.9,
+  "tokens_entrada": 13919,
+  "tokens_salida": 3259,
+  "tokens_razonamiento": 2881,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 003081 DE 2009",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "003081",
+   "cita": "003081",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2009-12-24",
+   "cita": "24 DIC. 2009",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A., para la operación y prestación del servicio móvil terrestre",
+   "cita": "\"Por medio de la cual se otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A., para la operación y prestación del servicio móvil terrestre\".",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTÍCULO PRIMERO.- OTORGAMIENTO Y ASIGNACIÓN. Otorgar permiso hasta por el termino de diez (10) años para el acceso, uso y explotación del espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "Art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar permiso hasta por el termino de diez (10) años para el acceso, uso y explotación del espectro radioeléctrico en las bandas de frecuencia de 1939.9 a 1944.9 MHz y 1859.9 a 1864.9 MHz a la empresa COMUNICACIÓN. CELULAR S.A. - COMCEL S.A.",
+   "pagina": 2,
+   "ubicacion": "Art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "TREINTA MILLONES SEISCIENTOS MIL DOLARES (US $30.600.000) calculados a la tasa representativa de mercado (TRM) de la fecha de la presente resolución.",
+   "pagina": 2,
+   "ubicacion": "Art. 2"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "El valor del espectro asignado referido en el artículo segundo de la presente resolución, será pagado por COMUNICACIÓN CELULAR S.A. - COMCEL S.A., mediante el cumplimiento de una obligación de hacer",
+   "pagina": 2,
+   "ubicacion": "Art. 3"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": "El valor del espectro asignado referido en el artículo segundo de la presente resolución, será pagado por COMUNICACIÓN CELULAR S.A. - COMCEL S.A., mediante el cumplimiento de una obligación de hacer consistente en brindar cobertura",
+   "pagina": 2,
+   "ubicacion": "Art. 3"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "Art. 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "3023/2009",
+     "cita": "Resolución No. 3023 del 17 de diciembre dej2009, estableció las condiciones, requisitos y determinó el procedimiento [paral otorgar permisos",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "Otorgar permiso hasta por el termino de diez (10) años",
+     "pagina": 2,
+     "ubicacion": "Art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "otorgar permisos para el uso del espectro radioeléctricojen la banda de, 1850 MHz al1990 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "segmentos de 1939.9 MHz a 1944.9 MHz y de 1859.9 MHz a 1864.9 MHz.",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1859.9",
+       "cita": "1859.9",
+       "pagina": 2,
+       "ubicacion": "Art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1864.9",
+       "cita": "1864.9 MHz",
+       "pagina": 2,
+       "ubicacion": "Art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1939.9",
+       "cita": "1939.9",
+       "pagina": 2,
+       "ubicacion": "Art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1944.9",
+       "cita": "1944.9 MHz",
+       "pagina": 2,
+       "ubicacion": "Art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "asignar 10 MHz de ancho de banda",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3023",
+    "anio": "2009",
+    "relacion": "citado",
+    "cita": "Resolución No. 3023 del 17 de diciembre dej2009, estableció las condiciones, requisitos y determinó el procedimiento",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "brindar cobertura con el, servicio móvil terrestre a las áreas del país relacionadas en el Anexo No. 1",
+     "pagina": 2,
+     "ubicacion": "Art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LOCALIDADES",
+     "pagina": 5,
+     "ubicacion": "Anexo 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cobertura en 56 localidades (40 especificadas en el Anexo 1 y 16 adicionales a definir). El cumplimiento se divide en dos fases del 50% cada una.",
+     "cita": "TOTAL 100,00% 56. Las dieciséis (16) áreas del país que faltan por incluir en el presente Anexo serán definidas por el Ministerio de Tecnologías de la Información y las Comunicaciones",
+     "pagina": 5,
+     "ubicacion": "Anexo 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "56",
+     "cita": "TOTAL 100,00% 56",
+     "pagina": 5,
+     "ubicacion": "Anexo 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LOCALIDADES",
+     "pagina": 5,
+     "ubicacion": "Anexo 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Dos fases: Primera (50%) y Segunda (50%) según cronograma de fases.",
+     "cita": "FASE PRIMERA 50,00% 28 SEGUNDA 50,00% 28",
+     "pagina": 5,
+     "ubicacion": "Anexo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "El valor del espectro asignado... es equivalente a TRESCIENTOS SEIS MIL DOLARES (US $306:000): por MHz por año, para un total de FREINTA MILLONES SEISCIENTOS, MIL DOLARES (US $30.600.000)",
+     "pagina": 2,
+     "ubicacion": "Art. 2"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "COMPARTICIÓN DE INFRAESTRUCTURA DE ESTACIONES BASE.",
+     "pagina": 3,
+     "ubicacion": "Art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "estaciones base instalada por ellos en virtud del cumplimiento de la obligación de hacer",
+     "pagina": 3,
+     "ubicacion": "Art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Facilitar la compartición de infraestructura de estaciones base con otros operadores en municipios con población inferior a 7.500 habitantes.",
+     "cita": "facilitará que otro operador de Telefonía Móvil Celular 3TMC y el Servicio de Comunicación Personal - PCS, comparta la infraestructura de estaciones base",
+     "pagina": 3,
+     "ubicacion": "Art. 5"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto otorga a COMCEL (CLARO) 10 MHz en la banda de 1900 MHz por 10 años. La contraprestación total de USD 30.600.000 se paga mediante obligaciones de cobertura en 56 localidades. Se fija una contraprestación periódica del 5% de los ingresos brutos.",
+  "dudas": [
+   "No se menciona el número de expediente administrativo.",
+   "El valor está definido en dólares americanos (USD) y no se proporciona el valor convertido a COP en el documento.",
+   "No hay una fecha de firmeza o ejecutoria explícita en el texto, más allá de la posibilidad de interponer recursos."
+  ]
+ }
+}

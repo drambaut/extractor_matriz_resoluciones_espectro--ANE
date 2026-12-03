@@ -1,0 +1,221 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20051214 Concesion 007 - Modificatorio 2 TIGO 2.pdf",
+ "nombre_archivo": "20051214 Concesion 007 - Modificatorio 2 TIGO 2.pdf",
+ "md5": "019e802b0da28d2d8fdb5f9d8156db2c",
+ "paginas": 4,
+ "escaneado": true,
+ "procesado": "2026-11-24T20:15:44",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 20.8,
+  "tokens_entrada": 13041,
+  "tokens_salida": 2252,
+  "tokens_razonamiento": 3386,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN NUMERO 02 DEL CONTRATO DE CONCESIÓN No. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "02",
+   "cita": "MODIFICACIÓN NUMERO 02 DEL CONTRATO DE CONCESIÓN No. 0007",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": null,
+   "cita": "Noviembre de 2005",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN NUMERO 02 DEL CONTRATO DE CONCESIÓN No. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "cita": "MODIFICACIÓN NUMERO 02 DEL CONTRATO DE CONCESIÓN No. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Hemos convenido modificar el contrato de concesión para la prestación del Servicio Público de Comunicación Personal -PCS- suscrito el día 3 de febrero de 2003",
+   "pagina": 1,
+   "ubicacion": "Introducción"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ampliar la fecha de cumplimiento de la fase III del plan de expansión en condiciones especiales a partir del 3 de mayo de 2006.",
+   "pagina": 2,
+   "ubicacion": "Consideración 6"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Comparecencia"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P. Sociedad anónima comercial, colombiana, debidamente constituida como Empresa de Servicios Públicos Domiciliarios",
+     "pagina": 1,
+     "ubicacion": "Comparecencia"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "número de identificación tributario (NIT) 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Comparecencia"
+    },
+    "acto_relacionado": {
+     "valor": "0007/2003",
+     "cita": "CONTRATO DE CONCESIÓN No. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2003-02-03",
+     "cita": "contrato de concesión para la prestación del Servicio Público de Comunicación Personal -PCS- suscrito el día 3 de febrero de 2003",
+     "pagina": 1,
+     "ubicacion": "Introducción"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "0007",
+    "anio": "2003",
+    "relacion": "modifica",
+    "cita": "modificar el contrato de concesión para la prestación del Servicio Público de Comunicación Personal -PCS- suscrito el día 3 de febrero de 2003",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Plan de Expansión en Condiciones Especiales",
+     "pagina": 2,
+     "ubicacion": "Consideración 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidades del Plan de Expansión en Condiciones Especiales cubiertas con servicio telefónico en funcionamiento",
+     "pagina": 2,
+     "ubicacion": "Consideración 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Metas de ejecución para la prestación del servicio telefónico en desarrollo del Plan de Expansión en Condiciones Especiales, con hitos trimestrales hasta alcanzar el 100% de las localidades en 60 meses desde la suscripción del contrato.",
+     "cita": "Metas de Iniciación de la Prestación del Servicio Telefónico en Desarrollo del Plan de Expansión en Condiciones Especiales... % Mínimo de localidades... cubiertas con servicio telefónico en funcionamiento... 100% en 60 meses",
+     "pagina": 3,
+     "ubicacion": "Cláusula Primera"
+    },
+    "cantidad_comprometida": {
+     "valor": "100",
+     "cita": "100% en 60 meses",
+     "pagina": 3,
+     "ubicacion": "Cláusula Primera"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades del Plan de Expansión en Condiciones Especiales cubiertas",
+     "pagina": 2,
+     "ubicacion": "Consideración 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "60 meses (Desde la fecha de suscripción del contrato de concesión)",
+     "cita": "Fecha de Cumplimiento (Desde la fecha de suscripción del contrato de concesión... 60 meses",
+     "pagina": 3,
+     "ubicacion": "Cláusula Primera"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El contrato modifica el cronograma de cumplimiento del Plan de Expansión en Condiciones Especiales (PCS) del contrato original 0007 de 2003. Se amplía específicamente el plazo de la Fase III a partir del 3 de mayo de 2006 debido a la necesidad de reidentificar localidades por superposición con programas de Compartel u otros operadores.",
+  "dudas": [
+   "No se especifica el día exacto de la firma en noviembre de 2005.",
+   "El acta de pág. 4 cita erróneamente el contrato 00008, aunque el encabezado y contenido refieren al 0007.",
+   "No se mencionan frecuencias ni valores económicos en COP."
+  ]
+ }
+}

@@ -1,0 +1,481 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 333/2022 Res 2187 del 22 de Junio del 2022 Resuelve Recur Repo Res 1090 de 2022.pdf",
+ "nombre_archivo": "2022 Res 2187 del 22 de Junio del 2022 Resuelve Recur Repo Res 1090 de 2022.pdf",
+ "md5": "b90d0977f359ac3f333e541e57db472e",
+ "paginas": 22,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:56:55",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.7-flash",
+  "segundos": 681.1,
+  "tokens_entrada": 31285,
+  "tokens_salida": 6100,
+  "tokens_razonamiento": 1267,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.91,
+  "completas": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   13,
+   14,
+   15,
+   18,
+   19,
+   20
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   11,
+   12,
+   16,
+   17
+  ],
+  "omitidas": [
+   21,
+   22
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02187 DE 22 DE JUNIO DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "02187",
+   "cita": "RESOLUCIÓN NÚMERO 02187 DE 22 DE JUNIO DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-06-22",
+   "cita": "RESOLUCIÓN NÚMERO 02187 DE 22 DE JUNIO DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, en contra de la Resolución 1090 del 1 de abril de 2022.",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT\n830.114.921-1, en contra de la Resolución 1090 del 1 de abril de 2022.”",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "ARTÍCULO 1. Admisión del recurso. Admitir el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A.\nE.S.P. en contra de la Resolución No. 1090 del 1 de abril de 2022.\nARTÍCULO 2. Decisión. Modificar el artículo 1 de la Resolución 1090 del 1 de abril de 2022",
+   "pagina": 18,
+   "ubicacion": "art. 1 y 2"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 000333 de 2020, en el sentido de reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+   "pagina": 18,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO 5. Vigencia. La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 19,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000002",
+     "cita": "Expediente con Código 99000002",
+     "pagina": 20,
+     "ubicacion": "pie de firmas"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "1090/2022",
+     "cita": "recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT\n830.114.921-1, en contra de la Resolución 1090 del 1 de abril de 2022",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años",
+     "pagina": 1,
+     "ubicacion": "antecedente 1.1"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1090",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "Admitir el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A.\nE.S.P. en contra de la Resolución No. 1090 del 1 de abril de 2022.\nARTÍCULO 2. Decisión. Modificar el artículo 1 de la Resolución 1090 del 1 de abril de 2022",
+    "pagina": 18
+   },
+   {
+    "numero_acto": "333",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "mediante la Resolución 333 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las\nComunicaciones (en adelante el “Ministerio”), otorgó a COLOMBIA MÓVIL S.A. E.S.P. (...) permiso para el acceso, uso y explotación de un (1) bloque\nde veinte (20) MHz",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1074",
+    "anio": "2022",
+    "relacion": "citado",
+    "cita": "porque las localidades en cuestión no fueron estudiadas en la Resolución\n1090 de 2022, sino en la 1074 del 31 de marzo de 2022.",
+    "pagina": 6
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Modificar el Anexo I de la Resolución 000333 de 2020, en el sentido de reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 1686 TRES QUEBRADAS, municipio de López, departamento Cauca (...) La anterior localidad será reemplazada por la localidad EL CARMELO (...) Código 3672 (...) Plazo 23/09/2022",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1090/2022] Reemplazo de la localidad 1686 Tres Quebradas (López, Cauca) por la localidad 3672 El Carmelo (San Vicente, Antioquia) con plazo al 23/09/2022",
+     "cita": "La anterior localidad será reemplazada por la localidad EL CARMELO \nCódigo 3672 Localidad EL CARMELO Municipio SAN VICENTE Departamento ANTIOQUIA Latitud (DEC) 6,313 Longitud (DEC) -75,2785 Plazo 23/09/2022",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la localidad EL CARMELO",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "2022-09-23",
+     "cita": "Plazo \n23/09/2022",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Modificar el Anexo I de la Resolución 000333 de 2020, en el sentido de reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 1561 CONSTANTINO, municipio de San Sebastián, departamento Cauca (...) La anterior localidad será reemplazada por la localidad LA DORADA (...) Código 3675 (...) Plazo 23/08/2022",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1090/2022] Reemplazo de la localidad 1561 Constantino (San Sebastián, Cauca) por la localidad 3675 La Dorada (Montecristo, Bolívar) con plazo al 23/08/2022",
+     "cita": "La anterior localidad será reemplazada por la localidad LA DORADA \nCódigo 3675 Localidad LA DORADA Municipio MONTECRISTO Departamento BOLÍVAR Latitud (DEC) 8,3451 Longitud (DEC) -74,4778 Plazo 23/08/2022",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la localidad LA DORADA",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "2022-08-23",
+     "cita": "Plazo \n23/08/2022",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Modificar el Anexo I de la Resolución 000333 de 2020, en el sentido de reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 1930 PUNTA DE IGUA, municipio de Bajo Baudó, departamento Chocó (...) La anterior localidad será reemplazada por la localidad NUEVO HORIZONTE (...) Código 3678 (...) Plazo 23/08/2022",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1090/2022] Reemplazo de la localidad 1930 Punta de Igua (Bajo Baudó, Chocó) por la localidad 3678 Nuevo Horizonte (Simití, Bolívar) con plazo al 23/08/2022",
+     "cita": "La anterior localidad será reemplazada por la localidad NUEVO HORIZONTE\nCódigo 3678 Localidad NUEVO HORIZONTE Municipio SIMITÍ Departamento BOLÍVAR Latitud (DEC) 8,1435 Longitud (DEC) -73,9656 Plazo 23/08/2022",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la localidad NUEVO HORIZONTE",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "2022-08-23",
+     "cita": "Plazo \n23/08/2022",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Modificar el Anexo I de la Resolución 000333 de 2020, en el sentido de reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 1820 CHIGANDI, municipio de Acandí, departamento Chocó (...) La anterior localidad será reemplazada por la localidad GUAMAL (...) Código 3666 (...) Plazo 23/12/2022",
+     "pagina": 18,
+     "ubicacion": "art. 2 numeral 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1090/2022] Reemplazo de la localidad 1820 Chigandi (Acandí, Chocó) por la localidad 3666 Guamal (Trinidad, Casanare) con plazo al 23/12/2022",
+     "cita": "La anterior localidad será reemplazada por la localidad GUAMAL,\nCódigo 3666 Localidad GUAMAL Municipio TRINIDAD Departamento CASANARE Latitud (DEC) 5,5114 Longitud (DEC) -71,8237 Plazo 23/12/2022",
+     "pagina": 19,
+     "ubicacion": "art. 2 numeral 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la localidad GUAMAL",
+     "pagina": 19,
+     "ubicacion": "art. 2 numeral 4"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "2022-12-23",
+     "cita": "Plazo \n23/12/2022",
+     "pagina": 19,
+     "ubicacion": "art. 2 numeral 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Modificar el Anexo I de la Resolución 000333 de 2020, en el sentido de reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 2112 PLAYON, municipio de Acandí, departamento Chocó (...) La anterior localidad será reemplazada por la localidad EL CARMEN (...) Código 3667 (...) Plazo 23/12/2022",
+     "pagina": 19,
+     "ubicacion": "art. 2 numeral 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1090/2022] Reemplazo de la localidad 2112 Playon (Acandí, Chocó) por la localidad 3667 El Carmen (Onzaga, Santander) con plazo al 23/12/2022",
+     "cita": "La anterior localidad será reemplazada por la localidad EL CARMEN,\nCódigo 3667 Localidad EL CARMEN Municipio ONZAGA Departamento SANTANDER Latitud (DEC) 6,4875 Longitud (DEC) -72,79 Plazo 23/12/2022",
+     "pagina": 19,
+     "ubicacion": "art. 2 numeral 5"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la localidad EL CARMEN",
+     "pagina": 19,
+     "ubicacion": "art. 2 numeral 5"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "2022-12-23",
+     "cita": "Plazo \n23/12/2022",
+     "pagina": 19,
+     "ubicacion": "art. 2 numeral 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Modificar el Anexo I de la Resolución 000333 de 2020, en el sentido de reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad 1653 CABILDO INDIGENA SANTA MARIA DE CONDOTO, municipio de Alto Baudó, departamento Chocó (...) La anterior localidad será reemplazada por la localidad DOSQUEBRADAS (...) Código 3668 (...) Plazo 23/09/2022",
+     "pagina": 19,
+     "ubicacion": "art. 2 numeral 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1090/2022] Reemplazo de la localidad 1653 Cabildo Indigena Santa Maria de Condoto (Alto Baudó, Chocó) por la localidad 3668 Dosquebradas (Bolívar, Valle del Cauca) con plazo al 23/09/2022",
+     "cita": "La anterior localidad será reemplazada por la localidad DOSQUEBRADAS,\nCódigo 3668 Localidad DOSQUEBRADAS Municipio BOLÍVAR Departamento VALLE DEL CAUCA Latitud (DEC) 4,409 Longitud (DEC) -76,285 Plazo 23/09/2022",
+     "pagina": 19,
+     "ubicacion": "art. 2 numeral 6"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la localidad DOSQUEBRADAS",
+     "pagina": 19,
+     "ubicacion": "art. 2 numeral 6"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo\nconcerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 18,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "2022-09-23",
+     "cita": "Plazo \n23/09/2022",
+     "pagina": 19,
+     "ubicacion": "art. 2 numeral 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición interpuesto por Colombia Móvil contra la Resolución 1090 de 2022, modificando su artículo 1 para fijar plazos específicos a 6 localidades sustitutas del Anexo I de la Resolución 333 de 2020 y confirmando en lo demás la resolución recurrida. No modifica rangos de frecuencias, plazo ni titular del permiso general de espectro (expediente 99000002). No establece valores económicos en dinero ni para las obligaciones de hacer. La firmeza del acto y su fecha efectiva quedan pendientes de acreditación.",
+  "dudas": []
+ }
+}

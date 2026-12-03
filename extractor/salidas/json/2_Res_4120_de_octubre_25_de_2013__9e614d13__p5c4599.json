@@ -1,0 +1,386 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/AVANTEL/2_Res 4120 de octubre 25 de 2013.pdf",
+ "nombre_archivo": "2_Res 4120 de octubre 25 de 2013.pdf",
+ "md5": "9e614d13dd47056b5da76a7d3f3d737f",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:08:14",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 32.0,
+  "tokens_entrada": 15906,
+  "tokens_salida": 3815,
+  "tokens_razonamiento": 2304,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCION NUMERO 0004120 DE 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0004120",
+   "cita": "RESOLUCION NUMERO 0004120 DE 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-10-25",
+   "cita": "25 OCT 2013",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve un recurso de reposición y se corrige la Resolución N° 2627 de 2013",
+   "cita": "Por la cual se resuelve un recurso de reposición y se corrige la Resolución N° 2627 de 2013",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por medio de la cual se resuelve un recurso de reposición y se corrige la Resolución 2627 de 2013",
+   "pagina": 2,
+   "ubicacion": "Encabezado de página"
+  },
+  "aspecto_afectado": {
+   "valor": "Varios cambios del permiso",
+   "cita": "Modificar el término de duración del permiso establecido en el artículo sexto de la resolución recurrida... Modificar el artículo 10 de la Resolución 2627 de 2013... Aclarar en el literal f del artículo séptimo la razón social del asignatario",
+   "pagina": 2,
+   "ubicacion": "Considerandos"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": "Considerandos"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": "Considerandos"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": "Considerandos"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12321",
+     "cita": "Expediente 12321",
+     "pagina": 6,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "AVANTEL",
+     "cita": "Avantel S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "razon_social": {
+     "valor": "Avantel S.A.S.",
+     "cita": "Avantel S.A.S., con NIT 830.016.046-1",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "nit": {
+     "valor": "830.016.046-1",
+     "cita": "830.016.046-1",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "2627/2013",
+     "cita": "Resolución N° 2627 de 2013 el Ministerio de Tecnologías de la Información y las Comunicaciones otorgó a Avantel S.A.S.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": "contra la misma no procede recurso alguno",
+     "pagina": 6,
+     "ubicacion": "Art. 8"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "contados desde el momento en que se efectúe el pago de la contraprestación económica por el derecho al lIso del espectro asignado... y se apruebe la garantia de cumplimiento",
+     "pagina": 4,
+     "ubicacion": "Art. 1"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "ARTÍCULO SEGUNDO.- TÉRMINO DE DURACIÓN DEL PERMISO.- El término de duración del permiso será de diez (10) años, contados desde el momento en que se efectúe el pago de la contraprestación económica por el derecho al lIso del espectro asignado... y se apruebe la garantia de cumplimiento.",
+     "pagina": 4,
+     "ubicacion": "Art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "AWS",
+       "cita": "anexos de ocupación de las bandas de AWS",
+       "pagina": 3,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1.710 MHz a 1.725 MHz pareada con 2.110 MHz a 2.125 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1710",
+       "cita": "1.710 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1725",
+       "cita": "1.725 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "2110",
+       "cita": "2.110 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "2125",
+       "cita": "2.125 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "explotación de 30 MHz de espectro radioeléctrico",
+       "pagina": 1,
+       "ubicacion": "Considerandos"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "todas las capitales de departamento y las 50 cabeceras municipales con mayor población",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "territorios_incluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2627",
+    "anio": "2013",
+    "relacion": "resuelve recurso contra",
+    "cita": "Por la cual se resuelve un recurso de reposición y se corrige la Resolución N° 2627 de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "establecidos en el proceso de selección objetiva contenidos en la Resolución 449 de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Las cabeceras municipales en que Avantel S.A.S. deberá cumplir con la condición de despliegue de red serán las siguientes",
+     "pagina": 4,
+     "ubicacion": "Art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Cabeceras municipales",
+     "pagina": 4,
+     "ubicacion": "Art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue de red en 56 cabeceras municipales de diversos departamentos (Amazonas, Antioquia, Boyacá, etc.) demostrando red de acceso instalada y operación del servicio antes del quinto año.",
+     "cita": "Avantel S.A.S deberá demostrar que tienen red de acceso instalada y poner en operación el servicio antes del quinto año, contado a partir de la ejecutoria de la presente Resolución",
+     "pagina": 5,
+     "ubicacion": "Art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "56",
+     "cita": "Distribución de las condiciones de despliegue de red [Listado de 56 municipios]",
+     "pagina": 4,
+     "ubicacion": "Art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Cabeceras municipales",
+     "pagina": 4,
+     "ubicacion": "Art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Antes del quinto año contado a partir de la ejecutoria",
+     "cita": "antes del quinto año, contado a partir de la ejecutoria de la presente Resolución",
+     "pagina": 5,
+     "ubicacion": "Art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "4-5"
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "obligaciones de migración",
+     "pagina": 5,
+     "ubicacion": "Art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "obligaciones de migración",
+     "pagina": 5,
+     "ubicacion": "Art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Avance probado de las obligaciones de migración de redes del Comando General de las Fuerzas Militares.",
+     "cita": "Que el avance probado de las obligaciones de migración sea inferior a lo descrito en el literal a) del numeral 1 del Articulo décimo cuarto de la presente resolución",
+     "pagina": 5,
+     "ubicacion": "Art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "80",
+     "cita": "veinte por ciento (20%) para el primer año, cuarenta por ciento (40%) para el segundo año, sesenta por ciento (60%) para el tercer año y ochenta por ciento (80%) para el cuarto año",
+     "pagina": 5,
+     "ubicacion": "Art. 4"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "por ciento (20%)",
+     "pagina": 5,
+     "ubicacion": "Art. 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "Anual hasta el cuarto año",
+     "cita": "veinte por ciento (20%) para el primer año... ochenta por ciento (80%) para el cuarto año",
+     "pagina": 5,
+     "ubicacion": "Art. 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Documentos requeridos para la adquisición del plan comercial",
+     "pagina": 6,
+     "ubicacion": "Art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "obligación de penetración de Internet inalámbrico",
+     "pagina": 6,
+     "ubicacion": "Art. 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "Requisitos documentales (registro civil, certificación de estudio) para acreditar nexo entre adquirente del plan y estudiante beneficiario de la penetración de Internet.",
+     "cita": "Documentos requeridos para la adquisición del plan comercial objeto de la obligación de penetración de Internet inalámbrico... Registro civil o certificación de acudiente que acredite nexo entre quien adquiere el plan y el estudiante",
+     "pagina": 6,
+     "ubicacion": "Art. 6"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición contra la asignación original (Res. 2627/2013) de Avantel. Modifica el inicio de la vigencia de 10 años (condicionado a pago y garantía), actualiza la lista de 56 municipios de cobertura y ajusta condiciones del seguro de responsabilidad civil y migración técnica. No fija un nuevo valor total de contraprestación sino que remite a la fórmula de la subasta.",
+  "dudas": [
+   "No se indica el valor exacto de la contraprestación del permiso en pesos, solo se menciona que está sujeta a pago futuro y remite a 2627.",
+   "La fecha de ejecutoria no es explícita, aunque dice que no proceden más recursos.",
+   "Los límites de los segmentos se citan de la resolución original como antecedente."
+  ]
+ }
+}

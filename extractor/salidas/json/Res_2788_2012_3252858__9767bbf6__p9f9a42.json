@@ -1,0 +1,330 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_2788_2012_3252858.pdf",
+ "nombre_archivo": "Res_2788_2012_3252858.pdf",
+ "md5": "9767bbf62c37906445ee30dfd5105ceb",
+ "paginas": 2,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:13:39",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 42.7,
+  "tokens_entrada": 12482,
+  "tokens_salida": 3404,
+  "tokens_razonamiento": 6404,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002788 DE 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002788",
+   "cita": "RESOLUCIÓN NÚMERO 002788 DE 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2012-11-22",
+   "cita": "22 NOV 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se modifican las Resoluciones 002105 del 15 de septiembre de 2011, 2538 del 14 de octubre de 2011 y 896 de 30 de abril de 2012.",
+   "cita": "Por medio de la cual se modifican las Resoluciones 002105 del 15 de septiembre de 2011, 2538 del 14 de octubre de 2011 y 896 de 30 de abril de 2012.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por medio de la cual se modifican las Resoluciones 002105 del 15 de septiembre de 2011, 2538 del 14 de octubre de 2011 y 896 de 30 de abril de 2012.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Titular",
+   "cita": "ARTÍCULO PRIMERO- Modificar el permiso otorgado a TELEFÓNICA MÓVILES COLOMBIA S.A. con NIT N° 830.037.330-7 mediante Resoluciones 002105 del 15 de septiembre de 2011 y 2538 del 14 de octubre de 2011, cuyo beneficiario para todos los efectos del mismo será COLOMBIA TELECOMUNICACIONES S.A. ESP",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP, con NIT N° 830.122.566-1",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP, con NIT N° 830.122.566-1",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP, con NIT N° 830.122.566-1",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "002105/2011",
+     "cita": "Resolución 002105 de 2011, por medio de la cual se otorgó permiso a TELEFONICA MOVILES DE COLOMBIA S.A.",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Segmento DD': de 1867,5 MHz a 1870 MHz y de 1947,5 MHz a 1950 MHz.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Segmento DD': de 1867,5 MHz a 1870 MHz y de 1947,5 MHz a 1950 MHz.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "de 1867,5 MHz a 1870 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1870",
+       "cita": "de 1867,5 MHz a 1870 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "de 1947,5 MHz a 1950 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1950",
+       "cita": "de 1947,5 MHz a 1950 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Segmento EE*: de 1885 MHz a 1887,5 MHz y de 1965 MHz a 1967,5 MHz.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Segmento EE*: de 1885 MHz a 1887,5 MHz y de 1965 MHz a 1967,5 MHz.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1885",
+       "cita": "de 1885 MHz a 1887,5 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1887.5",
+       "cita": "de 1885 MHz a 1887,5 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1965",
+       "cita": "de 1965 MHz a 1967,5 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1967.5",
+       "cita": "de 1965 MHz a 1967,5 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Segmento EE: de 1887,5 MHz a 1890 MHz y de 1967,5 MHz a 1970 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Segmento EE: de 1887,5 MHz a 1890 MHz y de 1967,5 MHz a 1970 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1887.5",
+       "cita": "de 1887,5 MHz a 1890 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1890",
+       "cita": "de 1887,5 MHz a 1890 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1967.5",
+       "cita": "de 1967,5 MHz a 1970 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1970",
+       "cita": "de 1967,5 MHz a 1970 MHz",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "002105",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "Resoluciones 002105 del 15 de septiembre de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2538",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "2538 del 14 de octubre de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "896",
+    "anio": "2012",
+    "relacion": "modifica",
+    "cita": "896 de 30 de abril de 2012",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "La Resolución 002788 de 2012 modifica el titular del permiso otorgado mediante la Resolución 002105 de 2011 de Telefónica Móviles Colombia S.A. a favor de Colombia Telecomunicaciones S.A. ESP (MOVISTAR), a raíz de un proceso de fusión por absorción. No modifica frecuencias, plazo del permiso ni establece valores económicos.",
+  "dudas": [
+   "El número de expediente no aparece especificado en el texto del documento.",
+   "La fecha de ejecutoria no se encuentra acreditada en el documento."
+  ]
+ }
+}

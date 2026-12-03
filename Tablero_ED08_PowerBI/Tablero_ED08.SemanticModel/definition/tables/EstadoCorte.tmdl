@@ -1,0 +1,32 @@
+table EstadoCorte
+	lineageTag: bee00dcb-63ad-58d7-bfbd-62e4526a6f75
+
+	column estado
+		dataType: string
+		lineageTag: 376ebf91-9a9a-5e6e-bc2a-3f77efbcae1b
+		summarizeBy: none
+		sourceColumn: estado
+		sortByColumn: orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5c1618b5-ac25-5c66-b090-a3335895d945
+		summarizeBy: none
+		sourceColumn: orden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition EstadoCorte = m
+		mode: import
+		source =
+				let
+				    Tabla = #table(type table [estado = text, orden = Int64.Type], {{"Vigente al corte", 1}, {"Aún no inicia", 2}, {"Terminado o reemplazado", 3}, {"Vigencia por verificar (sin inicio)", 4}})
+				in
+				    Tabla
+
+	annotation PBI_ResultType = Table
+

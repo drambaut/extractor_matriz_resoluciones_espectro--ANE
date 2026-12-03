@@ -1,0 +1,238 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/AVANTEL/Resolucion 1143 de 5 junio 2014 modifica Res 2627 de 2013 Avantel.pdf",
+ "nombre_archivo": "Resolucion 1143 de 5 junio 2014 modifica Res 2627 de 2013 Avantel.pdf",
+ "md5": "995c1169b7ec50affb4e3cee4608591b",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-11-23T14:45:50",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 57.3,
+  "tokens_entrada": 18620,
+  "tokens_salida": 2288,
+  "tokens_razonamiento": 6657,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 1143 DE 2014",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "1143",
+   "cita": "RESOLUCIÓN NÚMERO 1143 DE 2014",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-06-05",
+   "cita": "5 JUN 2014",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifican las Tablas N° 21 y N° 22 del ANEXO 8 - OBLIGACIONES DE MIGRACION: COMANDO GENERAL DE LAS FUERZAS MILITARES, de que trata el artículo Duodécimo -Condiciones de Migración - de la Resolución 2627 del 26 de julio de 2013",
+   "cita": "Por la cual se modifican las Tablas No 21y No 22 del ANEXO 8- OBLIGACIONES DE MIGRACIÓN: COMANDO GENERAL DE LAS FUERZAS MILITARES, de que trata el artículo Duodécimo -Condiciones de Migración - de la Resolución 2627 del 26 de julio de 2013",
+   "pagina": 11,
+   "ubicacion": "constancia de firmeza"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTÍCULO PRIMERO.- Modificar las Tablas N° 21 y Nº 22 del ANEXO 8 - OBLIGACIONES DE MIGRACIÓN: COMANDO GENERAL. DE LAS FUERZAS MILITARES",
+   "pagina": 4,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "modifican las Tablas N° 21 y N° 22 del ANEXO 8 - OBLIGACIONES DE MIGRACION: COMANDO GENERAL DELAS FUERZAS MILITARES",
+   "pagina": 4,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": "2014-06-05",
+   "cita": "ARTÍCULO TERCERO. VICENCIA.- La proemi Resolución rigo a partir de la lucha de l",
+   "pagina": 8,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12321",
+     "cita": "Expediente: 12321",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "AVANTEL",
+     "cita": "otorgó a AVANTEL S.A.S. un permiso para el uso de unas bandas de frecuencia",
+     "pagina": 3,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "AVANTEL S.A.S.",
+     "cita": "AVANTEL S.A.S.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830016046",
+     "cita": "Nit: 830016046",
+     "pagina": 11,
+     "ubicacion": "constancia de firmeza"
+    },
+    "acto_relacionado": {
+     "valor": "2627/2013",
+     "cita": "Resolución 2627 del 26 de julio de 2013",
+     "pagina": 3,
+     "ubicacion": "considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2014-07-15",
+     "cita": "fue notificada por aviso el día 27/06/2014, quedando en firme el día 15/07/2014",
+     "pagina": 11,
+     "ubicacion": "constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2627",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "Resolución 2627 del 26 de julio de 2013",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Resolución 449 del 11 de marzo de 2013",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "980",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "Resolución 980 de 2014",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "OBLIGACIONES DE MIGRACIÓN: COMANDO GENERAL DE LAS FUERZAS MILITARES",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Enlace de conectividad",
+     "cita": "solicitó la modificación de la Topología para los enlaces 1 y 11 de la Tabla 21",
+     "pagina": 3,
+     "ubicacion": "considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ajuste de la topología de los enlaces 1 (Delicias dirección Escuela Naval Suboficiales) y 11 (Turbaco PONAL dirección Cartagena) del Anexo 8 de la Resolución 2627 de 2013, sin alterar frecuencias, cronogramas ni costos.",
+     "cita": "solicitó la modificación de la Topología para los enlaces 1 y 11 de la Tabla 21 del anexo en mención",
+     "pagina": 3,
+     "ubicacion": "considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": "2",
+     "cita": "los enlaces 1 y 11 de la Tabla 21",
+     "pagina": 3,
+     "ubicacion": "considerandos"
+    },
+    "unidad": {
+     "valor": "Enlaces",
+     "cita": "características de los enlaces a migrar",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 1143 de 2014 modifica las Tablas 21 y 22 del Anexo 8 de la Resolución 2627 de 2013 para ajustar la topología de dos enlaces de migración del Comando General de las Fuerzas Militares. La modificación no genera cambios en las frecuencias, el plazo del permiso ni en los costos de migración para Avantel S.A.S. El acto quedó en firme el 15/07/2014.",
+  "dudas": []
+ }
+}

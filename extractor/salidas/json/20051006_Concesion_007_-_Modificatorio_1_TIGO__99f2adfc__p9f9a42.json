@@ -1,0 +1,196 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20051006 Concesion 007 - Modificatorio 1 TIGO.pdf",
+ "nombre_archivo": "20051006 Concesion 007 - Modificatorio 1 TIGO.pdf",
+ "md5": "99f2adfce1326c5ea82e74927140362d",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:50:23",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 48.7,
+  "tokens_entrada": 14817,
+  "tokens_salida": 2037,
+  "tokens_razonamiento": 6185,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN NUMERO 01 AL CONTRATO DE CONCESIÓN NO. 0007",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01",
+   "cita": "MODIFICACIÓN NUMERO 01 AL CONTRATO DE CONCESIÓN NO. 0007",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2005-10-06",
+   "cita": ", OCT\n- 0\nde 2005",
+   "pagina": 6,
+   "ubicacion": "firmas"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN NUMERO 01 AL CONTRATO DE CONCESIÓN NO. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003,, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "cita": "MODIFICACIÓN NUMERO 01 AL CONTRATO DE CONCESIÓN NO. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003,, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Hemos convenido modificar el contrato de concesión para la prestación del Servicio Público de Comunicación Personal -PCS- suscrito el díal 3 de febrero de 2003, entre el MINISTERIO DE COMUNICACIONES y la Sociedad COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Garantías",
+   "cita": "término para el estudio y aprobación de tales garantías se incrementó a treinta (30) días calendario al recibo de las mismas",
+   "pagina": 2,
+   "ubicacion": "considerando f"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P. Sociedad anónima comercial, colombiana, debidamente constituida como Empresa de Servicios Públicos Domiciliarios",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "número de identificación tributario (NIT) 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "0007/2003",
+     "cita": "CONTRATO DE CONCESIÓN NO. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "0007",
+    "anio": "2003",
+    "relacion": "modifica",
+    "cita": "CONTRATO DE CONCESIÓN NO. 0007 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000857",
+    "anio": "2002",
+    "relacion": "citado",
+    "cita": "resolución No. 000857 del 3 de julio de 2002, procedió a abrir la licitación pública No. 002 de 2002",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "034",
+    "anio": "2003",
+    "relacion": "citado",
+    "cita": "Resolución No. 034 del 20 de enero de 2003, el Ministerio de Comunicaciones adjudicó la Licitación No. 002 de 2002",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "00887",
+    "anio": "2003",
+    "relacion": "citado",
+    "cita": "Resolución No. 00887 del 16 de junio de 2003 del Ministerio de Comunicaciones por la cual se establecen los principios generales para la delegación",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Modificación No. 01 al Contrato de Concesión No. 0007 del 3 de febrero de 2003 entre el Ministerio de Comunicaciones y Colombia Móvil S.A. E.S.P. (TIGO). Ajusta la metodología de medición de calidad (Anexo Técnico), incrementa a 30 días calendario el plazo de estudio y aprobación de las extensiones de garantías (Cláusula Décima), incorpora definiciones de la UIT (Anexo No. 2), modifica el régimen de multas (Cláusula Vigésima) y fija el arbitramento como mecanismo de solución de controversias (Cláusula Vigésima Séptima). No modifica espectro ni duraciones ni montos de contraprestación.",
+  "dudas": [
+   "No consta en el texto del documento el número oficial del expediente.",
+   "El documento escaneado presenta imperfección en la transcripción OCR de la fecha exacta de firma en la página 6."
+  ]
+ }
+}

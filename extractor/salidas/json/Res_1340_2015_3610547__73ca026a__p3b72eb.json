@@ -1,0 +1,338 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/02_TEMP_2014/Res_1340_2015_3610547.pdf",
+ "nombre_archivo": "Res_1340_2015_3610547.pdf",
+ "md5": "73ca026a32b227f7c9c68af2239f15fe",
+ "paginas": 14,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:29:09",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 156.9,
+  "tokens_entrada": 19577,
+  "tokens_salida": 3857,
+  "tokens_razonamiento": 12569,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.932,
+  "completas": [
+   1,
+   2,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "1340",
+   "cita": "CONTINUACIÓN DE LA RESOLUCIÓN NUMERO 1340",
+   "pagina": 9,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-06-30",
+   "cita": "Dada en Bogotá, D.C., a los 30 JUN 2015",
+   "pagina": 11,
+   "ubicacion": "art. 9"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se renueva el permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico, otorgado mediante Resolución 2261 de 2011 a la empresa Comunicación Celular S.A. - COMCEL S.A., para la operación y prestación del servicio móvil terrestre",
+   "cita": "Por la cual se renueva el permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico, otorgado mediante Resolución 2261 de 2011 a la empresa Comunicación Celular S.A. - COMCEL S.A., para la operación y prestación del servicio móvil terrestre",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "ARTÍCULO PRIMERO.- Renovar el permiso temporal para el uso del espectro radioeléctrico",
+   "pagina": 9,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "Renovar el permiso temporal para el uso del espectro radioeléctrico otorgado a Comunicación Celular S.A. Comcel S.A. mediante Resolución 2261 de 2011, prorrogada y modificada mediante Resoluciones 1204 de 2012, 1939 de 2012, 2912 de 2012, 329 de 2013, 1634 de 2013, 5291 de 2013, 1398 de 2014 y 4105 de 2014",
+   "pagina": 9,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2015-07-01",
+   "cita": "por el periodo comprendido entre el 1 de julio de 2015 y el 30 de junio de 2016",
+   "pagina": 9,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "otorgado a Comunicación Celular S.A. Comcel S.A. mediante Resolución 2261 de 2011",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "Comunicación Celular S.A. Comcel S.A.",
+     "cita": "otorgado a Comunicación Celular S.A. Comcel S.A. mediante Resolución 2261 de 2011",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2261/2011",
+     "cita": "otorgado a Comunicación Celular S.A. Comcel S.A. mediante Resolución 2261 de 2011",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2015-07-01",
+     "cita": "por el periodo comprendido entre el 1 de julio de 2015 y el 30 de junio de 2016",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2016-06-30",
+     "cita": "por el periodo comprendido entre el 1 de julio de 2015 y el 30 de junio de 2016",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "1 año",
+     "cita": "renovar el mismo por el término de un año",
+     "pagina": 8,
+     "ubicacion": "considerando"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Parte baja de la sub banda DD: de la banda de 1900 MHz",
+       "pagina": 7,
+       "ubicacion": "considerando"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "Enlace ascendente 1865 - 1867.5 MHz Enlace descendente 1945 - 1947.5 MHz",
+       "pagina": 7,
+       "ubicacion": "considerando"
+      },
+      "inferior_1_mhz": {
+       "valor": "1865",
+       "cita": "Enlace ascendente 1865 - 1867.5 MHz",
+       "pagina": 7,
+       "ubicacion": "considerando"
+      },
+      "superior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "Enlace ascendente 1865 - 1867.5 MHz",
+       "pagina": 7,
+       "ubicacion": "considerando"
+      },
+      "inferior_2_mhz": {
+       "valor": "1945",
+       "cita": "Enlace descendente 1945 - 1947.5 MHz",
+       "pagina": 7,
+       "ubicacion": "considerando"
+      },
+      "superior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "Enlace descendente 1945 - 1947.5 MHz",
+       "pagina": 7,
+       "ubicacion": "considerando"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "los 5 MHz en la banda de 1900 que a la fecha tiene asignados en forma temporal Comcel S.A.",
+       "pagina": 9,
+       "ubicacion": "considerando"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2261",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "otorgado a Comunicación Celular S.A. Comcel S.A. mediante Resolución 2261 de 2011",
+    "pagina": 9
+   },
+   {
+    "numero_acto": "4105",
+    "anio": "2014",
+    "relacion": "renueva",
+    "cita": "prorrogada y modificada mediante Resoluciones 1204 de 2012, 1939 de 2012, 2912 de 2012, 329 de 2013, 1634 de 2013, 5291 de 2013, 1398 de 2014 y 4105 de 2014",
+    "pagina": 9
+   },
+   {
+    "numero_acto": "879",
+    "anio": "2015",
+    "relacion": "modifica",
+    "cita": "las Resoluciones 4105 de 2014, y 879 de 2015, por medio de la cual se modifica y aclara la Resolución 4105 de 2014",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "expandir la cobertura de los servicios móviles terrestres a las veinte (20) localidades del pais",
+     "pagina": 10,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "las veinte (20) localidades del pais",
+     "pagina": 10,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Comunicación Celular S.A. Comcel S.A se obliga a expandir la cobertura de los servicios móviles terrestres a las veinte (20) localidades del país que le indique el Ministerio de Tecnologías de la Información y las Comunicaciones.",
+     "cita": "Comunicación Celular S.A. Comcel S.A se obliga a expandir la cobertura de los servicios móviles terrestres a las veinte (20) localidades del pais que le indique el Ministerio de Tecnologías de la Información y las Comunicaciones",
+     "pagina": 10,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "20",
+     "cita": "veinte (20) localidades",
+     "pagina": 10,
+     "ubicacion": "art. 4"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "las veinte (20) localidades del pais",
+     "pagina": 10,
+     "ubicacion": "art. 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "dentro de los doce meses siguientes a la fecha en la cual el Ministerio le informe los sitios a cubrir",
+     "cita": "dentro de los doce meses siguientes a la fecha en la cual el Ministerio le informe los sitios a cubrir",
+     "pagina": 10,
+     "ubicacion": "art. 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "se amplia el plazo de cumplimiento de la obligación en seis meses contados a partir de la fecha de firmeza de la presente resolución",
+     "pagina": 10,
+     "ubicacion": "art. 4 parágrafo 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en relación con las localidades de Campo Alegre y Núcleo Las Mercedes en el municipio de Solano en el departamento del Caquetá",
+     "pagina": 10,
+     "ubicacion": "art. 4 parágrafo 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ampliación del plazo de cumplimiento de la obligación de cobertura para las localidades de Campo Alegre y Núcleo Las Mercedes en el municipio de Solano, Caquetá.",
+     "cita": "en relación con las localidades de Campo Alegre y Núcleo Las Mercedes en el municipio de Solano en el departamento del Caquetá se amplia el plazo de cumplimiento de la obligación en seis meses contados a partir de la fecha de firmeza de la presente resolución",
+     "pagina": 10,
+     "ubicacion": "art. 4 parágrafo 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "seis meses contados a partir de la fecha de firmeza de la presente resolución",
+     "cita": "seis meses contados a partir de la fecha de firmeza de la presente resolución",
+     "pagina": 10,
+     "ubicacion": "art. 4 parágrafo 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 1340 de 2015 renueva el permiso temporal otorgado a COMCEL mediante Resolución 2261 de 2011 en la banda de 1900 MHz (2x2.5 MHz: 1865-1867.5 MHz y 1945-1947.5 MHz) entre el 1 de julio de 2015 y el 30 de junio de 2016, o hasta la asignación de la subasta de 1900 MHz si ocurre antes. Se fija una contraprestación de US$2.364.568,62 liquidable a la TRM del 30 de junio de 2015, por lo que no se fija un valor en COP en este acto. Se establece la obligación de dar cobertura a 20 localidades a determinar por MINTIC en un plazo de 12 meses y se amplía en 6 meses el plazo para 2 localidades de Caquetá.",
+  "dudas": [
+   "El acto no menciona el código de expediente del permiso.",
+   "No se incluye el NIT de Comcel en el documento (el NIT citado en la p. 11 corresponde al banco garante BBVA).",
+   "La contraprestación económica está expresada en dólares estadounidenses (US$2.364.568,62) pagaderos a la TRM del 30 de junio de 2015, por lo que los campos en COP se dejan en null."
+  ]
+ }
+}

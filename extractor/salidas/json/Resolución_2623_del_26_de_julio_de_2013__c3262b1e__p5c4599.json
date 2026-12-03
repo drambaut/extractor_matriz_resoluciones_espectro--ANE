@@ -1,0 +1,384 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/UT TIGO_ETB/Resolución 2623 del 26 de julio de 2013.pdf",
+ "nombre_archivo": "Resolución 2623 del 26 de julio de 2013.pdf",
+ "md5": "c3262b1e76385862e63ef9e61912691e",
+ "paginas": 21,
+ "escaneado": true,
+ "procesado": "2026-11-23T15:30:56",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 665.8,
+  "tokens_entrada": 27062,
+  "tokens_salida": 4327,
+  "tokens_razonamiento": 6862,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCION NUMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002623",
+   "cita": "Notificación de la Resolución : No. 002623 DEL 26 DE JULIO DE 2013",
+   "pagina": 19,
+   "ubicacion": "constancia de notificación"
+  },
+  "fecha_acto": {
+   "valor": "2013-07-26",
+   "cita": "26 JUL 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga un permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico al interior de la banda de 1 710 MHz a 1 755 MHz pareada con 2 110 MHz a 2 155 MHz para la operacion y prestacion de servicios móviles terrestres a la Union Temporal Colombia Móvil - ETB",
+   "cita": "Por medio de la cual se otorga un permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico al interior de la banda de 1 710 MHz a 1 755 MHz pareada con 2 110 MHz a 2 155 MHz para la operacion y prestacion de servicios móviles terrestres a la Union Temporal Colombia Móvil - ETB",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTÍCULO PRIMERO. - Otorgar a la Unión Temporal Colombia Móvil - ETB, con NIT :900.634.221-7, permiso para el acceso, uso y explotación de 30 MHz de espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "ARTÍCULO PRIMERO. - Otorgar a la Unión Temporal Colombia Móvil - ETB, con NIT :900.634.221-7, permiso para el acceso, uso y explotación de 30 MHz de espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2013-07-26",
+   "cita": "ARTÍCULO DÉCIMO OCTAVO.- La presente resolución rige a partir de su expedición.",
+   "pagina": 18,
+   "ubicacion": "art. 18"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "195749940000",
+   "cita": "El valor del espectro radioeléctrico asignado mediante la presente Resolución a Unión Temporal Colombia Móvil - ETB es de CIENTO NOVENTA Y CINCO MIL SETECIENTOS CUARENTA Y NUEVE MILLONES NOVECIENTOS CUARENTA MIL PESOS M/CTE ($195.749.940.000).",
+   "pagina": 3,
+   "ubicacion": "art. 5"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "195749940000",
+   "cita": "El valor del espectro radioeléctrico asignado mediante la presente Resolución a Unión Temporal Colombia Móvil - ETB es de CIENTO NOVENTA Y CINCO MIL SETECIENTOS CUARENTA Y NUEVE MILLONES NOVECIENTOS CUARENTA MIL PESOS M/CTE ($195.749.940.000).",
+   "pagina": 3,
+   "ubicacion": "art. 5"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12320",
+     "cita": "Expediente: 12320",
+     "pagina": 18,
+     "ubicacion": "firmas"
+    },
+    "operador": {
+     "valor": "UT TIGO-ETB",
+     "cita": "Unión Temporal Colombia Móvil - ETB",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "Unión Temporal Colombia Móvil - ETB",
+     "cita": "Unión Temporal Colombia Móvil - ETB",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "900.634.221-7",
+     "cita": "NIT :900.634.221-7",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "449/2013",
+     "cita": "contenidos en la Resolución 449 de 2013 y sus modificaciones",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2013-08-30",
+     "cita": "fue notificada el día 14/08/2013, quedando en firme el día 30/08/2013.",
+     "pagina": 20,
+     "ubicacion": "constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "El término de duración del permiso será de diez (10) años, contados desde el momento en que se efectúe el pago de la contraprestación económica por el derecho al uso del espectro asignado y se apruebe la garantía de cumplimiento.",
+     "pagina": 2,
+     "ubicacion": "art. 2"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "al interior de la banda de 1 710 MHz a 1 755 MHz pareada con 2 110 MHz a 2 155 MHz",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1.740 MHz a 1.755 MHz pareada con 2.140 MHz a 2.155 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1740",
+       "cita": "1.740 MHz a 1.755 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1755",
+       "cita": "1.740 MHz a 1.755 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2140",
+       "cita": "2.140 MHz a 2.155 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2155",
+       "cita": "2.140 MHz a 2.155 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "explotación de 30 MHz de espectro radioeléctrico",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": null,
+      "territorios_incluidos": null,
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "contenidos en la Resolución 449 de 2013 y sus modificaciones",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1103",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Que la Resolución 1103 del 9 de mayo de 2013 creó el comité evaluador de las solicitudes",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "ARTÍCULO DUODÉCIMO.- OBLIGACIÓN DE DESPLIEGUE DE RED.- Unión Temporal Colombia Móvil - ETB deberá demostrar que tiene red de acceso instalada con tecnologias que cumplan con las condiciones de servicio exigidas y poner en operación el servicio en todas las cabeceras municipales asignadas en este artículo",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "poner en operación el servicio en todas las cabeceras municipales asignadas en este artículo",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue de red de acceso y puesta en operación del servicio en 82 cabeceras municipales asignadas, con cumplimiento gradual (20% primer año, 40% segundo año, 60% tercer año, 80% cuarto año y 100% quinto año).",
+     "cita": "demostrar que tiene red de acceso instalada con tecnologias que cumplan con las condiciones de servicio exigidas y poner en operación el servicio en todas las cabeceras municipales asignadas en este artículo, antes del quinto (5) año, contado a partir de la ejecutoria de la presente Resolución.",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "cantidad_comprometida": {
+     "valor": "82",
+     "cita": "Las cabeceras municipales en que Unión Temporal Colombia Móvil - ETB deberá cumplir con la condición de despliegue de red serán las siguientes:",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "cabeceras municipales",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "plazo_segun_acto": {
+     "valor": "antes del quinto (5) año, contado a partir de la ejecutoria de la presente Resolución",
+     "cita": "antes del quinto (5) año, contado a partir de la ejecutoria de la presente Resolución.",
+     "pagina": 8,
+     "ubicacion": "art. 12"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "8-9"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "b. Cubrimiento San Andrés y Providencia",
+     "pagina": 10,
+     "ubicacion": "art. 12 lit b"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "San Andrés y Providencia",
+     "pagina": 10,
+     "ubicacion": "art. 12 lit b"
+    },
+    "descripcion_obligacion": {
+     "valor": "Garantizar la prestación del servicio en San Andrés y Providencia priorizando estos sitios en su plan de expansión de cobertura.",
+     "cita": "Unión Temporal Colombia Móvil - ETB deberá garantizar la prestación del servicio en San Andrés y Providencia con tecnologías que cumplan con las condiciones del servicio exigidas en este artículo, priorizando estos sitios en su plan de expansión de cobertura.",
+     "pagina": 10,
+     "ubicacion": "art. 12 lit b"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "ARTÍCULO DÉCIMO TERCERO.- OBLIGACIÓN PENETRACIÓN DE INTERNET INALÁMBRICO",
+     "pagina": 11,
+     "ubicacion": "art. 13"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "estudiantes, directivos o docentes de educación básica y media en instituciones educativas públicas del territorio nacional",
+     "pagina": 11,
+     "ubicacion": "art. 13 lit a"
+    },
+    "descripcion_obligacion": {
+     "valor": "Estructurar y ofrecer plan comercial de Internet inalámbrico que incluya equipo terminal (portátil, tableta o híbrido) y servicio por 36 meses para beneficiarios de la comunidad educativa pública.",
+     "cita": "Unión Temporal Colombia Móvil - ETB deberá garantizar un mínimo de sesenta y siete mil trescientos noventa y seis (67.396) nuevos usuarios del plan estructurado en cumplimiento de este artículo.",
+     "pagina": 12,
+     "ubicacion": "art. 13 lit e"
+    },
+    "cantidad_comprometida": {
+     "valor": "67396",
+     "cita": "sesenta y siete mil trescientos noventa y seis (67.396) nuevos usuarios",
+     "pagina": 12,
+     "ubicacion": "art. 13 lit e"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "nuevos usuarios",
+     "pagina": 12,
+     "ubicacion": "art. 13 lit e"
+    },
+    "plazo_segun_acto": {
+     "valor": "a más tardar el 31 de julio de 2014",
+     "cita": "Unión Temporal Colombia Móvil - ETB deberá cumplir esta obligación a más tardar el 31 de julio de 2014.",
+     "pagina": 12,
+     "ubicacion": "art. 13 lit e"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución 002623 del 26 de julio de 2013 otorga a la Unión Temporal Colombia Móvil - ETB un permiso para el uso de 30 MHz en la banda AWS (1740-1755 MHz / 2140-2155 MHz) por un término de 10 años contados desde el pago de la contraprestación y aprobación de la garantía. El valor asignado es de $195.749.940.000 COP. Contiene obligaciones de despliegue de red en 82 cabeceras municipales y penetración de Internet a 67.396 usuarios de instituciones educativas públicas. La ejecutoria consta el 30/08/2013.",
+  "dudas": [
+   "Las fechas de inicio y fin del permiso no están fijadas explícitamente en el documento ya que dependen de la fecha en que se efectúe el pago y se apruebe la garantía de cumplimiento."
+  ]
+ }
+}

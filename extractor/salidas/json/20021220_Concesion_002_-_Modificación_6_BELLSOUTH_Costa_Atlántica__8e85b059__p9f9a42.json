@@ -1,0 +1,362 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/MOVISTAR Concesion 1994-2005/20021220 Concesion 002 - Modificación 6 BELLSOUTH Costa Atlántica.pdf",
+ "nombre_archivo": "20021220 Concesion 002 - Modificación 6 BELLSOUTH Costa Atlántica.pdf",
+ "md5": "8e85b0594364b96d74e3acfddcb178d5",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:01:48",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 34.0,
+  "tokens_entrada": 14040,
+  "tokens_salida": 3493,
+  "tokens_razonamiento": 4652,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000002 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE LA NACIÓN-MINISTERIO DE COMUNICACIONES Y BELLSOUTH COLOMBIA S.A.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000002",
+   "cita": "contrato de concesión No. 000002",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2002-12-20",
+   "cita": "20 DIC. 2002",
+   "pagina": 6,
+   "ubicacion": "Firma"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000002 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE LA NACIÓN-MINISTERIO DE COMUNICACIONES Y BELLSOUTH COLOMBIA S.A.",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN No. 000002 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE LA NACIÓN-MINISTERIO DE COMUNICACIONES Y BELLSOUTH COLOMBIA S.A.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "hemos convenido modificar el contrato de concesión del servicio de telefonía móvil celular No. 000002 del 28 de marzo de 1994",
+   "pagina": 1,
+   "ubicacion": "Consideraciones"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "los operadores de telefonía móvil celular deben quedar en libertad para escoger el estándar tecnológico que consideren apropiado para la prestación del servicio objeto de la concesión.",
+   "pagina": 3,
+   "ubicacion": "Consideración Decimaprimera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "BELLSOUTH COLOMBIA S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "BELLSOUTH COLOMBIA S.A.",
+     "cita": "BELLSOUTH COLOMBIA S.A., antes CELUMÓVIL S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000002/1994",
+     "cita": "contrato de concesión del servicio de telefonía móvil celular No. 000002 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000002",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "modificar el contrato de concesión del servicio de telefonía móvil celular No. 000002 del 28 de marzo de 1994",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "mantener una capacidad de red disponible en el estándar TDMA, que sea suficiente para garantizar un nivel de servicio a suscriptores actuales o futuros",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal b"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "capacidad de red disponible en el estándar TDMA",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal b"
+    },
+    "descripcion_obligacion": {
+     "valor": "Mantener capacidad de red suficiente en estándar TDMA para garantizar el nivel de servicio a suscriptores actuales o futuros que deseen mantener dicha tecnología.",
+     "cita": "Mantener una capacidad de red disponible en el estándar TDMA, que sea suficiente para garantizar un nivel de servicio a suscriptores actuales o futuros que deseen mantener esta tecnología, acorde con los niveles de calidad exigidos en el contrato de concesión.",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal b"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Mientras el concesionario de la red A utilice tecnología TDMA",
+     "cita": "La obligación señalada en este numeral, tendrá vigencia mientras el concesionario de la red A utilice tecnología TDMA.",
+     "pagina": 5,
+     "ubicacion": "Cláusula Primera, literal d"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Incluir en el informe trimestral sobre condiciones y calidad en que se esté prestando el servicio, el número de usuarios activos, discriminado por tecnología.",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal c"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "informe trimestral",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal c"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reportar trimestralmente el número de usuarios activos discriminados por la tecnología utilizada.",
+     "cita": "Incluir en el informe trimestral sobre condiciones y calidad en que se esté prestando el servicio, el número de usuarios activos, discriminado por tecnología.",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal c"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "informe trimestral",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal c"
+    },
+    "plazo_segun_acto": {
+     "valor": "Trimestral",
+     "cita": "informe trimestral",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal c"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "el CONCESIONARIO entregará al suscriptor que se encuentre al día con el cumplimiento de sus obligaciones, sin costo adicional, un equipo terminal con su batería y cargador",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal d"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "equipo terminal con su batería y cargador",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal d"
+    },
+    "descripcion_obligacion": {
+     "valor": "Entrega gratuita de un terminal nuevo (última versión comercializada en el último año) a usuarios que migren de red B a red A si su equipo actual no es compatible.",
+     "cita": "el CONCESIONARIO entregará al suscriptor que se encuentre al día con el cumplimiento de sus obligaciones, sin costo adicional, un equipo terminal con su batería y cargador, que funcione bajo el estándar de cualquiera de las tecnologías digitales que operan en la red A",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal d"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "una sola vez por usuario",
+     "pagina": 4,
+     "ubicacion": "Cláusula Primera, literal d"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta 45 días calendario después de cancelar suscripción",
+     "cita": "podrá ejercerlo hasta 45 días calendario después de cancelar su suscripción.",
+     "pagina": 5,
+     "ubicacion": "Cláusula Primera, literal d"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "facilidad de hardware y software que permitan a las autoridades competentes adelantar la función de interceptación de llamadas telefónicas móviles.",
+     "pagina": 5,
+     "ubicacion": "Cláusula Primera, literal e"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "interceptación de llamadas",
+     "pagina": 5,
+     "ubicacion": "Cláusula Primera, literal e"
+    },
+    "descripcion_obligacion": {
+     "valor": "Garantizar que las nuevas tecnologías cuenten con hardware y software para permitir la interceptación de llamadas por autoridades competentes.",
+     "cita": "Las nuevas tecnologías implementadas por los concesionarios tendrán la facilidad de hardware y software que permitan a las autoridades competentes adelantar la función de interceptación de llamadas telefónicas móviles.",
+     "pagina": 5,
+     "ubicacion": "Cláusula Primera, literal e"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Permanente",
+     "cita": "Las nuevas tecnologías implementadas por los concesionarios tendrán la facilidad",
+     "pagina": 5,
+     "ubicacion": "Cláusula Primera, literal e"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica el contrato de concesión 002/1994 para otorgar libertad tecnológica al operador (neutralidad), permitiendo la adopción de CDMA. Establece obligaciones de protección al usuario (entrega de terminales en migración), mantenimiento de capacidad TDMA y reporte de usuarios por tecnología. No altera rangos de frecuencia ni el plazo del permiso.",
+  "dudas": [
+   "No se identifica un expediente numérico (tipo 12xxx o 99xxx) en el texto.",
+   "El documento no cita los rangos de frecuencia (MHz) específicos asignados al contrato.",
+   "No aparece el NIT de Bellsouth Colombia S.A. en el documento.",
+   "El operador BELLSOUTH no está en el catálogo; se usó OTRO según reglas."
+  ]
+ }
+}

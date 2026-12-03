@@ -1,0 +1,217 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20060203 Concesion 009 - Modificatorio 3 TIGO.pdf",
+ "nombre_archivo": "20060203 Concesion 009 - Modificatorio 3 TIGO.pdf",
+ "md5": "52afc18d1f9e825ca903cda37228167c",
+ "paginas": 4,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:13:43",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 40.5,
+  "tokens_entrada": 12903,
+  "tokens_salida": 2194,
+  "tokens_razonamiento": 3269,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN NÚMERO 03 DEL CONTRATO DE CONCESIÓN No. 0009 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003,, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "03",
+   "cita": "MODIFICACIÓN NÚMERO 03 DEL CONTRATO DE CONCESIÓN No. 0009",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2006-02-03",
+   "cita": "03 FEB 2006",
+   "pagina": 4,
+   "ubicacion": "Pie de firma"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN NÚMERO 03 DEL CONTRATO DE CONCESIÓN No. 0009 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003",
+   "cita": "MODIFICACIÓN NÚMERO 03 DEL CONTRATO DE CONCESIÓN No. 0009 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003,, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Hemos convenido modificar el contrato de concesión para la prestación del Servicio Público de Comunicación Personal -PCS- suscrito el día 3 de febrero de 2003",
+   "pagina": 1,
+   "ubicacion": "Introducción"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ampliar la fecha de cumplimiento del plazo para la iniciación de la Prestación se los servicios -PCS- en el Municipio de Mocoa, a partir del 3 de mayo de 2006.",
+   "pagina": 2,
+   "ubicacion": "Consideración d"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "0009",
+     "cita": "CONTRATO DE CONCESIÓN No. 0009 PARA LA PRESTACIÓN DEL SERVICIO PÚBLICO DE COMUNICACIÓN PERSONAL - PCS",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P. Sociedad anónima comercial, colombiana, debidamente constituida como Empresa de Servicios Públicos Domiciliarios",
+     "pagina": 1,
+     "ubicacion": "Introducción"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "número de identificación tributario (NIT) 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Introducción"
+    },
+    "acto_relacionado": {
+     "valor": "0009/2003",
+     "cita": "contrato de concesión No. 00009 del 3 de febrero de 2003",
+     "pagina": 4,
+     "ubicacion": "Pie de firma"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2003-02-03",
+     "cita": "suscrito el día 3 de febrero de 2003",
+     "pagina": 1,
+     "ubicacion": "Introducción"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "0009",
+    "anio": "2003",
+    "relacion": "modifica",
+    "cita": "Hemos convenido modificar el contrato de concesión para la prestación del Servicio Público de Comunicación Personal -PCS- suscrito el día 3 de febrero de 2003",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "metas de expansión de cobertura de los servicios -PCS-, por municipios, con un plazo establecido para cada uno de ellos, según el área de concesión.",
+     "pagina": 2,
+     "ubicacion": "Consideración a"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Municipio Mocoa Putumayo",
+     "pagina": 3,
+     "ubicacion": "Cláusula Primera, Tabla 2.3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Iniciación de la prestación de los Servicios de Comunicación Personal -PCS- en el municipio de Mocoa, Putumayo, perteneciente al área de concesión Oriental.",
+     "cita": "plazo máximo para la iniciación de la prestación de los Servicios de Comunicación Personal -PCS, en el municipio de Mocoa del departamento del Putumayo",
+     "pagina": 2,
+     "ubicacion": "Consideración b"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Municipio Mocoa",
+     "pagina": 3,
+     "ubicacion": "Cláusula Primera, Tabla 2.3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Municipios",
+     "pagina": 2,
+     "ubicacion": "Consideración a"
+    },
+    "plazo_segun_acto": {
+     "valor": "3 años, 3 meses (3 de mayo de 2006)",
+     "cita": "Mocoa Putumayo 3 años, 3 meses",
+     "pagina": 3,
+     "ubicacion": "Cláusula Primera, Tabla 2.3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modificación No. 03 al contrato 0009 de 2003 de Colombia Móvil (Tigo). El acto amplía por tres meses el plazo para iniciar la prestación del servicio PCS en el municipio de Mocoa (Putumayo) por razones de orden público, estableciendo como nueva fecha el 3 de mayo de 2006. El resto de las condiciones del contrato original se mantienen vigentes.",
+  "dudas": []
+ }
+}

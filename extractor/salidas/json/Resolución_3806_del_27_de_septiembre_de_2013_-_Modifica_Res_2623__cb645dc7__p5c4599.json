@@ -1,0 +1,280 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/UT TIGO_ETB/Resolución 3806 del 27 de septiembre de 2013 - Modifica Res 2623.pdf",
+ "nombre_archivo": "Resolución 3806 del 27 de septiembre de 2013 - Modifica Res 2623.pdf",
+ "md5": "cb645dc77fc9657e870784304daaee3d",
+ "paginas": 13,
+ "escaneado": true,
+ "procesado": "2026-11-23T15:33:26",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 44.8,
+  "tokens_entrada": 17845,
+  "tokens_salida": 2898,
+  "tokens_razonamiento": 4542,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.003,
+  "completas": [
+   1,
+   2,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "extracto": [
+   3,
+   5
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NIM88 3806",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "3806",
+   "cita": "RESOLUCIÓN NIM88 3806",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2013-09-27",
+   "cita": "27 SEP 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se resuelve un recurso de reposición y se corrige la Resolución N° 2623 de 2013",
+   "cita": "Por medio de la cual se resuelve un recurso de reposición y se corrige la Resolución N° 2623 de 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por medio de la cual se resuelve un recurso de reposición y se corrige la Resolución N° 2623 de 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Las cabeceras municipales en que la Colombia Móvil S.A. ESP o ETB S.A. ESP deberán cumplir con la condición de despliegue de red serán las siguientes",
+   "pagina": 7,
+   "ubicacion": "art. 3"
+  },
+  "fecha_efectos": {
+   "valor": "2013-09-27",
+   "cita": "La presente resolución rige a partir de la fecha de su expedición.",
+   "pagina": 10,
+   "ubicacion": "art. 7"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12320",
+     "cita": "Expediente: 12320",
+     "pagina": 10,
+     "ubicacion": "firmas"
+    },
+    "operador": {
+     "valor": "UT TIGO-ETB",
+     "cita": "Unión Temporal Colombia Movil - ETB",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "Unión Temporal Colombia Movil - ETB",
+     "cita": "Unión Temporal Colombia Movil - ETB",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "900.634.221-7",
+     "cita": "NIT 900.634.221-7",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "2623/2013",
+     "cita": "Resolución N° 2623 de 2013",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2013-10-02",
+     "cita": "fue notificada el dia 01/10/2013, quedando en firme el dia 02/10/2013.",
+     "pagina": 12,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años, contados desde el momento en que se efectúe el pago de la contraprestación económica por el derecho al uso del espectro asignado, de que trata el numeral 1 del artículo sexto de la presente resolución, y se apruebe la garantia de cumplimiento.",
+     "cita": "El término de duración del permiso será de diez (10) años, contados desde el momento en que se efectúe el pago de la contraprestación económica por el derecho al uso del espectro asignado, de que trata el numeral 1 del artículo sexto de la presente resolución, y se apruebe la garantia de cumplimiento.",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2623",
+    "anio": "2013",
+    "relacion": "resuelve recurso contra",
+    "cita": "Por medio de la cual se resuelve un recurso de reposición y se corrige la Resolución N° 2623 de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "mediante Resolución 449 de 2013, el Ministerio de TIC estableció los requisitos y el procedimiento para otorgar permisos",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Las cabeceras municipales en que la Colombia Móvil S.A. ESP o ETB S.A. ESP deberán cumplir con la condición de despliegue de red serán las siguientes",
+     "pagina": 7,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Las cabeceras municipales en que la Colombia Móvil S.A. ESP o ETB S.A. ESP deberán cumplir con la condición de despliegue de red serán las siguientes",
+     "pagina": 7,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2623/2013] Condición de despliegue de red en 144 cabeceras municipales (demostrar red instalada y poner en operación el servicio antes del quinto año: 20% año 1, 40% año 2, 60% año 3, 80% año 4, 100% año 5 desde la ejecutoria).",
+     "cita": "En estos sitios Colombia Móvil S.A. ESP o ETB S.A. ESP deberán demostrar que tienen red de acceso instalada con tecnologias que cumplan con las condiciones de servicio exigidas en este artículo y poner en operación el servicio antes del quinto año, contado a partir de la ejecutoria de la presente Resolución",
+     "pagina": 9,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "144",
+     "cita": "144 Zarzal Valle del Cauca",
+     "pagina": 9,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Las cabeceras municipales en que la Colombia Móvil S.A. ESP o ETB S.A. ESP deberán cumplir con la condición de despliegue de red serán las siguientes",
+     "pagina": 7,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "antes del quinto año, contado a partir de la ejecutoria de la presente Resolución",
+     "cita": "poner en operación el servicio antes del quinto año, contado a partir de la ejecutoria de la presente Resolución",
+     "pagina": 9,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "7-9"
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "La obligacion de peridos ara la interiet cia del lan comercial objeto de",
+     "pagina": 9,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "La obligacion de peridos ara la interiet cia del lan comercial objeto de",
+     "pagina": 9,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2623/2013] Requisitos documentales (certificación de estudio, registro civil o certificación de acudiente, o certificación laboral) para la adquisición del plan comercial para estudiantes, directivos o docentes.",
+     "cita": "Además de los documentos que Unión Temporal Colombia Móvil - ETB requiera para la entrega directa o indirecta del servicio y equipos de la oferta comercial, para la adquisición del plan Unión Temporal Colombia Móvil - ETB deberá exigir los siguientes documentos",
+     "pagina": 9,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 3806 del 27 de septiembre de 2013 resuelve el recurso de reposición interpuesto por la Unión Temporal Colombia Móvil - ETB contra la Resolución 2623 de 2013. Aclara que las obligaciones del permiso son ejecutadas de manera solidaria por sus miembros (Colombia Móvil S.A. ESP y ETB S.A. ESP), precisa la regla de cómputo de los 10 años de duración del permiso a partir del pago y aprobación de garantía, y corrige el listado a 144 cabeceras municipales para las condiciones de despliegue de red. Quedó en firme el 02/10/2013.",
+  "dudas": []
+ }
+}

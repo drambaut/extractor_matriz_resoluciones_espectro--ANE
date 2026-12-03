@@ -1,0 +1,285 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/UT TIGO_ETB/Res_3284_2014_3543744.pdf",
+ "nombre_archivo": "Res_3284_2014_3543744.pdf",
+ "md5": "5dca0209f9846d7aef62e01bde2c5182",
+ "paginas": 50,
+ "escaneado": true,
+ "procesado": "2026-11-23T17:05:17",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 53.0,
+  "tokens_entrada": 25607,
+  "tokens_salida": 2570,
+  "tokens_razonamiento": 6971,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.459,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   9,
+   10,
+   11,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "extracto": [],
+  "omitidas": [
+   6,
+   7,
+   8,
+   12,
+   13,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCION NUMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "03284",
+   "cita": "CONTINUACIÓN DE LA RESOLUCIÓN NUMERO 07 3284",
+   "pagina": 3,
+   "ubicacion": "encabezado p. 3"
+  },
+  "fecha_acto": {
+   "valor": "2014-11-14",
+   "cita": "Dada en Bogota DC a los 14 NOV 2014",
+   "pagina": 3,
+   "ubicacion": "firmas"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolucion N 422 del 5 de marzo de 2014 modificatoria de la Resolucion 2623 del 26 de julio de 2013",
+   "cita": "Por la cual se modifica la Resolucion N 422 del 5 de marzo de 2014 modificatoria de la Resolucion 2623 del 26 de julio de 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por la cual se modifica la Resolucion N 422 del 5 de marzo de 2014 modificatoria de la Resolucion 2623 del 26 de julio de 2013",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ARTICULO PRIMERO Modificar el ANEXO ANEXO 7 - OBLIGACIONES DE MIGRACION POLICIA NACIONAL DE COLOMBIA de la Resolucion N° 422 del 5 de marzo de 2014 modificatoria de la Resolucion 2623 del 26 de julio de 2013",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2014-11-14",
+   "cita": "ARTICULO TERCERO VIGENCIA- La presente Resolucion rige a partir de la fecha de su expedicion",
+   "pagina": 3,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12320",
+     "cita": "Expediente N 12320",
+     "pagina": 3,
+     "ubicacion": "pie de página p. 3"
+    },
+    "operador": {
+     "valor": "UT TIGO-ETB",
+     "cita": "Union Temporal Colombia Movil - ETB",
+     "pagina": 1,
+     "ubicacion": "considerandos p. 1"
+    },
+    "razon_social": {
+     "valor": "Union Temporal Colombia Movil - ETB",
+     "cita": "Union Temporal Colombia Movil - ETB",
+     "pagina": 1,
+     "ubicacion": "considerandos p. 1"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2623/2013",
+     "cita": "Resolucion 2623 del 26 de julio de 2013 mediante la cual se otorgo a la Union Temporal Colombia Movil - ETB un permiso para el uso de unas bandas de frecuencia",
+     "pagina": 1,
+     "ubicacion": "considerandos p. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "422",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Resolucion N 422 del 5 de marzo de 2014 modificatoria de la Resolucion 2623 del 26 de julio de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2623",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "Resolucion 2623 del 26 de julio de 2013 mediante la cual se otorgo a la Union Temporal Colombia Movil - ETB un permiso para el uso de unas bandas de frecuencia",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1317",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "Resolucion 1317 de 2014 el Ministro de Tecnologias de la Informacion y las Comunicaciones delego en cabeza del Director de Industria de Comunicaciones",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Resolucion 449 del 11yde marzo de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "ANEXO ANEXO 7 - OBLIGACIONES DE MIGRACION POLICIA NACIONAL DE COLOMBIA",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "modificar y/o actualizar equipos de su red de comunicaciones estrategica que se encuentra funcionando dentro del rango de frecuencias de 470 a 512 MHz para que funcione en la banda de 440 a 470 MHz",
+     "pagina": 4,
+     "ubicacion": "Anexo 7 num. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res. 422/2014] Modificación del Anexo 7 de obligaciones de migración de la red de la Policía Nacional del rango 470-512 MHz a la banda 440-470 MHz, reajustando la intervención a 243 sitios de repetición y especificando las cantidades de equipos y kits de rebanding.",
+     "cita": "los 256 sitios de repeticion proyectados para ser intervenidos cambian a 243 justificando esta disminucion en que en 13 de ellos no se requiere la instalacion de los equipos",
+     "pagina": 2,
+     "ubicacion": "considerandos p. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "243",
+     "cita": "los 256 sitios de repeticion proyectados para ser intervenidos cambian a 243",
+     "pagina": 2,
+     "ubicacion": "considerandos p. 2"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "256 sitios de repeticion proyectados para ser intervenidos cambian a 243",
+     "pagina": 2,
+     "ubicacion": "considerandos p. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "doce (12) meses contados despues de la firma del contrato y/o acuerdo para la ejecucion del proyecto",
+     "cita": "El tiempo previsto para cumplir con la migracion es de doce (12) meses contados despues de la firma del contrato y/o acuerdo para la ejecucion del proyecto con los Asignatarios",
+     "pagina": 4,
+     "ubicacion": "Anexo 7 num. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 03284 de 2014 modifica el Anexo 7 (Obligaciones de Migración de la Policía Nacional) de la Resolución 422 de 2014, asociada al permiso de espectro otorgado a la Unión Temporal Colombia Móvil - ETB (Expediente 12320) mediante la Resolución 2623 de 2013. Ajusta la intervención a 243 sitios de repetición y actualiza los requerimientos de equipos para la migración de la red del rango 470-512 MHz al rango 440-470 MHz. No afecta asignaciones de frecuencias ni altera los costos de la migración.",
+  "dudas": []
+ }
+}

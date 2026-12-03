@@ -1,0 +1,31 @@
+# --- Secretos: NUNCA se suben ---
+.env
+.env.*
+**/.env
+**/.env.*
+**/.claves_rotacion
+*.pem
+*.key
+
+# --- Documentos fuente y archivos pesados (no caben en GitHub; se comparten por OneDrive) ---
+Datos/
+*.zip
+
+# --- Entornos y temporales ---
+**/.venv/
+**/__pycache__/
+**/.DS_Store
+~$*
+*.tmp.xlsx
+extractor/salidas/v5_temporal_durante_extraccion.xlsx
+extractor/salidas/json_local_piloto_24nov/
+
+# --- Power BI: caché y ajustes locales ---
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# --- Documentos personales ---
+Daniel Felipe Rambaut Lemus.docx
+
+# --- Configuración local del asistente ---
+.claude/

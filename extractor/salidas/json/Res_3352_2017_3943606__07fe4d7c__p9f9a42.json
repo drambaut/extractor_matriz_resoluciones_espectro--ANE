@@ -1,0 +1,288 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_3352_2017_3943606.pdf",
+ "nombre_archivo": "Res_3352_2017_3943606.pdf",
+ "md5": "07fe4d7c5049ae91f090f4cb7d443601",
+ "paginas": 8,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:17:51",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 38.3,
+  "tokens_entrada": 19901,
+  "tokens_salida": 2958,
+  "tokens_razonamiento": 5110,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0003352",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0003352",
+   "cita": "RESOLUCIÓN NÚMERO 0003352",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2017-12-21",
+   "cita": "2 1 DIC. 2017",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se reconoce el cumplimiento parcial de obligaciones de hacer a cargo de COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830.122.566-1, bajo el código de expediente 12300; en el marco de las Resoluciones No.1157 y 2105 de 2011.",
+   "cita": "Por la cual se reconoce el cumplimiento parcial de obligaciones de hacer a cargo de COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830.122.566-1, bajo el código de expediente 12300; en el marco de las Resoluciones No.1157 y 2105 de 2011.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "se reconoce el cumplimiento parcial de obligaciones de hacer",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "se reconoce el cumplimiento parcial de obligaciones de hacer",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_efectos": {
+   "valor": "2017-12-21",
+   "cita": "La presente resolución rige a partir de su expedición.",
+   "pagina": 7,
+   "ubicacion": "ARTÍCULO SEXTO"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "código de expediente 12300",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT. 830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "2105/2011",
+     "cita": "Resolución No. 2105 el MINISTERIO TIC otorgó permiso",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "Resolución No. 2105 el MINISTERIO TIC otorgó permiso",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Resolución No. 1157 del 15 de junio de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "0003525",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "Resolución No. 0003525 de 2015",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "0002921",
+    "anio": "2016",
+    "relacion": "citado",
+    "cita": "Resolución No. 0002921 de 2016",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "servicio de mantenimiento prestado en Instituciones Educativas para el año 2015",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO PRIMERO"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "ciento noventa y dos facturas (192) por el servicio de mantenimiento prestado en Instituciones Educativas",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO PRIMERO"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento parcial como valores validados con nuevos soportes por el servicio de mantenimiento prestado en Instituciones Educativas para el año 2015",
+     "cita": "RECONOCER PARCIALMENTE a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830.122.566-1, como valores validados con los nuevos soportes aportados, que subsanaban parte de las observaciones realizadas a las ciento noventa y dos facturas (192) por el servicio de mantenimiento prestado en Instituciones Educativas para el año 2015",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO PRIMERO"
+    },
+    "cantidad_comprometida": {
+     "valor": "192",
+     "cita": "ciento noventa y dos facturas (192)",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO PRIMERO"
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "Instituciones Educativas",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO PRIMERO"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "218059070",
+     "cita": "DOSCIENTOS DIECIOCHO MILLONES CINCUENTA Y NUEVE MIL SETENTA PESOS ($218.059.070) MCTE.",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO PRIMERO"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "en las ciento noventa y dos (192) Instituciones Educativas asignadas",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO SEGUNDO"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "ciento noventa y dos (192) Instituciones Educativas asignadas",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO SEGUNDO"
+    },
+    "descripcion_obligacion": {
+     "valor": "Reconocimiento parcial de suma soportada sobre las inversiones para el año 2016 en 192 Instituciones Educativas",
+     "cita": "RECONOCER PARCIALMENTE en las ciento noventa y dos (192) Instituciones Educativas asignadas a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., como suma soportada para ser aplicada a la cuantificación definitiva sobre las inversiones para el año 2016",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO SEGUNDO"
+    },
+    "cantidad_comprometida": {
+     "valor": "192",
+     "cita": "ciento noventa y dos (192) Instituciones Educativas",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO SEGUNDO"
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "Instituciones Educativas",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO SEGUNDO"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "584639349",
+     "cita": "QUINIENTOS OCHENTA Y CUATRO MILLONES SEISCIENTOS TREINTA Y NUEVE MIL TRESCIENTOS CUARENTA Y NUEVE PESOS ($584.639,349) MCTE.",
+     "pagina": 6,
+     "ubicacion": "ARTÍCULO SEGUNDO"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución preparatoria por la cual se reconoce parcialmente a Colombia Telecomunicaciones S.A. E.S.P. (expediente 12300) el cumplimiento de obligaciones de hacer como pago parcial de contraprestación de espectro de la Res. 2105/2011. Se reconocen $218.059.070 COP por mantenimiento en 192 IE para el año 2015 y $584.639.349 COP por inversiones del año 2016 en 192 IE. No modifica frecuencias ni vigencia del permiso.",
+  "dudas": []
+ }
+}

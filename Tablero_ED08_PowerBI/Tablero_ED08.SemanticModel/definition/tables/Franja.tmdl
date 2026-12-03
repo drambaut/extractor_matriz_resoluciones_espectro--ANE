@@ -1,0 +1,119 @@
+table Franja
+	isHidden
+	lineageTag: 7790ee9d-bb24-5cca-8feb-0a3677e4c35e
+
+	column banda
+		dataType: string
+		lineageTag: 28633ff7-b551-5487-baea-534f6d480d57
+		summarizeBy: none
+		sourceColumn: banda
+
+		annotation SummarizationSetBy = Automatic
+
+	column orden_banda
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: a91d185c-462d-53b4-a7a0-e2fe9efd5809
+		summarizeBy: none
+		sourceColumn: orden_banda
+
+		annotation SummarizationSetBy = Automatic
+
+	column seccion
+		dataType: string
+		lineageTag: 1268485d-92ec-5d7b-a3d7-bef15fa424d0
+		summarizeBy: none
+		sourceColumn: seccion
+
+		annotation SummarizationSetBy = Automatic
+
+	column pos
+		dataType: int64
+		formatString: 0
+		lineageTag: 2af35c1d-7d2c-58fa-ab79-0016d1c6509d
+		summarizeBy: none
+		sourceColumn: pos
+
+		annotation SummarizationSetBy = Automatic
+
+	column p_global
+		dataType: int64
+		formatString: 0
+		lineageTag: c8370105-995f-5933-9d45-3272f530945b
+		summarizeBy: none
+		sourceColumn: p_global
+
+		annotation SummarizationSetBy = Automatic
+
+	column f_lo
+		dataType: double
+		formatString: 0.###
+		lineageTag: 73017f67-898a-5dab-ab47-540a35596037
+		summarizeBy: none
+		sourceColumn: f_lo
+
+		annotation SummarizationSetBy = Automatic
+
+	column f_hi
+		dataType: double
+		formatString: 0.###
+		lineageTag: fdabfc4a-1bc8-5ad9-8c8e-e4d1688cf523
+		summarizeBy: none
+		sourceColumn: f_hi
+
+		annotation SummarizationSetBy = Automatic
+
+	column f_mid
+		dataType: double
+		formatString: 0.###
+		lineageTag: 4f5aaf91-1063-580a-877d-3dc752a691cd
+		summarizeBy: none
+		sourceColumn: f_mid
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Franja = m
+		mode: import
+		source =
+				let
+				    Fuente = Table.SelectRows(BaseCalculada, each [tratamiento_permiso] = "Estado" and [inferior_1_mhz] <> null and [banda] <> null),
+				    Orden = {"700 MHz", "850 MHz", "900 MHz", "1900 MHz", "AWS", "2500 MHz", "3500 MHz"},
+				    Bandas = List.Sort(List.Distinct(Fuente[banda]), (a, b) => Value.Compare(List.PositionOf(Orden, a), List.PositionOf(Orden, b))),
+				    Rango = (t as table, lo as text, hi as text) => if Table.RowCount(t) = 0 then null else [lo = List.Min(Table.Column(t, lo)), hi = List.Max(Table.Column(t, hi))],
+				    Secciones = (b) =>
+				        let
+				            f = Table.SelectRows(Fuente, each [banda] = b and [duplexacion] = "FDD"),
+				            f2 = Table.SelectRows(f, each [inferior_2_mhz] <> null),
+				            t = Table.SelectRows(Fuente, each [banda] = b and [duplexacion] = "TDD"),
+				            asc = Rango(f, "inferior_1_mhz", "superior_1_mhz"),
+				            des = Rango(f2, "inferior_2_mhz", "superior_2_mhz"),
+				            tdd = Rango(t, "inferior_1_mhz", "superior_1_mhz"),
+				            plan =
+				                if asc <> null and tdd <> null then {{"asc", 43, asc}, {"gap", 5, null}, {"tdd", 24, tdd}, {"gap", 5, null}, {"desc", 43, des}}
+				                else if asc <> null then {{"asc", 56, asc}, {"gap", 8, null}, {"desc", 56, des}}
+				                else {{"tdd", 120, tdd}}
+				        in
+				            List.RemoveNulls(List.Transform(plan, each if _{0} <> "gap" and _{2} = null then null else _)),
+				    Filas = List.Combine(List.Transform(Bandas, (b) =>
+				        let
+				            ob = List.PositionOf(Orden, b) + 1,
+				            secs = Secciones(b),
+				            pares = List.Zip({secs, List.Transform(List.Positions(secs), each List.Accumulate(List.FirstN(secs, _), 0, (s, x) => s + x{1}))})
+				        in
+				            List.Combine(List.Transform(pares, (par) =>
+				                let s = par{0}, base = par{1}, n = s{1}, r = s{2} in
+				                List.Transform({1 .. n}, (k) =>
+				                    let
+				                        lo = if r = null then null else r[lo] + (k - 1) * (r[hi] - r[lo]) / n,
+				                        hi = if r = null then null else r[lo] + k * (r[hi] - r[lo]) / n
+				                    in
+				                        [banda = b, orden_banda = ob, seccion = s{0}, pos = base + k, p_global = ob * 1000 + base + k,
+				                         f_lo = lo, f_hi = hi, f_mid = if lo = null then null else (lo + hi) / 2]))))),
+				    Tabla = Table.FromRecords(Filas, type table [banda = text, orden_banda = Int64.Type, seccion = text, pos = Int64.Type,
+				                                                 p_global = Int64.Type, f_lo = number, f_hi = number, f_mid = number])
+				in
+				    Tabla
+
+	annotation PBI_ResultType = Table
+

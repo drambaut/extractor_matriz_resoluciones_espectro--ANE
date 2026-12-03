@@ -1,0 +1,230 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 332/2024 Res 0392 del 13 de Feb del 2024 Modif Art 1 Res 156 de 2024 Res 332 2020.pdf",
+ "nombre_archivo": "2024 Res 0392 del 13 de Feb del 2024 Modif Art 1 Res 156 de 2024 Res 332 2020.pdf",
+ "md5": "41c1343da8820847a6b8bf9478c13366",
+ "paginas": 10,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:18:14",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 435.9,
+  "tokens_entrada": 28049,
+  "tokens_salida": 2311,
+  "tokens_razonamiento": 2172,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00392 DEL 13 DE FEBRERO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "00392",
+   "cita": "00392",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-02-13",
+   "cita": "13 DE FEBRERO DE 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se aclara y se modifica el artículo 1 de la Resolución No. 00156 de 2024 de que reconocen unas obligaciones de ampliación de cobertura a cargo de COLOMBIA MÓVIL S.A. E.S.P., asignadas mediante la Resolución Número 332 del 20 de febrero de 2020",
+   "cita": "“Por medio de la cual se aclara y se modifica el artículo 1 de la Resolución No. 00156 de 2024 de que reconocen unas obligaciones de ampliación de cobertura a cargo de COLOMBIA MÓVIL S.A. E.S.P., asignadas mediante la Resolución Número 332 del 20 de febrero de 2020",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "se aclara y se modifica el artículo 1 de la Resolución No. 00156 de 2024",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "reconocen unas obligaciones de ampliación de cobertura",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "69055919875",
+   "cita": "el valor reconocido por cumplimiento de las obligaciones de ampliación de cobertura a la fecha corresponde al monto de SESENTA Y NUEVE MIL CINCUENTA Y CINCO MILLONES NOVECIENTOS DIECINUEVE MIL OCHOCIENTOS SETENTA Y CINCO PESOS ($ 69.055.919.875 COP).",
+   "pagina": 8,
+   "ubicacion": "Art. 1"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000001",
+     "cita": "Expediente: 99000001",
+     "pagina": 8,
+     "ubicacion": "Final del documento"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "Considerando"
+    },
+    "acto_relacionado": {
+     "valor": "332/2020",
+     "cita": "asignadas mediante la Resolución Número 332 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "00156",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "se aclara y se modifica el artículo 1 de la Resolución No. 00156 de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "332",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "asignadas mediante la Resolución Número 332 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de ampliación de cobertura",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "CANTIDAD ... 48 ... 165",
+     "pagina": 3,
+     "ubicacion": "Considerando, Tabla resumen"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 00156/2024] Reconocimiento de cumplimiento de obligaciones de hacer (CAPEX y OPEX indexados) para 213 localidades de los años 2 y 3 del permiso otorgado mediante Res. 332/2020.",
+     "cita": "se hace necesario aclarar que los valores y porcentajes para para el reconociendo de las obligaciones de hacer para el operador COLOMBIA MÓVIL S.A. E.S.P. ... no se realizó la indexación para los valores de CAPEX y OPEX",
+     "pagina": 2,
+     "ubicacion": "Considerando"
+    },
+    "cantidad_comprometida": {
+     "valor": "213",
+     "cita": "establecer el valor del CAPEX y del OPEX a reconocer en las DOSCIENTAS TRECE (213) localidades",
+     "pagina": 2,
+     "ubicacion": "Considerando"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 2,
+     "ubicacion": "Considerando"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "69055919875",
+     "cita": "el valor reconocido por cumplimiento de las obligaciones de ampliación de cobertura a la fecha corresponde al monto de SESENTA Y NUEVE MIL CINCUENTA Y CINCO MILLONES NOVECIENTOS DIECINUEVE MIL OCHOCIENTOS SETENTA Y CINCO PESOS ($ 69.055.919.875 COP).",
+     "pagina": 8,
+     "ubicacion": "Art. 1"
+    },
+    "paginas_tabla": "3-8"
+   }
+  ],
+  "observaciones": "Aclara y modifica el reconocimiento de 213 localidades para TIGO (Res. 332/2020) inicialmente realizado por la Res. 00156 de 2024. Fija un valor total reconocido por cumplimiento de $ 69.055.919.875 COP tras corregir errores de digitación e indexación de CAPEX y OPEX de los años 2 y 3. No altera el plazo ni las frecuencias del permiso.",
+  "dudas": []
+ }
+}

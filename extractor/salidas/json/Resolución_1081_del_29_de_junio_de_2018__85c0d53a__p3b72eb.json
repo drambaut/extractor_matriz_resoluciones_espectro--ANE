@@ -1,0 +1,389 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/05_TEMP_2018-2019/CLARO/Resolución 1081 del 29 de junio de 2018.pdf",
+ "nombre_archivo": "Resolución 1081 del 29 de junio de 2018.pdf",
+ "md5": "85c0d53a897c7a80401e4996a760dc0e",
+ "paginas": 20,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:28:43",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 25.3,
+  "tokens_entrada": 27192,
+  "tokens_salida": 4141,
+  "tokens_razonamiento": 2506,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.925,
+  "completas": [
+   1,
+   2,
+   3,
+   7,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "extracto": [
+   4,
+   5,
+   6,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0001801 DE 2018",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01801",
+   "cita": "RESOLUCIÓN NÚMERO 0001801",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-06-29",
+   "cita": "29 JUN 2018",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se MODIFICA y RENUEVA un permiso para uso temporal de espectro radioeléctrico, para la operación y prestación del servicio móvil terrestre, otorgado mediante la Resolución 1608 de 2017, a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., identificada con NIT. 800.153.993-7(Expediente con Código 11083)",
+   "cita": "Por la cual se MODIFICA y RENUEVA un permiso para uso temporal de espectro radioeléctrico, para la operación y prestación del servicio móvil terrestre, otorgado mediante la Resolución 1608 de 2017, a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., identificada con NIT. 800.153.993-7(Expediente",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "ARTÍCULO CUARTO. RENOVAR a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., identificada con NIT. 800153993-7, el permiso temporal para el uso del espectro radioeléctrico",
+   "pagina": 15,
+   "ubicacion": "Art. 4"
+  },
+  "aspecto_afectado": {
+   "valor": "Varios cambios del permiso",
+   "cita": "MODIFÍQUESE el articulo tercero y el Anexo 1 de la Resolución 1187 del 28 de junio de 2016... RENOVAR a COMUNICACIÓN CELULAR S.A. - COMCEL S.A... ARTÍCULO SEXTO. OBLIGACIONES DE COBERTURA.",
+   "pagina": 13,
+   "ubicacion": "Art. 1, 4, 6"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza, salvo el artículo cuarto que entra en vigor a partir de su expedición.",
+   "pagina": 20,
+   "ubicacion": "Art. 11"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "equivalente a la suma de TRES MILLONES CIENTO CUARENTA Y CUATRO MIL OCHOCIENTOS SETENTA Y SIETE DÓLARES AMERICANOS (USD$ 3.144.877)",
+   "pagina": 15,
+   "ubicacion": "Art. 5"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "equivalente a la suma de TRES MILLONES CIENTO CUARENTA Y CUATRO MIL OCHOCIENTOS SETENTA Y SIETE DÓLARES AMERICANOS (USD$ 3.144.877)",
+   "pagina": 15,
+   "ubicacion": "Art. 5"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": "Los costos en que incurra COMUNICACIÓN CELULAR S.A. - COMCEL S.A., por la ampliación de cobertura de que trata el presente artículo estarán a su cargo.",
+   "pagina": 14,
+   "ubicacion": "Art. 1, parágrafo 2"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente con Código 11083",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "1608/2017",
+     "cita": "otorgado mediante la Resolución 1608 de 2017",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2018-07-01",
+     "cita": "por el periodo comprendido entre el 1° de julio de 2018 al 30 de junio de 2019",
+     "pagina": 15,
+     "ubicacion": "Art. 4"
+    },
+    "fin_permiso": {
+     "valor": "2019-06-30",
+     "cita": "al 30 de junio de 2019",
+     "pagina": 15,
+     "ubicacion": "Art. 4"
+    },
+    "duracion_permiso": {
+     "valor": "1 año",
+     "cita": "por el periodo comprendido entre el 1° de julio de 2018 al 30 de junio de 2019",
+     "pagina": 15,
+     "ubicacion": "Art. 4"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "banda de 1900 MHz",
+       "pagina": 15,
+       "ubicacion": "Art. 4, parágrafo"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1865 MHz a 1867.5 MHz y 1945 MHz a 1947.5 MHz",
+       "pagina": 15,
+       "ubicacion": "Art. 4"
+      },
+      "inferior_1_mhz": {
+       "valor": "1865",
+       "cita": "1865 MHz",
+       "pagina": 15,
+       "ubicacion": "Art. 4"
+      },
+      "superior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "1867.5 MHz",
+       "pagina": 15,
+       "ubicacion": "Art. 4"
+      },
+      "inferior_2_mhz": {
+       "valor": "1945",
+       "cita": "1945 MHz",
+       "pagina": 15,
+       "ubicacion": "Art. 4"
+      },
+      "superior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "1947.5 MHz",
+       "pagina": 15,
+       "ubicacion": "Art. 4"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "el valor de 5 MHz por año es de TRES MILLONES CIENTO CUARENTA Y CUATRO MIL OCHOCIENTOS SETENTA Y SIETE DÓLARES AMERICANOS",
+       "pagina": 12,
+       "ubicacion": "Antecedentes"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1608",
+    "anio": "2017",
+    "relacion": "modifica",
+    "cita": "MODIFÍQUESE el artículo tercero y el Anexo de la Resolución 1608 del 28 de junio de 2017",
+    "pagina": 14
+   },
+   {
+    "numero_acto": "1187",
+    "anio": "2016",
+    "relacion": "modifica",
+    "cita": "MODIFÍQUESE el articulo tercero y el Anexo 1 de la Resolución 1187 del 28 de junio de 2016",
+    "pagina": 13
+   },
+   {
+    "numero_acto": "2261",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "solicitó la renovación del permiso temporal de uso de espectro radioeléctrico otorgado mediante Resolución 2261 de 2011",
+    "pagina": 8
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliación de cobertura de su servicio en la localidad Resguardo Indígena San José",
+     "pagina": 13,
+     "ubicacion": "Art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Resguardo Indigena San José",
+     "pagina": 14,
+     "ubicacion": "Art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ampliación de cobertura en el Resguardo Indígena San José en Paz de Ariporo, Casanare.",
+     "cita": "otorgar a COMUNICACIÓN CELULAR S.A. -COMCEL S.A., un nuevo plazo para la ampliación de cobertura de su servicio en la localidad Resguardo Indígena San José",
+     "pagina": 13,
+     "ubicacion": "Art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "1 localidad",
+     "pagina": 14,
+     "ubicacion": "Art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad Resguardo Indígena San José",
+     "pagina": 13,
+     "ubicacion": "Art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Seis meses a partir de la firmeza de la presente resolución.",
+     "cita": "Seis meses a partir de la firmeza de la presente resolución.",
+     "pagina": 14,
+     "ubicacion": "Art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliando el término de la obligación de cobertura para las siguientes localidades: Corregimiento San Juan",
+     "pagina": 14,
+     "ubicacion": "Art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Corregimiento San Juan (Veredas San José - Granada)",
+     "pagina": 14,
+     "ubicacion": "Art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ampliación de cobertura en Corregimiento San Juan, Sumapaz (Bogotá D.C.).",
+     "cita": "Corregimiento San Juan (Veredas San José - Granada) Localidad 20 (Sumapaz)",
+     "pagina": 14,
+     "ubicacion": "Art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "localidad 1",
+     "pagina": 14,
+     "ubicacion": "Art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 14,
+     "ubicacion": "Art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 año a partir de 18 de julio de 2018.",
+     "cita": "1 año a partir de 18 de julio de 2018.",
+     "pagina": 14,
+     "ubicacion": "Art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ARTÍCULO SEXTO. OBLIGACIONES DE COBERTURA.",
+     "pagina": 16,
+     "ubicacion": "Art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 19,
+     "ubicacion": "Anexo"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cubre 20 localidades listadas en el anexo de la resolución.",
+     "cita": "deberá adecuar su infraestructura para la ampliacion de cobertura de su servicio en las localidades... descritas en el ANEXO de la presente resolución",
+     "pagina": 16,
+     "ubicacion": "Art. 6"
+    },
+    "cantidad_comprometida": {
+     "valor": "20",
+     "cita": "20",
+     "pagina": 19,
+     "ubicacion": "Anexo"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidades",
+     "pagina": 19,
+     "ubicacion": "Anexo"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 año a partir de la firmeza de la presente resolución.",
+     "cita": "1 año partir de la firmeza de la presente resolución",
+     "pagina": 19,
+     "ubicacion": "Anexo"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Renueva el permiso temporal de 5 MHz (FDD) en la banda de 1900 MHz para el periodo del 2018-07-01 al 2019-06-30. El acto modifica plazos de obligaciones de cobertura anteriores en Paz de Ariporo y Sumapaz, y establece un nuevo listado de 20 localidades a cubrir en un plazo de un año tras la firmeza. El valor de la contraprestación se fija en USD 3.144.877 (sin valor COP explícito en el acto).",
+  "dudas": [
+   "No se registra el valor de la contraprestación en COP, solo en USD con referencia a la TRM del 30 de junio de 2018.",
+   "La resolución rige a partir de la firmeza, pero no se anexa constancia de la misma para este acto específico."
+  ]
+ }
+}

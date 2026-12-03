@@ -1,0 +1,254 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_4559_2024.pdf",
+ "nombre_archivo": "Res_4559_2024.pdf",
+ "md5": "cb830d4cbaaed5f0f3ceb843668760b1",
+ "paginas": 25,
+ "escaneado": false,
+ "procesado": "2026-11-24T14:23:10",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 48.8,
+  "tokens_entrada": 35107,
+  "tokens_salida": 2593,
+  "tokens_razonamiento": 6024,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.883,
+  "completas": [
+   1,
+   2,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "omitidas": [
+   25
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 04559 DEL 13 DE NOVIEMBRE DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "04559",
+   "cita": "RESOLUCIÓN NÚMERO 04559 DEL 13 DE NOVIEMBRE DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-11-13",
+   "cita": "13 DE NOVIEMBRE DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC con NIT 830.122.566-1, en contra de la Resolución MinTIC 3788 del 17 de octubre de 2023",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC con NIT 830.122.566-1, en contra de la Resolución MinTIC 3788 del 17 de octubre de 2023”",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC con NIT 830.122.566-1, en contra de la Resolución MinTIC 3788 del 17 de octubre de 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar los literales A, C, F y K del Anexo de la Resolución MinTIC 3788 del 17 de octubre de 2023",
+   "pagina": 18,
+   "ubicacion": "art. 4"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente resolución rige a partir de su firmeza.",
+   "pagina": 23,
+   "ubicacion": "art. 8"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC con NIT 830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "3788/2023",
+     "cita": "en contra de la Resolución MinTIC 3788 del 17 de octubre de 2023",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2021-10-20",
+     "cita": "que se cuentan desde el 20 de octubre de 2021 hasta el 19 de octubre de 2041, inclusive.",
+     "pagina": 1,
+     "ubicacion": "antecedente 1.1"
+    },
+    "fin_permiso": {
+     "valor": "2041-10-19",
+     "cita": "que se cuentan desde el 20 de octubre de 2021 hasta el 19 de octubre de 2041, inclusive.",
+     "pagina": 1,
+     "ubicacion": "antecedente 1.1"
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años",
+     "pagina": 1,
+     "ubicacion": "antecedente 1.1"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3788",
+    "anio": "2023",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución MinTIC 3788 del 17 de octubre de 2023",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2803",
+    "anio": "2021",
+    "relacion": "modifica",
+    "cita": "renovó el permiso otorgado a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC... mediante la Resolución MinTIC 2803 del 19 de octubre de 2021",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2143",
+    "anio": "2022",
+    "relacion": "modifica",
+    "cita": "modificada por la Resolución MinTIC 2143 del 17 de junio de 2022",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "desplegar infraestructura para ampliar la calidad, capacidad y cobertura para la prestación de los servicios de telecomunicaciones móviles",
+     "pagina": 18,
+     "ubicacion": "art. 4, anexo A"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "La Tabla 1 del presente Anexo indica cada uno de los sitios donde COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC deberá desplegar infraestructura",
+     "pagina": 18,
+     "ubicacion": "art. 4, anexo A"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 3788/2023] Despliegue de infraestructura de servicios móviles IMT para cobertura en 8 localidades de Tolima y Risaralda (El Gualí, El Águila, El Tulcán, La Leona, Fundadores, Nuevo Horizonte, El Tablazo, San Bernardo) para atención de emergencia del Volcán Nevado del Ruiz.",
+     "cita": "Tabla 1. Listado de sitios",
+     "pagina": 18,
+     "ubicacion": "art. 4, anexo A"
+    },
+    "cantidad_comprometida": {
+     "valor": "8",
+     "cita": "Tabla 1. Listado de sitios",
+     "pagina": 18,
+     "ubicacion": "art. 4, anexo A"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Tabla 1. Listado de sitios",
+     "pagina": 18,
+     "ubicacion": "art. 4, anexo A"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses contados a partir de la firmeza del presente acto administrativo",
+     "cita": "finalizado el mes doce (12) COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC debe haber cumplido con la instalación y puesta en funcionamiento del 100% de las obligaciones de hacer en los sitios identificados de la Tabla 1.",
+     "pagina": 19,
+     "ubicacion": "art. 4, anexo A"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve el recurso de reposición interpuesto por Movistar contra la Res. 3788/2023. Modifica la calendarización de las obligaciones de hacer asignadas para la atención de la emergencia por el Volcán Nevado del Ruiz (imputando el pago al año 4 / 2026), ajusta reglas de validación de soluciones de transmisión/energía y elimina la asignación a nuevas localidades de estaciones base sobrantes. Mantiene la contraprestación total de la Res. 2803/2021 ($555.136.796.060,54 COP) sin fijar un valor COP definitivo para el componente de obligaciones de hacer.",
+  "dudas": []
+ }
+}

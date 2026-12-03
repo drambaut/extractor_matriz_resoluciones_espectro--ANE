@@ -1,0 +1,47 @@
+table Anios
+	lineageTag: 1b2bfc12-e765-5b68-965a-b0ccf3c529db
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 16aa23a5-875c-5bc1-b4f2-89a37f1e4b40
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio_texto
+		dataType: string
+		lineageTag: 010b73fc-3b53-51d1-83ec-7d2a8bd9df6b
+		summarizeBy: none
+		sourceColumn: anio_texto
+		sortByColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_corte
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 7f53aced-c947-5583-a23b-424335eceb89
+		summarizeBy: none
+		sourceColumn: fecha_corte
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Anios = m
+		mode: import
+		source =
+				let
+				    Hoy = Date.From(DateTime.LocalNow()),
+				    Lista = {1994 .. Date.Year(Hoy)},
+				    Tabla = Table.FromList(Lista, Splitter.SplitByNothing(), {"anio"}),
+				    Tipo = Table.TransformColumnTypes(Tabla, {{"anio", Int64.Type}}),
+				    Texto = Table.AddColumn(Tipo, "anio_texto", each Text.From([anio]), type text),
+				    Corte = Table.AddColumn(Texto, "fecha_corte", each if [anio] = Date.Year(Hoy) then Hoy else #date([anio], 12, 31), type date)
+				in
+				    Corte
+
+	annotation PBI_ResultType = Table
+

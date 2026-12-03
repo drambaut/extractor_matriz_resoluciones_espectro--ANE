@@ -1,0 +1,256 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 333/2021 Res 1050 del 5 de Mayo del 2021 Modif Anex 1 Res 333 de 2020.pdf",
+ "nombre_archivo": "2021 Res 1050 del 5 de Mayo del 2021 Modif Anex 1 Res 333 de 2020.pdf",
+ "md5": "3b7fc79ef9b0a3ec1d37d11590feb9ca",
+ "paginas": 6,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:37:51",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 278.0,
+  "tokens_entrada": 13739,
+  "tokens_salida": 2557,
+  "tokens_razonamiento": 8476,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01050 DEL 5 DE MAYO DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01050",
+   "cita": "RESOLUCIÓN NÚMERO 01050 DEL 5 DE MAYO DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-05-05",
+   "cita": "5 DE MAYO DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo I de la Resolución 000333 del 20 de febrero de 2020",
+   "cita": "“Por la cual se modifica el Anexo I de la Resolución 000333 del 20 de febrero de 2020”",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el Anexo I de la Resolución 000333 de 2020",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 000333 de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades:",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000002",
+     "cita": "Expediente con Código 99000002",
+     "pagina": 3,
+     "ubicacion": "pie de firmas"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "000333/2020",
+     "cita": "Resolución 000333 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "por el término de veinte (20) años",
+     "cita": "por el término de veinte (20) años",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000333",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Por la cual se modifica el Anexo I de la Resolución 000333 del 20 de febrero de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "612",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "mediante la Resolución 612, este Ministerio de Tecnologías de la Información y las Comunicaciones dio aceptación al desistimiento del recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP en contra de la resolución 000333 del 20 de febrero de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "del listado priorizado y ordenado de localidades restantes del Anexo IV de la Resolución 3078 de 2019",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3121",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "modificada por las Resoluciones 3121 de 2019 y 866 de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "866",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "modificada por las Resoluciones 3121 de 2019 y 866 de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1354",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "En el marco de las funciones que le atribuye la Resolución MinTIC 1354 de 2020",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en las siguientes localidades:",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 000333/2020] Reemplazo de las localidades Talaga (Paez, Cauca) por Nueva Apaya (Leguízamo, Putumayo, código 1937, Tipo 2) y Pueblito (Silvia, Cauca) por Charco Hondo (Sipí, Chocó, código 1940, Tipo 2), ambas con plazo de ejecución en Año 2.",
+     "cita": "Modificar el Anexo I de la Resolución 000333 de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en las siguientes localidades:",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 2",
+     "cita": "Año 2",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modifica el Anexo I de la Resolución 000333 de 2020 correspondiente al permiso en 700 MHz de Colombia Móvil S.A. ESP (TIGO), expediente 99000002, para reemplazar dos localidades de cobertura por haber presentado cobertura previa: Talaga por Nueva Apaya (código 1937, Putumayo) y Pueblito por Charco Hondo (código 1940, Chocó), ambas Tipo 2 para cumplimiento en Año 2. No altera frecuencias, plazo ni contraprestación económica. Rige a partir de su firmeza (constancia de ejecutoria no adjunta).",
+  "dudas": [
+   "El acto sustituye 2 localidades específicas (Talaga por Nueva Apaya y Pueblito por Charco Hondo), pero no redacta un total numérico consolidado explícito ('2 localidades') en el texto resolutivo, por lo que cantidad_comprometida se registra como null siguiendo la regla de no deducir cifras."
+  ]
+ }
+}

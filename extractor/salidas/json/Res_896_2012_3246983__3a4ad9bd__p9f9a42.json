@@ -1,0 +1,340 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_896_2012_3246983.pdf",
+ "nombre_archivo": "Res_896_2012_3246983.pdf",
+ "md5": "3a4ad9bd645046b9f4a2ccee261c30a6",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-11-24T14:56:25",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 47.3,
+  "tokens_entrada": 19102,
+  "tokens_salida": 3091,
+  "tokens_razonamiento": 5343,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000896 DE 30 ABR 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000896",
+   "cita": "000896",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2012-04-30",
+   "cita": "30 ABR 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se modifica la Resolución 2105 del 15 de septiembre de 2011.",
+   "cita": "Por medio de la cual se modifica la Resolución 2105 del 15 de septiembre de 2011.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por medio de la cual se modifica la Resolución 2105 del 15 de septiembre de 2011.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Por medio de la cual se modifica la Resolución 2105 del 15 de septiembre de 2011.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "TELEFÓNICA MÓVILES COLOMBIA S.A.",
+     "pagina": 2,
+     "ubicacion": "considerando"
+    },
+    "razon_social": {
+     "valor": "TELEFÓNICA MÓVILES COLOMBIA S.A.",
+     "cita": "TELEFÓNICA MÓVILES COLOMBIA S.A.",
+     "pagina": 2,
+     "ubicacion": "considerando"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2105/2011",
+     "cita": "Resolución 2105 del 15 de septiembre de 2011",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "Resolución 2105 del 15 de septiembre de 2011",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Resolución 1157 del 15 de junio de 2011",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "27",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Resolución 27 de 2011",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "111",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Resolución 111 de 2011",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de hacer relativas a cobertura a localidades",
+     "pagina": 6,
+     "ubicacion": "considerando"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "sustituir las siguientes localidades del cuadro allí previsto",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2105/2011] Sustitución y modificación de localidades asignadas como obligaciones de hacer para la provisión de cobertura.",
+     "cita": "Modifícase el parágrafo 1 del artículo quinto de la Resolución 2105 de 2011, en el sentido de sustituir las siguientes localidades del cuadro allí previsto",
+     "pagina": 7,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Para las localidades que fueron modificadas",
+     "pagina": 7,
+     "ubicacion": "art. 1 parágrafo 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses contados a partir de la ejecutoria de la presente resolución",
+     "cita": "el plazo para la ejecución de la obligación descrita en el presente artículo será de 12 meses contados a partir de la ejecutoria de la presente resolución",
+     "pagina": 7,
+     "ubicacion": "art. 1 parágrafo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligaciones de cobertura en las 142 cabeceras municipales",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "cabeceras municipales que se relacionan a continuación",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2105/2011] Otorgamiento de nuevo plazo para cumplir con las obligaciones de cobertura en cabeceras municipales.",
+     "cita": "Otórgase un nuevo plazo hasta el 18 de septiembre de 2012 para cumplir con las obligaciones de cobertura en las 142 cabeceras municipales que se relacionan a continuación",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "142",
+     "cita": "142 cabeceras municipales",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "142 cabeceras municipales",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "18 de septiembre de 2012",
+     "cita": "hasta el 18 de septiembre de 2012",
+     "pagina": 8,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "contratación de la interventoría de las obligaciones de hacer",
+     "pagina": 10,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "contratación de la interventoría",
+     "pagina": 10,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 2105/2011] Ampliación del plazo para la contratación de la interventoría de las obligaciones de hacer relativas a cobertura a localidades.",
+     "cita": "Otórgase un nuevo plazo de cuatro (4) meses, contados a partir de la ejecutoria de la presente Resolución, para la contratación de la interventoría de las obligaciones de hacer relativas a cobertura a localidades",
+     "pagina": 10,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "cuatro (4) meses, contados a partir de la ejecutoria de la presente Resolución",
+     "cita": "cuatro (4) meses, contados a partir de la ejecutoria de la presente Resolución",
+     "pagina": 10,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 000896 de 2012 modifica la Resolución 2105 de 2011 asignada a Telefónica Móviles Colombia S.A. (Movistar), sustituyendo localidades de difícil acceso asignadas como obligaciones de hacer y otorgando 12 meses desde la ejecutoria para su cumplimiento. Otorga además un nuevo plazo hasta el 18 de septiembre de 2012 para cumplir con la cobertura en 142 cabeceras municipales y amplía en 4 meses el plazo para contratar la interventoría. No modifica rangos de frecuencias, plazo del permiso ni valores económicos.",
+  "dudas": [
+   "No se especifica el número de expediente administrativo ni el NIT del operador en el documento.",
+   "La fecha de ejecutoria del acto no se encuentra acreditada en el documento."
+  ]
+ }
+}

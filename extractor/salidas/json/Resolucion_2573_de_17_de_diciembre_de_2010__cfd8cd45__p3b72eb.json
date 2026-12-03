@@ -1,0 +1,360 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Resolucion 2573 de 17 de diciembre de 2010.pdf",
+ "nombre_archivo": "Resolucion 2573 de 17 de diciembre de 2010.pdf",
+ "md5": "cfd8cd45d553b0b732393841d2d30e9f",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:35:40",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 29.2,
+  "tokens_entrada": 15407,
+  "tokens_salida": 3616,
+  "tokens_razonamiento": 3583,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002573 DE 2010",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002573",
+   "cita": "002573",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2010-12-17",
+   "cita": "17 DIC. 2010",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga directamente permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A., para la operación y prestación del servicio móvil terrestre",
+   "cita": "Por medio de la cual se otorga directamente permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A., para la operación y prestación del servicio móvil terrestre",
+   "pagina": 2,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "Otorgar directamente permiso temporal para el uso del espectro radioeléctrico, a la empresa COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar directamente permiso temporal para el uso del espectro radioeléctrico",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2010-12-20",
+   "cita": "contados a partir de la ejecutoria",
+   "pagina": 3,
+   "ubicacion": "art. 1, parágrafo 2"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "el valor de los cinco (5) MHz de espectro radioeléctrico asignados temporalmente durante cuatro (4) meses al operador COMUNICACIÓN CELULAR S.A. - COMCEL S.A. es de QUINIENIOS DIEZ MIL DOLARES (USD 510.000)",
+   "pagina": 4,
+   "ubicacion": "art. 2"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "USD 510.000",
+   "pagina": 4,
+   "ubicacion": "art. 2"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "expediente código 11083",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL :S.A.",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT No. 800.153.993-7",
+     "pagina": 6,
+     "ubicacion": "Notificación"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": "2010-12-20",
+     "cita": "quedo en firme el dia 20/12/2010",
+     "pagina": 7,
+     "ubicacion": "Constancia de Firmeza"
+    },
+    "inicio_permiso": {
+     "valor": "2010-12-20",
+     "cita": "quedo en firme el dia 20/12/2010",
+     "pagina": 7,
+     "ubicacion": "Constancia de Firmeza"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "cuatro (4) meses contados a partir de la ejecutoria",
+     "cita": "por el término de cuatro (4) meses para el acceso, uso y explotación de SMHz (2,5MHz x 2) de espectro radioeléčtrico a nivel nacional",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Banda de 1850 a 1990 MHz",
+       "pagina": 3,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "2,5MHz x 2",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1865",
+       "cita": "1865 a 1867,5 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "1865 a 1867,5 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1945",
+       "cita": "1945 a 1947,5 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "1945 a 1947,5 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "SMHz (2,5MHz x 2)",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "sub bandas D y E de la banda de 1900 MHz",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "2,5MHz x 2",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1885",
+       "cita": "1885 MHz a 1887.5 MHZ",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1887.5",
+       "cita": "1885 MHz a 1887.5 MHZ",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1965",
+       "cita": "1965 MHz a 1967,5 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1967.5",
+       "cita": "1965 MHz a 1967,5 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "SMHz (2,5MHz x 2)",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3023",
+    "anio": "2009",
+    "relacion": "citado",
+    "cita": "verificación del cumplimiento de los requisitos establecidos en la Resolución 3023 del 17 de diciembre de 2009",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "OBLIGACIONES ADICIONALES",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Prestar los; servicios por su propia cuenta y riesgo, en forma continua, eficiente y cumpliendo con los requisitos mínimos de calidad",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Prestar servicios de forma continua y eficiente cumpliendo con requisitos de calidad de la CRC y respetando derechos de usuarios.",
+     "cita": "Prestar los; servicios por su propia cuenta y riesgo, en forma continua, eficiente y cumpliendo con los requisitos mínimos de calidad de servicios descritos en la normas expedidas por la Comisión de Regulación de Comunicaciones.",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Prestar los; servicios",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "servicios",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "Durante la vigencia del permiso temporal (4 meses)",
+     "cita": "por el periodo del permiso establecida en el articulo anterior",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "devolverá el espectro",
+     "pagina": 4,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "devolución de dicho espectro",
+     "pagina": 4,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Devolver el espectro una vez finalizado el término de 4 meses y radicar comunicación de cumplimiento.",
+     "cita": "devolverá el espectro cuyo uso se permite mediante la presente Resolución, una vez finalizado el término referido en el articulo primero de la misma",
+     "pagina": 4,
+     "ubicacion": "art. 5"
+    },
+    "cantidad_comprometida": {
+     "valor": "5",
+     "cita": "5 MHz",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "MHz",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Al término de los cuatro meses",
+     "cita": "una vez finalizado el término referido en el articulo primero de la misma",
+     "pagina": 4,
+     "ubicacion": "art. 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Otorga permiso temporal de 5 MHz (2.5+2.5 FDD) en la banda de 1900 MHz a COMCEL (CLARO) por un término de 4 meses contados desde la ejecutoria (2012-12-20). El espectro asignado varía sus frecuencias entre el departamento de Antioquia y el resto del país. El valor del permiso es de USD 510.000, pagaderos en COP según la TRM de la fecha de ejecutoria.",
+  "dudas": [
+   "No se registra un valor en pesos colombianos (COP) exacto en el acto, ya que la contraprestación se define en USD sujeta a la TRM del día de la firmeza.",
+   "El acto asigna 5 MHz totales pero usa dos pares de frecuencias distintas según la ubicación geográfica (Antioquia vs Resto del país)."
+  ]
+ }
+}

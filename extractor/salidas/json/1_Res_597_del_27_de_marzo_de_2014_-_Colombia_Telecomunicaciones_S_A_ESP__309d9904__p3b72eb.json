@@ -1,0 +1,442 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/01_REN_2014/MOVISTAR/1_Res 597 del 27 de marzo de 2014 - Colombia Telecomunicaciones S.A. ESP.pdf",
+ "nombre_archivo": "1_Res 597 del 27 de marzo de 2014 - Colombia Telecomunicaciones S.A. ESP.pdf",
+ "md5": "309d9904b1756911fbc3903c19bba796",
+ "paginas": 22,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:24:43",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.7-flash",
+  "segundos": 910.9,
+  "tokens_entrada": 33662,
+  "tokens_salida": 4899,
+  "tokens_razonamiento": 11200,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.981,
+  "completas": [
+   1,
+   2,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0000597 DE 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0597",
+   "cita": "CONTINUACIÓN DE LA RESOLUCIÓN NUMERO 0597 DE 2014",
+   "pagina": 8,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-03-27",
+   "cita": "27 MAR 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se renueva un permiso para uso del espectro radioeléctrico a Colombia Telecomunicaciones S.A. ESP, en las bandas 835.020 MHz a 844.980 MHz, 846.510 MHz a 848.970 MHz, 880.020 MHz a 889.980 MHz, 891.510 MHz a 893.970 MHz, 1870 MHz a 1877,5 MHz y 1950 MHz a 1957,5 MHz",
+   "cita": "Por medio de la cual se renueva un permiso para uso del espectro radioeléctrico a Colombia Telecomunicaciones S.A. ESP, en las bandas 835.020 MHz a 844.980 MHz, 846.510 MHz a 848.970 MHz, 880.020 MHz a 889.980 MHz, 891.510 MHz a 893.970 MHz, 1870 MHz a 1877,5 MHz y 1950 MHz a 1957,5 MHz",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar el permiso para uso del espectro radioeléctrico otorgado a Colombia Telecomunicaciones S.A. ESP",
+   "pagina": 7,
+   "ubicacion": "art. 2"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "Renovar el permiso para uso del espectro radioeléctrico otorgado a Colombia Telecomunicaciones S.A. ESP, con NIT 830122566-1, con área de servicios en todo el territorio nacional, en las bandas de frecuencia de 835,020 MHz a 844,980 MHz, 846,510 MHz a 848,970 MHz, de 880,020 MHz a 889,980 MHz, 891,510 MHz",
+   "pagina": 7,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": "2014-03-27",
+   "cita": "ARTÍCULO TRIGÉSIMO. VIGENCIA.- La presente Resolución rige a partir de la fecha de su expedición.",
+   "pagina": 22,
+   "ubicacion": "art. 30"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "Colombia Telecomunicaciones S.A. ESP",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "razon_social": {
+     "valor": "Colombia Telecomunicaciones S.A. ESP",
+     "cita": "Colombia Telecomunicaciones S.A. ESP",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "nit": {
+     "valor": "830122566-1",
+     "cita": "NIT 830122566-1",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2014-03-29",
+     "cita": "desde el 29 de marzo de 2014 hasta el 28 de marzo de 2024",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "fin_permiso": {
+     "valor": "2024-03-28",
+     "cita": "desde el 29 de marzo de 2014 hasta el 28 de marzo de 2024",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "en las bandas de 850 MHz y 1900 MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "para transmisión desde la estación móvil hacia la estación base, y de 880,020 a 889,980 MHz y 891,510 a 893,970 MHz para transmisión desde la estación base hacia la estación móvil.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "835.02",
+       "cita": "835,020 MHz a 844,980 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "844.98",
+       "cita": "835,020 MHz a 844,980 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "880.02",
+       "cita": "de 880,020 MHz a 889,980 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "889.98",
+       "cita": "de 880,020 MHz a 889,980 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "en las bandas de 850 MHz y 1900 MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "para transmisión desde la estación móvil hacia la estación base, y de 880,020 a 889,980 MHz y 891,510 a 893,970 MHz para transmisión desde la estación base hacia la estación móvil.",
+       "pagina": 1,
+       "ubicacion": "considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "846.51",
+       "cita": "846,510 MHz a 848,970 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "848.97",
+       "cita": "846,510 MHz a 848,970 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "891.51",
+       "cita": "891,510 MHz a 893,970 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "893.97",
+       "cita": "891,510 MHz a 893,970 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en las bandas de 850 MHz y 1900 MHz",
+       "pagina": 4,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1870 MHz a 1877,50 MHz y de 1950 MHz a 1957,50 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "1870",
+       "cita": "1870 MHz a 1877,50 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "1877.5",
+       "cita": "1870 MHz a 1877,50 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "1950",
+       "cita": "de 1950 MHz a 1957,50 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "1957.5",
+       "cita": "de 1950 MHz a 1957,50 MHz",
+       "pagina": 7,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "001",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "celebró los Contratos de Concesión N° 001 y 002 de 1994 con la Unión Temporal Celumóvil S.A. - Celumóvil de la Costa S.A",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "002",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "celebró los Contratos de Concesión N° 001 y 002 de 1994 con la Unión Temporal Celumóvil S.A. - Celumóvil de la Costa S.A",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "003",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "y 003 del 28 de marzo 1994 con la Compañía Celular de Colombia Cocelco S.A.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "508",
+    "anio": "2005",
+    "relacion": "citado",
+    "cita": "Que mediante Resolución 508 del 28 de marzo de 2005, entre otras disposiciones, se atribuyeron las bandas de frecuencia 1870 MHz a 1877,50 MHz y de 1950 MHz a 1957,50 MHz para ser usadas y explotadas durante la vigencia de los contratos de concesión 001, 002 y 003 de 1994",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "modalidad_sujeta_a_aprobacion",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "ARTICULO SEXTO. OBLIGACIONES DE HACER IMPUTABLES AL PAGO DE LA CONTRAPRESTACIÓN ECONOMICA POR LA RENOVACIÓN DEL PERMISO PARA USO DEL ESPECTRO RADIOELECTRICO.",
+     "pagina": 8,
+     "ubicacion": "art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "mediante las siguientes obligaciones de hacer, entre otras, así:",
+     "pagina": 9,
+     "ubicacion": "art. 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "Modalidades de obligaciones de hacer imputables al pago de la contraprestación económica sujetas a estudios y aprobación previa de proyectos por MinTIC (carreteras, bloqueo penitenciario, ecosistema digital, tarifas sociales, Wi-Fi, expansión de cobertura, alertas de emergencia y conectividad institucional).",
+     "cita": "Colombia Telecomunicaciones S.A. ESP podrá pagar, previa autorización del Ministerio de Tecnologías de la Información y las Comunicaciones y dentro del marco de las funciones de éste, el valor a que hacen referencia los numerales 5.1 y 5.2 del artículo anterior mediante las siguientes obligaciones",
+     "pagina": 9,
+     "ubicacion": "art. 6"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ARTÍCULO VIGÉSIMO CUARTO. AMPLIACIÓN DE COBERTURA MÍNIMA.- Colombia Telecomunicaciones S.A. ESP deberá prestar servicios de telecomunicaciones que impliquen ampliación de cobertura de su servicio en las localidades en las cuales se han identificado dificultades para la penetración del mercado móvil",
+     "pagina": 18,
+     "ubicacion": "art. 24"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en las localidades en las cuales se han identificado dificultades para la penetración del mercado móvil y que no cuenten con cobertura del servicio móvil terrestre.",
+     "pagina": 18,
+     "ubicacion": "art. 24"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ampliación de cobertura mínima en localidades sin cobertura del servicio móvil terrestre, según listado que entregará MinTIC dentro del mes siguiente a la ejecutoria de la resolución.",
+     "cita": "El Ministerio de Tecnologías de la Información y las Comunicaciones entregará a Colombia Telecomunicaciones S.A. ESP el listado de localidades de que trata el presente artículo, dentro del mes siguiente a la ejecutoria de la presente resolución.",
+     "pagina": 18,
+     "ubicacion": "art. 24"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en las localidades en las cuales se han identificado dificultades para la penetración del mercado móvil",
+     "pagina": 18,
+     "ubicacion": "art. 24"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 0597 de 2014 renueva por diez (10) años, desde el 29 de marzo de 2014 hasta el 28 de marzo de 2024, el permiso de espectro radioeléctrico a Colombia Telecomunicaciones S.A. ESP (MOVISTAR) en las bandas de 850 MHz (dos bloques FDD) y 1900 MHz (un bloque FDD). La contraprestación económica está compuesta por una suma fija de $286.609.760.000 COP más el 0,7 % de los ingresos brutos del operador durante la vigencia del permiso, por lo que no se fija un valor total definitivo cerrado en COP. Las obligaciones de hacer descritas en el artículo 6 corresponden a modalidades sujetas a presentación y aprobación de proyectos específicos. Firmeza del acto pendiente de constancia.",
+  "dudas": [
+   "El acto administrativo no indica el número de expediente oficial asignado al permiso (históricamente asociado al expediente 12326 de Movistar).",
+   "No se anexa la constancia de ejecutoria o firmeza de este acto específico."
+  ]
+ }
+}

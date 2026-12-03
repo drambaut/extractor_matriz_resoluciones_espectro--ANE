@@ -1,0 +1,44 @@
+relationship f590fbb7-25e1-5c78-bd13-3985f5b611e1
+	crossFilteringBehavior: bothDirections
+	fromColumn: Ingreso.id_acto
+	toColumn: Actos.id_acto
+
+
+relationship efd4da35-6d0e-5dc2-8446-56bfcd1f4c1e
+	fromColumn: Obligaciones.id_acto
+	toColumn: Actos.id_acto
+
+
+relationship 10ad8e78-cfc6-5dd8-8b22-dbaec4aa7c07
+	fromColumn: BaseCalculada.id_registro
+	toColumn: Ingreso.id_registro
+
+
+relationship 1d61a83a-ded9-571e-9df4-41a9d53ebf44
+	fromColumn: Ingreso.operador
+	toColumn: Operadores.operador
+
+
+relationship ac1b5249-a846-5e7b-9ac1-26ada8e1cf2d
+	fromColumn: Ingreso.banda
+	toColumn: Bandas.banda
+
+
+relationship 9b349f60-0735-5038-9250-d05b6789b8af
+	fromColumn: Subastas.operador
+	toColumn: Operadores.operador
+
+
+relationship 68cde11b-7e74-55ac-919d-04bb5482a9ce
+	fromColumn: Subastas.banda
+	toColumn: Bandas.banda
+
+
+relationship 037a3c7e-c2f1-5f31-9f71-aaf3dae889f5
+	fromColumn: BaseCalculada.banda
+	toColumn: BandaEspectro.banda
+
+
+relationship 6afea962-a05a-5d8e-a516-7b4411f03463
+	fromColumn: Franja.banda
+	toColumn: BandaEspectro.banda

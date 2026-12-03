@@ -1,0 +1,253 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/UT TIGO_ETB/Res_461_2015_3607314.pdf",
+ "nombre_archivo": "Res_461_2015_3607314.pdf",
+ "md5": "e67fe6971f70ae37cd8934bfeb4d9b82",
+ "paginas": 10,
+ "escaneado": true,
+ "procesado": "2026-11-23T17:06:41",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 35.8,
+  "tokens_entrada": 17110,
+  "tokens_salida": 2362,
+  "tokens_razonamiento": 4345,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERÖ®-0000461",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0000461",
+   "cita": "RESOLUCIÓN NÚMERÖ®-0000461",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-03-27",
+   "cita": "27 MAR 2015",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución N° 3284 del 14 de noviembre de 2014",
+   "cita": "Por la cual se modifica la Resolución N° 3284 del 14 de noviembre de 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el ANEXO 7 - OBLIGACIONES DE MIGRACIÓN: POLICIA NACIONAL DE COLOMBIA\" de la Resolución No. 3284 del 14 de noviembre de 2014",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el ANEXO 7 - OBLIGACIONES DE MIGRACIÓN: POLICIA NACIONAL DE COLOMBIA\" de la Resolución No. 3284 del 14 de noviembre de 2014",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2015-03-27",
+   "cita": "La presente Resolución rige a partir de la fecha de su expedición",
+   "pagina": 10,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12320",
+     "cita": "Expediente N° 12320",
+     "pagina": 10,
+     "ubicacion": "firma"
+    },
+    "operador": {
+     "valor": "UT TIGO-ETB",
+     "cita": "UNIÓN TEMPORAL COLOMBIA MÓVIL - ETB",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "razon_social": {
+     "valor": "UNIÓN TEMPORAL COLOMBIA MÓVIL - ETB",
+     "cita": "UNIÓN TEMPORAL COLOMBIA MÓVIL - ETB",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "3284/2014",
+     "cita": "Resolución No. 3284 del 14 de noviembre de 2014",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3284",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Resolución No. 3284 del 14 de noviembre de 2014",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2623",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "Resolución N° 2623 del 26-de julio de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "422",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Resolución N° 422 del 5 de marzo de 2014",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Resolución 449 de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1317",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "Resolución 1317 de 2014",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "Modificar el ANEXO 7 - OBLIGACIONES DE MIGRACIÓN: POLICIA NACIONAL DE COLOMBIA\" de la Resolución No. 3284 del 14 de noviembre de 2014",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "equipos de comunicación y accesorios suministrados por los PRST",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 3284/2014] Modificación de las especificaciones técnicas y cantidades de equipos del Anexo 7 (Obligaciones de migración: Policía Nacional de Colombia) referentes a fuentes rectificadoras, protectores de transientes, cables Heliax, cables/software de programación, combinadores y multiacopladores, sin alterar costos ni cronogramas.",
+     "cita": "los cambios propuestos por la Policía Nacional de Colombia al ANEXO: \"ANEXO 7 - OBLIGACIONES DE MIGRACIÓN: POLICIA NACIONAL DE COLOMBIA\" de la Resolución No. 3284 del 14 de noviembre de 2014; no afectan ni los costos, ni el cronograma previsto de la migración de la red de la Policía Nacional de Colombia",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 0000461 del 27 de marzo de 2015 modifica el Anexo 7 (Obligaciones de migración: Policía Nacional de Colombia) de la Resolución 3284 de 2014, correspondiente al permiso otorgado mediante la Resolución 2623 de 2013 a la UT Colombia Móvil - ETB. Ajusta especificaciones técnicas y listados de equipos (rectificadores, protectores de transientes, cableado, combinadores/multiacopladores) a solicitud de la Policía Nacional para su ingreso a inventarios. No modifica la asignaciones de espectro, vigencia ni valores económicos del permiso.",
+  "dudas": [
+   "No se menciona el NIT de la Unión Temporal Colombia Móvil - ETB."
+  ]
+ }
+}

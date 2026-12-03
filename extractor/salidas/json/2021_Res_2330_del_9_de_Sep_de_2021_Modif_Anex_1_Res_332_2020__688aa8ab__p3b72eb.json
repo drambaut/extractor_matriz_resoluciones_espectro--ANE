@@ -1,0 +1,315 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 332/2021 Res 2330 del 9 de Sep de 2021 Modif Anex 1 Res 332 2020.pdf",
+ "nombre_archivo": "2021 Res 2330 del 9 de Sep de 2021 Modif Anex 1 Res 332 2020.pdf",
+ "md5": "688aa8abae58db217fcae08607bd9ea1",
+ "paginas": 7,
+ "escaneado": false,
+ "procesado": "2026-11-19T13:48:50",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 281.9,
+  "tokens_entrada": 14081,
+  "tokens_salida": 3128,
+  "tokens_razonamiento": 322,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02330 DEL 09 DE SEPTIEMBRE DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "02330",
+   "cita": "02330",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-09-09",
+   "cita": "09 DE SEPTIEMBRE DE 2021",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo I de la Resolución 000332 del 20 de febrero de 2020",
+   "cita": "Por la cual se modifica el Anexo I de la Resolución 000332 del 20 de febrero de 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modificar el Anexo I de la Resolución 000332 de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 000332 de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura en las siguientes localidades",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000001",
+     "cita": "Expediente con Código 99000001",
+     "pagina": 4,
+     "ubicacion": "pie de firma"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "acto_relacionado": {
+     "valor": "000332/2020",
+     "cita": "Resolución 000332 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "considerando 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000332",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 000332 de 2020",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "000738",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "el cual fue resuelto a través de la Resolución 000738 del 30 de abril de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "02440",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "El 27 de noviembre de 2020 fue expedida la Resolución 02440 de 2020, por la cual se modificó el Anexo I de la Resolución 000332 de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "01048",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "El 5 de mayo de 2021 fue expedida la Resolución 01048 de 2021, por la cual se modificó el Anexo I de la Resolución 000332 de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1765",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "El 21 de julio de 2021 fue expedida la Resolución 1765 de 2021, por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. ESP con NIT 830.114.921-1, en contra de la Resolución No. 01048 del 5 de mayo de 2021",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Anexo IV de la Resolución 3078 de 2019",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3121",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "modificada por las Resoluciones 3121 de 2019 y 866 de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "866",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "modificada por las Resoluciones 3121 de 2019 y 866 de 2020",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "La anterior localidad será reemplazada por la localidad Cuyari",
+     "pagina": 3,
+     "ubicacion": "art. 1, num. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Modificación de 000332/2020] Ampliación de cobertura móvil en la localidad Cuyari (código 1955, Pana Pana, Guainía), en reemplazo de San Pedro (código 0091, Puerto Libertador, Córdoba).",
+     "cita": "La anterior localidad será reemplazada por la localidad Cuyari Código 1955 CUYARI PANA PANA GUAINÍA",
+     "pagina": 3,
+     "ubicacion": "art. 1, num. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "localidad Cuyari",
+     "pagina": 3,
+     "ubicacion": "art. 1, num. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad Cuyari",
+     "pagina": 3,
+     "ubicacion": "art. 1, num. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 5",
+     "cita": "Año 5",
+     "pagina": 3,
+     "ubicacion": "art. 1, num. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "La anterior localidad será reemplazada por la localidad Yapu",
+     "pagina": 3,
+     "ubicacion": "art. 1, num. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Modificación de 000332/2020] Ampliación de cobertura móvil en la localidad Yapu (código 1956, Mitú, Vaupés), en reemplazo de Panamá de Arauca (código 2231, Arauquita, Arauca).",
+     "cita": "La anterior localidad será reemplazada por la localidad Yapu Código 1956 YAPU MITÚ VAUPÉS",
+     "pagina": 3,
+     "ubicacion": "art. 1, num. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "localidad Yapu",
+     "pagina": 3,
+     "ubicacion": "art. 1, num. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad Yapu",
+     "pagina": 3,
+     "ubicacion": "art. 1, num. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Año 4",
+     "cita": "Año 4",
+     "pagina": 3,
+     "ubicacion": "art. 1, num. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modifica el Anexo I de la Resolución 000332 de 2020 reemplazando dos localidades de cobertura para Colombia Móvil: San Pedro por Cuyari (Año 5) y Panamá de Arauca por Yapu (Año 4). No genera nuevo estado de espectro ni altera frecuencias, plazo ni condiciones económicas del permiso. Firmeza pendiente de constancia.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Recurso/Res 1043  del 04 de mayo de 2021.pdf",
+ "nombre_archivo": "Res 1043  del 04 de mayo de 2021.pdf",
+ "md5": "d5a257c6a362d2a3f0b56f83f8388d46",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-19T16:42:41",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 96.1,
+  "tokens_entrada": 15787,
+  "tokens_salida": 1993,
+  "tokens_razonamiento": 2205,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01043 DEL 4 DE MAYO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01043",
+   "cita": "RESOLUCIÓN NÚMERO 01043 DEL 4 DE MAYO DE 2021",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2021-05-04",
+   "cita": "Dada en Bogotá, D.C.., a los cuatro (04) días del mes de mayo de 2021.",
+   "pagina": 4,
+   "ubicacion": "Final del documento"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 002438 del 27 de noviembre de 2020",
+   "cita": "\"Por la cual se resuelve el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A. con NIT 800.153.993-7, en contra de la Resolución No. 002438 del 27 de noviembre de 2020\".",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Artículo 1. Admisión del Recurso. Admitir el recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. COMCEL S.A. con NIT. 800.153.993-7, en contra de la Resolución 02438 del 27 de noviembre de 2020.",
+   "pagina": 4,
+   "ubicacion": "Artículo 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "Artículo 2. Decisión. Confirmar la Resolución 02431 del 27 de noviembre de 2020, de conformidad con las razones expuestas en la parte considerativa de la presente resolución.",
+   "pagina": 4,
+   "ubicacion": "Artículo 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de su firmeza, en los términos del artículo 87 del Código de Procedimiento Administrativo y de lo Contencioso Administrativo.",
+   "pagina": 4,
+   "ubicacion": "Artículo 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con Código 99000004",
+     "pagina": 4,
+     "ubicacion": "Final del documento"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "recurso de reposición interpuesto por COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "02438/2020",
+     "cita": "en contra de la Resolución No. 002438 del 27 de noviembre de 2020",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años.",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "02438",
+    "anio": "2020",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución No. 002438 del 27 de noviembre de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Mediante la Resolución 000331 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones (MinTIC) otorgó a COMUNICACION CELULAR S.A. COMCEL S.A.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "02431",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "Artículo 2. Decisión. Confirmar la Resolución 02431 del 27 de noviembre de 2020",
+    "pagina": 4
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resuelve el recurso de reposición contra la Resolución 02438 de 2020 interpuesta por COMCEL. El acto confirma la decisión anterior de intercambiar la localidad de Cunday (Purificación, Tolima) por Partado (Nuquí, Chocó) y niega la solicitud del operador de otorgar un plazo adicional de un año para el cumplimiento de dicha obligación de cobertura. No modifica frecuencias, vigencia ni valores económicos del permiso original 00331/2020.",
+  "dudas": [
+   "Existe una discrepancia en la parte resolutiva: el título y el Artículo 1 mencionan la Resolución 02438 de 2020, mientras que el Artículo 2 ordena confirmar la Resolución 02431 de 2020. Se asume un error tipográfico en el documento, pero se citó textualmente.",
+   "No se dispone de constancia de firmeza para establecer la fecha de ejecutoria."
+  ]
+ }
+}

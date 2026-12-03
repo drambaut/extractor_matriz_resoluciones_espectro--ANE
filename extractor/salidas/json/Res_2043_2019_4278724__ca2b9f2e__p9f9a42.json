@@ -1,0 +1,241 @@
+{
+ "archivo": "../Datos/03_2011_Subasta_1900/SUB2011/TELEFÓNICA MÓVILES DE COLOMBIA/Res_2043_2019_4278724.pdf",
+ "nombre_archivo": "Res_2043_2019_4278724.pdf",
+ "md5": "ca2b9f2e3e234f18e54dbe42c710254b",
+ "paginas": 7,
+ "escaneado": true,
+ "procesado": "2026-11-24T12:12:18",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 60.5,
+  "tokens_entrada": 17021,
+  "tokens_salida": 2489,
+  "tokens_razonamiento": 5105,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 002043",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002043",
+   "cita": "RESOLUCIÓN NÚMERO 002043",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-08-16",
+   "cita": "116 AGO 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se MODIFICA la Resolución 3511 de 29 de diciembre de 2017, por la cual se definen nuevas localidades para que COLOMBIA TELECOMUNICACIONES S.A. E.S.P., con NIT. 830.122.566-1, cumpla con la instalación y operación de infraestructura para la expansión de cobertura de la red móvil como pago parcial por el derecho al uso del espectro, bajo el expediente con código 12300",
+   "cita": "\"Por medio de la cual se MODIFICA la Resolución 3511 de 29 de diciembre de 2017, por la cual se definen nuevas localidades para que COLOMBIA TELECOMUNICACIONES S.A. E.S.P., con NIT. 830.122.566-1, cumpla con la instalación y operación de infraestructura para la expansión de cobertura de la red móvil",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por medio de la cual se MODIFICA la Resolución 3511 de 29 de diciembre de 2017",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "se considera factible acceder a la solicitud de cambio de localidad y ampliación del plazo, para el cumplimiento de la obligación",
+   "pagina": 5,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "expediente con código 12300",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT. 830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "3511/2017",
+     "cita": "Resolución 3511 de 29 de diciembre de 2017",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3511",
+    "anio": "2017",
+    "relacion": "modifica",
+    "cita": "MODIFICA la Resolución 3511 de 29 de diciembre de 2017",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1367",
+    "anio": "2018",
+    "relacion": "citado",
+    "cita": "confirmada con Resolución 1367 del 21 de mayo de 2018",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "Resolución 2105 de 2011 el Ministerio de Tecnologías de la Información y las Comunicaciones otorgó a TELEFÓNICA MÓVILES COLOMBIA S.A.; hoy COLOMBIA TELECOMUNICACIONES S.A. ESP, permiso",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1157",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "Resolución 1157 de 2011 el Ministerio de Tecnologías de la Información y las Comunicaciones estableció las condiciones, requisitos y procedimientos",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "instalación y operación de infraestructura para la expansión de cobertura de la red móvil",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazar la localidad de MECHENGUE del municipio de El Tambo, departamento del Cauca, por la siguiente: SAN ANTONIO DE CHAURE",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 3511/2017] Reemplazar la localidad de Mechengue del municipio de El Tambo (Cauca) por la localidad de San Antonio de Chaure del municipio de López de Micay (Cauca) para la instalación y operación de infraestructura para la expansión de cobertura de la red móvil.",
+     "cita": "reemplazar la localidad de MECHENGUE del municipio de El Tambo, departamento del Cauca, por la siguiente:\nSAN ANTONIO DE CHAURE LOPEZ DE MICAY CAUCA",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "reemplazar la localidad de MECHENGUE del municipio de El Tambo, departamento del Cauca, por la siguiente: SAN ANTONIO DE CHAURE",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "se definen nuevas localidades para que COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses contados a partir de la firmeza de la presente Resolución",
+     "cita": "El plazo para la instalación y operación de infraestructura en la localidad de San Antonio de Chaure, es de doce (12) meses contados a partir de la firmeza de la presente Resolución",
+     "pagina": 5,
+     "ubicacion": "art. 1 par. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 002043 del 16 de agosto de 2019 modifica el artículo 1 de la Resolución 3511 de 2017 (expediente 12300 de Colombia Telecomunicaciones / Movistar). Autoriza la sustitución de la localidad de Mechengue (El Tambo, Cauca) por San Antonio de Chaure (López de Micay, Cauca) debido a problemas de orden público y falta de condiciones de seguridad. El plazo de ejecución es de 12 meses contados a partir de la firmeza de este acto. No modifica frecuencias ni valores de contraprestación.",
+  "dudas": []
+ }
+}

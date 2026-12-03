@@ -1,0 +1,408 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/UT TIGO_ETB/Res_422_2014_3521784.pdf",
+ "nombre_archivo": "Res_422_2014_3521784.pdf",
+ "md5": "1907d1d138e06da8648b85f44d519e9a",
+ "paginas": 45,
+ "escaneado": true,
+ "procesado": "2026-11-23T17:06:05",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 47.9,
+  "tokens_entrada": 31372,
+  "tokens_salida": 3658,
+  "tokens_razonamiento": 6140,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.583,
+  "completas": [
+   1,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   15,
+   16,
+   17,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
+  ],
+  "extracto": [
+   3
+  ],
+  "omitidas": [
+   12,
+   13,
+   14,
+   18,
+   19,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO DE 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "00422",
+   "cita": "* 00422",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2014-03-05",
+   "cita": "Dada en Bogotá, D.C., a los 0 5 MAR 2014",
+   "pagina": 9,
+   "ubicacion": "art. 9"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución 2623 del 26 de julio de 2013 y se dictan otras disposiciones.",
+   "cita": "Por la cual se modifica la Resolución 2623 del 26 de julio de 2013 y se dictan otras disposiciones.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por la cual se modifica la Resolución 2623 del 26 de julio de 2013 y se dictan otras disposiciones.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el ANEXO 7 - OBLIGACIONES DE MIGRACIÓN: POLICIA NACIONAL DE COLOMBIA, de que trata el artículo Décimo Cuarto - Condiciones de Migración - de la Resolución 2623 del 26 de julio de 2013",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2014-03-05",
+   "cita": "ARTÍCULO NOVENO.- La presente resolución rige a partir de su expedición.",
+   "pagina": 9,
+   "ubicacion": "art. 9"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12320",
+     "cita": "Expediente: 12320",
+     "pagina": 9,
+     "ubicacion": "firmas"
+    },
+    "operador": {
+     "valor": "UT TIGO-ETB",
+     "cita": "Unión Temporal Colombia Móvil - ETB",
+     "pagina": 1,
+     "ubicacion": "considerando 2"
+    },
+    "razon_social": {
+     "valor": "Unión Temporal Colombia Móvil - ETB",
+     "cita": "Unión Temporal Colombia Móvil - ETB",
+     "pagina": 1,
+     "ubicacion": "considerando 2"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "2623/2013",
+     "cita": "Resolución 2623 del 26 de julio de 2013",
+     "pagina": 1,
+     "ubicacion": "considerando 2"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2623",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "Por la cual se modifica la Resolución 2623 del 26 de julio de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "449",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "mediante Resolución 449 del 11 de marzo de 2013",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "Trescientas ochenta y cuatro (384) repetidoras instaladas y en funcionamiento",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "Trescientas ochenta y cuatro (384) repetidoras instaladas y en funcionamiento",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "Trescientas ochenta y cuatro (384) repetidoras instaladas y en funcionamiento, con el cumplimiento de sus respectivas pruebas de aceptación",
+     "cita": "Trescientas ochenta y cuatro (384) repetidoras instaladas y en funcionamiento, con el cumplimiento de sus respectivas pruebas de aceptación",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "384",
+     "cita": "Trescientas ochenta y cuatro (384) repetidoras instaladas y en funcionamiento",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "Trescientas ochenta y cuatro (384) repetidoras instaladas y en funcionamiento",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "12 meses a partir del perfeccionamiento del contrato",
+     "cita": "El tiempo de ejecución contractual del proyecto no superará los doce (12) meses a partir del perfeccionamiento del contrato.",
+     "pagina": 20,
+     "ubicacion": "Anexo 7 num. 2.10"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "seiscientas noventa y dos (692) bases nuevas y accesorios asociados",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "seiscientas noventa y dos (692) bases nuevas y accesorios asociados",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "seiscientas noventa y dos (692) bases nuevas y accesorios asociados",
+     "cita": "seiscientas noventa y dos (692) bases nuevas y accesorios asociados",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "692",
+     "cita": "seiscientas noventa y dos (692) bases nuevas y accesorios asociados",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "seiscientas noventa y dos (692) bases nuevas y accesorios asociados",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "resintonización de dos mil siete (2007) bases cumpliendo sus respectivas pruebas de aceptación",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "resintonización de dos mil siete (2007) bases cumpliendo sus respectivas pruebas de aceptación",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "resintonización de dos mil siete (2007) bases cumpliendo sus respectivas pruebas de aceptación e incluyendo la asesoría correspondiente",
+     "cita": "resintonización de dos mil siete (2007) bases cumpliendo sus respectivas pruebas de aceptación e incluyendo la asesoría correspondiente",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "2007",
+     "cita": "resintonización de dos mil siete (2007) bases cumpliendo sus respectivas pruebas de aceptación",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "resintonización de dos mil siete (2007) bases cumpliendo sus respectivas pruebas de aceptación",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Unión Temporal Colombia Móvil - ETB deberá garantizar un mínimo de sesenta y siete mil trescientas noventa y seis (67.396) nuevos usuarios del plan estructurado",
+     "pagina": 8,
+     "ubicacion": "art. 7"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Meta de la obligación de penetración de internet inalámbrico.",
+     "pagina": 8,
+     "ubicacion": "art. 7"
+    },
+    "descripcion_obligacion": {
+     "valor": "Garantizar un mínimo de 67.396 nuevos usuarios del plan estructurado en cumplimiento de la obligación de penetración de internet inalámbrico",
+     "cita": "Unión Temporal Colombia Móvil - ETB deberá garantizar un mínimo de sesenta y siete mil trescientas noventa y seis (67.396) nuevos usuarios del plan estructurado en cumplimiento de este compromiso.",
+     "pagina": 8,
+     "ubicacion": "art. 7"
+    },
+    "cantidad_comprometida": {
+     "valor": "67396",
+     "cita": "mínimo de sesenta y siete mil trescientas noventa y seis (67.396) nuevos usuarios",
+     "pagina": 8,
+     "ubicacion": "art. 7"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "sesenta y siete mil trescientas noventa y seis (67.396) nuevos usuarios",
+     "pagina": 8,
+     "ubicacion": "art. 7"
+    },
+    "plazo_segun_acto": {
+     "valor": "31 de julio de 2014",
+     "cita": "garantizando la disponibilidad de los equipos terminales al treinta y uno (31) de julio de 2014.",
+     "pagina": 8,
+     "ubicacion": "art. 7"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica la Resolución 2623 de 2013 reestructurando el Anexo 7 de obligaciones de migración de la Policía Nacional para la UT Colombia Móvil - ETB. Ajusta la cláusula penal pecuniaria por incumplimiento, autoriza soluciones temporales en la banda AWS afectada por el CGFM, aclara la garantía de responsabilidad civil y fija la meta de penetración de internet inalámbrico en 67.396 nuevos usuarios al 31 de julio de 2014. No altera el plazo del permiso ni modifica bloques físicos de espectro asignados.",
+  "dudas": [
+   "Páginas 12-14 y 31-45 omitidas en el texto provisto.",
+   "No se fijan valores de contraprestación pecuniaria ni total del permiso en este acto administrativo."
+  ]
+ }
+}

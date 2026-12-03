@@ -1,0 +1,265 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/MOVISTAR Concesion 1994-2005/19970130 Concesion 003 - Modificación 2 COCELCO Occidente.pdf",
+ "nombre_archivo": "19970130 Concesion 003 - Modificación 2 COCELCO Occidente.pdf",
+ "md5": "884d37b59feceb8c2adff4182910a0b1",
+ "paginas": 2,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:57:55",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 31.7,
+  "tokens_entrada": 12880,
+  "tokens_salida": 2881,
+  "tokens_razonamiento": 3507,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE MODIFICACION AL CONTRATO DE CONCESIÓN No. 000003",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000003",
+   "cita": "No. 000003",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "1997-01-30",
+   "cita": "30 días del mes de enero de 1997",
+   "pagina": 2,
+   "ubicacion": "párrafo final"
+  },
+  "titulo_acto": {
+   "valor": "CONTRATO DE MODIFICACION AL CONTRATO DE CONCESIÓN No. 000003 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y LA COMPAÑIA CELULAR DE COLOMBIA COCELCO S.A.",
+   "cita": "CONTRATO DE MODIFICACION AL CONTRATO DE CONCESIÓN No. 000003 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y LA COMPAÑIA CELULAR DE COLOMBIA COCELCO S.A.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "hemos convenido modificar el contrato de concesión para la prestación del Servicio de Telefonía Móvil Celular No. 000003 del 28 de marzo de 1994",
+   "pagina": 1,
+   "ubicacion": "párrafo 2"
+  },
+  "aspecto_afectado": {
+   "valor": "Varios cambios del permiso",
+   "cita": "CLÁUSULA SEGUNDA,- DURACIÓN.- El término inicial de duración de la concesión objeto de este contrato es de diez (10) años... Las condiciones económicas para la prorroga se establecen a continuación... quedan autorizados los cambios en la composición accionaria",
+   "pagina": 1,
+   "ubicacion": "Cláusulas Primera y Segunda"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "contados a partir de la fecha del perfeccionamiento del mismo",
+   "pagina": 1,
+   "ubicacion": "Cláusula Primera"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "una suma única de Dieciseis millones seiscientos veintitres mil dólares de los Estados Unidos de América (US$ 16'623.000.o0.)",
+   "pagina": 1,
+   "ubicacion": "Cláusula Primera, Parágrafo 1"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "una suma única de Dieciseis millones seiscientos veintitres mil dólares de los Estados Unidos de América (US$ 16'623.000.o0.)",
+   "pagina": 1,
+   "ubicacion": "Cláusula Primera, Parágrafo 1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "COMPAÑIA CELULAR DE COLOMBIA COCELCO S.A",
+     "pagina": 1,
+     "ubicacion": "párrafo 2"
+    },
+    "razon_social": {
+     "valor": "COMPAÑIA CELULAR DE COLOMBIA COCELCO S.A.",
+     "cita": "COMPAÑIA CELULAR DE COLOMBIA COCELCO S.A",
+     "pagina": 1,
+     "ubicacion": "párrafo 2"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000003/1994",
+     "cita": "Contrato de concesión No. 000003 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2004-03-29",
+     "cita": "fecha de iniciación (marzo 29 del 2004)",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera, Parágrafo 1"
+    },
+    "fin_permiso": {
+     "valor": "2014-03-29",
+     "cita": "finalización de la misma ( marzo 29 del 2014)",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera, Parágrafo 1"
+    },
+    "duracion_permiso": {
+     "valor": "diez (10) años",
+     "cita": "El término inicial de duración de la concesión objeto de este contrato es de diez (10) años",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000003",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "modificar el contrato de concesión para la prestación del Servicio de Telefonía Móvil Celular No. 000003 del 28 de marzo de 1994",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "pago",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Las condiciones económicas para la prorroga",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera, Parágrafo 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "suma única de Dieciseis millones seiscientos veintitres mil dólares",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera, Parágrafo 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Pago único por la prórroga de diez (10) años adicionales de la concesión por valor de US$ 16.623.000, pagaderos en dos cuotas en 1997.",
+     "cita": "CONCESIONARIO deberá pagar, por una sola vez, al MINISTERIO DE COMUNICACIONES... por los diez (10) años adicionales que conlleva la prórroga, una suma única de Dieciseis millones seiscientos veintitres mil dólares",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera, Parágrafo 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "30 de junio de 1997 y 30 de noviembre de 1997",
+     "cita": "El 30 de junio de 1.997 la suma de Doce millones setecientos ochenta y seis mil novecientos veintiseis dólares... y el 30 de noviembre de 1.997 la suma de Tres millones ochocientos treinta y seis mil setenta y cuairo dólares",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera, Parágrafo 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "US$ 16'623.000.o0.",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera, Parágrafo 1"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "OBLIGACIONES DEL CONCESIONARIO",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "No cambiar, antes de tres (3) años... el operador u operadores que haya indicado en el momento de su inscripción",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "descripcion_obligacion": {
+     "valor": "Restricción de cambio de operador o elementos esenciales de calificación por 3 años desde la suscripción.",
+     "cita": "No cambiar, antes de tres (3) años contados a partir de la fecha de suscripción del presente contrato, el operador u operadores que haya indicado en el momento de su inscripción en el registro",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "suscripción del presente contrato",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "contrato",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "plazo_segun_acto": {
+     "valor": "3 años",
+     "cita": "antes de tres (3) años contados a partir de la fecha de suscripción",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica el contrato 003 de 1994 de COCELCO para establecer condiciones de prórroga automática por 10 años (2004-2014) con un pago de US$ 16.6 millones. También modifica reglas sobre cambios en la composición accionaria y del operador.",
+  "dudas": [
+   "No se especifican frecuencias ni bandas en este fragmento.",
+   "El valor de la contraprestación está definido en USD y se convertirá a COP según la TRM del primer pago, por lo que no hay un valor fijo en COP en el acto.",
+   "No se menciona el NIT de COCELCO."
+  ]
+ }
+}

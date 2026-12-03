@@ -1,0 +1,190 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/AVANTEL/Resolucion 255 de 27 febrero 2015 que resuelve recurso reposicion a 3125 de 5 nov 2014 Avantel.pdf",
+ "nombre_archivo": "Resolucion 255 de 27 febrero 2015 que resuelve recurso reposicion a 3125 de 5 nov 2014 Avantel.pdf",
+ "md5": "e4783c79e163782cbc493691f8c9bb25",
+ "paginas": 8,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:08:49",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 35.0,
+  "tokens_entrada": 16469,
+  "tokens_salida": 1832,
+  "tokens_razonamiento": 1832,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0000255 DE 2015",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0000255",
+   "cita": "RESOLUCIÓN NÚMERO 0000255 DE 2015",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-02-27",
+   "cita": "27 FEB 2015",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve un recurso de reposición interpuesto contra la Resolución N° 3125 del 5 de noviembre de 2014",
+   "cita": "Por la cual se resuelve un recurso de reposición interpuesto contra la Resolución N° 3125 del 5 de noviembre de 2014",
+   "pagina": 3,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve un recurso de reposición interpuesto contra la Resolución N° 3125 del 5 de noviembre de 2014",
+   "pagina": 3,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTICULO PRIMERO.- No acceder a la reposición del artículo quinto de la Resolución N° 3125 del 5 de noviembre de 2014",
+   "pagina": 5,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2015-03-26",
+   "cita": "ARTÍCULO TERCERO.- La presente resolución rige a partir de su firmeza.",
+   "pagina": 5,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12321",
+     "cita": "Expediente: 12321",
+     "pagina": 1,
+     "ubicacion": "Pie de página"
+    },
+    "operador": {
+     "valor": "AVANTEL",
+     "cita": "AVANTEL S.A.S",
+     "pagina": 1,
+     "ubicacion": "Destino"
+    },
+    "razon_social": {
+     "valor": "AVANTEL S.A.S.",
+     "cita": "en las «operación y prestación de servicios móviles terrestres a Avancl S.A.S.",
+     "pagina": 3,
+     "ubicacion": "Antecedentes"
+    },
+    "nit": {
+     "valor": "830016046",
+     "cita": "identificado con Nit: 830016046- Código: 12321",
+     "pagina": 8,
+     "ubicacion": "Constancia de Firmeza"
+    },
+    "acto_relacionado": {
+     "valor": "3125/2014",
+     "cita": "recurso de reposición interpuesto contra la Resolución N° 3125 del 5 de noviembre de 2014",
+     "pagina": 3,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2015-03-26",
+     "cita": "quedando en firme el día 26/03/2015",
+     "pagina": 8,
+     "ubicacion": "Constancia de Firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3125",
+    "anio": "2014",
+    "relacion": "resuelve recurso contra",
+    "cita": "recurso de reposición interpuesto contra la Resolución N° 3125 del 5 de noviembre de 2014",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "2627",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "Que la Resolución N° 2027 de 2013. por la cual se utorgó permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico al interior de la banda de 1.710 MIlz a 1.725 MHz. parcada con 2.110 MIlza 2.125 MI paril las «operación y prestación de servicios móviles terrestres a Avancl S.A.S.",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "1402",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "Que la Resolución N° 1402 de 2014 modificó el artículo cuarn de la Resolución N° 427 de 2014, modificatorio del literal e) del articulo undécimo de la Resolución N° 2627 de 2013",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Resolución que resuelve un recurso de reposición contra la Resolución 3125 de 2014, la cual a su vez flexibilizó metas de usuarios de internet inalámbrico (30.000 usuarios). El Ministerio decide no acceder a la reposición solicitada por Avantel S.A.S., confirmando lo decidido anteriormente. No se modifican frecuencias, plazos ni valores económicos del permiso en este acto.",
+  "dudas": [
+   "El NIT en la constancia de firmeza (p. 8) aparece como 830016046-, sin el dígito de verificación."
+  ]
+ }
+}

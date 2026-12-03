@@ -1,0 +1,275 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 2905 2024-08-02 Claro.pdf",
+ "nombre_archivo": "Res 2905 2024-08-02 Claro.pdf",
+ "md5": "5c279368b75eeca131389b0638eb577d",
+ "paginas": 7,
+ "escaneado": false,
+ "procesado": "2026-11-19T16:30:12",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 18.8,
+  "tokens_entrada": 19582,
+  "tokens_salida": 2696,
+  "tokens_razonamiento": 2273,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 02905 DEL 02 DE AGOSTO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "02905",
+   "cita": "02905",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-08-02",
+   "cita": "02 DE AGOSTO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se aclara y se modifica el artículo 1 de la Resolución No. 02419 del 4 de julio de 2024",
+   "cita": "Por medio de la cual se aclara y se modifica el artículo 1 de la Resolución No. 02419 del 4 de julio de 2024 por medio de la cual se reconocen unas obligaciones de ampliación de cobertura a cargo de COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "se aclara y se modifica el artículo 1 de la Resolución No. 02419 del 4 de julio de 2024",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "reconocen unas obligaciones de ampliación de cobertura",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "19028238725.70",
+   "cita": "Reconocer la suma de DIECINUEVE MIL VEINTIOCHO MILLONES DOSCIENTOS TREINTA Y OCHO MIL SETECIENTOS VEINTICINCO PESOS CON SETENTA CENTAVOS ($ 19.028.238.725,70) M/CTE",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente con código 99000004",
+     "pagina": 5,
+     "ubicacion": "notificación"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "considerandos"
+    },
+    "acto_relacionado": {
+     "valor": "331/2020",
+     "cita": "asignadas mediante la Resolución número 331 del 20 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "02419",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "se aclara y se modifica el artículo 1 de la Resolución No. 02419 del 4 de julio de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "asignadas mediante la Resolución número 331 del 20 de febrero de 2020, por medio de la cual se otorgó un permiso para el uso del espectro radioeléctrico",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reconocimiento del cumplimiento de unas obligaciones de ampliación de cobertura",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "cincuenta y ocho (58) localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 02419/2024] Reconocimiento de CAPEX por cumplimiento en 58 localidades asignadas mediante la Resolución 331 de 2020.",
+     "cita": "Reconocer la suma de... por concepto de cumplimiento en cincuenta y ocho (58) localidades... VALOR A RECONOCER POR CAPEX... $ 15.577.247.021,50",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "58",
+     "cita": "cincuenta y ocho (58) localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "15577247021.50",
+     "cita": "TOTALES... $ 15.577.247.021,50",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": "3-4"
+   },
+   {
+    "naturaleza": "reconocimiento",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reconocimiento del cumplimiento de unas obligaciones de ampliación de cobertura",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "cincuenta y ocho (58) localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 02419/2024] Reconocimiento de OPEX por cumplimiento en 58 localidades asignadas mediante la Resolución 331 de 2020.",
+     "cita": "identificó un error aritmético en el cálculo del OPEX... VALOR A RECONOCER POR OPEX... $ 3.450.991.704,20",
+     "pagina": 2,
+     "ubicacion": "considerandos y art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "58",
+     "cita": "cincuenta y ocho (58) localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": "3450991704.20",
+     "cita": "TOTALES... $ 3.450.991.704,20",
+     "pagina": 4,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": "3-4"
+   }
+  ],
+  "observaciones": "El acto corrige un error aritmético en el cálculo de OPEX de la Resolución 02419/2024. Reconoce a CLARO un total de $19.028.238.725,70 por el cumplimiento de obligaciones de cobertura en 58 localidades del permiso 331/2020. No modifica frecuencias ni plazos del permiso.",
+  "dudas": [
+   "No se registra fecha de ejecutoria ya que el documento no contiene la constancia de firmeza posterior."
+  ]
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/CLARO 850_1900 MHz/Actuación administrativa/Res 2068 del 30 de julio de 2018.pdf",
+ "nombre_archivo": "Res 2068 del 30 de julio de 2018.pdf",
+ "md5": "2381fbc2c53620844e3866b049df777b",
+ "paginas": 12,
+ "escaneado": true,
+ "procesado": "2026-10-19T22:22:27",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 40.6,
+  "tokens_entrada": 18773,
+  "tokens_salida": 3245,
+  "tokens_razonamiento": 3220,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0002068 DE 2018",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0002068",
+   "cita": "RESOLUCIÓN NÚMERO 0002068 DE 2018",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-07-30",
+   "cita": "30 JUL 2018",
+   "pagina": 3,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se TERMINA la actuación administrativa iniciada mediante Resolución 1403 de 2014",
+   "cita": "Por la cual se TERMINA la actuación administrativa iniciada mediante Resolución 1403 de 2014",
+   "pagina": 3,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "ARTÍCULO SEGUNDO. Archivar la actuación administrativa iniciada mediante la Resolución 1403 del 27 de junio de 2014",
+   "pagina": 9,
+   "ubicacion": "art. 2"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "ARTICULO PRIMERO. Terminar la actuación administrativa iniciada mediante la Resolución 1403 del 27 de junio de 2014",
+   "pagina": 9,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2018-09-10",
+   "cita": "quedando en firme el día 10/09/2018",
+   "pagina": 12,
+   "ubicacion": "constancia de firmeza"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "Expediente: 12327",
+     "pagina": 1,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACION CELULAR S A COMCEL S A",
+     "pagina": 1,
+     "ubicacion": "destinatario"
+    },
+    "razon_social": {
+     "valor": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "destinatario"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "Nit: 800153993",
+     "pagina": 12,
+     "ubicacion": "constancia de firmeza"
+    },
+    "acto_relacionado": {
+     "valor": "1403/2014",
+     "cita": "mediante Resolución 1403 de 2014",
+     "pagina": 3,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2018-09-10",
+     "cita": "quedando en firme el día 10/09/2018",
+     "pagina": 12,
+     "ubicacion": "constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "la banda de 1900 MHz",
+       "pagina": 5,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1850,0 MHz a 1852,5 MHz; de 1855,0 MHz a 1860,0 MHz; de 1930,0 MHz a 1932,5 Mhz y de 1935,0 MHz a 1940,0 MHz",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      },
+      "inferior_1_mhz": {
+       "valor": "1850.0",
+       "cita": "1850,0 MHz a 1852,5 MHz",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      },
+      "superior_1_mhz": {
+       "valor": "1852.5",
+       "cita": "1850,0 MHz a 1852,5 MHz",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      },
+      "inferior_2_mhz": {
+       "valor": "1930.0",
+       "cita": "de 1930,0 MHz a 1932,5 Mhz",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      },
+      "superior_2_mhz": {
+       "valor": "1932.5",
+       "cita": "de 1930,0 MHz a 1932,5 Mhz",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "Expediente 12327 - 15 MHz... Y de 1850,0 MHz a 1852,5 MHz; de 1855,0 MHz a 1860,0 MHz; de 1930,0 MHz a 1932,5 Mhz y de 1935,0 MHz a 1940.0 MHZ",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      }
+     },
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "la banda de 1900 MHz",
+       "pagina": 5,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1850,0 MHz a 1852,5 MHz; de 1855,0 MHz a 1860,0 MHz; de 1930,0 MHz a 1932,5 Mhz y de 1935,0 MHz a 1940,0 MHz",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      },
+      "inferior_1_mhz": {
+       "valor": "1855.0",
+       "cita": "1855,0 MHz a 1860,0 MHz",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      },
+      "superior_1_mhz": {
+       "valor": "1860.0",
+       "cita": "1855,0 MHz a 1860,0 MHz",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      },
+      "inferior_2_mhz": {
+       "valor": "1935.0",
+       "cita": "de 1935.0 MHz a 1940.0 MHZ",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      },
+      "superior_2_mhz": {
+       "valor": "1940.0",
+       "cita": "de 1935.0 MHz a 1940.0 MHZ",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "Expediente 12327 - 15 MHz... Y de 1850,0 MHz a 1852,5 MHz; de 1855,0 MHz a 1860,0 MHz; de 1930,0 MHz a 1932,5 Mhz y de 1935,0 MHz a 1940.0 MHZ",
+       "pagina": 7,
+       "ubicacion": "numeral 2. COMUNICACIÓN CELULAR S.A. COMCEL S.A."
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1403",
+    "anio": "2014",
+    "relacion": "revoca",
+    "cita": "Por la cual se TERMINA la actuación administrativa iniciada mediante Resolución 1403 de 2014",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "598",
+    "anio": "2014",
+    "relacion": "permiso original",
+    "cita": "Mediante Resolución 598 de 27 de marzo de 2014... se renovó el permiso para uso del espectro radioeléctrico hasta el 28 de marzo de 2024 a COMUNICACION CELULAR S.A, COMCEL S.A.",
+    "pagina": 5
+   },
+   {
+    "numero_acto": "2107",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "A través de la Resolución 2107 de 2011 se olorgó a COMUNICACIÓN CELULAR S.A. COMCEL S.A. permiso para el acceso, uso y explotación de 5 MHz",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "3081",
+    "anio": "2009",
+    "relacion": "citado",
+    "cita": "Mediante Resolución 3081 de 2009 se olorgó a COMUNICACIÓN CELULAR S.A. COMCEL S.A. permiso para el acceso, uso y explotación de 10 MHz",
+    "pagina": 4
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "El acto termina y archiva la actuación administrativa iniciada por el MinTIC en 2014 para reorganizar la banda de 1900 MHz. Esto ocurre debido a que los operadores (Claro, Movistar y Tigo) realizaron una reorganización voluntaria (Refarming) de manera satisfactoria. No modifica plazos ni asignaciones vigentes, sino que reconoce el nuevo estado técnico de los bloques. Firmeza acreditada para COMCEL el 10/09/2018.",
+  "dudas": []
+ }
+}

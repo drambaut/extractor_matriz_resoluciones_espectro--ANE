@@ -1,0 +1,366 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Resolucion 332 - Colombia Móvil S.A. ESP.pdf",
+ "nombre_archivo": "Resolucion 332 - Colombia Móvil S.A. ESP.pdf",
+ "md5": "1a765655265ee934596b10ab065713ee",
+ "paginas": 50,
+ "escaneado": false,
+ "procesado": "2026-11-19T15:04:35",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 165.3,
+  "tokens_entrada": 53970,
+  "tokens_salida": 3493,
+  "tokens_razonamiento": 4575,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.724,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   22,
+   24,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   35,
+   36,
+   37
+  ],
+  "extracto": [],
+  "omitidas": [
+   21,
+   23,
+   25,
+   33,
+   34,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000332",
+   "cita": "000332",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-02-20",
+   "cita": "20 FEB 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se OTORGA un permiso para el uso del espectro radioeléctrico a COLOMBIA MÓVIL S.A. ESP con NIT 830.114.921-1",
+   "cita": "'Porla cud se OTORGA un permiso para el uso del espectro radioeléctrico 8 COLOMBIA MÓVIL S.A. ESP con \nNIT 830.114.921—1'.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "se OTORGA un permiso para el uso del espectro radioeléctrico 8 COLOMBIA MÓVIL S.A. ESP",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "asignándole el expediente con código 99000001, para el acceso, uso y explotación de un (1) bloque de veinte (20) MHz de espectro radioeléctrico para la operación del servicio móvil terrestre IMT",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2020-02-20",
+   "cita": "ARTÍCULO 19. Vigencia. La presente resolución rige a pattir de ia fecha de su expedición.",
+   "pagina": 16,
+   "ubicacion": "art. 19"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "950000000000",
+   "cita": "al valor total de la contraprestación económica del bloque asignado, es decir NOVECIENTOS CINCUENTA MIL MILLONES DE PESOS (950.000.000.000,00 COP)",
+   "pagina": 10,
+   "ubicacion": "art. 7, parágrafo 1"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "380000000000",
+   "cita": "TRESCIENTOS OCHENTA MIL MILLONES DE PESOS (380.000.000.000,00 COP)",
+   "pagina": 4,
+   "ubicacion": "art. 3"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000001",
+     "cita": "asignándole el expediente con código 99000001",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. ESP",
+     "cita": "COLOMBIA MÓVIL S.A. ESP",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "NIT 830.114.921—1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "veinte (20) años, contados a partir de la firmeza del presente acto administrativo",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "banda de 700 MHz",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "703 MHz a 713 MHz pareado con 758 MHz a 768 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "703",
+       "cita": "703 MHz a 713 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "713",
+       "cita": "703 MHz a 713 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "758",
+       "cita": "758 MHz a 768 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "768",
+       "cita": "758 MHz a 768 MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "un (1) bloque de veinte (20) MHz",
+       "pagina": 3,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "El Ministerio expidió la Resolución 3078 de 2019",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3121",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "modificada porla Resolución 3121 del mismo año",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Obligaciones de ampliación de cobertura del servicio móvil en localidades",
+     "pagina": 5,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "ampliación de cobertura en mil noventa y nueve (1099) localidades",
+     "pagina": 9,
+     "ubicacion": "art. 7, num. a"
+    },
+    "descripcion_obligacion": {
+     "valor": "Puesta en funcionamiento del servicio móvil terrestre IMT en 1099 localidades del Anexo I, según cronograma de 0 localidades en año 1, 282 en año 2, 272 en año 3, 273 en año 4 y 272 en año 5.",
+     "cita": "COLOMBIA MÓVIL S.A. ESP deberá cumplir con la puesta en funcionamiento del servicio móvil tenestre IMT en las localidades y dentro de los plazos señalados en el ANEXO I que hace parte integral de esta Resolución.",
+     "pagina": 5,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "1099",
+     "cita": "mil noventa y nueve (1099) localidades",
+     "pagina": 9,
+     "ubicacion": "art. 7, num. a"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidades",
+     "pagina": 9,
+     "ubicacion": "art. 7, num. a"
+    },
+    "plazo_segun_acto": {
+     "valor": "cero (0) localidades en un (1) año, doscientos ochenta y dos (282) localidades en dos (2) años, doscientos setenta y dos (272) localidades en tres (3) años, doscientos setenta y tres (273) localidades en cuatro (4) años y doscientos setenta y dos (272) localidades en cinco (5) años",
+     "cita": "cero (0) localidades en un (1) año, doscientos ochenta y dos (282) localidades en dos (2) años, doscientos setenta y dos (272) localidades en tres (3) años, doscientos setenta y tres (273) localidades en cuatro (4) años y doscientos setenta y dos (272) localidades en cinco (5) años",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "Actualización tecnológica de las redes del servicio móvil",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "totalidad de municipios de menos de 100.000 habitantes",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "Modernización tecnológica de redes de telecomunicaciones móviles en municipios de menos de 100.000 habitantes y en la totalidad de las islas del Archipiélago de San Andrés, Providencia y Santa Catalina.",
+     "cita": "COLOMBIA MÓVIL S.A. ESP deberá garantizar la modernización tecnológica de sus redes de telecomunicaciones móviles, en un plazo máximo de cuatro (4) años, contados a partir de la fecha de la firmeza del presente acto.",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "cuatro (4) años, contados a partir de la fecha de la firmeza del presente acto",
+     "cita": "en un plazo máximo de cuatro (4) años, contados a partir de la fecha de la firmeza del presente acto",
+     "pagina": 6,
+     "ubicacion": "art. 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Otorga permiso de uso de espectro a Colombia Móvil S.A. ESP por 20 años desde la firmeza en la banda de 700 MHz (2x10 MHz: 703-713 / 758-768 MHz) derivado de la subasta de 2019. Contraprestación total de $950.000.000.000 COP, de los cuales $380.000.000.000 COP son pecuniarios y el resto corresponde a obligaciones de hacer consistentes en ampliación de cobertura en 1.099 localidades. La fecha de firmeza e inicio del permiso quedan pendientes de constancia.",
+  "dudas": [
+   "No se incluye constancia de ejecutoria en el documento, por lo que las fechas de inicio y fin de permiso quedan pendientes.",
+   "El acto no cuantifica un valor monetario directo en COP asignado a las obligaciones de hacer de cobertura como parte de la contraprestación, aunque señala montos garantizados por localidad."
+  ]
+ }
+}

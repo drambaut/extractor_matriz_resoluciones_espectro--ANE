@@ -1,0 +1,440 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/CLARO Concesion 1994-2005/20041230 Concesion 006 - Modificación 5 CELCARIBE Costa Atlántica.pdf",
+ "nombre_archivo": "20041230 Concesion 006 - Modificación 5 CELCARIBE Costa Atlántica.pdf",
+ "md5": "636d030f0e3afccc6f059da036553f1e",
+ "paginas": 8,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:51:34",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 33.7,
+  "tokens_entrada": 17346,
+  "tokens_salida": 4526,
+  "tokens_razonamiento": 4224,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN AL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000006 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000006",
+   "cita": "NÚMERO 000006",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2004-12-30",
+   "cita": "30 de Diciembre de 2004",
+   "pagina": 6,
+   "ubicacion": "firmas"
+  },
+  "titulo_acto": {
+   "valor": "Modificación del Contrato de Concesión para la prestación del Servicio de Telefonía Móvil Celular, en el sentido de ampliar el espectro asignado para la prestación del servicio, en las bandas de frecuencias de 1877,50 MHz a 1885,00 MHz y de 1957,50 MHz a 1965,00 MHz.",
+   "cita": "Modificación dei Contrato de Concesión para la prestación del Servicio de Telefonía Móvil Celular, en el sentido de ampliar el espectro asignado para la prestación del servicio, en las bandas de frecuencias de 1877,50 MHz a 1885,00 MHz y de 1957,50 MHz a 1965,00 MHz.",
+   "pagina": 1,
+   "ubicacion": "OBJETO"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "las partes proceden a modificar el CONTRATO, en los siguientes términos:",
+   "pagina": 2,
+   "ubicacion": "consideraciones"
+  },
+  "aspecto_afectado": {
+   "valor": "Frecuencias",
+   "cita": "ampliar el espectro asignado para la prestación del servicio, en las bandas de frecuencias de 1877,50 MHz a 1885,00 MHz y de 1957,50 MHz a 1965,00 MHz.",
+   "pagina": 1,
+   "ubicacion": "OBJETO"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLÁNTICA S.A. - CELCARIBE S.A",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "Empresa Regional de Comunicaciones Celulares de la Costa Atlántica S.A. - CELCARIBE S.A",
+     "cita": "Empresa Regional de Comunicaciones Celulares de la Costa Atlántica S.A. - CELCARIBE S.A",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000006/1994",
+     "cita": "Contrato de Concesión No. 000006 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "de 1877,50 MHz a 1885,00 MHz y de 1957,50 MHz a 1965,00 MHz",
+       "pagina": 1,
+       "ubicacion": "OBJETO"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1877,50 a 1885,00 MHz para transmisión desde la estación móvil hacia la estación base, y de 869,04 a 870,00 MHz, de 870,03 a 879,99, de 890,01 a 891,48 MHz y de 1957,50 MHz a 1965,00 MHz para transmisión desde la estación base hacia la estación móvil",
+       "pagina": 2,
+       "ubicacion": "cláusula primera"
+      },
+      "inferior_1_mhz": {
+       "valor": "1877.5",
+       "cita": "1877,50 MHz",
+       "pagina": 1,
+       "ubicacion": "OBJETO"
+      },
+      "superior_1_mhz": {
+       "valor": "1885",
+       "cita": "1885,00 MHz",
+       "pagina": 1,
+       "ubicacion": "OBJETO"
+      },
+      "inferior_2_mhz": {
+       "valor": "1957.5",
+       "cita": "1957,50 MHz",
+       "pagina": 1,
+       "ubicacion": "OBJETO"
+      },
+      "superior_2_mhz": {
+       "valor": "1965",
+       "cita": "1965,00 MHz",
+       "pagina": 1,
+       "ubicacion": "OBJETO"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "ambito_geografico": {
+       "valor": "Departamental",
+       "cita": "ÁREA:\nCOSTA ATLANTICA",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "territorios_incluidos": {
+       "valor": "Costa Atlántica",
+       "cita": "COSTA ATLÁNTICA",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      },
+      "territorios_excluidos": {
+       "valor": "No aplica: autorización limitada a Costa Atlántica",
+       "cita": "ÁREA:\nCOSTA ATLANTICA",
+       "pagina": 1,
+       "ubicacion": "encabezado"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000006",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "Otrosí al Contrato de Concesión No. 000006 del 28 de marzo de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2720",
+    "anio": "2004",
+    "relacion": "citado",
+    "cita": "Resolución 2720 del 30 de Diciembre de 2004 asignó las bandas de frecuencia de: 1877,50 MHz a 1885,00 MHz y de 1957,50 MHz a 1965,00 MHz",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "4234",
+    "anio": "2004",
+    "relacion": "citado",
+    "cita": "Decreto No. 4234 del 16 de diciembre de 2004",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cubrir un total de mil quinientos (1500) kilómetros de las rutas indicadas en el anexo No. 1 dei presente otrosí",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda, numeral 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera (sin categoría indicada)",
+     "cita": "rutas indicadas en el anexo No. 1 dei presente otrosí",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda, numeral 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cubrir un total de 1.500 km de las rutas indicadas en el anexo No. 1 del otrosí, adicionales a la obligación de cobertura de vías preexistente.",
+     "cita": "EL CONCESIONARIO, dentro del año siguiente a la firma del presente otrosí, deberá cubrir un total de mil quinientos (1500) kilómetros de las rutas indicadas en el anexo No. 1 dei presente otrosí",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda, numeral 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1500",
+     "cita": "mil quinientos (1500) kilómetros",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda, numeral 1"
+    },
+    "unidad": {
+     "valor": "km",
+     "cita": "kilómetros",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda, numeral 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "dentro del año siguiente a la firma del presente otrosí",
+     "cita": "dentro del año siguiente a la firma del presente otrosí",
+     "pagina": 2,
+     "ubicacion": "cláusula segunda, numeral 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "facilidad de hardware y software que permita a la Fiscalía General de la Nación o la entidad que la ley determine, adelantar la labor de interceptación de llamadas telefónicas móviles",
+     "pagina": 4,
+     "ubicacion": "cláusula cuarta, numeral 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "facilidad de hardware y software que permita a la Fiscalía General de la Nación o la entidad que la ley determine, adelantar la labor de interceptación de llamadas telefónicas móviles",
+     "pagina": 4,
+     "ubicacion": "cláusula cuarta, numeral 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "Disponer de facilidad de hardware y software para la interceptación remota de llamadas telefónicas por la Fiscalía General de la Nación.",
+     "cita": "Disponer, a su costa, de la facilidad de hardware y software que permita a la Fiscalía General de la Nación o la entidad que la ley determine, adelantar la labor de interceptación de llamadas telefónicas móviles en forma remota",
+     "pagina": 4,
+     "ubicacion": "cláusula cuarta, numeral 6"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "seis meses (6) contados a partir de la firma del presente otrosí",
+     "cita": "seis meses (6) contados a partir de la firma del presente otrosí",
+     "pagina": 4,
+     "ubicacion": "cláusula cuarta, numeral 6.b"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Mantener debidamente actualizado, un registro con todos sus abonados el cual deberá estar, en todo momento, disponible para consulta por parte de la DIJIN.",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta, numeral 7"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "registro con todos sus abonados",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta, numeral 7"
+    },
+    "descripcion_obligacion": {
+     "valor": "Mantener actualizado el registro de abonados disponible para consulta de la DIJIN.",
+     "cita": "Mantener debidamente actualizado, un registro con todos sus abonados el cual deberá estar, en todo momento, disponible para consulta por parte de la DIJIN.",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta, numeral 7"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "Dar cumplimiento a la medición del Nivel de Satisfacción del Usuario - NSU consagrado en el Anexo 2 del presente Otrosí.",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta, numeral 8"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Nivel de Satisfacción del Usuario - NSU",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta, numeral 8"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cumplir con la medición del Nivel de Satisfacción del Usuario - NSU.",
+     "cita": "Dar cumplimiento a la medición del Nivel de Satisfacción del Usuario - NSU consagrado en el Anexo 2 del presente Otrosí.",
+     "pagina": 5,
+     "ubicacion": "cláusula cuarta, numeral 8"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Otrosí que modifica el Contrato de Concesión 000006 de 1994 de CELCARIBE S.A. Asigna espectro adicional en la banda 1900 MHz (1877.5-1885 MHz y 1957.5-1965 MHz) en el área de la Costa Atlántica. El valor del espectro dependerá de un estudio posterior contratado por el Ministerio, o subsidiariamente US$ 3.795.288 tras 2 años. El pago se hará mediante la obligación de cubrir 1.500 km de rutas de carretera.",
+  "dudas": [
+   "No se especifica número de expediente en el documento.",
+   "El valor definitivo en COP de la contraprestación queda sujeto a un estudio posterior o valor en USD condicionado."
+  ]
+ }
+}

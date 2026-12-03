@@ -1,0 +1,438 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/04_REORG_2018/MOVISTAR/Resolucion 2079 de 2018.pdf",
+ "nombre_archivo": "Resolucion 2079 de 2018.pdf",
+ "md5": "bb75e122c58abf86f263a2810469ed00",
+ "paginas": 10,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:43:42",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 70.4,
+  "tokens_entrada": 20852,
+  "tokens_salida": 4448,
+  "tokens_razonamiento": 6416,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0002079",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0002079",
+   "cita": "RESOLUCIÓN NÚMERO 0002079",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-07-30",
+   "cita": "30 JUL 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se MODIFICAN las Resoluciones 2105 de 2011 y 597 de 2014 mediante las cuales se otorgó y renovó un permiso para uso de espectro radioeléctrico a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830.122.566-1 (expedientes con código 12.300 y 12.326)",
+   "cita": "Por la cual se MODIFICAN las Resoluciones 2105 de 2011 y 597 de 2014 mediante las cuales se otorgó y renovó un permiso para uso de espectro radioeléctrico a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., identificada con NIT. 830.122.566-1 (expedientes con código 12.300 y 12.326)",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por la cual se MODIFICAN las Resoluciones 2105 de 2011 y 597 de 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Frecuencias",
+   "cita": "modificar las frecuencias asignadas a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., para permitir la reorganización de las bandas de frecuencias de 850 MHz y de 1900 MHz",
+   "pagina": 7,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": "2018-07-01",
+   "cita": "rigen a partir del 1 de julio de 2018 para todos los efectos.",
+   "pagina": 9,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12326",
+     "cita": "expedientes con código 12.300 y 12.326",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "2105/2011",
+     "cita": "MODIFÍCASE el artículo primero de la Resolución 2105 del 15 de septiembre de 2011",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "De 1867,5 MHz a 1875,0 MHz y de 1947,5 MHz a 1955,0 MHz",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "De 1867,5 MHz a 1875,0 MHz y de 1947,5 MHz a 1955,0 MHz",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "1867,5 MHz",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1875.0",
+       "cita": "1875,0 MHz",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "1947,5 MHz",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1955.0",
+       "cita": "1955,0 MHz",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "15",
+       "cita": "quince (15) MHz de espectro radioeléctrico",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   },
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "expedientes con código 12.300 y 12.326",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "830.122.566-1",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "acto_relacionado": {
+     "valor": "597/2014",
+     "cita": "MODIFÍCASE el articulo segundo de la Resolución 597 del 27 de marzo de 2014",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2024-03-28",
+     "cita": "hasta el 28 de marzo de 2024",
+     "pagina": 9,
+     "ubicacion": "art. 2"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "en las bandas de frecuencia de 836,5 MHz a 849 MHz y de 881,5 MHz a 894 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "en las bandas de frecuencia de 836,5 MHz a 849 MHz y de 881,5 MHz a 894 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "836.5",
+       "cita": "836,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "849",
+       "cita": "849 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "881.5",
+       "cita": "881,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "894",
+       "cita": "894 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "1875,0 MHz a 1882,5 MHz y 1955,0 MHz a 1962,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1875,0 MHz a 1882,5 MHz y 1955,0 MHz a 1962,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "1875.0",
+       "cita": "1875,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "1882.5",
+       "cita": "1882,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "1955.0",
+       "cita": "1955,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "1962.5",
+       "cita": "1962,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "modifica",
+    "cita": "MODIFÍCASE el artículo primero de la Resolución 2105 del 15 de septiembre de 2011",
+    "pagina": 8
+   },
+   {
+    "numero_acto": "597",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "MODIFÍCASE el articulo segundo de la Resolución 597 del 27 de marzo de 2014",
+    "pagina": 9
+   },
+   {
+    "numero_acto": "2538",
+    "anio": "2011",
+    "relacion": "citado",
+    "cita": "modificada por las Resoluciones 2538 de 2011",
+    "pagina": 8
+   },
+   {
+    "numero_acto": "885",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "modificada por la Resolución 885 de 2015",
+    "pagina": 9
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. deberá informar al garante, sobre la expedición del presente acto administrativo y deberá allegar el respectivo anexo modificatorio de la garantía correspondiente",
+     "pagina": 9,
+     "ubicacion": "art. 6"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "garantía correspondiente",
+     "pagina": 9,
+     "ubicacion": "art. 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "Informar al garante sobre la expedición de la resolución y allegar el anexo modificatorio de la garantía correspondiente dentro de los 30 días siguientes a la firmeza.",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. deberá informar al garante, sobre la expedición del presente acto administrativo y deberá allegar el respectivo anexo modificatorio de la garantía correspondiente dentro de los treinta (30) días siguientes a la firmeza del presente acto.",
+     "pagina": 9,
+     "ubicacion": "art. 6"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "treinta (30) días siguientes a la firmeza del presente acto",
+     "cita": "dentro de los treinta (30) días siguientes a la firmeza del presente acto.",
+     "pagina": 9,
+     "ubicacion": "art. 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 0002079 de 2018 modifica los rangos de frecuencia asignados a Colombia Telecomunicaciones S.A. E.S.P. (Movistar) en las Resoluciones 2105 de 2011 y 597 de 2014, a fin de formalizar el acuerdo de reorganización (refarming) de espectro en las bandas de 850 MHz y 1900 MHz. Los cambios rigen a partir del 1 de julio de 2018. El acto no modifica la vigencia del permiso renovado en la Res. 597/2014 (hasta el 28 de marzo de 2024) ni fija nuevas cifras de contraprestación económica.",
+  "dudas": []
+ }
+}

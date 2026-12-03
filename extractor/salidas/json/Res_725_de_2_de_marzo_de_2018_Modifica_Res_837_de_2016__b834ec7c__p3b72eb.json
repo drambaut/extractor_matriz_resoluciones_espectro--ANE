@@ -1,0 +1,291 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/03_REN_2016/TIGO/Res_725 de 2 de marzo de 2018 Modifica Res_837 de 2016.pdf",
+ "nombre_archivo": "Res_725 de 2 de marzo de 2018 Modifica Res_837 de 2016.pdf",
+ "md5": "b834ec7c0db66ceb709671f2c0bb29ed",
+ "paginas": 11,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:41:49",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 72.0,
+  "tokens_entrada": 18820,
+  "tokens_salida": 2904,
+  "tokens_razonamiento": 1604,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0000725 DE 2018",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "0000725",
+   "cita": "RESOLUCIÓN NÚMERO 0000725",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-03-02",
+   "cita": "2 MAR 2018",
+   "pagina": 3,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo 1 de la Resolución 837 de 2016, (Expediente con código 12337)",
+   "cita": "Por la cual se modifica el Anexo 1 de la Resolución 837 de 2016, (Expediente con código 12337)",
+   "pagina": 3,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "se modifica el Anexo 1 de la Resolución 837 de 2016",
+   "pagina": 3,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar la localidad de San Pablo municipio de Teorama en el Departamento de Norte de Santander establecida en el Anexo 1 de la Resolución 837 de 2016, modificado por la Resolución 1433 de 2016, para que COLOMBIA MÓVIL S.A. E.S.P... adecúe y ajuste su infraestructura para ampliar la cobertura",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2018-05-11",
+   "cita": "La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 8,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12337",
+     "cita": "Expediente con Código: 12337",
+     "pagina": 8,
+     "ubicacion": "Pie de firma"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P",
+     "pagina": 3,
+     "ubicacion": "Considerando 1.3"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P,",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "830.114.921",
+     "cita": "NIT 830.114.921",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "837/2016",
+     "cita": "modifica el Anexo 1 de la Resolución 837 de 2016",
+     "pagina": 3,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2018-05-11",
+     "cita": "quedando en firme el día 11/05/2018 agotándo así la vía gubernativa.",
+     "pagina": 11,
+     "ubicacion": "Constancia de Firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2019-05-20",
+     "cita": "renovó un permiso... desde el 21 de mayo de 2016 hasta el 20 de mayo de 2019.",
+     "pagina": 3,
+     "ubicacion": "Considerando 1.6"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "837",
+    "anio": "2016",
+    "relacion": "modifica",
+    "cita": "modifica el Anexo 1 de la Resolución 837 de 2016",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "1433",
+    "anio": "2016",
+    "relacion": "modifica",
+    "cita": "modificado por la Resolución 1433 de 2016",
+    "pagina": 8
+   },
+   {
+    "numero_acto": "443",
+    "anio": "2010",
+    "relacion": "citado",
+    "cita": "el Ministerio de Tecnologias de la Información y las Comunicaciones otorgó permiso a COLOMBIA MÓVIL S.A. E.S.P... mediante la Resolución 443 del 16 de abril de 2010",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "1247",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Mediante Resolución 1247 del 20 de mayo de 2013 el Ministerio de Tecnologías de la Información y las Comunicaciones renovó el permiso",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "historica_revocada",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "obligación de cobertura para COLOMBIA MOVIL S.A. E.S.P... en 24 localidades... descritas en el Anexo 1 de la Resolución 837 de 2016",
+     "pagina": 3,
+     "ubicacion": "Considerando 1.7"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "San Pablo",
+     "pagina": 5,
+     "ubicacion": "Considerando 1.10 (Anexo I, No. 20)"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Histórica; modificada por 00725] Localidad San Pablo, Teorama, Norte de Santander. Revocada por fuerza mayor tras atentado terrorista.",
+     "cita": "manifestó la imposibilidad de dar cumplimiento de obligaciones de cobertura en el corregimiento de San Pablo... debido a problemas de orden público... hechos constitutivos de fuerza mayor",
+     "pagina": 5,
+     "ubicacion": "Considerando 2.1 y 3.2.10"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "20. Teorama. San Pablo. Norte de Santander. 18 meses",
+     "pagina": 5,
+     "ubicacion": "Considerando 1.10"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "LISTADO DE LOCALIDADES A SER CUBIERTAS",
+     "pagina": 4,
+     "ubicacion": "Considerando 1.10"
+    },
+    "plazo_segun_acto": {
+     "valor": "5 de marzo de 2018",
+     "cita": "el plazo para dar cumplimiento a la obligación de cobertura en el corregimiento de San Pablo... termina el día 5 de marzo de 2018.",
+     "pagina": 5,
+     "ubicacion": "Considerando 1.11"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "adecué y ajuste su infraestructura para ampliar la cobertura de servicio en la siguiente localidad",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad: Palmar de Candelaria",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 00725] Nueva localidad Palmar de Candelaria, Luruaco, Atlántico, en sustitución de San Pablo.",
+     "cita": "Modificar la localidad de San Pablo municipio de Teorama... para que COLOMBIA MÓVIL S.A. E.S.P... adecúe y ajuste su infraestructura para ampliar la cobertura de servicio en la siguiente localidad: Palmar de Candelaria",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "Palmar de Candelaria",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 meses, a partir de la firmeza de la presente resolución",
+     "cita": "Nuevo Plazo: 10 meses, a partir de la firmeza de la presente resolución",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica el anexo de obligaciones de cobertura por fuerza mayor. Sustituye la localidad de San Pablo (Norte de Santander) por Palmar de Candelaria (Atlántico). No hay cambios en frecuencias ni en el plazo general del permiso.",
+  "dudas": []
+ }
+}

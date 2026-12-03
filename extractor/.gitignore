@@ -1,0 +1,9 @@
+.env
+.env.*
+.venv/
+# salidas: se suben solo las lecturas guardadas de Gemini y el OCR (permiten reconstruir sin gastar cuota)
+salidas/*
+!salidas/json/
+__pycache__/
+*.pyc
+.claves_rotacion

@@ -1,0 +1,226 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Recursos/Res 0837 del 11 de abril de 2019.pdf",
+ "nombre_archivo": "Res 0837 del 11 de abril de 2019.pdf",
+ "md5": "671e4316ae37ff6e8c8b36a334159962",
+ "paginas": 6,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:54:38",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 25.1,
+  "tokens_entrada": 14482,
+  "tokens_salida": 2254,
+  "tokens_razonamiento": 4357,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000837",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000837",
+   "cita": "000837",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2019-04-11",
+   "cita": "11 ABR 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se resuelve un recurso de reposición instaurado por COMUNICACIÓN CELULAR COMICEL S.A. - COMCEL S.A. identificada con NIT. 800.153.993-7, contra la Resolución 55 del 18 de enero de 2019",
+   "cita": "Por medio de la cual se resuelve un recurso de reposición instaurado por COMUNICACIÓN CELULAR COMICEL S.A. - COMCEL S.A. identificada con NIT. 800.153.993-7, contra la Resolución 55 del 18 de enero de 2019",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por medio de la cual se resuelve un recurso de reposición instaurado por COMUNICACIÓN CELULAR COMICEL S.A. - COMCEL S.A.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "PARÁGRAFO: El plazo máximo que tendrá COMUNICACIÓN CELULAR S.A. COMCEL S.A, para el cumplimiento de esta obligación será de un (1) año a partir de la fimeza de la presente resolución.",
+   "pagina": 3,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expedientas con Código: 11083",
+     "pagina": 4,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR COMICEL S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR COMICEL S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "55/2019",
+     "cita": "contra la Resolución 55 del 18 de enero de 2019",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2019-05-06",
+     "cita": "quedando en firme el día 06/05/2019",
+     "pagina": 6,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "55",
+    "anio": "2019",
+    "relacion": "resuelve recurso contra",
+    "cita": "contra la Resolución 55 del 18 de enero de 2019",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1801",
+    "anio": "2018",
+    "relacion": "modifica",
+    "cita": "Mediante la Resolución 1801 del 29 de junio de 2018 se modificó y renovó a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., el permiso temporal",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cobertura de su servicio en las localidades señaladas en dicha resolución",
+     "pagina": 1,
+     "ubicacion": "antecedentes"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "localidad Nueva Vida ubicada en el mismo municipio y departamento",
+     "pagina": 2,
+     "ubicacion": "antecedentes"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 55/2019] Modifica el plazo para el cumplimiento de la obligación de cobertura en la localidad Nueva Vida (Cacarica, municipio de Riosucio, departamento del Chocó), disponiendo que el término de un (1) año se contará a partir de la firmeza de la Resolución 55 de 2019.",
+     "cita": "PARÁGRAFO: El plazo máximo que tendrá COMUNICACIÓN CELULAR S.A. COMCEL S.A, para el cumplimiento de esta obligación será de un (1) año a partir de la fimeza de la presente resolución.",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "localidad Nueva Vida ubicada en el mismo municipio y departamento",
+     "pagina": 2,
+     "ubicacion": "antecedentes"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "localidad Nueva Vida ubicada en el mismo municipio y departamento",
+     "pagina": 2,
+     "ubicacion": "antecedentes"
+    },
+    "plazo_segun_acto": {
+     "valor": "un (1) año a partir de la firmeza de la presente resolución",
+     "cita": "un (1) año a partir de la fimeza de la presente resolución",
+     "pagina": 3,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 000837 del 11 de abril de 2019 resuelve favorablemente el recurso de reposición interpuesto por COMCEL S.A. contra la Resolución 55 de 2019. Modifica el parágrafo del artículo 1 de la Resolución 55 de 2019 para ajustar el cómputo del plazo de 1 año para cumplir la obligación de cobertura en la localidad de Nueva Vida (Riosucio, Chocó), contándolo a partir de la firmeza de la Resolución 55 de 2019. No modifica anchos de banda, frecuencias ni vigencia general del permiso.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,239 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/MOVISTAR Concesion 1994-2005/19990326 Concesion 001 - Modificación 4 CELUMOVIL Oriente.pdf",
+ "nombre_archivo": "19990326 Concesion 001 - Modificación 4 CELUMOVIL Oriente.pdf",
+ "md5": "7de41a46a1c20033f836380ee1b0a746",
+ "paginas": 2,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:59:45",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 20.1,
+  "tokens_entrada": 11889,
+  "tokens_salida": 2265,
+  "tokens_razonamiento": 2710,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "OTROSI AL CONTRATO DE CONCESION DE TELEFONIA MOVIL CELULAR NO. 000001 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000001",
+   "cita": "Contrato de Concesión número 00001 de marzo 28 de 1994",
+   "pagina": 1,
+   "ubicacion": "Considerando a)"
+  },
+  "fecha_acto": {
+   "valor": "1999-03-26",
+   "cita": "2 6 MAR. 1999",
+   "pagina": 2,
+   "ubicacion": "Pie de firma"
+  },
+  "titulo_acto": {
+   "valor": "OTROSI AL CONTRATO DE CONCESION DE TELEFONIA MOVIL CELULAR NO. 000001 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y CELUMOVIL S.A.",
+   "cita": "OTROSI AL CONTRATO DE CONCESION DE TELEFONIA MOVIL CELULAR NO. 000001 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y CELUMOVIL S.A.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "suscribir el presente Otrosí al contrato de concesión número 000001 de marzo 28 de 1994",
+   "pagina": 1,
+   "ubicacion": "Consideraciones"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "El plazo para cumplir el plan de expansión para la Cobertura de Vias Principales indicado en el cuadro 3.2 de la propuesta, se extiende hasta el 30 de noviembre de 1.999.",
+   "pagina": 1,
+   "ubicacion": "Cláusula Primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "CELUMOVIL S.A.",
+     "pagina": 1,
+     "ubicacion": "Comparecencia"
+    },
+    "razon_social": {
+     "valor": "CELUMOVIL S.A.",
+     "cita": "CELUMOVIL S.A., sociedad constituida por escritura pública número 3359 otorgada el 23 de octubre de 1997 en la Notaría 35 del Circulo de Santafé de Bogotá D.C.",
+     "pagina": 1,
+     "ubicacion": "Comparecencia"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000001/1994",
+     "cita": "contrato de concesión número 000001 de marzo 28 de 1994",
+     "pagina": 1,
+     "ubicacion": "Consideraciones"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "1994-03-28",
+     "cita": "28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000001",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "CONTRATO DE CONCESION DE TELEFONIA MOVIL CELULAR NO. 000001 DEL 28 DE MARZO DE 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "S/N",
+    "anio": "1995",
+    "relacion": "modifica",
+    "cita": "contratos modificatorios suscritos el 18 de agosto de 1995",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "S/N",
+    "anio": "1997",
+    "relacion": "modifica",
+    "cita": "30 de enero de 1997",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "S/N",
+    "anio": "1997",
+    "relacion": "modifica",
+    "cita": "2 de diciembre de 1997",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Ejecutar el plan minimo de expansión del servicio de telefonía móvil celular de acuerdo con el cronograma presentado en la propuesta.",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera, numeral 7"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera (sin categoría indicada)",
+     "cita": "Cobertura de Vias Principales",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ampliación del plazo para el cumplimiento del plan de expansión de cobertura en vías principales en la Red B, área Oriental, según el cuadro 3.2 de la propuesta original.",
+     "cita": "El plazo para cumplir el plan de expansión para la Cobertura de Vias Principales indicado en el cuadro 3.2 de la propuesta, se extiende hasta el 30 de noviembre de 1.999.",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": "indicado en el cuadro 3.2 de la propuesta",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera"
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "1999-11-30",
+     "cita": "30 de noviembre de 1.999",
+     "pagina": 1,
+     "ubicacion": "Cláusula Primera"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Otrosí No. 4 al contrato 001 de 1994 que extiende el plazo para cumplir con la cobertura de vías principales hasta el 30 de noviembre de 1999. No modifica frecuencias ni el valor de la contraprestación. Corresponde a la Red B, área Oriental.",
+  "dudas": [
+   "No se especifica el NIT de Celumóvil S.A. en el texto transcrito.",
+   "El número de modificación (Otrosí 4) se deduce del listado de actos modificatorios previos citados en la página 2."
+  ]
+ }
+}

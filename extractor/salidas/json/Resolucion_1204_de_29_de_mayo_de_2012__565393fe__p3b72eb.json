@@ -1,0 +1,230 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Prorrogas/Resolucion 1204 de 29 de mayo de 2012.pdf",
+ "nombre_archivo": "Resolucion 1204 de 29 de mayo de 2012.pdf",
+ "md5": "565393fede5364125bd704e3b16df73a",
+ "paginas": 8,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:48:54",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 27.2,
+  "tokens_entrada": 15587,
+  "tokens_salida": 2392,
+  "tokens_razonamiento": 5154,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "001204",
+   "cita": "001204",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2012-05-29",
+   "cita": "2 9 MAY 2012",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se prorroga el permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A., para la operación y prestación del servicio móvil terrestre",
+   "cita": "Por medio de la cual se prorroga el permiso temporal para el uso de unas bandas de frecuencias del espectro radioeléctrico a la empresa COMUNICACIÓN CELULAR S.A. - COMCEL S.A., para la operación y prestación del servicio móvil terrestre",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Prorrogar el permiso temporal otorgado mediante Resolución 2261 del 3 de octubre de 2011",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "Prorrogar el permiso temporal otorgado mediante Resolución 2261 del 3 de octubre de 2011 para el uso dell espectro radioeléctrico, por el periodo comprendido entre el 31 de mayo de 2012 y el 3 de septiembre de 2012",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2012-05-31",
+   "cita": "por el periodo comprendido entre el 31 de mayo de 2012 y el 3 de septiembre de 2012",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "expediente código 11083",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 6,
+     "ubicacion": "constancia de notificación"
+    },
+    "acto_relacionado": {
+     "valor": "2261/2011",
+     "cita": "Resolución 2261 del 3 de octubre de 2011",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2012-05-31",
+     "cita": "31 de mayo de 2012",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2012-09-03",
+     "cita": "3 de septiembre de 2012",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2261",
+    "anio": "2011",
+    "relacion": "renueva",
+    "cita": "Resolución 2261 del 3 de octubre de 2011",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "329",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Resolución N° 329 del 28/02/2013",
+    "pagina": 8
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "devolverá ell espectro cuyo uso temporal se permite mediante la presente Resolución",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "devolverá ell espectro cuyo uso temporal se permite mediante la presente Resolución",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "Devolución del espectro asignado temporalmente y radicación de comunicación del representante legal declarando el cumplimiento de la devolución.",
+     "cita": "COMUNICACIÓN CELULAR S.A. COMCEL S.A. devolverá ell espectro cuyo uso temporal se permite mediante la presente Resolución, una vez finalizado el término referido en el articulo primero de la misma y en constancia del cumplimiento de esta obligación COMUNICACIÓN CELULAR S.A. COMCEL S.A. deberá radicar ante ell Ministerio de Tecnologías de Información y Comunicaciones, el Tres (3) de septiembre de 2012, una comunicación en donde su representante legal declare de manera expresa e inequivoca que ha cumplido con la obligación de devolución de dicho espectro.",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "una comunicación en donde su representante legal declare de manera expresa e inequivoca que ha cumplido con la obligación de devolución de dicho espectro.",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "una comunicación en donde su representante legal declare de manera expresa e inequivoca que ha cumplido con la obligación de devolución de dicho espectro.",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "plazo_segun_acto": {
+     "valor": "3 de septiembre de 2012",
+     "cita": "el Tres (3) de septiembre de 2012",
+     "pagina": 4,
+     "ubicacion": "art. 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Se prorroga el permiso temporal de uso de espectro otorgado mediante Resolución 2261 de 2011 a COMCEL S.A. (expediente 11083) para el periodo comprendido entre el 31 de mayo de 2012 y el 3 de septiembre de 2012. Los valores económicos de la contraprestación se expresan en USD (317.217 USD/MHz/año) a liquidar a la TRM vigente a la fecha de pago, por lo que no se registra un valor fijo global en COP. La constancia de firmeza adjunta al final del documento pertenece a la Resolución 329 de 2013 y no a este acto.",
+  "dudas": [
+   "La constancia de firmeza en la página 8 corresponde a la Resolución 329 del 28/02/2013, por lo que no hay fecha de ejecutoria propia acreditada para la Resolución 1204 de 2012."
+  ]
+ }
+}

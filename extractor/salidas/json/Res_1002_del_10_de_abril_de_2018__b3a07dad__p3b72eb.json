@@ -1,0 +1,239 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Modificatorias/Res 1002 del 10 de abril de 2018.pdf",
+ "nombre_archivo": "Res 1002 del 10 de abril de 2018.pdf",
+ "md5": "b3a07dad9cdd228d148180fe7e4ec853",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-19T22:39:33",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.7-flash",
+  "segundos": 193.4,
+  "tokens_entrada": 13457,
+  "tokens_salida": 2351,
+  "tokens_razonamiento": 2562,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0001002 DE 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0001002",
+   "cita": "RESOLUCIÓN NÚMERO 0001002 DE 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-04-10",
+   "cita": "10 ABR 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica un plazo establecido en la Resolución 1187 de 2016, modificada por la Resolución 1716 de 2016 (expediente con código 11083)",
+   "cita": "\"Por la cual se modifica un plazo establecido en la Resolución 1187 de 2016, modificada por la Resolución 1716 de 2016 (expediente con código 11083)\"",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "ARTÍCULO PRIMERO. MODIFICAR el Anexo 1 de la Resolución 1187 de 2016, modificada por la Resolución 1716 de 2016",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "estableciendo un plazo adicional de cuatro (4) meses a partir de la fecha de firmeza del presente acto administrativo para el establecimiento de cobertura móvil en la localidad de San José de Piracuara",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "(expediente con código 11083)",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACION CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "considerando 3"
+    },
+    "razon_social": {
+     "valor": "COMUNICACION CELULAR S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A., identificada con NIT 800153993-7",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800153993-7",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "1187/2016",
+     "cita": "MODIFICAR el Anexo 1 de la Resolución 1187 de 2016",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2018-05-17",
+     "cita": "quedando en firme el dia 17/05/2018",
+     "pagina": 5,
+     "ubicacion": "constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1187",
+    "anio": "2016",
+    "relacion": "modifica",
+    "cita": "MODIFICAR el Anexo 1 de la Resolución 1187 de 2016",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "1716",
+    "anio": "2016",
+    "relacion": "modifica",
+    "cita": "modificada por la Resolución 1716 de 2016",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2261",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "mediante la Resolución 2261 de 3 de octubre de 2011 el Ministerio de Tecnologías de la Información y las Comunicaciones olorgó permiso temporal a COMUNICACION CELULAR S.A. - COMCEL S.A.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1608",
+    "anio": "2017",
+    "relacion": "citado",
+    "cita": "1608 de 2017, esta última olorgó el permiso hasta el 30 de junio de 2018.",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "cobertura móvil en la localidad de San José de Piracuara",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en la localidad de San José de Piracuara",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 1187 de 2016] Establecimiento de cobertura móvil en la localidad de San José de Piracuara en el municipio de Yavaraté departamento de Vichada por un plazo adicional de cuatro meses",
+     "cita": "estableciendo un plazo adicional de cuatro (4) meses a partir de la fecha de firmeza del presente acto administrativo para el establecimiento de cobertura móvil en la localidad de San José de Piracuara en el municipio de Yavaraté deoartamento de Vichada",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "en la localidad de San José de Piracuara",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en la localidad de San José de Piracuara",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "cuatro (4) meses a partir de la fecha de firmeza del presente acto administrativo",
+     "cita": "cuatro (4) meses a partir de la fecha de firmeza del presente acto administrativo",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modifica el Anexo 1 de la Resolución 1187 de 2016 (previamente modificada por la 1716 de 2016), otorgando a Comcel S.A. un plazo adicional de 4 meses a partir de la ejecutoria para instalar cobertura móvil en San José de Piracuara por motivos de fuerza mayor. No altera las frecuencias asignadas ni la vigencia general del permiso temporal. Constancia de ejecutoria anexa acredita firmeza el 17 de mayo de 2018.",
+  "dudas": []
+ }
+}

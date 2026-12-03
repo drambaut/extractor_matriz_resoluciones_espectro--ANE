@@ -1,0 +1,344 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20060503 Concesion 009 - Modificatorio 4 TIGO.pdf",
+ "nombre_archivo": "20060503 Concesion 009 - Modificatorio 4 TIGO.pdf",
+ "md5": "5ce9aae91b42aff0e5fea741f2f8e9e2",
+ "paginas": 21,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:16:27",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 26.4,
+  "tokens_entrada": 30977,
+  "tokens_salida": 3642,
+  "tokens_razonamiento": 2672,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACIÓN NUMERO 04 AL CONTRATO DE CONCESIÓN No. 9 PARA LA PRESTACIÓN DEL SERVICIO PUBLICO DE COMUNICACION PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "09",
+   "cita": "CONTRATO DE CONCESIÓN No. 9",
+   "pagina": 1,
+   "ubicacion": "Objeto"
+  },
+  "fecha_acto": {
+   "valor": "2006-05-03",
+   "cita": "0 3 MAYO 2006",
+   "pagina": 3,
+   "ubicacion": "Pie de firma"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACIÓN NUMERO 04 AL CONTRATO DE CONCESIÓN No. 9 PARA LA PRESTACIÓN DEL SERVICIO PUBLICO DE COMUNICACION PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MOVIL S.A. E.S.P.",
+   "cita": "MODIFICACIÓN NUMERO 04 AL CONTRATO DE CONCESIÓN No. 9 PARA LA PRESTACIÓN DEL SERVICIO PUBLICO DE COMUNICACION PERSONAL - PCS - DEL 3 DE FEBRERO DE 2003, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COLOMBIA MOVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "hemos convenido modificar el contrato de concesión No. 9 para la prestación del Servicio Público de Comunicación Personal -PCS- del 3 de febrero de 2003",
+   "pagina": 1,
+   "ubicacion": "Considerandos"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ajustar la cláusula 4.4. y 4.24 relativa al Plan de Expansión... y el replanteamiento del alcance de la inversión en programas para la transterencia de tecnologia, la investigación y el desarrollo (I+D)",
+   "pagina": 1,
+   "ubicacion": "Considerando f)"
+  },
+  "fecha_efectos": {
+   "valor": "2006-05-03",
+   "cita": "0 3 MAYO 2006",
+   "pagina": 3,
+   "ubicacion": "Firmas"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MOVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MOVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MOVIL S.A. E.S.P. Sociedad anónima comercial, colombiana, debidamente constituida como Empresa de Servicios Públicos",
+     "pagina": 1,
+     "ubicacion": "Identificación de las partes"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "9/2003",
+     "cita": "contrato de concesión No. 9 para la prestación del Servicio Público de Comunicación Personal -PCS- del 3 de febrero de 2003",
+     "pagina": 1,
+     "ubicacion": "Considerandos"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2003-02-03",
+     "cita": "contratos estatales de concesión del 3 de febrero de 2003 para la prestación del Servicio Publico de Comunicación Personal - PCS -",
+     "pagina": 1,
+     "ubicacion": "Considerando c)"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "09",
+    "anio": "2003",
+    "relacion": "modifica",
+    "cita": "hemos convenido modificar el contrato de concesión No. 9 para la prestación del Servicio Público de Comunicación Personal -PCS- del 3 de febrero de 2003",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000857",
+    "anio": "2002",
+    "relacion": "citado",
+    "cita": "a través de la resolución No. 000857 del 3 de julio de 2002, procedió a abrir la licitación pública No. 002 de 2002",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "034",
+    "anio": "2003",
+    "relacion": "citado",
+    "cita": "mediante Resolución No. 034 del 20 de enero de 2003, el Ministerio de Comunicaciones adjudicó la Licitación No. 002 de 2002",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "El Plan de Expansión en Condiciones Especiales se desarrollará en 52 municipios",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, numeral 4.1.a"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "soluciones comunitarias de teletonia en una localidad rural remota de cada uno de los 52 municipios",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, numeral 4.1.b"
+    },
+    "descripcion_obligacion": {
+     "valor": "Establecimiento de soluciones comunitarias de telefonía con al menos una línea telefónica en cada una de las 52 localidades rurales remotas que carezcan de servicios.",
+     "cita": "el Plan contempla el establecimiento de soluciones comunitarias de teletonia en una localidad rural remota de cada uno de los 52 municipios a que hace referencia el literal a) anterior que carezcan de servicios de telecomunicaciones",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, numeral 4.1.b"
+    },
+    "cantidad_comprometida": {
+     "valor": "52",
+     "cita": "desarrollará en 52 municipios",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, numeral 4.1.a"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "meta relacionada con el numero minimo de localidades que deben ser cubiertas cada trimestre",
+     "pagina": 11,
+     "ubicacion": "Anexo 1, numeral 4.2.4"
+    },
+    "plazo_segun_acto": {
+     "valor": "60 meses contados a partir de la fecha de suscripción del correspondiente contrato de concesión",
+     "cita": "plazo máximo de sesenta (60) meses contados a partir de la fecha de suscripción del correspondiente contrato de concesión",
+     "pagina": 10,
+     "ubicacion": "Anexo 1, numeral 4.2.3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "y en 6 municipios identificados por el Fondo de Comunicaciones",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, numeral 4.1.a"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "servicios de telefonia móvil PCS con presencia comercial del servicio en los 6 municipios",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, numeral 4.1.b"
+    },
+    "descripcion_obligacion": {
+     "valor": "Servicios de telefonía móvil PCS con presencia comercial en la cabecera municipal de los 6 municipios identificados, instalando al menos una Radio Base por localidad.",
+     "cita": "servicios de telefonia móvil PCS con presencia comercial del servicio en los 6 municipios referidos en el mismo literal, que no hayan sido cubiertos por los operadores móviles en su cabecera municipal",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, numeral 4.1.b"
+    },
+    "cantidad_comprometida": {
+     "valor": "6",
+     "cita": "6 municipios identificados por el Fondo de Comunicaciones",
+     "pagina": 5,
+     "ubicacion": "Anexo 1, numeral 4.1.a"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en cada una de las localidades relacionadas en el numeral 4.3.12",
+     "pagina": 17,
+     "ubicacion": "Anexo 1, numeral 4.3.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "6 meses contados a partir de la fecha suscripción del otrosí de modificación al anexo No. 3",
+     "cita": "plazo máximo de seis (6) meses contados a partir de la fecha suscripción del otrosí de modificación al anexo No. 3",
+     "pagina": 19,
+     "ubicacion": "Anexo 1, numeral 4.3.10"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "programas para la transferencia de tecnología, la investigación y desarrollo (I+D)",
+     "pagina": 2,
+     "ubicacion": "Cláusula Primera, numeral 4.24"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "transferencia de tecnología, la investigación y desarrollo (I+D)",
+     "pagina": 2,
+     "ubicacion": "Cláusula Primera, numeral 4.24"
+    },
+    "descripcion_obligacion": {
+     "valor": "Invertir anualmente en programas de transferencia de tecnología, I+D y generación de valor agregado al recurso humano colombiano, mediante depósito en un fondo fiduciario.",
+     "cita": "deberá invertir en programas para la transferencia de tecnología, la investigación y desarrollo (I+D), la generación de valor agregado al recurso humano colombiano... cuando menos el uno por ciento (1%) del valor inicial de que trata el numeral 3.1",
+     "pagina": 2,
+     "ubicacion": "Cláusula Primera, numeral 4.24"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "cuando menos el uno por ciento (1%)",
+     "pagina": 2,
+     "ubicacion": "Cláusula Primera, numeral 4.24"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "por ciento (1%) del valor inicial",
+     "pagina": 2,
+     "ubicacion": "Cláusula Primera, numeral 4.24"
+    },
+    "plazo_segun_acto": {
+     "valor": "Anual, dentro de los 3 meses posteriores al inicio o aniversario de vigencia del contrato",
+     "cita": "depositada, cada año de la vigencia del contrato a más tardar tres meses después del inicio de vigencia del Contrato o del aniversario de vigencia",
+     "pagina": 2,
+     "ubicacion": "Cláusula Primera, numeral 4.24"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Modifica el Contrato de Concesión No. 9 de TIGO (PCS) para ajustar el Plan de Expansión (52 municipios rurales y 6 cabeceras) y redefinir la obligación de inversión del 1% en I+D. Se detallan indicadores de calidad, tarifas máximas y cronogramas de instalación. No se modifican bandas de espectro en este acto.",
+  "dudas": [
+   "Expediente del permiso no consta en el texto.",
+   "No se menciona el NIT de Colombia Móvil S.A. E.S.P. en el documento.",
+   "El valor absoluto en COP del 1% de I+D no es determinable porque el 'valor inicial' del numeral 3.1 no está en este modificatorio."
+  ]
+ }
+}

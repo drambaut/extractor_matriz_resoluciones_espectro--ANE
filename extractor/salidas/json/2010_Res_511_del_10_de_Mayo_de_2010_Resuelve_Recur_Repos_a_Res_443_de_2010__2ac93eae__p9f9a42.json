@@ -1,0 +1,332 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/02_ASIGDIR_2010/TIGO/2010 Res 511 del 10 de Mayo de 2010 Resuelve Recur Repos a Res 443 de 2010.pdf",
+ "nombre_archivo": "2010 Res 511 del 10 de Mayo de 2010 Resuelve Recur Repos a Res 443 de 2010.pdf",
+ "md5": "2ac93eaebe70dfd5584fce9d39fb4d82",
+ "paginas": 4,
+ "escaneado": true,
+ "procesado": "2026-11-24T21:20:55",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 23.2,
+  "tokens_entrada": 14461,
+  "tokens_salida": 3304,
+  "tokens_razonamiento": 1836,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 000511",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000511",
+   "cita": "000511",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2010-05-10",
+   "cita": "1,0 MAYO 2010",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve un recurso de reposición interpuesto contra la Resolución 000443 del 16 de abril de 2010 que otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico, en la banda de 1900 MHz, a la Empresa COLOMBIA MÓVIL S.A. E.S.P., para la operación y prestación del servicio móvil terrestre",
+   "cita": "Por la cual se resuelve un recurso de reposición interpuesto contra la Resolución 000443 del 16 de abril de 2010 que otorga permiso para el uso de unas bandas de frecuencias del espectro radioeléctrico, en la banda de 1900 MHz, a la Empresa COLOMBIA MÓVIL S.A. E.S.P.",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "se resuelve un recurso de reposición interpuesto contra la Resolución 000443",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "MODIFICAR el Artículo Tercero de la Resolución 000443 del 16 de abril de 2010, el cual quedará de la siguiente manera: (...) se seleccionarán de las áreas relacionadas en las tablas del Anexo No. 1, las áreas de cubrimiento necesarias hasta cubrir el valor estipulado",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su ejecutoria.",
+   "pagina": 4,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "un total de NUEVE MILLONES CIENTO OCHENTA MIL DOLARES (US $9.180.000) calculados a la tasa representativa de mercado (TRM) a la fecha de la Resolución referida",
+   "pagina": 2,
+   "ubicacion": "Considerandos"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "valor que será pagado por la Empresa COLOMBIA MÓVIL S.A. E.S.P., mediante el cumplimiento de una obligación de hacer",
+   "pagina": 2,
+   "ubicacion": "Considerandos"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": "El cumplimiento de esta obligación de hacer se realizará hasta por el valor que cubra el monto de la contraprestación estipulada por el derecho al uso y explotación del espectro asignado",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "Empresa COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "0443/2010",
+     "cita": "Resolución 000443 del 16 de abril de 2010",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "3 años",
+     "cita": "otorgó permiso hasta por el término de tres (3) años",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "banda de 1900 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1855 MHz a 1860 MHz y de 1935 MHz a 1940 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_1_mhz": {
+       "valor": "1855",
+       "cita": "1855 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "superior_1_mhz": {
+       "valor": "1860",
+       "cita": "1860 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "inferior_2_mhz": {
+       "valor": "1935",
+       "cita": "1935 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "superior_2_mhz": {
+       "valor": "1940",
+       "cita": "1940 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "10 MHz",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "área del país",
+       "pagina": 2,
+       "ubicacion": "Considerandos"
+      },
+      "territorios_incluidos": {
+       "valor": "Colombia",
+       "cita": "REPÚBLICA DE COLOMBIA",
+       "pagina": 1,
+       "ubicacion": "Encabezado"
+      },
+      "territorios_excluidos": null
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000443",
+    "anio": "2010",
+    "relacion": "modifica",
+    "cita": "MODIFICAR el Artículo Tercero de la Resolución 000443 del 16 de abril de 2010",
+    "pagina": 3
+   },
+   {
+    "numero_acto": "3023",
+    "anio": "2009",
+    "relacion": "citado",
+    "cita": "Resolución No. 3023 del 17 de diciembre de 2009",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "brindar cobertura con el servicio móvil terrestre a las áreas del país relacionadas en el Anexo No. 1",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "ochenta (80) municipios de diferentes departamentos del país",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cobertura con servicio móvil terrestre 3G en las áreas del Anexo 1. El alcance se limita a las áreas necesarias hasta cubrir el valor de USD 9.180.000.",
+     "cita": "se seleccionarán de las áreas relacionadas en las tablas del Anexo No. 1, las áreas de cubrimiento necesarias hasta cubrir el valor estipulado en el artículo segundo de esta resolución.",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": "las áreas de cubrimiento necesarias hasta cubrir el valor estipulado",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "municipios",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "9 meses",
+     "cita": "nueve (09) meses contados a partir de la ejecutoria de la presente resolución.",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "hasta por el valor que cubra el monto de la contraprestación estipulada (...) USD$9.180.000",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "brindar cobertura con el servicio móvil terrestre a las áreas del país relacionadas en el Anexo No. 1",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera (sin categoría indicada)",
+     "cita": "tres (3) carreteras o vías o de acceso a algunos municipios del departamento de Córdoba",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cobertura en 3 carreteras o vías de acceso en Córdoba.",
+     "cita": "tres (3) carreteras o vías o de acceso a algunos municipios del departamento de Córdoba",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "cantidad_comprometida": {
+     "valor": "3",
+     "cita": "tres (3)",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "unidad": {
+     "valor": "Secciones de carretera",
+     "cita": "carreteras",
+     "pagina": 2,
+     "ubicacion": "Considerandos"
+    },
+    "plazo_segun_acto": {
+     "valor": "9 meses",
+     "cita": "nueve (09) meses contados a partir de la ejecutoria",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resuelve recurso de reposición y modifica el artículo de forma de pago de la Resolución 0443/2010. Limita el número de áreas de cobertura obligatoria (municipios y carreteras) a aquellas necesarias para cubrir el valor económico de USD 9.180.000. El permiso original es por 10 MHz en 1900 MHz por 3 años.",
+  "dudas": [
+   "No se menciona el número de expediente administrativo del permiso.",
+   "El valor total está expresado en USD y no se proporciona el valor exacto en COP ni la TRM aplicada."
+  ]
+ }
+}

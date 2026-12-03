@@ -1,0 +1,215 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Resolucion_No__325 - Comunicación Celular S.A. Comcel S.A..pdf",
+ "nombre_archivo": "Resolucion_No__325 - Comunicación Celular S.A. Comcel S.A..pdf",
+ "md5": "ce8758a80e30831e5e588e31f08a0cb6",
+ "paginas": 11,
+ "escaneado": false,
+ "procesado": "2026-11-19T16:47:31",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 272.7,
+  "tokens_entrada": 24863,
+  "tokens_salida": 2231,
+  "tokens_razonamiento": 5145,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000325",
+   "cita": "CONTINUACIÓN DE LA RESOLUCIÓN NÚMERO 000325 DE 2020",
+   "pagina": 6,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-02-20",
+   "cita": "20 FEB 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se OTORGA un permiso para el uso del espectro radioeléctrico a COMUNICACIÓN CELULAR S.A. COMCEL S.A. con NIT 800.153.993-7",
+   "cita": "“Por la cual se OTORGA un penm'so para el uso del espectro radioeléctrico a COMUNICA CIÓN CELULAR S.A. \nCOMCEL S.A. con NIT 800.153.993—7'.",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "Otorgar permiso de uso del espectro radioeléctrico a nivel nacional a COMUNICACIÓN CELULAR S. A. COMCEL S.A.",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar permiso de uso del espectro radioeléctrico a nivel nacional a COMUNICACIÓN CELULAR S. A. COMCEL S.A. con NIT. 800.153.993— 7 por el término de veinte (20) años",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "169008365549",
+   "cita": "El valor total de la contraprestación pecuniaria por el derecho de uso del espectro radioeléctrico equivale a la suma de CIENTO SESENTA Y NUEVE MIL OCHO MILLONES TRESCIENTOS SESENTA Y CINCO MIL QUINIENTOS CUARENTA Y NUEVE PESOS (169.008.365.549,00 COP)",
+   "pagina": 4,
+   "ubicacion": "art. 3"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "169008365549",
+   "cita": "El valor total de la contraprestación pecuniaria por el derecho de uso del espectro radioeléctrico equivale a la suma de CIENTO SESENTA Y NUEVE MIL OCHO MILLONES TRESCIENTOS SESENTA Y CINCO MIL QUINIENTOS CUARENTA Y NUEVE PESOS (169.008.365.549,00 COP)",
+   "pagina": 4,
+   "ubicacion": "art. 3"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000007",
+     "cita": "asignándole el expediente con código 99000007",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S. A. COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S. A. COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT. 800.153.993— 7",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años, contados a partir de la firmeza del presente acto administrativo",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "en la banda de 2500 MHz",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "2540 MHz a 2545 MHz pareado con 2660 MHz a 2665 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "2540",
+       "cita": "2540 MHz a 2545 MHz pareado con 2660 MHz a 2665 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "2545",
+       "cita": "2540 MHz a 2545 MHz pareado con 2660 MHz a 2665 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2660",
+       "cita": "2540 MHz a 2545 MHz pareado con 2660 MHz a 2665 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2665",
+       "cita": "2540 MHz a 2545 MHz pareado con 2660 MHz a 2665 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "un (1) bloque de diez (10) MHz de espectro radioeléctrico",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [],
+  "obligaciones": [],
+  "observaciones": "Otorga permiso de uso de espectro a COMCEL S.A. en la banda de 2500 MHz (10 MHz FDD: 2540-2545 / 2660-2665 MHz) derivado de la subasta de 2019, asignándole el expediente 99000007. La contraprestación total de $169.008.365.549 COP es 100% pecuniaria y no contempla obligaciones de hacer. La vigencia es de 20 años contados a partir de la firmeza, la cual no consta en el documento.",
+  "dudas": []
+ }
+}

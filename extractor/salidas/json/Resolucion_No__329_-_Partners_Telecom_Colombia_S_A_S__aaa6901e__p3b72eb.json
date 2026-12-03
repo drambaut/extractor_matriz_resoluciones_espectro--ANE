@@ -1,0 +1,217 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/PARTNERS/Resolucion_No__329 - Partners Telecom Colombia S.A.S..pdf",
+ "nombre_archivo": "Resolucion_No__329 - Partners Telecom Colombia S.A.S..pdf",
+ "md5": "aaa6901e64fa862514e919e2a60480ec",
+ "paginas": 11,
+ "escaneado": false,
+ "procesado": "2026-11-19T13:28:36",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 263.0,
+  "tokens_entrada": 24510,
+  "tokens_salida": 2358,
+  "tokens_razonamiento": 8299,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "000329",
+   "cita": "CONTINUACIÓN DE LA RESOLUCIÓN NÚMERO \n000 32 9 DE 2020",
+   "pagina": 9,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-02-20",
+   "cita": "DadaenBº9<>tá.D-C-.alºS \n20 FEB 2020",
+   "pagina": 11,
+   "ubicacion": "art. 16"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se OTORGA un permiso para el uso del espectro radioeléctrico a PARTNERS TELECOM COLOMBIA S.A.S. con NIT 901.354.361—1",
+   "cita": "“Por la cud se OTORGA un permiso para el uso del espectro radioeléctrico a PARTNERS TELECOM \nCOLOMBIA S.A.S. con NIT 901.354.361—1”.",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTÍCULO 1. Otorgamiento de permiso de uso del espectro radioeléctrico. Otorgar permiso de uso del \nespectro radioeléctrico a nivel nacional a PARTNERS TELECOM COLOMBIA S.A.S.",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar permiso de uso del \nespectro radioeléctrico a nivel nacional a PARTNERS TELECOM COLOMBIA S.A.S. con NIT. 901.354.361-1 por \nel término de veinte (20) años",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2020-02-20",
+   "cita": "ARTÍCULO 16. Vigencia. La presente resolución rige a partir de la fecha de su expedición.",
+   "pagina": 11,
+   "ubicacion": "art. 16"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "173474742185",
+   "cita": "El monto inicial de la garantía nunca será inferior al valor total de la contraprestación económica \ndel bloque asignado, es decir CIENTO SETENTA Y TRES MIL CUATROCIENTOS SETENTA Y CUATRO \nMILLONES SETECIENTOS CUARENTA Y DOS MIL CIENTO OCHENTA Y CINCO PESOS (173.474.742.185,00 \nCOP)",
+   "pagina": 7,
+   "ubicacion": "art. 5, par. 1"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "173474742185",
+   "cita": "ARTÍCULO 3. Contraprestación pecuniaria. El valor total de la contraprestación pecuniaria por el derecho de uso \ndel espectro radioeléctrico equivale a la suma de CIENTO SETENTA Y TRES MIL CUATROCIENTOS SETENTA Y \nCUATRO MILLONES SETECIENTOS CUARENTA Y DOS MIL CIENTO OCHENTA Y CINCO PESOS \n(173.474.742.185,00 COP)",
+   "pagina": 4,
+   "ubicacion": "art. 3"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000006",
+     "cita": "asignándole el \nexpediente con código 99000006",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "WOM",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "cita": "PARTNERS TELECOM COLOMBIA S.A.S.",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "901.354.361-1",
+     "cita": "NIT. 901.354.361-1",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por \nel término de veinte (20) años, contados a partir de la firmeza del presente acto administrativo",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "2500 MHz",
+       "cita": "en la banda de 2500 \nMHz",
+       "pagina": 2,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "en el rango de frecuencias 2520 MHz a 2525 MHz \npareado con 2640 MHz a 2645 MHz.",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "2520",
+       "cita": "2520 MHz a 2525 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "2525",
+       "cita": "2520 MHz a 2525 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "2640",
+       "cita": "2640 MHz a 2645 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "2645",
+       "cita": "2640 MHz a 2645 MHz",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "un (1) bloque de diez (10) MHz de espectro \nradioeléctrico",
+       "pagina": 2,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [],
+  "obligaciones": [],
+  "observaciones": "Resolución de otorgamiento de permiso de uso de espectro IMT a nivel nacional a favor de Partners Telecom Colombia S.A.S. (WOM) en la banda de 2500 MHz (10 MHz FDD: 2520-2525 / 2640-2645 MHz), derivado de la subasta de 2019 (secuencia 6). La contraprestación económica total es 100% pecuniaria por COP 173.474.742.185,00, sin obligaciones de hacer. La vigencia es de veinte (20) años contados a partir de la firmeza, quedando las fechas exactas de inicio y fin del permiso pendientes de acreditación de ejecutoria.",
+  "dudas": [
+   "La fecha de ejecutoria (firmeza) no consta en el documento, por lo que las fechas exactas de inicio y fin del permiso quedan pendientes de su respectiva constancia."
+  ]
+ }
+}

@@ -1,0 +1,519 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/CLARO 850_1900 MHz/Modificatoria/Res 2082 del 30 de julio de 2018.pdf",
+ "nombre_archivo": "Res 2082 del 30 de julio de 2018.pdf",
+ "md5": "76946e7021dd129b614434c57a977b92",
+ "paginas": 13,
+ "escaneado": true,
+ "procesado": "2026-10-19T22:29:15",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 35.4,
+  "tokens_entrada": 20627,
+  "tokens_salida": 4116,
+  "tokens_razonamiento": 4463,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0002082 DE 2018",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0002082",
+   "cita": "RESOLUCIÓN NÚMERO 0002082 DE 2018",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-07-30",
+   "cita": "30 JUL 2018",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se aprueba el proyecto denominado \"PROYECTOS COBERTURA EN VEREDAS Y CORREGIMIENTOS DE OFERTA OFICIOSA\", para ser ejecutado como obligación de hacer para el pago parcial de la contraprestación económica por la renovación del permiso para uso del espectro radioeléctrico por parte de COMUNICACION CELULAR S.A. COMCEL S.A., identificado bajo el NIT 800.153.993-7, otorgado mediante Resolución 598 de 2014, bajo el código de expediente 12327",
+   "cita": "Por medio de la cual se aprueba el proyecto denominado \"PROYECTOS COBERTURA EN VEREDAS Y CORREGIMIENTOS DE OFERTA OFICIOSA\", para ser ejecutado como obligación de hacer para el pago parcial de la contraprestación económica por la renovación del permiso para uso del espectro radioeléctrico por parte de COMUNICACION CELULAR S.A. COMCEL S.A., identificado bajo el NIT 800.153.993-7, otorgado mediante Resolución 598 de 2014, bajo el código de expediente 12327",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "Aprobar el proyecto denominado \"PROYECTOS COBERTURA EN VEREDAS Y CORREGIMIENTOS DE OFERTA OFICIOSA\"",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "para ser ejecutado como obligación de hacer para el pago parcial de la contraprestación económica por la renovación del permiso para uso del espectro radioeléctrico",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "fecha_efectos": {
+   "valor": "2018-09-10",
+   "cita": "ARTÍCULO OCTAVO. - La presente resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 11,
+   "ubicacion": "art. 8"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "expediente con código 12327",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "cita": "COMUNICACION CELULAR S.A. COMCEL S.A.",
+     "pagina": 2,
+     "ubicacion": "encabezado"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "NIT 800.153.993-7",
+     "pagina": 2,
+     "ubicacion": "encabezado"
+    },
+    "acto_relacionado": {
+     "valor": "598/2014",
+     "cita": "otorgado mediante Resolución 598 de 2014",
+     "pagina": 2,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2018-09-10",
+     "cita": "quedando en firme el día 10/09/2018",
+     "pagina": 13,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "598",
+    "anio": "2014",
+    "relacion": "permiso original",
+    "cita": "otorgado mediante Resolución 598 de 2014",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "expansión de cobertura de la red móvil mediante la instalación de estaciones base para prestar el servicio de telefonía móvil e internet móvil",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Vereda Quebrada Honda, Sector Futuros",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "descripcion_obligacion": {
+     "valor": "Proyecto de cobertura Vereda Quebrada Honda, Sector Futuros, municipio de Paipa, Boyacá",
+     "cita": "Proyecto de cobertura Vereda Quebrada Honda, Sector Futuros, municipio de Paipa, Boyacá",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "1 Vereda Quebrada Honda, Sector Futuros",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Vereda Quebrada Honda, Sector Futuros",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 meses contados a partir de la firmeza de la presente resolución",
+     "cita": "diez (10) meses contados a partir de la firmeza de la presente resolución",
+     "pagina": 7,
+     "ubicacion": "art. 1 parágrafo segundo"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1210934500",
+     "cita": "Hasta $ 1,210,934,500",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "expansión de cobertura de la red móvil mediante la instalación de estaciones base para prestar el servicio de telefonía móvil e internet móvil",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Vereda El Loro",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "descripcion_obligacion": {
+     "valor": "Proyecto de cobertura Vereda El Loro, municipio de Tierralta, Córdoba",
+     "cita": "Proyecto de cobertura Vereda El Loro, municipio de Tierralta, Córdoba",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "2 Vereda El Loro",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Vereda El Loro",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 meses contados a partir de la firmeza de la presente resolución",
+     "cita": "diez (10) meses contados a partir de la firmeza de la presente resolución",
+     "pagina": 7,
+     "ubicacion": "art. 1 parágrafo segundo"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1301212813",
+     "cita": "Hasta $ 1,301,212,813",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "expansión de cobertura de la red móvil mediante la instalación de estaciones base para prestar el servicio de telefonía móvil e internet móvil",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Vereda Juan José de Altamira",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "descripcion_obligacion": {
+     "valor": "Proyecto de cobertura Vereda Juan José de Altamira, municipio de San Bernardo Del Viento, Córdoba",
+     "cita": "Proyecto de cobertura Vereda Juan José de Altamira, municipio de San Bernardo Del Viento, Córdoba",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "3 Vereda Juan José de Altamira",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Vereda Juan José de Altamira",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 meses contados a partir de la firmeza de la presente resolución",
+     "cita": "diez (10) meses contados a partir de la firmeza de la presente resolución",
+     "pagina": 7,
+     "ubicacion": "art. 1 parágrafo segundo"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1172204038",
+     "cita": "Hasta $ 1,172,204,038",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "expansión de cobertura de la red móvil mediante la instalación de estaciones base para prestar el servicio de telefonía móvil e internet móvil",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Corregimiento Carreto",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "descripcion_obligacion": {
+     "valor": "Proyecto de cobertura Corregimiento Carreto, municipio de El Piñón, Magdalena",
+     "cita": "Proyecto de cobertura Corregimiento Carreto, municipio de El Piñón, Magdalena",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "4 Corregimiento Carreto",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Corregimiento Carreto",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 meses contados a partir de la firmeza de la presente resolución",
+     "cita": "diez (10) meses contados a partir de la firmeza de la presente resolución",
+     "pagina": 7,
+     "ubicacion": "art. 1 parágrafo segundo"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1192169596",
+     "cita": "Hasta $ 1,192,169,596",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "expansión de cobertura de la red móvil mediante la instalación de estaciones base para prestar el servicio de telefonía móvil e internet móvil",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Corregimiento La Feria, El Nogal y El Retiro",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "descripcion_obligacion": {
+     "valor": "Proyecto de cobertura Corregimiento La Feria, El Nogal y El Retiro, municipio de Pradera, Valle Del Cauca",
+     "cita": "Proyecto de cobertura Corregimiento La Feria, El Nogal y El Retiro, municipio de Pradera, Valle Del Cauca",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "5 Corregimiento La Feria, El Nogal y El Retiro",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Corregimiento La Feria, El Nogal y El Retiro",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 meses contados a partir de la firmeza de la presente resolución",
+     "cita": "diez (10) meses contados a partir de la firmeza de la presente resolución",
+     "pagina": 7,
+     "ubicacion": "art. 1 parágrafo segundo"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1346917125",
+     "cita": "Hasta $ 1,346,917,125",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "expansión de cobertura de la red móvil mediante la instalación de estaciones base para prestar el servicio de telefonía móvil e internet móvil",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Corregimiento Recreo y Lomitas",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "descripcion_obligacion": {
+     "valor": "Proyecto de cobertura Corregimiento Recreo y Lomitas, municipio de Pradera, Valle Del Cauca",
+     "cita": "Proyecto de cobertura Corregimiento Recreo y Lomitas, municipio de Pradera, Valle Del Cauca",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "6 Corregimiento Recreo y Lomitas",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Corregimiento Recreo y Lomitas",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 meses contados a partir de la firmeza de la presente resolución",
+     "cita": "diez (10) meses contados a partir de la firmeza de la presente resolución",
+     "pagina": 7,
+     "ubicacion": "art. 1 parágrafo segundo"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1255448817",
+     "cita": "Hasta $ 1,255,448,817",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "expansión de cobertura de la red móvil mediante la instalación de estaciones base para prestar el servicio de telefonía móvil e internet móvil",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Vereda Pascote y La Palma",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "descripcion_obligacion": {
+     "valor": "Proyecto de cobertura Vereda Pascote y La Palma, municipio de Gutiérrez, Cundinamarca",
+     "cita": "Proyecto de cobertura Vereda Pascote y La Palma, municipio de Gutiérrez, Cundinamarca",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "7 Vereda Pascote y La Palma",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Vereda Pascote y La Palma",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 meses contados a partir de la firmeza de la presente resolución",
+     "cita": "diez (10) meses contados a partir de la firmeza de la presente resolución",
+     "pagina": 7,
+     "ubicacion": "art. 1 parágrafo segundo"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1226422569",
+     "cita": "Hasta $ 1,226,422,569",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "paginas_tabla": null
+   },
+   {
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "expansión de cobertura de la red móvil mediante la instalación de estaciones base para prestar el servicio de telefonía móvil e internet móvil",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Vereda Santa Helenita",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "descripcion_obligacion": {
+     "valor": "Proyecto de cobertura Vereda Santa Helenita, municipio de Duitama, Boyacá",
+     "cita": "Proyecto de cobertura Vereda Santa Helenita, municipio de Duitama, Boyacá",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "8 Vereda Santa Helenita",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Vereda Santa Helenita",
+     "pagina": 6,
+     "ubicacion": "art. 1 parágrafo primero"
+    },
+    "plazo_segun_acto": {
+     "valor": "10 meses contados a partir de la firmeza de la presente resolución",
+     "cita": "diez (10) meses contados a partir de la firmeza de la presente resolución",
+     "pagina": 7,
+     "ubicacion": "art. 1 parágrafo segundo"
+    },
+    "valor_obligacion_cop": {
+     "valor": "1061074720",
+     "cita": "Hasta $ 1,061,074,720",
+     "pagina": 7,
+     "ubicacion": "art. 2"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 2082 de 2018 aprueba 8 proyectos de cobertura en veredas y corregimientos a favor de COMCEL S.A., para ser ejecutados como obligaciones de hacer como pago parcial de la contraprestación económica por la renovación del permiso otorgado por la Resolución 598 de 2014 (expediente 12327). No modifica las frecuencias ni la vigencia del permiso de espectro. La constancia de firmeza acredita la ejecutoria el 10/09/2018.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/CLARO Concesion 1994-2005/20040326 Concesion 006 - Prórroga CELCARIBE Costa Atlántica.pdf",
+ "nombre_archivo": "20040326 Concesion 006 - Prórroga CELCARIBE Costa Atlántica.pdf",
+ "md5": "8df172a9b2ceae8818150badd9494075",
+ "paginas": 13,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:50:20",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 35.5,
+  "tokens_entrada": 18091,
+  "tokens_salida": 2285,
+  "tokens_razonamiento": 6530,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "FORMALIZACIÓN DE LA PRORROGA DEL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000005",
+   "cita": "NÚMERO 000005 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2004-03-26",
+   "cita": "26 de marzo de 2004",
+   "pagina": 5,
+   "ubicacion": "Pie de firmas"
+  },
+  "titulo_acto": {
+   "valor": "FORMALIZACIÓN DE LA PRORROGA DEL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000005 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COMUNICACIONES CELULARES DE LA COSTA ATLÁNTICA S.A. - CELCARIBE S.A.",
+   "cita": "FORMALIZACIÓN DE LA PRORROGA DEL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000005 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y COMUNICACIONES CELULARES DE LA COSTA ATLÁNTICA S.A. - CELCARIBE S.A.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "hemos convenido formalizar la prórroga del contrato de concesión",
+   "pagina": 1,
+   "ubicacion": "Consideraciones"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "formalizar la prórroga del contrato de concesión",
+   "pagina": 1,
+   "ubicacion": "Consideraciones"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIONES CELULARES DE LA COSTA ATLÁNTICA S.A. - CELCARIBE S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIONES CELULARES DE LA COSTA ATLÁNTICA S.A. - CELCARIBE S.A.",
+     "cita": "COMUNICACIONES CELULARES DE LA COSTA ATLÁNTICA S.A. - CELCARIBE S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000005/1994",
+     "cita": "contrato de concesión No 000005 del 28 de narzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Consideraciones"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "Durante los diez (10) años de la prórroga de la concesión",
+     "pagina": 2,
+     "ubicacion": "Consideraciones"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000005",
+    "anio": "1994",
+    "relacion": "renueva",
+    "cita": "formalizar la prórroga del contrato de concesión No 000005 del 28 de narzo de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "000282",
+    "anio": "1994",
+    "relacion": "citado",
+    "cita": "mediante la Resolución No. 000282 de 1994; el MINISTERIO DE COMUNICACIONES adjudicó la Licitación",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "0001",
+    "anio": "2003",
+    "relacion": "citado",
+    "cita": "expidió la circular 0001 de febrero 4 de 2003",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "El operador celular se compromete a entregar un informe trimestral por red nacional al Ministerio de Comunicaciones",
+     "pagina": 9,
+     "ubicacion": "Anexo Técnico, numeral 1.2.3"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "un informe trimestral por red nacional",
+     "pagina": 9,
+     "ubicacion": "Anexo Técnico, numeral 1.2.3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Entrega de informe trimestral de desempeño del sistema por red nacional al Ministerio de Comunicaciones.",
+     "cita": "El operador celular se compromete a entregar un informe trimestral por red nacional al Ministerio de Comunicaciones indicando el desempeño de sistema hasta la fecha de presentación del informe.",
+     "pagina": 9,
+     "ubicacion": "Anexo Técnico, numeral 1.2.3"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "trimestral",
+     "cita": "de manera trimestral",
+     "pagina": 6,
+     "ubicacion": "Anexo Técnico, numeral 1.2.1.1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Formalización de la prórroga por 10 años del contrato de concesión de Telefónica Móvil Celular en la Red A de la Costa Atlántica con Celcaribe S.A. El valor de la prórroga se establece en US$ 9.525.000,00 USD. No se especifican rangos de frecuencia ni fechas exactas de inicio y fin en el texto.",
+  "dudas": [
+   "El valor de la prórroga está expresado en dólares (US$ 9.525.000,00) y sujeto a reglas de conversión en pesos según TRM y DTF, por lo que el monto exacto en COP no figura en el texto.",
+   "El número del contrato inicial se cita como 000005 en la página 1 y como 000006 en las páginas 3 y 5."
+  ]
+ }
+}

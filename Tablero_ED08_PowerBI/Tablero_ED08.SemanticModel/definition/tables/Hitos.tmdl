@@ -1,0 +1,258 @@
+table Hitos
+	lineageTag: 38c964fc-de18-58f9-a2e1-565ad48a0618
+
+	column tipo
+		dataType: string
+		lineageTag: f497ef14-3c40-56c1-b373-f2a800192ec9
+		summarizeBy: none
+		sourceColumn: tipo
+		sortByColumn: orden_tipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column orden_tipo
+		dataType: int64
+		formatString: 0
+		isHidden
+		lineageTag: 12022632-ab42-5460-8c3d-6bcb9f0d4695
+		summarizeBy: none
+		sourceColumn: orden_tipo
+
+		annotation SummarizationSetBy = Automatic
+
+	column anio
+		dataType: int64
+		formatString: 0
+		lineageTag: 683c20c1-b08a-5504-b7f6-98964d1c4ff6
+		summarizeBy: none
+		sourceColumn: anio
+
+		annotation SummarizationSetBy = Automatic
+
+	column capa
+		dataType: string
+		lineageTag: 846c1e90-dbeb-5297-b630-6d992031feae
+		summarizeBy: none
+		sourceColumn: capa
+
+		annotation SummarizationSetBy = Automatic
+
+	column etiqueta
+		dataType: string
+		lineageTag: c92b15a8-84fd-5d0b-8673-c3513fcd9a7a
+		summarizeBy: none
+		sourceColumn: etiqueta
+
+		annotation SummarizationSetBy = Automatic
+
+	column y
+		dataType: double
+		formatString: 0
+		lineageTag: f3a44fb9-7e92-5cc2-859c-ea15ca095a09
+		summarizeBy: none
+		sourceColumn: y
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_acto
+		dataType: string
+		lineageTag: cd990991-13af-547d-9186-4a3afc9d9158
+		summarizeBy: none
+		sourceColumn: id_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column id_registro
+		dataType: string
+		lineageTag: 3b22e7b2-6c1f-5030-9489-39fda1a83984
+		summarizeBy: none
+		sourceColumn: id_registro
+
+		annotation SummarizationSetBy = Automatic
+
+	column numero_acto
+		dataType: string
+		lineageTag: c3a64b04-c766-5dea-af5d-9c0311bc1231
+		summarizeBy: none
+		sourceColumn: numero_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column acto
+		dataType: string
+		lineageTag: 339cacec-edfd-5687-a362-d6304f902124
+		summarizeBy: none
+		sourceColumn: acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_acto
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 1c6ed38f-5282-53ee-b958-c5cbbfa555ed
+		summarizeBy: none
+		sourceColumn: fecha_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column accion_acto
+		dataType: string
+		lineageTag: a105a25d-2cb5-5e0e-bc5e-fbca3251a29f
+		summarizeBy: none
+		sourceColumn: accion_acto
+
+		annotation SummarizationSetBy = Automatic
+
+	column aspecto_afectado
+		dataType: string
+		lineageTag: 3f19e582-f776-5067-b852-48263c7d83a1
+		summarizeBy: none
+		sourceColumn: aspecto_afectado
+
+		annotation SummarizationSetBy = Automatic
+
+	column operador
+		dataType: string
+		lineageTag: bf888bf1-1705-52be-b6b3-d5cb0ebd9775
+		summarizeBy: none
+		sourceColumn: operador
+
+		annotation SummarizationSetBy = Automatic
+
+	column razon_social
+		dataType: string
+		lineageTag: 90c97073-dd23-5708-a78a-fde0cbfa58d4
+		summarizeBy: none
+		sourceColumn: razon_social
+
+		annotation SummarizationSetBy = Automatic
+
+	column titular_antes
+		dataType: string
+		lineageTag: 5e9ed8ea-3f18-5e02-930a-286e7082a0a7
+		summarizeBy: none
+		sourceColumn: titular_antes
+
+		annotation SummarizationSetBy = Automatic
+
+	column banda
+		dataType: string
+		lineageTag: 7ab9ac9d-c6a1-5fd9-ad84-49bfc41cd7e3
+		summarizeBy: none
+		sourceColumn: banda
+
+		annotation SummarizationSetBy = Automatic
+
+	column frecuencias
+		dataType: string
+		lineageTag: b3f0e900-ea65-5b0e-b72a-29ac179869f8
+		summarizeBy: none
+		sourceColumn: frecuencias
+
+		annotation SummarizationSetBy = Automatic
+
+	column fin_permiso
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: a5eb158a-6593-5641-92fc-d952d4e81a40
+		summarizeBy: none
+		sourceColumn: fin_permiso
+
+		annotation SummarizationSetBy = Automatic
+
+	column inicio_estado
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 8bb6bcbb-8702-511e-800b-1ab5adc0b798
+		summarizeBy: none
+		sourceColumn: inicio_estado
+
+		annotation SummarizationSetBy = Automatic
+
+	column fecha_ejecutoria
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 117112e4-5434-562f-b6c4-b5f203e4db5d
+		summarizeBy: none
+		sourceColumn: fecha_ejecutoria
+
+		annotation SummarizationSetBy = Automatic
+
+	column pagina_soporte
+		dataType: string
+		lineageTag: d05ec14a-ede9-5eef-98ba-98456713c624
+		summarizeBy: none
+		sourceColumn: pagina_soporte
+
+		annotation SummarizationSetBy = Automatic
+
+	column referencia_cctr
+		dataType: string
+		lineageTag: ab9269bc-60b0-5eb0-b521-9bb7c3b998b8
+		summarizeBy: none
+		sourceColumn: referencia_cctr
+
+		annotation SummarizationSetBy = Automatic
+
+	column estado_revision
+		dataType: string
+		lineageTag: 7c246416-78a4-505f-988b-de8796fd62ec
+		summarizeBy: none
+		sourceColumn: estado_revision
+
+		annotation SummarizationSetBy = Automatic
+
+	column sin_inicio
+		dataType: boolean
+		lineageTag: ec6f6830-ba63-5b6d-8f7f-db4179b48d66
+		summarizeBy: none
+		sourceColumn: sin_inicio
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Hitos = m
+		mode: import
+		source =
+				let
+				    Base = Table.SelectRows(BaseCalculada, each [id_acto] <> null and [fecha_acto] <> null),
+				    Ordenada = Table.Sort(Base, {{"id_acto", Order.Ascending}, {"id_registro", Order.Ascending}}),
+				    PorActo = Table.Group(Ordenada, {"id_acto"}, {{"fila", each Table.First(_), type record},
+				                                                  {"sin_inicio", each List.AllTrue(List.Transform([inicio_estado], (x) => x = null)), type logical}}),
+				    Campos = Table.ExpandRecordColumn(PorActo, "fila", {"id_registro", "numero_acto", "fecha_acto", "accion_acto", "aspecto_afectado", "operador", "razon_social",
+				                                                         "banda", "frecuencias", "fin_permiso", "inicio_estado", "fecha_ejecutoria", "pagina_soporte",
+				                                                         "referencia_cctr", "estado_revision", "id_acto_relacionado", "acto"}),
+				    Titulares = Table.Distinct(Table.SelectColumns(Table.SelectRows(Campos, each [razon_social] <> null), {"id_acto", "razon_social"}), {"id_acto"}),
+				    ConAntes = Table.NestedJoin(Campos, {"id_acto_relacionado"}, Titulares, {"id_acto"}, "rel", JoinKind.LeftOuter),
+				    Antes = Table.ExpandTableColumn(ConAntes, "rel", {"razon_social"}, {"titular_antes"}),
+				    Tipo = Table.AddColumn(Antes, "tipo", each
+				        if List.Contains({"Otorga", "Temporal"}, [accion_acto]) then "Asignación y subastas"
+				        else if [accion_acto] = "Renueva" then "Renovación"
+				        else if [accion_acto] = "Modifica" then "Modificación"
+				        else if [accion_acto] = "Cede" then "Cesión"
+				        else if List.Contains({"Devuelve", "Termina"}, [accion_acto]) then "Devolución y terminación"
+				        else "Recursos y otros", type text),
+				    Actos = Table.AddColumn(Table.AddColumn(Tipo, "anio", each Date.Year([fecha_acto]), Int64.Type), "capa", each "acto", type text),
+				    Fila = [#"Normas y topes" = 202, #"Asignación y subastas" = 284, #"Renovación" = 319, #"Modificación" = 356,
+				            #"Cesión" = 393, #"Devolución y terminación" = 430, #"Reorganización" = 467, #"Recursos y otros" = 504],
+				    Conteos = Table.Group(Actos, {"tipo", "anio"}, {{"n", each Table.RowCount(_), Int64.Type}}),
+				    ConIndice = Table.AddIndexColumn(Conteos, "k", 1, 1, Int64.Type),
+				    Etiquetas = Table.AddColumn(ConIndice, "etiqueta", each Text.From([n]) & Text.Repeat(Character.FromNumber(8203), [k]), type text),
+				    ActosJ = Table.NestedJoin(Actos, {"tipo", "anio"}, Etiquetas, {"tipo", "anio"}, "et", JoinKind.LeftOuter),
+				    ActosEt = Table.ExpandTableColumn(ActosJ, "et", {"etiqueta"}),
+				    Normas = Table.Distinct(Table.SelectColumns(Table.SelectRows(ReglasTopes, each [fecha_acto] <> null), {"acto_fuente", "fecha_acto"})),
+				    NormasH = Table.FromRecords(List.Transform(Table.ToRecords(Normas), (r) =>
+				        [tipo = "Normas y topes", anio = Date.Year(r[fecha_acto]), capa = "norma", fecha_acto = r[fecha_acto],
+				         etiqueta = "D. " & Text.BeforeDelimiter(Text.AfterDelimiter(r[acto_fuente], " "), "/") & Text.Repeat(Character.FromNumber(8204), Date.Year(r[fecha_acto]) - 1990)])),
+				    Subs = List.Sort(List.Distinct(List.RemoveNulls(Subastas[anio]))),
+				    SubsH = Table.FromRecords(List.Transform(Subs, (a) =>
+				        [tipo = "Asignación y subastas", anio = a, capa = "subasta", fecha_acto = null, etiqueta = "S" & Text.End(Text.From(a), 2)])),
+				    Todo = Table.Combine({ActosEt, NormasH, SubsH}),
+				    ConY = Table.AddColumn(Todo, "y", each - (Record.Field(Fila, [tipo]) - (if [capa] = "subasta" then 17 else 0)), type number),
+				    ConOrdenTipo = Table.AddColumn(ConY, "orden_tipo", each List.PositionOf(Record.FieldNames(Fila), [tipo]) + 1, Int64.Type),
+				    Tipos = Table.TransformColumnTypes(ConOrdenTipo, {{"anio", Int64.Type}, {"fecha_acto", type date}, {"fin_permiso", type date},
+				                                                      {"inicio_estado", type date}, {"fecha_ejecutoria", type date}, {"sin_inicio", type logical}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

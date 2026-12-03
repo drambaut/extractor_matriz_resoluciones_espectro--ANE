@@ -1,0 +1,447 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/MOVISTAR 850_1900 MHz/Resolución MinTIC 05297 del 2024.pdf",
+ "nombre_archivo": "Resolución MinTIC 05297 del 2024.pdf",
+ "md5": "facb26ca258168b9bd97b38f23e85883",
+ "paginas": 13,
+ "escaneado": false,
+ "procesado": "2026-10-20T08:42:00",
+ "version_instrucciones": "10d638",
+ "soportes": [
+  {
+   "archivo": "Anexo Técnico Refarming 1900 MHz - Resolución 5297 de 2024.pdf",
+   "tipo": "anexo técnico"
+  }
+ ],
+ "etiquetas_paginas": [
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  null,
+  "anexo técnico: Anexo Técnico Refarming 1900 MHz - Resolución 5297 de 2024.pdf, p. 1",
+  "anexo técnico: Anexo Técnico Refarming 1900 MHz - Resolución 5297 de 2024.pdf, p. 2",
+  "anexo técnico: Anexo Técnico Refarming 1900 MHz - Resolución 5297 de 2024.pdf, p. 3"
+ ],
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 28.7,
+  "tokens_entrada": 20276,
+  "tokens_salida": 4787,
+  "tokens_razonamiento": 2899,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 05297 DEL 20 DE DICIEMBRE DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "05297",
+   "cita": "RESOLUCIÓN NÚMERO 05297",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-12-20",
+   "cita": "20 DE DICIEMBRE DE 2024",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifican las Resoluciones MinTIC 2803 del 19 de octubre de 2021 y 2657 del 22 de julio de 2024, mediante las cuales se renovaron los permisos para el uso del espectro radioeléctrico a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC... y se autoriza a una reorganización en la banda de 1900 MHz",
+   "cita": "Por la cual se modifican las Resoluciones MinTIC 2803 del 19 de octubre de 2021 y 2657 del 22 de julio de 2024, mediante las cuales se renovaron los permisos para el uso del espectro radioeléctrico a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC, identificado con NIT. 830.122.566-1",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Modifíquese el artículo 1 de la Resolución MinTIC 2657 del 22 de julio de 2024",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Frecuencias",
+   "cita": "se encuentra procedente acceder a la solicitud de modificar las frecuencias asignadas a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC, para permitir la reorganización (refarming) de la banda de 1900 MHz",
+   "pagina": 5,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución y su Anexo rigen a partir de la fecha de su firmeza.",
+   "pagina": 8,
+   "ubicacion": "art. 10"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28573 del 17/10/2024",
+   "cita": "Cuadro de Características Técnicas de la Red (CCTR) número 28573 del 17 de octubre de 2024",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12300",
+     "cita": "Expediente: 12300 y 12326",
+     "pagina": 8,
+     "ubicacion": "firmas"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC (en adelante, TELEFÓNICA MOVISTAR)",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT 830.122.566-1",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "acto_relacionado": {
+     "valor": "2657/2024",
+     "cita": "Modifíquese el artículo 1 de la Resolución MinTIC 2657 del 22 de julio de 2024",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2024-03-29",
+     "cita": "desde el 29 de marzo de 2024",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2025-09-28",
+     "cita": "hasta el 28 de septiembre de 2025",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": "18 meses",
+     "cita": "por el término de dieciocho (18) meses",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "en las bandas de frecuencia de 836.5 MHz a 849 MHz, de 881.5 MHz a 894 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "836.5 MHz a 849 MHz, de 881.5 MHz a 894 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "836.5",
+       "cita": "836.5 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "849",
+       "cita": "849 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "881.5",
+       "cita": "881.5 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "894",
+       "cita": "894 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "25",
+       "cita": "de 25 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en las bandas de frecuencia de 1870.0 MHz a 1877.5 MHz y de 1950.0 MHz a 1957.5 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "de 1870.0 MHz a 1877.5 MHz y de 1950.0 MHz a 1957.5 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1870.0",
+       "cita": "1870.0 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1877.5",
+       "cita": "1877.5 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1950.0",
+       "cita": "1950.0 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1957.5",
+       "cita": "1957.5 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "15",
+       "cita": "de 15 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      }
+     }
+    ]
+   },
+   {
+    "expediente": {
+     "valor": "12326",
+     "cita": "Expediente: 12300 y 12326",
+     "pagina": 8,
+     "ubicacion": "firmas"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. ESP BIC",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT. 830.122.566-1",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "acto_relacionado": {
+     "valor": "2803/2021",
+     "cita": "Modifíquese el artículo 1 de la Resolución MinTIC 2803 del 19 de octubre de 2021",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2021-10-20",
+     "cita": "desde el 20 de octubre de 2021",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "fin_permiso": {
+     "valor": "2041-10-19",
+     "cita": "hasta el 19 de octubre de 2041, inclusive",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años",
+     "pagina": 6,
+     "ubicacion": "art. 2"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "en las bandas de frecuencia de 1877.5 MHz a 1885 MHz y de 1957.5 MHz a 1965 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1877.5 MHz a 1885 MHz y de 1957.5 MHz a 1965 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "1877.5",
+       "cita": "1877.5 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "1885",
+       "cita": "1885 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "1957.5",
+       "cita": "1957.5 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "1965",
+       "cita": "1965 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": "15",
+       "cita": "en las bandas de frecuencia de 1877.5 MHz a 1885 MHz y de 1957.5 MHz a 1965 MHz",
+       "pagina": 6,
+       "ubicacion": "art. 2"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "2657",
+    "anio": "2024",
+    "relacion": "modifica",
+    "cita": "Modifíquese el artículo 1 de la Resolución MinTIC 2657 del 22 de julio de 2024",
+    "pagina": 6
+   },
+   {
+    "numero_acto": "2803",
+    "anio": "2021",
+    "relacion": "modifica",
+    "cita": "Modifíquese el artículo 1 de la Resolución MinTIC 2803 del 19 de octubre de 2021",
+    "pagina": 6
+   },
+   {
+    "numero_acto": "597",
+    "anio": "2014",
+    "relacion": "permiso original",
+    "cita": "permiso otorgado a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC... mediante Resolución MinTIC 597 del 27 de marzo de 2014",
+    "pagina": 6
+   },
+   {
+    "numero_acto": "2105",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "permiso otorgado a COLOMBIA TELECOMUNICACIONES S.A. ESP BIC... mediante la Resolución 2105 del 15 de septiembre de 2011",
+    "pagina": 6
+   },
+   {
+    "numero_acto": "3521",
+    "anio": "2024",
+    "relacion": "citado",
+    "cita": "conforme lo establecido en la Resolución MinTIC 3521 del 17 de septiembre de 2024",
+    "pagina": 5
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "reorganización del espectro radioeléctrico (refarming)",
+     "pagina": 11,
+     "ubicacion": "Anexo"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "implementación del reordenamiento del espectro (refarming) en sus dos (2) bloques de 2x7.5 MHz",
+     "pagina": 11,
+     "ubicacion": "Anexo"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ejecutar el plan de implementación para el reordenamiento de los segmentos en la banda de 1900 MHz (refarming) desplazando portadoras para unificar bloques.",
+     "cita": "MOVISTAR deberá iniciar la implementación del reordenamiento del espectro (refarming) en sus dos (2) bloques de 2x7.5 MHz, reubicando los segmentos autorizados",
+     "pagina": 11,
+     "ubicacion": "Anexo"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "un bloque unificado del espectro sin asignar",
+     "pagina": 3,
+     "ubicacion": "considerandos"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "implementación del reordenamiento",
+     "pagina": 11,
+     "ubicacion": "Anexo"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 semanas",
+     "cita": "ocho (8) semanas, que se comenzarán a contar a partir de la firmeza del presente acto administrativo",
+     "pagina": 11,
+     "ubicacion": "Anexo"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "Todos los costos asociados al refarming serán asumidos por cada operador",
+     "pagina": 4,
+     "ubicacion": "considerandos"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Se autoriza la reorganización (refarming) de la banda de 1900 MHz para Movistar, desplazando sus bloques para permitir la unificación de espectro remanente de 2x5 MHz. Modifica los rangos de frecuencia de los permisos renovados por las Resoluciones 2803/2021 (Expediente 12326) y 2657/2024 (Expediente 12300). No cambia el plazo, el titular ni genera pagos adicionales al fondo.",
+  "dudas": [
+   "La firmeza no está acreditada en el documento, por lo que las fechas de efectos y ejecución quedan pendientes."
+  ]
+ }
+}

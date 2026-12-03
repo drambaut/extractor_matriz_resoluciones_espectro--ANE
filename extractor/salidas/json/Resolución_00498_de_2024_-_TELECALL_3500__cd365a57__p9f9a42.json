@@ -1,0 +1,531 @@
+{
+ "archivo": "../Datos/09_2023_Subasta_5G/SUB2023/TELECALL/Resolución 00498 de 2024 - TELECALL 3500.pdf",
+ "nombre_archivo": "Resolución 00498 de 2024 - TELECALL 3500.pdf",
+ "md5": "cd365a577d89edd7ad309c56768b8948",
+ "paginas": 112,
+ "escaneado": false,
+ "procesado": "2026-11-24T11:47:55",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 78.4,
+  "tokens_entrada": 57979,
+  "tokens_salida": 4764,
+  "tokens_razonamiento": 2483,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.457,
+  "completas": [
+   1,
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45
+  ],
+  "extracto": [
+   3,
+   4,
+   5
+  ],
+  "omitidas": [
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   105,
+   106,
+   107,
+   108,
+   109,
+   110,
+   111,
+   112
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00498 DEL 23 DE FEBRERO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "00498",
+   "cita": "RESOLUCIÓN NÚMERO 00498",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-02-23",
+   "cita": "Dada en Bogotá D.C., a los veintitrés (23) días de febrero de 2024",
+   "pagina": 29,
+   "ubicacion": "Final del documento"
+  },
+  "titulo_acto": {
+   "valor": "Por medio de la cual se otorga un permiso para uso del espectro radioeléctrico a TELECALL COLOMBIA S.A.S. con NIT 901.787.732-9",
+   "cita": "“Por medio de la cual se otorga un permiso para uso del espectro radioeléctrico a TELECALL COLOMBIA S.A.S. con NIT 901.787.732-9”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "Otorgar permiso de uso del espectro a nivel nacional a TELECALL COLOMBIA S.A.S. (en adelante, TELECALL) identificada con NIT 901.787.732-9",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "Otorgar permiso de uso del espectro a nivel nacional a TELECALL COLOMBIA S.A.S.",
+   "pagina": 6,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "El presente acto administrativo entra en vigencia a partir de su firmeza",
+   "pagina": 29,
+   "ubicacion": "art. 25"
+  },
+  "referencia_cctr": {
+   "valor": "CCTR 28277 del 16/02/2024",
+   "cita": "Cuadro de Características Técnicas de la Red – CCTR No. 28277 del 16 de febrero de 2024",
+   "pagina": 6,
+   "ubicacion": "art. 1 parágrafo"
+  },
+  "contraprestacion_total_cop": {
+   "valor": "318333000000",
+   "cita": "El valor total de la contraprestación económica por el acceso, uso y explotación del espectro radioeléctrico de que trata la presente Resolución equivale a la suma de TRESCIENTOS DIECIOCHO MIL TRESCIENTOS DIECIOCHO MIL TRESCIENTOS TREINTA Y TRES MILLONES DE PESOS M/CTE. ($318,333,000,000.00)",
+   "pagina": 8,
+   "ubicacion": "art. 3"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "221212371683.08",
+   "cita": "suma de DOSCIENTOS VEINTIÚN MIL DOSCIENTOS DOCE MILLONES TRESCIENTOS SETENTA Y UN MIL SEISCIENTOS OCHENTA Y TRES PESOS CON OCHO CENTAVOS M/CTE. ($221,212,371,683.08) será pagado como contraprestación pecuniaria.",
+   "pagina": 8,
+   "ubicacion": "art. 3.1"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": "97120628316.92",
+   "cita": "pagadero mediante obligaciones de hacer corresponderá al valor de NOVENTA Y SIETE MIL CIENTO VEINTE MILLONES SEISCIENTOS VEINTIOCHO MIL TRESCIENTOS DIECISEIS PESOS CON NOVENTA Y DOS CENTAVOS M/CTE. ($97,120,628,316.92)",
+   "pagina": 9,
+   "ubicacion": "art. 3.2"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "91000003",
+     "cita": "asignándole el expediente con código 91000003",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "operador": {
+     "valor": "TELECALL",
+     "cita": "TELECALL COLOMBIA S.A.S. (en adelante, TELECALL)",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "razon_social": {
+     "valor": "TELECALL COLOMBIA S.A.S.",
+     "cita": "TELECALL COLOMBIA S.A.S.",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "nit": {
+     "valor": "901.787.732-9",
+     "cita": "NIT 901.787.732-9",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "3947/2023",
+     "cita": "como resultado de la subasta, de conformidad con lo previsto en la Resolución MinTIC 3947 de 2023",
+     "pagina": 6,
+     "ubicacion": "art. 2 literal c"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": "por el término de veinte (20) años, contados a partir de la firmeza del presente acto administrativo",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "veinte (20) años, contados a partir de la firmeza del presente acto administrativo",
+     "cita": "por el término de veinte (20) años, contados a partir de la firmeza del presente acto administrativo",
+     "pagina": 6,
+     "ubicacion": "art. 1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "3500 MHz",
+       "cita": "en la banda de 3500 MHz",
+       "pagina": 2,
+       "ubicacion": "Antecedentes 1.1"
+      },
+      "duplexacion": {
+       "valor": "TDD",
+       "cita": "TELECALL solo podrá emplear la técnica de comunicación de espectro no pareado (TDD - Duplexación por División de Tiempo) en la banda de 3500 MHz.",
+       "pagina": 14,
+       "ubicacion": "art. 9 literal a"
+      },
+      "inferior_1_mhz": {
+       "valor": "3380",
+       "cita": "en el rango de frecuencias de 3380 MHz a 3460 MHz.",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "3460",
+       "cita": "en el rango de frecuencias de 3380 MHz a 3460 MHz.",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "superior_2_mhz": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      },
+      "mhz_declarados": {
+       "valor": "80",
+       "cita": "un (1) bloque de ochenta (80) MHz de espectro radioeléctrico",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "ambito_geografico": {
+       "valor": "Nacional",
+       "cita": "Otorgar permiso de uso del espectro a nivel nacional",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "territorios_incluidos": {
+       "valor": "Colombia",
+       "cita": "Nacional",
+       "pagina": 6,
+       "ubicacion": "art. 1"
+      },
+      "territorios_excluidos": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3947",
+    "anio": "2023",
+    "relacion": "permiso original",
+    "cita": "El Ministerio expidió la Resolución MinTIC 3947 de 2023... “Por la cual se declara la apertura y se establecen los requisitos... para participar en el proceso de selección objetiva mediante el mecanismo de subasta",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "TELECALL deberá prestar cobertura del servicio móvil terrestre IMT en tecnología 4G o superior en las carreteras asignadas",
+     "pagina": 10,
+     "ubicacion": "art. 4"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera secundaria",
+     "cita": "seis (6) carreteras secundarias",
+     "pagina": 2,
+     "ubicacion": "Antecedentes 1.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Cobertura móvil 4G o superior en 6 carreteras secundarias (11 estaciones base estimadas) listadas en la Tabla 1 del Anexo I.",
+     "cita": "despliegue de estaciones base para la prestación de los servicios de telecomunicaciones móviles internacionales (IMT, por sus siglas en inglés) en seis (6) carreteras secundarias",
+     "pagina": 2,
+     "ubicacion": "Antecedentes 1.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "6",
+     "cita": "Cantidad de obligaciones de hacer en carreteras secundarias por bloque (Cantidad de Secciones / EB estimadas) ... 6 / 11",
+     "pagina": 31,
+     "ubicacion": "Anexo I Tabla 2"
+    },
+    "unidad": {
+     "valor": "Secciones de carretera",
+     "cita": "en la presente tabla secciones hace referencia a los segmentos de carretera que se van a intervenir",
+     "pagina": 31,
+     "ubicacion": "Anexo I Tabla 2 Notas"
+    },
+    "plazo_segun_acto": {
+     "valor": "Dieciocho (18) meses contados a partir de la firmeza",
+     "cita": "Dieciocho (18) meses... contado a partir de la firmeza del acto administrativo particular de asignación",
+     "pagina": 31,
+     "ubicacion": "Anexo I Tabla 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "31"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Conectividad educativa",
+     "cita": "prestar el servicio de acceso a Internet conectado por medio de fibra óptica en las sedes de las Instituciones Educativas",
+     "pagina": 11,
+     "ubicacion": "art. 5"
+    },
+    "objeto_obligacion": {
+     "valor": "Sede educativa",
+     "cita": "trescientas cuarenta y tres (343) Instituciones Educativas.",
+     "pagina": 2,
+     "ubicacion": "Antecedentes 1.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Despliegue de fibra óptica y prestación de servicio de Internet en 343 Instituciones Educativas por 20 años.",
+     "cita": "desplegar fibra óptica para zonas rurales y prestación del servicio de acceso a Internet a trescientas cuarenta y tres (343) Instituciones Educativas.",
+     "pagina": 2,
+     "ubicacion": "Antecedentes 1.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "343",
+     "cita": "trescientas cuarenta y tres (343) Instituciones Educativas.",
+     "pagina": 2,
+     "ubicacion": "Antecedentes 1.1"
+    },
+    "unidad": {
+     "valor": "Sedes",
+     "cita": "sedes de las Instituciones Educativas",
+     "pagina": 11,
+     "ubicacion": "art. 5"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta 24 meses para instalación; servicio por el término del permiso.",
+     "cita": "Meta 3: 40% en el mes 24 a partir de la firmeza del acto administrativo.",
+     "pagina": 45,
+     "ubicacion": "Anexo II numeral 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": "41-42"
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Mitigación de interferencias",
+     "cita": "asegurar la provisión, por una única vez, de un filtro RF externo al LNB",
+     "pagina": 15,
+     "ubicacion": "art. 9 literal g"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "Filtros para estaciones terrenas satelitales",
+     "pagina": 15,
+     "ubicacion": "art. 9 literal g tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "Entrega de 282 filtros (64 tipo a y 218 tipo b) para proteger estaciones satelitales.",
+     "cita": "TOTAL FILTROS 282",
+     "pagina": 16,
+     "ubicacion": "art. 9 literal g tabla"
+    },
+    "cantidad_comprometida": {
+     "valor": "282",
+     "cita": "TOTAL FILTROS 282",
+     "pagina": 16,
+     "ubicacion": "art. 9 literal g tabla"
+    },
+    "unidad": {
+     "valor": "Otra",
+     "cita": "FILTROS",
+     "pagina": 16,
+     "ubicacion": "art. 9 literal g tabla"
+    },
+    "plazo_segun_acto": {
+     "valor": "2024-04-30",
+     "cita": "TELECALL a más tardar el 30 de abril de 2024 deberá asegurar la provisión",
+     "pagina": 15,
+     "ubicacion": "art. 9 literal g"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "TELECALL deberá desplegar estaciones base que ofrezcan las velocidades pico teóricas",
+     "pagina": 14,
+     "ubicacion": "art. 8"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "estaciones base",
+     "pagina": 14,
+     "ubicacion": "art. 8"
+    },
+    "descripcion_obligacion": {
+     "valor": "Obligación de despliegue mínimo en capitales y ciudades de más de 200.000 habitantes entre el año 1 y el año 7.",
+     "cita": "obligaciones de despliegue mínimo de infraestructura en las capitales de departamento y municipios con una población superior a 200.000 habitantes durante los siguientes años",
+     "pagina": 14,
+     "ubicacion": "art. 8"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": "1 estación base por cada 100 mil habitantes",
+     "pagina": 14,
+     "ubicacion": "art. 8 tabla"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "Cantidad mínima de estaciones base",
+     "pagina": 14,
+     "ubicacion": "art. 8 tabla"
+    },
+    "plazo_segun_acto": {
+     "valor": "Anual por 7 años desde la firmeza",
+     "cita": "deberán ser cumplidas en plazos anuales contados a partir de la firmeza de la presente resolución.",
+     "pagina": 14,
+     "ubicacion": "art. 8 parágrafo"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto otorga un nuevo permiso nacional por 20 años a TELECALL en la banda de 3500 MHz (bloque 3380-3460 MHz) tras la subasta de 2023. La contraprestación total es de $318.333 millones, de los cuales el 30,5% se paga mediante obligaciones de hacer (carreteras e instituciones educativas). No registra fecha de firmeza ni ejecutoria.",
+  "dudas": [
+   "No se encontró constancia de firmeza o ejecutoria en el extracto, por lo que las fechas de inicio y fin del permiso quedan en null."
+  ]
+ }
+}

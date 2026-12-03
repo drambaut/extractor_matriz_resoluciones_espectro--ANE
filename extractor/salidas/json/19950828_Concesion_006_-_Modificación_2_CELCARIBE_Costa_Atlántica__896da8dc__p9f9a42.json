@@ -1,0 +1,264 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/CLARO Concesion 1994-2005/19950828 Concesion 006 - Modificación 2 CELCARIBE Costa Atlántica.pdf",
+ "nombre_archivo": "19950828 Concesion 006 - Modificación 2 CELCARIBE Costa Atlántica.pdf",
+ "md5": "896da8dc7bb5e71cb457d00ca51cf3c9",
+ "paginas": 2,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:48:39",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 31.1,
+  "tokens_entrada": 12341,
+  "tokens_salida": 3016,
+  "tokens_razonamiento": 4918,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACION AL CONTRATO DE CONCESION No. 000006 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000006",
+   "cita": "MODIFICACION AL CONTRATO DE CONCESION No. 000006 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "1995-08-28",
+   "cita": "a los veintiocho dias del mes de agosto de 1995",
+   "pagina": 2,
+   "ubicacion": "Cláusula Quinta"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACION AL CONTRATO DE CONCESION No. 000006 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y LA EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+   "cita": "MODIFICACION AL CONTRATO DE CONCESION No. 000006 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y LA EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "hemos convenido modificar el contrato de concesión del servicio de telefonía móvil celular No. 000006 del 28 de marzo de 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "CLAUSULA PRIMERA: LA CLAUSULA SEPTIMA quedara así: TARIFAS PERIODICAS DE CONTRAPRESTACION.",
+   "pagina": 1,
+   "ubicacion": "Cláusula Primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+     "cita": "EMPRESA REGIONAL DE COMUNICACIONES CELULARES DE LA COSTA ATLANTICA S.A., CELCARIBE S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000006/1994",
+     "cita": "contrato de concesión del servicio de telefonía móvil celular No. 000006 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000006",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "modificar el contrato de concesión del servicio de telefonía móvil celular No. 000006 del 28 de marzo de 1994",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "CALIDAD DEL SERVICIO.-El concesionario se obliga a prestar el servicio de telefonía móvil celular en forma continua y eficiente",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "suministrar al MINISTERIO DE COMUNICACIONES dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral; el cual tendrá lugar en las techas marzo treinta y uno (31), junio treinta (30), septiembre (30), y diciembre treinta y uno (31); es decir el treinta (30) de abril, el treinta de (30) de julio, el treinta (30) octubre y el treinta (30) de enero de cada año, la información prevista en dicho pliego sobre las condiciones y la calidad en que se esté prestando el servicio.",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "descripcion_obligacion": {
+     "valor": "Suministrar al Ministerio de Comunicaciones dentro de los 30 días corridos siguientes al vencimiento de cada período trimestral la información prevista en el Pliego de Condiciones sobre la calidad del servicio.",
+     "cita": "suministrar al MINISTERIO DE COMUNICACIONES dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral; el cual tendrá lugar en las techas marzo treinta y uno (31), junio treinta (30), septiembre (30), y diciembre treinta y uno (31); es decir el treinta (30) de abril, el treinta de (30) de julio, el treinta (30) octubre y el treinta (30) de enero de cada año, la información prevista en dicho pliego sobre las condiciones y la calidad en que se esté prestando el servicio.",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral",
+     "cita": "dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "RECEPCIÓN DE QUEJAS.EI concesionario deberá establecer un sistema eficiente de recepción y trámite de quejas por parte de los suscriptores y/o de terceros",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "RECEPCIÓN DE QUEJAS.EI concesionario deberá establecer un sistema eficiente de recepción y trámite de quejas por parte de los suscriptores y/o de terceros",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "descripcion_obligacion": {
+     "valor": "Establecer un sistema eficiente de recepción y trámite de quejas de suscriptores y/o terceros e informar trimestralmente al Ministerio sobre su recepción, naturaleza, trámite y medidas correctivas.",
+     "cita": "EI concesionario deberá establecer un sistema eficiente de recepción y trámite de quejas por parte de los suscriptores y/o de terceros y de reparación de las fallas de la red a que hubiere lugar e informará dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente periodo trimestral; el cual tendrá lugar en las fechas marzo treinta y uno (31), junio treinta (30), septiembre (30), y diciembre treinta y uno (31); es decir el treinta(30) de abril, el treinta de (30) de julio, el treinta (30) octubre y el treinta (30) de enero de cada año, al MINISTERIO DE COMUNICACIONES sobre la oportuna recepción de estas, su naturaleza, trámite y las medidas correctivas que respecto de ellas se adopten",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente periodo trimestral",
+     "cita": "dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente periodo trimestral",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El documento modifica el contrato de concesión No. 000006 del 28 de marzo de 1994 con Celcaribe S.A., ajustando la tarifa periódica de contraprestación a un 5% de los ingresos brutos mensuales de la empresa pagadero trimestralmente. Adicionalmente modifica las condiciones de reporte trimestral de calidad del servicio y recepción/tramitación de quejas. No fija valores en dinero determinados ni altera plazos de vigencia ni bandas de frecuencia.",
+  "dudas": [
+   "No se especifica número de expediente en el documento.",
+   "No se detallan rangos o bloques de frecuencia en MHz en las cláusulas modificadas."
+  ]
+ }
+}

@@ -1,0 +1,278 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Recurso/Res 04542 del 21 de diciembre de 2022.pdf",
+ "nombre_archivo": "Res 04542 del 21 de diciembre de 2022.pdf",
+ "md5": "4761768ec7c6f292a23bb3b7be58aa38",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-19T16:41:05",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 23.9,
+  "tokens_entrada": 13405,
+  "tokens_salida": 2778,
+  "tokens_razonamiento": 2382,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 04542 DEL 21 DE DICIEMBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "04542",
+   "cita": "RESOLUCIÓN NÚMERO 04542 DEL 21 DE DICIEMBRE DE 2022",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2022-12-21",
+   "cita": "Dada en Bogotá, D. C., a los 21 días de diciembre de 2022",
+   "pagina": 3,
+   "ubicacion": "parte final"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se corrige un error formal de transcripción de la Resolución 4091 del 21 de noviembre de 2022",
+   "cita": "\"Por la cual se corrige un error formal de transcripción de la Resolución 4091 del 21 de noviembre de 2022\"",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Corregir, el articulo 2 de la Resolución 4091 del 21 de noviembre de 2022, en el sentido de incluir a la localidad 828 (Puerto Rico)",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+   "pagina": 2,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 3,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "9900000",
+     "cita": "expediente: 9900000",
+     "pagina": 3,
+     "ubicacion": "pie de página"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-",
+     "cita": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.-",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "identificada con NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "acto_relacionado": {
+     "valor": "4091/2022",
+     "cita": "Corregir, el articulo 2 de la Resolución 4091 del 21 de noviembre de 2022",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años.",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "segmentos": [
+     {
+      "situacion": "mencionado",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "rango de frecuencias 733 MHz a 743 MHz pareado con 788 MHz a 798 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "pareado",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "inferior_1_mhz": {
+       "valor": "733",
+       "cita": "733 MHz a 743 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "superior_1_mhz": {
+       "valor": "743",
+       "cita": "733 MHz a 743 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "inferior_2_mhz": {
+       "valor": "788",
+       "cita": "788 MHz a 798 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "superior_2_mhz": {
+       "valor": "798",
+       "cita": "788 MHz a 798 MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      },
+      "mhz_declarados": {
+       "valor": "20",
+       "cita": "un (1) bloque de veinte (20) MHz",
+       "pagina": 1,
+       "ubicacion": "considerando 1.1"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "4091",
+    "anio": "2022",
+    "relacion": "modifica",
+    "cita": "Corregir, el articulo 2 de la Resolución 4091 del 21 de noviembre de 2022, en el sentido de incluir a la localidad 828 (Puerto Rico)",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2911",
+    "anio": "2022",
+    "relacion": "citado",
+    "cita": "COMUNICACIÓN CELULAR S.A. -COMCEL S.A.- interpuso recurso de reposición contra la Resolución 2911 del 12 de agosto de 2022.",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "permiso original",
+    "cita": "Que mediante la Resolución 331 del 20 de febrero de 2020, el Ministerio de Tecnologías de la Información y las Comunicaciones (en adelante el Ministerio), otorgó a la sociedad COMUNICACIÓN CELULAR S.A. - COMCEL S.A.-",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "Localidad",
+     "pagina": 2,
+     "ubicacion": "art. 1, tabla"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 4091/2022] Ampliación de plazo para el cumplimiento de cobertura en 12 localidades, corrigiendo la omisión de la localidad 828 (Puerto Rico).",
+     "cita": "Corregir, el articulo 2 de la Resolución 4091 del 21 de noviembre de 2022, en el sentido de incluir a la localidad 828 (Puerto Rico)",
+     "pagina": 2,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "12",
+     "cita": "BRISAS QUEBRADA OSCURA RESGUARDO ÑUKANCHIPA/C. POBLADO PUERTO OSPINA ALTAMIRA SANTA ROSA SAN MIGUEL LA MANA CARTAGENA DEL CHAIRÁ VUELTA LARGA PUERTO RICO LAS PILAS EL TAMBO",
+     "pagina": 2,
+     "ubicacion": "art. 1, tabla"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Localidad",
+     "pagina": 2,
+     "ubicacion": "art. 1, tabla"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta fechas diversas en 2022 y 2023",
+     "cita": "Hasta el 13/12/2022",
+     "pagina": 2,
+     "ubicacion": "art. 1, tabla"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto corrige un error de transcripción en la Resolución 4091 de 2022 (recurso de reposición). Incluye la localidad 828 (Puerto Rico) en la tabla de obligaciones de cobertura con plazo al 13/12/2022. No altera las frecuencias ni la vigencia del permiso original de 700 MHz.",
+  "dudas": []
+ }
+}

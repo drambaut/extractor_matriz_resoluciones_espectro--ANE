@@ -1,0 +1,261 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/MOVISTAR Concesion 1994-2005/19950828 Concesion 003 - Modificación 1 COCELCO Occidente.pdf",
+ "nombre_archivo": "19950828 Concesion 003 - Modificación 1 COCELCO Occidente.pdf",
+ "md5": "c91ffa6eaa87ffc2f56fa30295467829",
+ "paginas": 2,
+ "escaneado": true,
+ "procesado": "2026-11-24T15:56:40",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 44.7,
+  "tokens_entrada": 12304,
+  "tokens_salida": 2726,
+  "tokens_razonamiento": 3429,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "MODIFICACION EL CONTRATO DE CONCESION No. 000003 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000003",
+   "cita": "MODIFICACION EL CONTRATO DE CONCESION No. 000003 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "1995-08-28",
+   "cita": "Para constancia se firma la presente modificación al contrato de concesión No. 000003 le 1994, en Santafé de Bogotá D.C., a los veintiocho dias del mes de agosto de 1995",
+   "pagina": 2,
+   "ubicacion": "Cláusula Quinta"
+  },
+  "titulo_acto": {
+   "valor": "MODIFICACION EL CONTRATO DE CONCESION No. 000003 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y LA COMPAÑIA CELULAR DE OLOMBIA S.A. COCELCO S.A.",
+   "cita": "MODIFICACION EL CONTRATO DE CONCESION No. 000003 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y LA COMPAÑIA CELULAR DE OLOMBIA S.A. COCELCO S.A.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "hemos convenido modificar el contrato de concesión del servicio de telefonía móvil celular No. 000003 del 28 de marzo de 1994 en los siguientes términos:",
+   "pagina": 1,
+   "ubicacion": "Introducción"
+  },
+  "aspecto_afectado": {
+   "valor": "Contraprestación",
+   "cita": "CLAUSULA PRIMERA: LA CLAUSULA SEPTIMA quedara así: TARIFAS PERIODICAS DE CONTRAPRESTACION.",
+   "pagina": 1,
+   "ubicacion": "Cláusula Primera"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "COMPAÑIA CELULAR DE COLOMBIA S.A. COCELCO S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COMPAÑIA CELULAR DE COLOMBIA S.A. COCELCO S.A.",
+     "cita": "COMPAÑIA CELULAR DE COLOMBIA S.A. COCELCO S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000003/1994",
+     "cita": "contrato de concesión del servicio de telefonía móvil celular No. 000003 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Introducción"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000003",
+    "anio": "1994",
+    "relacion": "modifica",
+    "cita": "modificar el contrato de concesión del servicio de telefonía móvil celular No. 000003 del 28 de marzo de 1994",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "suministrar al MINISTERIO DE COMUNICACIONES dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "la información prevista en dicho pliego sobre las condiciones y la calidad en que se esté prestando el servicio",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "descripcion_obligacion": {
+     "valor": "Suministrar al Ministerio de Comunicaciones dentro de los 30 días corridos siguientes al vencimiento de cada período trimestral la información sobre las condiciones y calidad en que se presta el servicio.",
+     "cita": "suministrar al MINISTERIO DE COMUNICACIONES dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral el cual tendrá lugar en las fechas marzo treinta y uno (31) junio treinta (30), septiembre (30),y diciembre treinta y uno (31); es decir el treinta(30) de abril, el treinta de (30) de julio, el treinta (30) octubre y el treinta (30) de enero de cada año, la información prevista en dicho pliego sobre las condiciones y la calidad en que se esté prestando el servicio.",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral",
+     "cita": "dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral",
+     "pagina": 2,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "informara dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "recepción y trámite de quejas por parte de los suscriptores ylo de terceros y de reparación de las fallas de la red",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "descripcion_obligacion": {
+     "valor": "Establecer un sistema eficiente de recepción y trámite de quejas e informar trimestralmente al Ministerio sobre su oportuna recepción, naturaleza, trámite y medidas correctivas.",
+     "cita": "El concesionario deberá establecer un sistema eficiente de recepción y trámite de quejas por parte de los suscriptores ylo de terceros y de reparación de las fallas de la red a que hubiere lugar e informara dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "Dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral",
+     "cita": "dentro de los treinta (30) días corridos siguientes al vencimiento del correspondiente período trimestral",
+     "pagina": 2,
+     "ubicacion": "Cláusula Tercera"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto modifica las Cláusulas Séptima, Décima y Décima Segunda del Contrato de Concesión No. 000003 de 1994 otorgado a COCELCO S.A. Define los conceptos computables y excluidos para la tarifa periódica de contraprestación correspondiente al 5% de los ingresos brutos mensuales por uso de espectro y fija las fechas de reporte trimestral. No establece un monto fijo en COP ni modifica frecuencias, vigencia del permiso ni ámbito geográfico.",
+  "dudas": []
+ }
+}

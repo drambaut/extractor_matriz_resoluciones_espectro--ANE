@@ -1,0 +1,253 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/MOVISTAR Concesion 1994-2005/20040326 Concesion 001 - Prorroga BELLSOUTH Oriente.pdf",
+ "nombre_archivo": "20040326 Concesion 001 - Prorroga BELLSOUTH Oriente.pdf",
+ "md5": "a34ed9a06269d136ca1f3778c7162579",
+ "paginas": 22,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:02:39",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 30.1,
+  "tokens_entrada": 24164,
+  "tokens_salida": 2421,
+  "tokens_razonamiento": 3548,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "FORMALIZACIÓN DE LA PRORROGA DEL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000001 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "000001",
+   "cita": "NÚMERO 000001 DEL 28 DE MARZO DE 1994",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2004-03-26",
+   "cita": "26 de marzo de 2004",
+   "pagina": 7,
+   "ubicacion": "Pie de firma"
+  },
+  "titulo_acto": {
+   "valor": "FORMALIZACIÓN DE LA PRORROGA DEL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000001 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y BELLSOUTH COLOMBIA S.A.",
+   "cita": "FORMALIZACIÓN DE LA PRORROGA DEL CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DEL SERVICIO DE TELEFONÍA MÓVIL CELULAR NÚMERO 000001 DEL 28 DE MARZO DE 1994, SUSCRITO ENTRE EL MINISTERIO DE COMUNICACIONES Y BELLSOUTH COLOMBIA S.A.",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "hemos convenido formalizar la prórroga del contrato de concesión No. 000001 del 28 de marzo de 1994",
+   "pagina": 1,
+   "ubicacion": "Consideraciones"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "El término de duración de la presente rrorroga sera de diez (10) anos contados a partir del 29 de marzo de 2004 hasta 28 de marzo del año 2014.",
+   "pagina": 4,
+   "ubicacion": "Cláusula Segunda"
+  },
+  "fecha_efectos": {
+   "valor": "2004-03-29",
+   "cita": "contados a partir del 29 de marzo de 2004",
+   "pagina": 4,
+   "ubicacion": "Cláusula Segunda"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "VALOR DE LA PRORROGA: US $ 38.853.000.00",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "EL CONCESIONARIO deberá pagar... un suma única de Treinta y ocho millones ochocientos cincuenta y tres mil dólares de los Estados Unidos de América (US$ 38'853.000.00).",
+   "pagina": 2,
+   "ubicacion": "Cláusula Primera de modificación de 1997"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "OTRO",
+     "cita": "CONCESIONARIO: BELLSOUTH COLOMBIA S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "BELLSOUTH COLOMBIA S.A.",
+     "cita": "Sociedad BELLSOUTH COLOMBIA S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": "000001/1994",
+     "cita": "contrato de concesión No. 000001 del 28 de marzo de 1994",
+     "pagina": 1,
+     "ubicacion": "Consideraciones"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2004-03-29",
+     "cita": "marzo 29 del 2004",
+     "pagina": 2,
+     "ubicacion": "Consideraciones E"
+    },
+    "fin_permiso": {
+     "valor": "2014-03-28",
+     "cita": "hasta 28 de marzo del año 2014.",
+     "pagina": 4,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "diez (10) anos contados a partir del 29 de marzo de 2004",
+     "pagina": 4,
+     "ubicacion": "Cláusula Segunda"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000001",
+    "anio": "1994",
+    "relacion": "permiso original",
+    "cita": "contrato de concesión No. 000001 del 28 de marzo de 1994",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3618",
+    "anio": "1993",
+    "relacion": "citado",
+    "cita": "Resolución No. 3618 de 1993",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "078",
+    "anio": "1994",
+    "relacion": "citado",
+    "cita": "Resolución No. 078 del 22 de enero de 1994",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "tecnica_administrativa",
+    "tipo_obligacion": {
+     "valor": "Otra",
+     "cita": "CLÁUSULA SEXTA.- La cláusula DÉCIMA QUINTA del contrato de concesión quedará así: \"CLÁUSULA DECIMA QUINTA. DIRECTORIO TELEFÓNICO.",
+     "pagina": 6,
+     "ubicacion": "Cláusula Sexta"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "información respecto al número telefónico de aquellos suscriptores",
+     "pagina": 6,
+     "ubicacion": "Cláusula Sexta"
+    },
+    "descripcion_obligacion": {
+     "valor": "Proporcionar gratuitamente información telefónica de suscriptores que lo autoricen expresamente.",
+     "cita": "proporcionar a sus suscriptores... en forma gratuita, información respecto al número telefónico de aquellos suscriptores",
+     "pagina": 6,
+     "ubicacion": "Cláusula Sexta"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses",
+     "cita": "ocho (8) meses contados a partir de la firma de la formalización de la prórroga",
+     "pagina": 6,
+     "ubicacion": "Cláusula Sexta"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Formalización de la prórroga por 10 años (2004-2014) del contrato 001 de 1994 para la Red B en el área Oriental. El valor de la prórroga se fijó en US$ 38.853.000,00 pagados anticipadamente en 1997. Se define un anexo técnico con indicadores de calidad y se ajusta la cláusula de directorio telefónico.",
+  "dudas": [
+   "No se identifica el código de expediente numérico (91XXXXXX).",
+   "El NIT del operador no aparece en el texto.",
+   "El valor está en USD y no se proporciona la conversión a COP vigente a la fecha del acto."
+  ]
+ }
+}

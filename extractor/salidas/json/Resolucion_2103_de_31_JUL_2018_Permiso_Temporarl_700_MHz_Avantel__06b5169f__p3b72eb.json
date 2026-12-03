@@ -1,0 +1,302 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/05_TEMP_2018-2019/AVANTEL/Resolucion 2103 de 31 JUL 2018 Permiso Temporarl 700 MHz Avantel.pdf",
+ "nombre_archivo": "Resolucion 2103 de 31 JUL 2018 Permiso Temporarl 700 MHz Avantel.pdf",
+ "md5": "06b5169f72429b88b24275832ea1de7d",
+ "paginas": 25,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:54:37",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 77.2,
+  "tokens_entrada": 29696,
+  "tokens_salida": 2820,
+  "tokens_razonamiento": 2634,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.925,
+  "completas": [
+   1,
+   2,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   24,
+   25
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "omitidas": [
+   14,
+   23
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0002103 DE 2018",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0002103",
+   "cita": "RESOLUCIÓN NÚMERO 0002103 DE 2018",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-07-31",
+   "cita": "31 JUL 2018",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se OTORGA un permiso temporal para uso del espectro radioeléctrico en la banda de 700 MHz a AVANTEL S.A.S., identificada con NIT. 830016046-1, para la operación y prestación de servicios móviles terrestres (Expediente con Código 12347)",
+   "cita": "Por la cual se OTORGA un permiso temporal para uso del espectro radioeléctrico en la banda de 700 MHz a AVANTEL S.A.S., identificada con NIT. 830016046-1, para la operación y prestación de servicios móviles terrestres (Expediente con Código 12347)",
+   "pagina": 2,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "ARTICULO PRIMERO. OTORGAR permiso temporal para el uso del espectro radioeléctrico a AVANTEL S.A.S.",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "OTORGAR permiso temporal para el uso del espectro radioeléctrico a AVANTEL S.A.S., identificada con NIT. 830016046-1",
+   "pagina": 8,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2018-07-31",
+   "cita": "ARTICULO NOVENO. VIGENCIA. La presente resolución rige a partir de la fecha de su firmeza, salvo el artículo primero que entra en vigor a partir de su expedición.",
+   "pagina": 12,
+   "ubicacion": "art. 9"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12347",
+     "cita": "Expediente con Código 12347",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "operador": {
+     "valor": "AVANTEL",
+     "cita": "AVANTEL S.A.S.",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "AVANTEL S.A.S.",
+     "cita": "AVANTEL S.A.S.",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "830016046-1",
+     "cita": "NIT. 830016046-1",
+     "pagina": 2,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": "2018-08-22",
+     "cita": "quedando en firme el día 22/08/2018",
+     "pagina": 15,
+     "ubicacion": "Constancia de Firmeza"
+    },
+    "inicio_permiso": {
+     "valor": "2018-08-01",
+     "cita": "La vigencia del permiso será por el periodo comprendido entre el 1 de agosto de 2018",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "fin_permiso": {
+     "valor": "2019-07-31",
+     "cita": "y el 31 de julio de 2019",
+     "pagina": 8,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "700 MHz",
+       "cita": "en la banda de 700 MHz",
+       "pagina": 2,
+       "ubicacion": "título"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "718-723 MHz pareado con 773-778 MHz",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "718",
+       "cita": "718-723 MHz",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "723",
+       "cita": "718-723 MHz",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "773",
+       "cita": "773-778 MHz",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "778",
+       "cita": "773-778 MHz",
+       "pagina": 8,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "10 MHz de espectro radioeléctrico en la Banda de 700 MHz",
+       "pagina": 7,
+       "ubicacion": "Consideraciones"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "917",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "de conformidad con lo dispuesto en la Resolución 917 de 2015",
+    "pagina": 10
+   },
+   {
+    "numero_acto": "1090",
+    "anio": "2016",
+    "relacion": "citado",
+    "cita": "modificada por la Resolución 1090 de 2016",
+    "pagina": 10
+   },
+   {
+    "numero_acto": "3703",
+    "anio": "2013",
+    "relacion": "citado",
+    "cita": "Resolución 3703 de 18 de septiembre de 2013 se estableció que para todos los efectos legales, trámites o gestiones al interior de este Ministerio la sociedad AVANTEL S.A. se denomina AVANTEL S.A.S.",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ARTÍCULO TERCERO. OBLIGACIONES DE COBERTURA. - AVANTEL S.A.S., deberá adecuar su infraestructura para la ampliación de cobertura",
+     "pagina": 9,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "ampliación de cobertura de su servicio en las localidades",
+     "pagina": 9,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "Adecuación de infraestructura para ampliación de cobertura en 5 localidades: San Pedro (Guamal, Meta), El Callejón (Aipe, Huila), Canelo (Sabana de Torres, Santander), El Naranjito (Villagarzón, Putumayo) y La Clara (Puerto Nare, Antioquia).",
+     "cita": "ANEXO 1 LISTADO DE OBLIGACIONES DE COBERTURA",
+     "pagina": 13,
+     "ubicacion": "Anexo I"
+    },
+    "cantidad_comprometida": {
+     "valor": "5",
+     "cita": "descritas en el ANEXO I de la presente Resolución",
+     "pagina": 9,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "en las localidades",
+     "pagina": 9,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 año contado a partir de la firmeza",
+     "cita": "1 año (contado a partir de la firmeza de la presente resolución)",
+     "pagina": 13,
+     "ubicacion": "Anexo I"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Otorga permiso temporal de 10 MHz en 700 MHz a Avantel por un año para garantizar continuidad ante el fin de soporte de red trunking. Establece un pago inicial estimado de USD 1.224.430,07, cuyo valor final en COP se ajustará tras la subasta de 700 MHz. Incluye obligaciones de cobertura en 5 localidades detalladas en el Anexo I.",
+  "dudas": [
+   "No se define un valor total final en COP, ya que el precio por MHz/Pop se determinará con el resultado de la futura subasta."
+  ]
+ }
+}

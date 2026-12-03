@@ -1,0 +1,354 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/CLARO/Modificaciones/Res 00466 del 24 de enero del 2023.pdf",
+ "nombre_archivo": "Res 00466 del 24 de enero del 2023.pdf",
+ "md5": "528c36db879465ec4710879b43bf7e3d",
+ "paginas": 19,
+ "escaneado": true,
+ "procesado": "2026-11-19T15:20:41",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.7-flash",
+  "segundos": 358.1,
+  "tokens_entrada": 26988,
+  "tokens_salida": 4149,
+  "tokens_razonamiento": 2245,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.921,
+  "completas": [
+   1,
+   2,
+   3,
+   6,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18
+  ],
+  "extracto": [
+   4,
+   5,
+   7,
+   8,
+   9,
+   10
+  ],
+  "omitidas": [
+   19
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 00466 DEL 24 DE ENERO DEL 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "00466",
+   "cita": "RESOLUCIÓN NÚMERO 00466 DEL 24 DE ENERO DEL 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2023-01-24",
+   "cita": "RESOLUCIÓN NÚMERO 00466 DEL 24 DE ENERO DEL 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo I de la Resolución 331 del 20 de febrero de 2020",
+   "cita": "\"Por la cual se modifica el Anexo / de la Resolución 331 del 20 de febrero de 2020\"",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Artículo 1. Modificación. Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades:",
+   "pagina": 11,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+   "pagina": 11,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000004",
+     "cita": "Expediente: 99000004",
+     "pagina": 17,
+     "ubicacion": "art. 6"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACION CELULAR S.A. -COMCEL S.A.-",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "razon_social": {
+     "valor": "COMUNICACION CELULAR S.A. -COMCEL S.A.-",
+     "cita": "COMUNICACION CELULAR S.A. -COMCEL S.A.-",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "identificada con NIT 800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "considerando 1.1"
+    },
+    "acto_relacionado": {
+     "valor": "331/2020",
+     "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020",
+     "pagina": 11,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "331",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades:",
+    "pagina": 11
+   },
+   {
+    "numero_acto": "212",
+    "anio": "2020",
+    "relacion": "citado",
+    "cita": "Sin embargo, correspondería con la localidad ya asignada a COMUNICACION CELULAR S.A. - COMCELS.A. 42 PLAYA RICA) mediante de la resolución 212 de 2020.",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "1593",
+    "anio": "2022",
+    "relacion": "citado",
+    "cita": "a través de la Resolución 1593 del 13 de mayo de 2022 se otorgó plazo hasta el 12 de octubre de ese mismo año como periodo de exigibilidad de la obligación de ampliación de cobertura en la localidad en cuestión",
+    "pagina": 7
+   },
+   {
+    "numero_acto": "3690",
+    "anio": "2022",
+    "relacion": "citado",
+    "cita": "a través de la Resolución 3690 del 31 de diciembre de 2022, sobre la que se interpuso recurso que fue resuelto a través de la Resolución 700 del 8 de marzo de 2022",
+    "pagina": 9
+   },
+   {
+    "numero_acto": "700",
+    "anio": "2022",
+    "relacion": "citado",
+    "cita": "sobre la que se interpuso recurso que fue resuelto a través de la Resolución 700 del 8 de marzo de 2022",
+    "pagina": 9
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 11,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 11,
+     "ubicacion": "art. 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 331/2020] Reemplazo de 14 localidades del Anexo I por inexistencia o duplicidad: 1960 por 3749 Rio Grande (plazo 09/07/2023), 1390 por 3750 Pueblo Nuevo, 1910 por 3756 Vallecito, 1900 por 3757 La Cordillera (09/07/2023), 1901 por 3758 Agua Fria (09/07/2023), 1902 por 3760 Limon, 1382 por 3761 Salitre (09/07/2023), 1467 por 3762 Las Señoritas, 1243 por 3763 Hueco Grande (09/07/2023), 3104 por 3764 El Bajo (09/07/2023), 2032 por 3765 La Lindosa, 1941 por 3768 Alto El Pozo (09/07/2023), 857 por 3709 Toldas, y 1565 por 3710 Nueva Granada (09/07/2023).",
+     "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 11,
+     "ubicacion": "art. 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "14",
+     "cita": "14. Localidad 1565:",
+     "pagina": 15,
+     "ubicacion": "art. 1 numeral 14"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 11,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Según cronograma por localidad: 09/07/2023 para año 3; y años 4 y 5 según Anexo I",
+     "cita": "09/07/2023",
+     "pagina": 11,
+     "ubicacion": "art. 1 numeral 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "corregir el municipio donde se encuentra ubicado la localidad de la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "corregir el municipio donde se encuentra ubicado la localidad de la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 331/2020] Corrección de municipio para 3 localidades del Anexo I: 682 Munguido (pasa a Litoral de San Juan, Chocó, plazo 09/07/2023), 1440 Vereda La Esperanza (pasa a Tadó, Chocó), y 2140 El Triunfo de Solano (pasa a Solano, Caquetá, plazo 09/07/2023).",
+     "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de corregir el municipio donde se encuentra ubicado la localidad de la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "3",
+     "cita": "3. Localidad 2140:",
+     "pagina": 16,
+     "ubicacion": "art. 2 numeral 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "corregir el municipio donde se encuentra ubicado la localidad de la obligación de ampliación de cobertura en las siguientes localidades:",
+     "pagina": 15,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "09/07/2023 para localidades año 3; año 5 según Anexo I",
+     "cita": "09/07/2023",
+     "pagina": 15,
+     "ubicacion": "art. 2 numeral 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 16,
+     "ubicacion": "art. 3"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 16,
+     "ubicacion": "art. 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 331/2020] Ampliación de plazo para 8 localidades del Anexo I: 3172 Pavo Real, 3836 El Amparo, 4655 El Camping, 4889 Cuatro de Julio y 2681 Sitio Nuevo (hasta 10/04/2023); 1264 El Chiguaco y 1460 Resguardo Yarinal (hasta 24/02/2023); y 690 Cerro del Naranjo (hasta 31/03/2023).",
+     "cita": "Modificar el Anexo I de la Resolución 331 del 20 de febrero de 2020, en el sentido de ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 16,
+     "ubicacion": "art. 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "8",
+     "cita": "ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 16,
+     "ubicacion": "art. 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "ampliar el plazo para dar cumplimiento a la obligación de ampliación de cobertura de las siguientes localidades:",
+     "pagina": 16,
+     "ubicacion": "art. 3"
+    },
+    "plazo_segun_acto": {
+     "valor": "24/02/2023, 31/03/2023 y 10/04/2023 según la localidad",
+     "cita": "10/04/2023",
+     "pagina": 16,
+     "ubicacion": "art. 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Resolución que modifica el Anexo I de la Resolución 331 de 2020 de COMCEL S.A. (expediente 99000004). Reemplaza 14 localidades por inexistencia o duplicidad, corrige el municipio de 3 localidades y amplía el plazo de cumplimiento para 8 localidades (hasta el 24/02/2023, 31/03/2023 y 10/04/2023). No genera nuevo estado de espectro ni modifica frecuencias, vigencia del permiso ni valores económicos.",
+  "dudas": []
+ }
+}

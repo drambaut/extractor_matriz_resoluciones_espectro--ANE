@@ -1,0 +1,165 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20030203 Concesion 008 - TIGO Anexo 1.pdf",
+ "nombre_archivo": "20030203 Concesion 008 - TIGO Anexo 1.pdf",
+ "md5": "779307d926e19e4c426ebdfca339e375",
+ "paginas": 5,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:44:30",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 23.5,
+  "tokens_entrada": 12494,
+  "tokens_salida": 1240,
+  "tokens_razonamiento": 2625,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Otro",
+   "cita": "Anexo No. 1 - Documentos del Concesionario",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "fecha_acto": {
+   "valor": "2003-02-03",
+   "cita": "Bogotá D.C., 3 de febrero de 2003",
+   "pagina": 2,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Anexo No. 1 - Documentos del Concesionario",
+   "cita": "Anexo No. 1 - Documentos del Concesionario",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otro",
+   "cita": "autoriza al Presidente de la compañía, Doctor Mauricio Mesa Londoño, para llevar a cabo todas las gestiones necesarias con el fin de celebrar los contratos de Concesión",
+   "pagina": 2,
+   "ubicacion": "Carta de remisión"
+  },
+  "aspecto_afectado": {
+   "valor": "Sin cambio del permiso",
+   "cita": "autoriza al Presidente de la compañía, Doctor Mauricio Mesa Londoño, para llevar a cabo todas las gestiones necesarias con el fin de celebrar los contratos de Concesión",
+   "pagina": 2,
+   "ubicacion": "Carta de remisión"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A.",
+     "cita": "COLOMBIA MÓVIL S.A.",
+     "pagina": 1,
+     "ubicacion": "Encabezado"
+    },
+    "nit": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [],
+  "obligaciones": [],
+  "observaciones": "El documento corresponde al Anexo No. 1 del Contrato de Concesión para la prestación de servicios PCS a Colombia Móvil S.A., consistente en la remisión del extracto del Acta No. 001 de la Junta Directiva del 30 de enero de 2003, mediante la cual se autoriza al Presidente de la sociedad a suscribir el contrato de concesión. No contiene asignación de espectro, ni plazos del permiso o valores económicos.",
+  "dudas": [
+   "El documento es un anexo contractual relativo a la representación legal y autorización societaria de Colombia Móvil S.A., y no contiene el cuerpo principal del contrato de concesión ni un número expreso de contrato o expediente."
+  ]
+ }
+}

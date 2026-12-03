@@ -1,0 +1,594 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Modificatorias/Res 2304 2020-11-13 Claro.pdf",
+ "nombre_archivo": "Res 2304 2020-11-13 Claro.pdf",
+ "md5": "c728ef6b16478cd33567af292e39f516",
+ "paginas": 6,
+ "escaneado": false,
+ "procesado": "2026-11-19T22:44:32",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 46.0,
+  "tokens_entrada": 15737,
+  "tokens_salida": 6531,
+  "tokens_razonamiento": 5070,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO  002304 DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "002304",
+   "cita": "RESOLUCIÓN NÚMERO  002304 DE 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2020-11-13",
+   "cita": "Dada en Bogotá, D.C., a los 13 días del mes de noviembre de 2020",
+   "pagina": 6,
+   "ubicacion": "pie de firma"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica el Anexo No. 1 – Obligaciones de Hacer de la Resolución 000212 del 12 de febrero de 2020",
+   "cita": "Por la cual se modifica el Anexo No. 1 – Obligaciones de Hacer de la Resolución 000212 del 12 de febrero de 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por la cual se modifica el Anexo No. 1 – Obligaciones de Hacer de la Resolución 000212 del 12 de febrero de 2020",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "reemplazar la obligación de ampliación de cobertura en las siguientes localidades",
+   "pagina": 3,
+   "ubicacion": "art. 1"
+  },
+  "fecha_efectos": {
+   "valor": "2020-11-13",
+   "cita": "La presente resolución rige a partir de la fecha de su expedición.",
+   "pagina": 6,
+   "ubicacion": "art. 5"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente con Código 11083",
+     "pagina": 6,
+     "ubicacion": "pie de firma"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "considerando"
+    },
+    "acto_relacionado": {
+     "valor": "000212/2020",
+     "cita": "Resolución 000212 del 12 de febrero de 2020",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "000212",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Resolución 000212 del 12 de febrero de 2020",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "3386",
+    "anio": "2019",
+    "relacion": "permiso original",
+    "cita": "Resolución 3386 de 2019",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar la obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LOCALIDAD 10 CÓRDOBA SAN PELAYO EL TERRÓN",
+     "pagina": 3,
+     "ubicacion": "art. 1 numeral 1"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 000212/2020] Reemplazo de la localidad La Haya (San Juan Nepomuceno, Bolívar) por El Terrón (San Pelayo, Córdoba) para la ampliación de cobertura del servicio móvil terrestre IMT.",
+     "cita": "1. Localidad La Haya, municipio San Juan de Nepomuceno, departamento Bolívar: La anterior localidad será reemplazada por: CÓRDOBA SAN PELAYO EL TERRÓN",
+     "pagina": 3,
+     "ubicacion": "art. 1 numeral 1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "EL TERRÓN",
+     "pagina": 3,
+     "ubicacion": "art. 1 numeral 1"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses a partir de la ejecutoria de la presente resolución",
+     "cita": "Plazo de Ejecución (a partir de la ejecutoria de la presente resolución): 8 meses",
+     "pagina": 3,
+     "ubicacion": "art. 1 numeral 1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar la obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LOCALIDAD 18 CALDAS NORCASIA QUIEBRA DE ROQUE",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 000212/2020] Reemplazo de la localidad El Llano (Victoria, Caldas) por Quiebra de Roque (Norcasia, Caldas) para la ampliación de cobertura del servicio móvil terrestre IMT.",
+     "cita": "2. Localidad El Llano, municipio Victoria, departamento Caldas: La anterior localidad será reemplazada por: CALDAS NORCASIA QUIEBRA DE ROQUE",
+     "pagina": 3,
+     "ubicacion": "art. 1 numeral 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "QUIEBRA DE ROQUE",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses a partir de la ejecutoria de la presente resolución",
+     "cita": "Plazo de Ejecución (a partir de la ejecutoria de la presente resolución): 8 meses",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar la obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LOCALIDAD 21 CASANARE SABANALARGA CAÑO BLANCO",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 3"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 000212/2020] Reemplazo de la localidad Corocito (Hato Corozal, Casanare) por Caño Blanco (Sabanalarga, Casanare) para la ampliación de cobertura del servicio móvil terrestre IMT.",
+     "cita": "3. Localidad Corocito, municipio Hato Corozal, departamento del Casanare: La anterior localidad será reemplazada por: CASANARE SABANALARGA CAÑO BLANCO",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 3"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "CAÑO BLANCO",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 3"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses a partir de la ejecutoria de la presente resolución",
+     "cita": "Plazo de Ejecución (a partir de la ejecutoria de la presente resolución): 8 meses",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 3"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar la obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LOCALIDAD 29 HUILA ACEVEDO BOLÍVAR",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 4"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 000212/2020] Reemplazo de la localidad La Unión (Chimichagua, Cesar) por Bolívar (Acevedo, Huila) para la ampliación de cobertura del servicio móvil terrestre IMT.",
+     "cita": "4. Localidad La Unión, municipio Chiminagua, departamento Cesar: La anterior localidad será reemplazada por: HUILA ACEVEDO BOLÍVAR",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 4"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "BOLÍVAR",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 4"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses a partir de la ejecutoria de la presente resolución",
+     "cita": "Plazo de Ejecución (a partir de la ejecutoria de la presente resolución): 8 meses",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar la obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LOCALIDAD 30 HUILA ACEVEDO CRISTO REY",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 5"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 000212/2020] Reemplazo de la localidad San Francisco de Asís (El Copey, Cesar) por Cristo Rey (Acevedo, Huila) para la ampliación de cobertura del servicio móvil terrestre IMT.",
+     "cita": "5. Localidad San Francisco de Asís, municipio El Copey, departamento Cesar La anterior localidad será reemplazada por: HUILA ACEVEDO CRISTO REY",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 5"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "CRISTO REY",
+     "pagina": 4,
+     "ubicacion": "art. 1 numeral 5"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses a partir de la ejecutoria de la presente resolución",
+     "cita": "Plazo de Ejecución (a partir de la ejecutoria de la presente resolución): 8 meses",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 5"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar la obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LOCALIDAD 32 VALLE DEL CAUCA PALMIRA COMBIA",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 6"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 000212/2020] Reemplazo de la localidad Tocaimo (San Diego, Cesar) por Combia (Palmira, Valle del Cauca) para la ampliación de cobertura del servicio móvil terrestre IMT.",
+     "cita": "6. Localidad Tocaimo, municipio San Diego, Departamento Cesar La anterior localidad será reemplazada por: VALLE DEL CAUCA PALMIRA COMBIA",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 6"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "COMBIA",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 6"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses a partir de la ejecutoria de la presente resolución",
+     "cita": "Plazo de Ejecución (a partir de la ejecutoria de la presente resolución): 8 meses",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 6"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar la obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LOCALIDAD 41 CUNDINAMARCA SESQUILÉ EL HATO",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 7"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 000212/2020] Reemplazo de la localidad inexistente La Cristalina (La Macarena, Meta) por El Hato (Sesquilé, Cundinamarca) para la ampliación de cobertura del servicio móvil terrestre IMT.",
+     "cita": "7. Localidad La Cristalina, municipio La Macarena, departamento del Meta (inexistente) La anterior localidad será reemplazada por: CUNDINAMARCA SESQUILÉ EL HATO",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 7"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "EL HATO",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 7"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses a partir de la ejecutoria de la presente resolución",
+     "cita": "Plazo de Ejecución (a partir de la ejecutoria de la presente resolución): 8 meses",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 7"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar la obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LOCALIDAD 48 VALLE DEL CAUCA BUENAVENTURA C.C. DE LA CUENCA DEL RIO MAYORQUIN/C.POBLADO PAPAYAL, BOCAS DE MAYORQUIN",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 8"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 000212/2020] Reemplazo de la localidad El 27 (El Carmen de Chucurí, Santander) por C.C. de la Cuenca del Río Mayorquin/C.Poblado Papayal, Bocas de Mayorquin (Buenaventura, Valle del Cauca) para la ampliación de cobertura del servicio móvil terrestre IMT.",
+     "cita": "8. Localidad El 27, municipio El Carmen de Chucurí, departamento Santander: La anterior localidad será reemplazada por: VALLE DEL CAUCA BUENAVENTURA C.C. DE LA CUENCA DEL RIO MAYORQUIN/C.POBLADO PAPAYAL, BOCAS DE MAYORQUIN",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 8"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "C.C. DE LA CUENCA DEL RIO MAYORQUIN/C.POBLADO PAPAYAL, BOCAS DE MAYORQUIN",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 8"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses a partir de la ejecutoria de la presente resolución",
+     "cita": "Plazo de Ejecución (a partir de la ejecutoria de la presente resolución): 8 meses",
+     "pagina": 5,
+     "ubicacion": "art. 1 numeral 8"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar la obligación de ampliación de cobertura",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "LOCALIDAD 49 VALLE DEL CAUCA BUENAVENTURA SAN JOSÉ",
+     "pagina": 6,
+     "ubicacion": "art. 1 numeral 9"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de Res 000212/2020] Reemplazo de la localidad Bocas Rosario (Puerto Wilches, Santander) por San José (Buenaventura, Valle del Cauca) para la ampliación de cobertura del servicio móvil terrestre IMT.",
+     "cita": "9. Localidad Bocas Rosario, municipio Puerto Wilches, departamento Santander: La anterior localidad será reemplazada por: VALLE DEL CAUCA BUENAVENTURA SAN JOSÉ",
+     "pagina": 6,
+     "ubicacion": "art. 1 numeral 9"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "SAN JOSÉ",
+     "pagina": 6,
+     "ubicacion": "art. 1 numeral 9"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar la obligación de ampliación de cobertura en las siguientes localidades",
+     "pagina": 3,
+     "ubicacion": "art. 1"
+    },
+    "plazo_segun_acto": {
+     "valor": "8 meses a partir de la ejecutoria de la presente resolución",
+     "cita": "Plazo de Ejecución (a partir de la ejecutoria de la presente resolución): 8 meses",
+     "pagina": 6,
+     "ubicacion": "art. 1 numeral 9"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 002304 del 13 de noviembre de 2020 modifica el Anexo No. 1 de la Resolución 000212 de 2020, autorizando el reemplazo de 9 localidades asignadas a COMCEL S.A. como obligaciones de hacer de cobertura (por contar previamente con cobertura o ser inexistente). Cada nueva localidad tiene un plazo de ejecución de 8 meses a partir de la ejecutoria del acto. Las demás condiciones de la Resolución 000212 de 2020 continúan vigentes.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,293 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/06_REN_2019/CLARO/Res 1608 del 28 de junio de 2017.pdf",
+ "nombre_archivo": "Res 1608 del 28 de junio de 2017.pdf",
+ "md5": "3e4a640747b279c060eea51e796f4e27",
+ "paginas": 15,
+ "escaneado": true,
+ "procesado": "2026-11-20T03:34:07",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 32.4,
+  "tokens_entrada": 22267,
+  "tokens_salida": 3095,
+  "tokens_razonamiento": 5491,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.913,
+  "completas": [
+   1,
+   2,
+   3,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   15
+  ],
+  "extracto": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "omitidas": [
+   14
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0001608 DE 2017",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "01608",
+   "cita": "0001608",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2017-06-28",
+   "cita": "28 JUN 2017",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se renueva a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., NIT 800153993-7, un permiso temporal otorgado mediante la Resolución 1187 del 28 de junio de 2016, para la operación y prestación del servicio móvil terrestre",
+   "cita": "Por la cual se renueva a COMUNICACIÓN CELULAR S.A. - COMCEL S.A., NIT 800153993-7, un permiso temporal otorgado mediante la Resolución 1187 del 28 de junio de 2016, para la operación y prestación del servicio móvil terrestre",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Renueva",
+   "cita": "Renovar el permiso temporal para el uso del espectro radioeléctrico otorgado a Comunicación Celular S.A. COMCEL S.A",
+   "pagina": 8,
+   "ubicacion": "Articulo Primero"
+  },
+  "aspecto_afectado": {
+   "valor": "Plazo",
+   "cita": "por el periodo comprendido entre el 1º de julio de 2017 al 30 de junio de 2018",
+   "pagina": 8,
+   "ubicacion": "Articulo Primero"
+  },
+  "fecha_efectos": {
+   "valor": "2017-07-01",
+   "cita": "por el periodo comprendido entre el 1º de julio de 2017 al 30 de junio de 2018",
+   "pagina": 8,
+   "ubicacion": "Articulo Primero"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": "DOS MILLONES OCHOCIENTOS CINCUENTA Y SIETE MIL QUINIENTOS VEINTICINCO DOLARES AMERICANOS (USD$ 2.857.525)",
+   "pagina": 9,
+   "ubicacion": "Articulo Segundo"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": "DOS MILLONES OCHOCIENTOS CINCUENTA Y SIETE MIL QUINIENTOS VEINTICINCO DOLARES AMERICANOS (USD$ 2.857.525)",
+   "pagina": 9,
+   "ubicacion": "Articulo Segundo"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": "Los costos en que incurra Comunicación Celular S.A. COMCEL S.A. por la ampliación de cobertura de que trata el presente articulo estarán a su cargo.",
+   "pagina": 9,
+   "ubicacion": "Articulo Tercero"
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "11083",
+     "cita": "Expediente con Código 11083",
+     "pagina": 12,
+     "ubicacion": "Firmas"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "800153993-7",
+     "cita": "800153993-7",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "1187/2016",
+     "cita": "otorgado mediante la Resolución 1187 del 28 de junio de 2016",
+     "pagina": 8,
+     "ubicacion": "Articulo Primero"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2017-07-17",
+     "cita": "quedando en firme el dia 17/07/2017",
+     "pagina": 15,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": "2017-07-01",
+     "cita": "por el periodo comprendido entre el 1º de julio de 2017 al 30 de junio de 2018",
+     "pagina": 8,
+     "ubicacion": "Articulo Primero"
+    },
+    "fin_permiso": {
+     "valor": "2018-06-30",
+     "cita": "por el periodo comprendido entre el 1º de julio de 2017 al 30 de junio de 2018",
+     "pagina": 8,
+     "ubicacion": "Articulo Primero"
+    },
+    "duracion_permiso": {
+     "valor": "1 año",
+     "cita": "por el periodo comprendido entre el 1º de julio de 2017 al 30 de junio de 2018",
+     "pagina": 8,
+     "ubicacion": "Articulo Primero"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "subasta de la banda de 1900 MHz",
+       "pagina": 1,
+       "ubicacion": "Antecedentes"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "rango de frecuencias comprendido entre 1865 MHz a 1867.5 MHz y 1945 MHz a 1947.5 MHz",
+       "pagina": 8,
+       "ubicacion": "Articulo Primero"
+      },
+      "inferior_1_mhz": {
+       "valor": "1865",
+       "cita": "1865 MHz",
+       "pagina": 8,
+       "ubicacion": "Articulo Primero"
+      },
+      "superior_1_mhz": {
+       "valor": "1867.5",
+       "cita": "1867.5 MHz",
+       "pagina": 8,
+       "ubicacion": "Articulo Primero"
+      },
+      "inferior_2_mhz": {
+       "valor": "1945",
+       "cita": "1945 MHz",
+       "pagina": 8,
+       "ubicacion": "Articulo Primero"
+      },
+      "superior_2_mhz": {
+       "valor": "1947.5",
+       "cita": "1947.5 MHz",
+       "pagina": 8,
+       "ubicacion": "Articulo Primero"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "el valor de 5 MHz por año",
+       "pagina": 7,
+       "ubicacion": "Considerandos"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1187",
+    "anio": "2016",
+    "relacion": "renueva",
+    "cita": "un permiso temporal otorgado mediante la Resolución 1187 del 28 de junio de 2016",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2261",
+    "anio": "2011",
+    "relacion": "permiso original",
+    "cita": "mediante la Resolución 2261 de 2011 el Ministerio de Tecnologias de la Información y las Comunicaciones olorgó a Comunicación Celular S.A. COMCEL S.A., permiso temporal",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "1716",
+    "anio": "2016",
+    "relacion": "modifica",
+    "cita": "A través de la Resolución 1716 de 14 de septiembre de 2016, la cual quedó en firme el 10 de octubre de 2016, se resolvió el recurso de reposición interpuesto contra la Resolución 1187 de 2016, modificando, entre otros, su artículo tercero",
+    "pagina": 3
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "deberá adecuar su infraestructura para la ampliación de cobertura de su servicio en las localidades",
+     "pagina": 9,
+     "ubicacion": "Articulo Tercero"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "en las localidades en las cuales se han identificado dificultades para la penetración de mercado móvil",
+     "pagina": 9,
+     "ubicacion": "Articulo Tercero"
+    },
+    "descripcion_obligacion": {
+     "valor": "Ampliación de cobertura móvil en 20 localidades listadas en el Anexo de la resolución",
+     "cita": "no cuentan con cobertura del servicio móvill terrestre descritas en el Anexo de la presente Resolución",
+     "pagina": 9,
+     "ubicacion": "Articulo Tercero"
+    },
+    "cantidad_comprometida": {
+     "valor": "20",
+     "cita": "LISTADO DE LOCALIDADES A SER CUBIERTAS (20 localidades enumeradas)",
+     "pagina": 13,
+     "ubicacion": "Anexo"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "Listado de Localidades",
+     "pagina": 13,
+     "ubicacion": "Anexo"
+    },
+    "plazo_segun_acto": {
+     "valor": "1 año",
+     "cita": "1 año (para todas las localidades)",
+     "pagina": 13,
+     "ubicacion": "Anexo"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "Los costos en que incurra Comunicación Celular S.A. COMCEL S.A. por la ampliación de cobertura de que trata el presente articulo estarán a su cargo.",
+     "pagina": 9,
+     "ubicacion": "Articulo Tercero"
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "Renovación del permiso temporal de COMCEL (Claro) en 1900 MHz (5 MHz FDD) desde el 01/07/2017 hasta el 30/06/2018. El valor del espectro se fija en USD 2.857.525 pagaderos en dos cuotas; no se establece valor en COP debido a que depende de la TRM futura. Se imponen nuevas obligaciones de cobertura en 20 localidades del Anexo con un plazo de 1 año desde la firmeza.",
+  "dudas": [
+   "La contraprestación se establece en USD; no se registra en los campos de COP al no haber un valor fijo en moneda nacional en el texto del acto.",
+   "No se menciona el CCTR."
+  ]
+ }
+}

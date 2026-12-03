@@ -1,0 +1,271 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/05_2013_Subasta_4G/SUB2013/DIRECTV/0003626311 - Resoluciones Notificadas - Edictos - Constancias Ejecutorias Res 877.pdf",
+ "nombre_archivo": "0003626311 - Resoluciones Notificadas - Edictos - Constancias Ejecutorias Res 877.pdf",
+ "md5": "754ce830585c69a5aec6dfcf112e7d5b",
+ "paginas": 43,
+ "escaneado": true,
+ "procesado": "2026-11-23T16:20:34",
+ "version_instrucciones": "5c4599",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 31.5,
+  "tokens_entrada": 47481,
+  "tokens_salida": 2323,
+  "tokens_razonamiento": 4262,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.988,
+  "completas": [
+   1,
+   2,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43
+  ],
+  "extracto": [
+   3,
+   4
+  ],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO* CC°C877",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "877",
+   "cita": "RESOLUCIÓN NÚMERO* CC°C877",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2015-05-15",
+   "cita": "15 MAY 2015",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se modifica la Resolución 3006 del 29 de octubre de 2014.",
+   "cita": "Por la cual se modifica la Resolución 3006 del 29 de octubre de 2014.",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por la cual se modifica la Resolución 3006 del 29 de octubre de 2014.",
+   "pagina": 2,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "Prorrogar en un (1) mes el plazo de cumplimiento de la obligación de migración de las Redes de la Armada Nacional",
+   "pagina": 12,
+   "ubicacion": "art. 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": "ARTÍCULO CUARTO. La presente Resolución rige a partir de la fecha de su firmeza.",
+   "pagina": 13,
+   "ubicacion": "art. 4"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12322",
+     "cita": "Expediente: 12322",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "operador": {
+     "valor": "DIRECTV",
+     "cita": "DIRECTV COLOMBIA LTDA",
+     "pagina": 1,
+     "ubicacion": "encabezado"
+    },
+    "razon_social": {
+     "valor": "DIRECTV COLOMBIA LTDA.",
+     "cita": "DirecTV Colombia LTDA.",
+     "pagina": 2,
+     "ubicacion": "considerandos"
+    },
+    "nit": {
+     "valor": "805006014",
+     "cita": "NIT. 805006014",
+     "pagina": 14,
+     "ubicacion": "notificación"
+    },
+    "acto_relacionado": {
+     "valor": "3006/2014",
+     "cita": "Por la cual se modifica la Resolución 3006 del 29 de octubre de 2014.",
+     "pagina": 2,
+     "ubicacion": "encabezado"
+    },
+    "fecha_ejecutoria": {
+     "valor": "2015-05-22",
+     "cita": "quedando en firme el día 22/05/2015 agotándo así la vía gubernativa",
+     "pagina": 15,
+     "ubicacion": "Constancia de firmeza"
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "3006",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "Por la cual se modifica la Resolución 3006 del 29 de octubre de 2014.",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2626",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "Resolución 2626 del 26 de julio de 2013, mediante la cual se otorgó a DirecTV Colombia LTDA. un permiso para el uso de unas bandas de frecuencia del espectro radioeléctrico",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "424",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "mediante el articulo primero de la Resolución 424 del 5 de marzo de 2014 se modificó el ANEXO 6 - OBLIGACIONES DE MIGRACIÓN: ARMADA NACIONAL DE COLOMBIA",
+    "pagina": 2
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "Modificar el ANEXO 6 - OBLIGACIONES DE MIGRACIÓN: ARMADA NACIONAL DE COLOMBIA\" de la Resolución N° 3006 del 29 de octubre de 2014",
+     "pagina": 5,
+     "ubicacion": "art. 1"
+    },
+    "objeto_obligacion": {
+     "valor": "Otro",
+     "cita": "la obligación de migración de las redes de la Armada Nacional de que trata el articulo Duodécimo de la Resolución 2626 de 2013",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 3006/2014] Ajuste a las especificaciones técnicas del Anexo 6 'Obligaciones de migración: Armada Nacional de Colombia' (trazado y tipo de torres, equipamiento para Cerro Mutis y Cerro Mecana) y prórroga de un (1) mes en el plazo para el cumplimiento de la migración de las redes de la Armada Nacional.",
+     "cita": "la obligación de migración de las redes de la Armada Nacional de que trata el articulo Duodécimo de la Resolución 2626 de 2013 deberá ser cumplida en un término máximo de quince (15) meses contados a partir de la firma del convenio derivado N° 02 de 2014",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "unidad": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "plazo_segun_acto": {
+     "valor": "término máximo de quince (15) meses contados a partir de la firma del convenio derivado N° 02 de 2014",
+     "cita": "deberá ser cumplida en un término máximo de quince (15) meses contados a partir de la firma del convenio derivado N° 02 de 2014",
+     "pagina": 12,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "La Resolución 877 de 2015 modifica el Anexo 6 de la Resolución 3006 de 2014, ajustando especificaciones técnicas de la migración de las redes de la Armada Nacional (infraestructura de torres y sitios Cerro Mecana y Cerro Mutis) y prorrogando en 1 mes el plazo total de cumplimiento de dicha migración a 15 meses desde la firma del Convenio Derivado N° 02 de 2014. No altera rangos de espectro, vigencia del permiso ni montos económicos.",
+  "dudas": []
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "archivo": "../Datos/07_2019_Subasta_IMT/SUB2019/TIGO/Modificaciones 332/2023 Res 1474 del 18 de Abril del 2023 Resuelve Rec Repos Res 4671 de 2022 Res 332 2020.pdf",
+ "nombre_archivo": "2023 Res 1474 del 18 de Abril del 2023 Resuelve Rec Repos Res 4671 de 2022 Res 332 2020.pdf",
+ "md5": "256420c94ce48e0f6a97d5191958f75d",
+ "paginas": 13,
+ "escaneado": false,
+ "procesado": "2026-11-19T14:06:34",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 248.0,
+  "tokens_entrada": 21448,
+  "tokens_salida": 3625,
+  "tokens_razonamiento": 1742,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 0.821,
+  "completas": [
+   1,
+   2,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "extracto": [
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "omitidas": [
+   13
+  ]
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 01474 DE 18 DE ABRIL DE 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "01474",
+   "cita": "RESOLUCIÓN NÚMERO 01474 DE 18 DE ABRIL DE 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2023-04-18",
+   "cita": "RESOLUCIÓN NÚMERO 01474 DE 18 DE ABRIL DE 2023",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT 830.114.921-1, en contra de la Resolución 4671 del 30 de diciembre de 2022",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA MÓVIL S.A. E.S.P. con NIT \n830.114.921-1, en contra de la Resolución 4671 del 30 de diciembre de 2022",
+   "pagina": 1,
+   "ubicacion": "título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Admitir el recurso de reposición interpuesto por COLOMBIA \nMÓVIL S.A. E.S.P., en contra de la Resolución 4671 del 30 de diciembre de 2022",
+   "pagina": 10,
+   "ubicacion": "art. 1"
+  },
+  "aspecto_afectado": {
+   "valor": "Cobertura",
+   "cita": "las nuevas fechas de plazo para el cumplimiento de la obligación de ampliación de cobertura en \nlas localidades asignadas por la Resolución 4671 de 2022 son el 24 de octubre de 2023 para la localidad 3753 \n(Cuicas Ramada) el 17 de octubre de 2023 para la localidad 3755 (El Suspiro).",
+   "pagina": 10,
+   "ubicacion": "considerando 2"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "99000001",
+     "cita": "Expediente: 99000001",
+     "pagina": 11,
+     "ubicacion": "notificación"
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "cita": "COLOMBIA MÓVIL S.A. E.S.P.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "830.114.921-1",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "4671/2022",
+     "cita": "en contra de la Resolución 4671 del 30 de diciembre de 2022",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "20 años",
+     "cita": "por el término de veinte (20) años",
+     "pagina": 1,
+     "ubicacion": "numeral 1.1"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "4671",
+    "anio": "2022",
+    "relacion": "resuelve recurso contra",
+    "cita": "Admitir el recurso de reposición interpuesto por COLOMBIA \nMÓVIL S.A. E.S.P., en contra de la Resolución 4671 del 30 de diciembre de 2022",
+    "pagina": 10
+   },
+   {
+    "numero_acto": "332",
+    "anio": "2020",
+    "relacion": "modifica",
+    "cita": "Modificar el Anexo I de la Resolución 332 del 20 de febrero de 2020, en el sentido de \nreemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+    "pagina": 10
+   },
+   {
+    "numero_acto": "3078",
+    "anio": "2019",
+    "relacion": "citado",
+    "cita": "Anexo IV de la Resolución 3078 de 2019, por la \ncual se declaró la apertura y se establecieron los requisitos, las condiciones y el procedimiento para la \nparticipación en el proceso de selección objetiva mediante el mecanismo de subasta",
+    "pagina": 1
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: \nCódigo \nLocalidad \nMunicipio \nDepartamento \nLatitud \n(DEC) \nLongitud \n(DEC) \nTiempo \nAños \nPlazo \n3753 \nCUICAS \nRAMADA \nSAN MATEO \nBOYACÁ \n6,4343 \n-72,589 \nAño 3 \nHasta el \n24/10/2023",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 4671/2022] Obligación de cobertura móvil en localidad 3753 CUICAS RAMADA (San Mateo, Boyacá), Año 3, en reemplazo de localidad 3584 La Espantosa",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades: \n \n1. Localidad 3584 (La Espantosa): \nCódigo \nLocalidad \nMunicipio \nDepartamento \nLatitud \n(DEC)  \nLongitud \n(DEC)  \nTiempo \nAños  \n3584 \nLA ESPANTOSA \nSAN JUAN \nNEPOMUCENO \nBOLÍVAR \n9,9291 \n-75,1978 \nAño 3 \n \nLa anterior localidad será reemplazada por la siguiente localidad: \nCódigo \nLocalidad \nMunicipio \nDepartamento \nLatitud \n(DEC) \nLongitud \n(DEC) \nTiempo \nAños \nPlazo \n3753 \nCUICAS \nRAMADA \nSAN MATEO \nBOYACÁ \n6,4343 \n-72,589 \nAño 3 \nHasta el \n24/10/2023",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad:",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta el 24/10/2023",
+     "cita": "Hasta el \n24/10/2023",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad: \nCódigo \nLocalidad \nMunicipio \nDepartamento \nLatitud \n(DEC) \nLongitud \n(DEC) \nTiempo \nAños \nPlazo \n3755 \nEL SUSPIRO \nALGECIRAS \nHUILA \n2,6196 \n-75,1716 \nAño 3 \nHasta el \n17/10/2023",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "descripcion_obligacion": {
+     "valor": "[Revisión de 4671/2022] Obligación de cobertura móvil en localidad 3755 EL SUSPIRO (Algeciras, Huila), Año 3, en reemplazo de localidad 977 Bocacerrada",
+     "cita": "2. Localidad 977 (Bocacerrada): \nCódigo  \nLocalidad  \nMunicipio  \nDepartamento  \nLatitud \n(DEC)  \nLongitud \n(DEC)  \nTiempo \nAños  \n0977 \nBOCACERRADA \nSAN ONOFRE \nSUCRE \n10,0594 \n-75,5707 \nAño 3 \n \nLa anterior localidad será reemplazada por la siguiente localidad: \nCódigo \nLocalidad \nMunicipio \nDepartamento \nLatitud \n(DEC) \nLongitud \n(DEC) \nTiempo \nAños \nPlazo \n3755 \nEL SUSPIRO \nALGECIRAS \nHUILA \n2,6196 \n-75,1716 \nAño 3 \nHasta el \n17/10/2023",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "1",
+     "cita": "La anterior localidad será reemplazada por la siguiente localidad:",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "reemplazar lo concerniente a la obligación de ampliación de cobertura de las siguientes localidades",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "plazo_segun_acto": {
+     "valor": "Hasta el 17/10/2023",
+     "cita": "Hasta el \n17/10/2023",
+     "pagina": 10,
+     "ubicacion": "art. 2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición interpuesto por Colombia Móvil S.A. E.S.P. contra la Resolución 4671 de 2022 (que modificó las localidades del Anexo I de la Resolución 332 de 2020). Modifica el artículo 1 de la Resolución 4671 de 2022 corrigiendo el cómputo de plazos para la puesta en servicio de las localidades sustitutas: fija como plazo máximo el 24/10/2023 para Cuicas Ramada y el 17/10/2023 para El Suspiro. No modifica frecuencias ni vigencia del permiso de espectro.",
+  "dudas": []
+ }
+}

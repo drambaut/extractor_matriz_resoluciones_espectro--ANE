@@ -1,0 +1,527 @@
+{
+ "archivo": "../Datos/06_2014_2018_Otros/01_REN_2014/CLARO/Modificatoria/Res 2081 2018-07-30 Claro.pdf",
+ "nombre_archivo": "Res 2081 2018-07-30 Claro.pdf",
+ "md5": "03d20599273eca1e343596589bfac31b",
+ "paginas": 10,
+ "escaneado": true,
+ "procesado": "2026-11-19T17:08:45",
+ "version_instrucciones": "3b72eb",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.8-flash",
+  "segundos": 152.4,
+  "tokens_entrada": 20906,
+  "tokens_salida": 5576,
+  "tokens_razonamiento": 3238,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 0002081 DE 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "numero_acto": {
+   "valor": "0002081",
+   "cita": "0002081",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2018-07-30",
+   "cita": "30 JUL 2018",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se MODIFICA la Resolución 598 de 2014 mediante la cual se renovó un permiso para uso de espectro radioeléctrico de COMUNICACIÓN CELULAR S.A. - COMCEL S.A., identificada con NIT 800.153.993-7 (expediente con código 12.327)",
+   "cita": "Por la cual se MODIFICA la Resolución 598 de 2014 mediante la cual se renovó un permiso para uso de espectro radioeléctrico de COMUNICACIÓN CELULAR S.A. - COMCEL S.A., identificada con NIT 800.153.993-7 (expediente con código 12.327)",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "accion_acto": {
+   "valor": "Modifica",
+   "cita": "Por la cual se MODIFICA la Resolución 598 de 2014",
+   "pagina": 1,
+   "ubicacion": "encabezado"
+  },
+  "aspecto_afectado": {
+   "valor": "Frecuencias",
+   "cita": "se hace necesario modificar los artículos correspondientes de la Resolución 598 de 2014 en lo pertinente, sin que dicha modificación implique cambios en la fecha de inicio y finalización del permiso para uso de espectro radioeléctrico renovado mediante dicho acto administrativo.",
+   "pagina": 6,
+   "ubicacion": "considerandos"
+  },
+  "fecha_efectos": {
+   "valor": "2018-07-01",
+   "cita": "ARTÍCULO TERCERO. La modificación de los artículos segundo y cuarto de la Resolución 598 de 2014 rige a partir del 1 de julio de 2018 para todos los efectos.",
+   "pagina": 9,
+   "ubicacion": "art. 3"
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12327",
+     "cita": "Expediente: 12327.",
+     "pagina": 10,
+     "ubicacion": "final del documento"
+    },
+    "operador": {
+     "valor": "CLARO",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "razon_social": {
+     "valor": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "cita": "COMUNICACIÓN CELULAR S.A. - COMCEL S.A.",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "nit": {
+     "valor": "800.153.993-7",
+     "cita": "800.153.993-7",
+     "pagina": 1,
+     "ubicacion": "título"
+    },
+    "acto_relacionado": {
+     "valor": "598/2014",
+     "cita": "Resolución 598 del 27 de marzo de 2014",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": "2024-03-28",
+     "cita": "hasta el 28 de marzo de 2024",
+     "pagina": 9,
+     "ubicacion": "art. 1"
+    },
+    "duracion_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "Para la Banda de Frecuencias de 850 MHz:",
+       "pagina": 5,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "824,0 MHz a 836,5 MHz, de 869,0 MHz a 881,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "824",
+       "cita": "824,0 MHz a 836,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "836.5",
+       "cita": "824,0 MHz a 836,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "869",
+       "cita": "869,0 MHz a 881,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "881.5",
+       "cita": "869,0 MHz a 881,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "25",
+       "cita": "bloque continuo de frecuencias de 824 MHz a 836,5 MHz y de 869 MHz a 881,5 MHz",
+       "pagina": 5,
+       "ubicacion": "considerandos"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Para la Banda de Frecuencias de 1900 MHz:",
+       "pagina": 5,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1850,0 MHz a 1852,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1850",
+       "cita": "1850,0 MHz a 1852,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1852.5",
+       "cita": "1850,0 MHz a 1852,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1930",
+       "cita": "1930,0 MHz a 1932,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1932.5",
+       "cita": "1930,0 MHz a 1932,5 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "5",
+       "cita": "2x2,5",
+       "pagina": 6,
+       "ubicacion": "considerandos"
+      }
+     },
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "Para la Banda de Frecuencias de 1900 MHz:",
+       "pagina": 5,
+       "ubicacion": "considerandos"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1855,0 MHz a 1860,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "inferior_1_mhz": {
+       "valor": "1855",
+       "cita": "1855,0 MHz a 1860,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "superior_1_mhz": {
+       "valor": "1860",
+       "cita": "1855,0 MHz a 1860,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "inferior_2_mhz": {
+       "valor": "1935",
+       "cita": "1935,0 MHz a 1940,0 MHZ",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "superior_2_mhz": {
+       "valor": "1940",
+       "cita": "1935,0 MHz a 1940,0 MHZ",
+       "pagina": 9,
+       "ubicacion": "art. 1"
+      },
+      "mhz_declarados": {
+       "valor": "10",
+       "cita": "2x2,5",
+       "pagina": 6,
+       "ubicacion": "considerandos"
+      }
+     },
+     {
+      "situacion": "devuelto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "reemplazar las bandas, de fręcuenciaside 824,040 MHz a 825,000 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "824,040 MHz a 825,000 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "824.04",
+       "cita": "824,040 MHz a 825,000 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "825",
+       "cita": "824,040 MHz a 825,000 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "869.04",
+       "cita": "869,040 MHz a 870,000 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "870",
+       "cita": "869,040 MHz a 870,000 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "devuelto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "825,030 MHz a 834,990 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "825,030 MHz a 834,990 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "825.03",
+       "cita": "825,030 MHz a 834,990 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "834.99",
+       "cita": "825,030 MHz a 834,990 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "870.03",
+       "cita": "870,030 MHz a 879,990 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "879.99",
+       "cita": "870,030 MHz a 879,990 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "devuelto",
+      "banda": {
+       "valor": "850 MHz",
+       "cita": "845,010 MHz a 846,480 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "845,010 MHz a 846,480 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "845.01",
+       "cita": "845,010 MHz a 846,480 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "846.48",
+       "cita": "845,010 MHz a 846,480 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "890.01",
+       "cita": "890,010 MHz a 891,480 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "891.48",
+       "cita": "890,010 MHz a 891,480 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     },
+     {
+      "situacion": "devuelto",
+      "banda": {
+       "valor": "1900 MHz",
+       "cita": "de 1877,5 MHz a 1885,0 MHz y de 1957,5 MHz a 1965,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "de 1877,5 MHz a 1885,0 MHz y de 1957,5 MHz a 1965,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_1_mhz": {
+       "valor": "1877.5",
+       "cita": "1877,5 MHz a 1885,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_1_mhz": {
+       "valor": "1885",
+       "cita": "1877,5 MHz a 1885,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "inferior_2_mhz": {
+       "valor": "1957.5",
+       "cita": "1957,5 MHz a 1965,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "superior_2_mhz": {
+       "valor": "1965",
+       "cita": "1957,5 MHz a 1965,0 MHz",
+       "pagina": 9,
+       "ubicacion": "art. 2"
+      },
+      "mhz_declarados": {
+       "valor": null,
+       "cita": null,
+       "pagina": null,
+       "ubicacion": null
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "598",
+    "anio": "2014",
+    "relacion": "modifica",
+    "cita": "MODIFICASE el artículo segundo de la Resolución 598 del 27 de marzo de 2014",
+    "pagina": 9
+   },
+   {
+    "numero_acto": "884",
+    "anio": "2015",
+    "relacion": "citado",
+    "cita": "modificada por las Resoluciones 884 de 2015 y 3512 de 2017",
+    "pagina": 9
+   },
+   {
+    "numero_acto": "3512",
+    "anio": "2017",
+    "relacion": "citado",
+    "cita": "modificada por las Resoluciones 884 de 2015 y 3512 de 2017",
+    "pagina": 9
+   },
+   {
+    "numero_acto": "1403",
+    "anio": "2014",
+    "relacion": "citado",
+    "cita": "mediante Resolución 1403 del 27 de junio de 2014 se inició una actuación administrativa tendiente a analizar las posibles alternativas que permitan el óptimo aprovechamiento del o espectro radioeléctrico específicamente en la citada banda.",
+    "pagina": 2
+   },
+   {
+    "numero_acto": "2068",
+    "anio": "2018",
+    "relacion": "citado",
+    "cita": "mediante Resolución 2068 del 30 de julio de 2018, el Ministerio de Tecnologías de la Información y las Comunicaciones, determinó dar por finalizada la actuación administrativa iniciada mediante Resolución 1403 de 2014 y archivar la misma",
+    "pagina": 4
+   },
+   {
+    "numero_acto": "978",
+    "anio": "2018",
+    "relacion": "citado",
+    "cita": "mediante la Resolución 978 del 05 de abril de 2018, el Ministerio de Tecnologías de la Información y las Comunicaciones concedió a COMUNICACIÓN CELULAR S.A. COMCEL S.A. y a COLOMBIA TELECOMUNICACIONES S.A. E.S.P. un plazo que se extendería hasta el 6 de julio de 2018",
+    "pagina": 8
+   }
+  ],
+  "obligaciones": [],
+  "observaciones": "Modifica las frecuencias del permiso de COMCEL (expediente 12327) derivado de la Resolución 598 de 2014 como resultado de los acuerdos de reorganización (refarming) de las bandas de 850 MHz y 1900 MHz. Las modificaciones rigen a partir del 1 de julio de 2018 para todos los efectos. No amplía el plazo del permiso ni altera su vencimiento al 28 de marzo de 2024; no establece contraprestaciones económicas ni nuevas obligaciones de hacer.",
+  "dudas": []
+ }
+}

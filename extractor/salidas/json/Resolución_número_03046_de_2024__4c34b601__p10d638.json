@@ -1,0 +1,278 @@
+{
+ "archivo": "/Users/anaeme/Documents/Workspace/ANE/HOJA_RUTA_ANE/MatrizCamposED08/Datos/10_2024_2025_Otros/01_REN_2024/MOVISTAR AWS/Resolución número 03046 de 2024.pdf",
+ "nombre_archivo": "Resolución número 03046 de 2024.pdf",
+ "md5": "4c34b60102d4954e9fe06019bb4c9cb3",
+ "paginas": 32,
+ "escaneado": false,
+ "procesado": "2026-10-20T08:42:52",
+ "version_instrucciones": "10d638",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3-flash-preview",
+  "segundos": 25.6,
+  "tokens_entrada": 40722,
+  "tokens_salida": 3274,
+  "tokens_razonamiento": 2870,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "extraccion": {
+  "tipo_acto": {
+   "valor": "Resolución",
+   "cita": "RESOLUCIÓN NÚMERO 03046 DEL 13 DE AGOSTO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": "03046",
+   "cita": "RESOLUCIÓN NÚMERO 03046 DEL 13 DE AGOSTO DEL 2024",
+   "pagina": 1,
+   "ubicacion": "Encabezado"
+  },
+  "fecha_acto": {
+   "valor": "2024-08-13",
+   "cita": "Dada en Bogotá, D. C., a los trece (13) días del mes de agosto de 2024",
+   "pagina": 30,
+   "ubicacion": "Final del acto"
+  },
+  "titulo_acto": {
+   "valor": "Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC, con NIT 830.122.566-1, en contra de la Resolución MinTIC 1053 del 3 de abril de 2024",
+   "cita": "“Por la cual se resuelve el recurso de reposición interpuesto por COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC, con NIT 830.122.566-1, en contra de la Resolución MinTIC 1053 del 3 de abril de 2024”",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "accion_acto": {
+   "valor": "Resuelve recurso",
+   "cita": "Por la cual se resuelve el recurso de reposición interpuesto",
+   "pagina": 1,
+   "ubicacion": "Título"
+  },
+  "aspecto_afectado": {
+   "valor": "Varios cambios del permiso",
+   "cita": "Modificar el artículo 3 de la Resolución MinTIC 1053 del 3 de abril de 2024... Modificar el Anexo III de la Resolución MinTIC 1053 del 3 de abril de 2024",
+   "pagina": 25,
+   "ubicacion": "Artículos 2 y 3"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": "88661924094",
+   "cita": "valor total de la contraprestación económica por el acceso, uso y explotación del espectro radioeléctrico de que trata la presente Resolución equivale a la suma de OCHENTA Y OCHO MIL SEISCIENTOS SESENTA Y UN MILLONES NOVECIENTOS VEINTICUATRO MIL NOVENTA Y CUATRO PESOS M/CTE (COP$88.661.924.094)",
+   "pagina": 25,
+   "ubicacion": "Artículo 2"
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": "88661924094",
+   "cita": "la cual deberá pagar como contraprestación pecuniaria COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC, mediante dos (2) pagos",
+   "pagina": 25,
+   "ubicacion": "Artículo 2"
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": "12318",
+     "cita": "Expediente: 12318",
+     "pagina": 30,
+     "ubicacion": "Firmas"
+    },
+    "operador": {
+     "valor": "MOVISTAR",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "cita": "COLOMBIA TELECOMUNICACIONES S.A. E.S.P. BIC",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "nit": {
+     "valor": "830.122.566-1",
+     "cita": "NIT 830.122.566-1",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "acto_relacionado": {
+     "valor": "1053/2024",
+     "cita": "Resolución MinTIC 1053 del 3 de abril de 2024",
+     "pagina": 1,
+     "ubicacion": "Título"
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": "2023-12-03",
+     "cita": "este se encuentra vigente desde el 3 de diciembre de 2023, conforme a lo previsto en el artículo 1º de la Resolución MinTIC 1053 de 2024",
+     "pagina": 23,
+     "ubicacion": "Análisis numeral 2.2.4"
+    },
+    "fin_permiso": {
+     "valor": "2025-12-03",
+     "cita": "hasta el 3 de diciembre de 2025",
+     "pagina": 23,
+     "ubicacion": "Análisis numeral 2.2.4"
+    },
+    "duracion_permiso": {
+     "valor": "2 años",
+     "cita": "el periodo de renovación es por el término de dos (2) años",
+     "pagina": 23,
+     "ubicacion": "Análisis numeral 2.2.3.1"
+    },
+    "segmentos": [
+     {
+      "situacion": "vigente_tras_acto",
+      "banda": {
+       "valor": "AWS",
+       "cita": "bandas de frecuencia 1725 MHz a 1740 MHz pareado con 2125 MHz a 2140 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.3"
+      },
+      "duplexacion": {
+       "valor": "FDD",
+       "cita": "1725 MHz a 1740 MHz pareada con 2125 MHz a 2140 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.2"
+      },
+      "inferior_1_mhz": {
+       "valor": "1725",
+       "cita": "1725 MHz a 1740 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.2"
+      },
+      "superior_1_mhz": {
+       "valor": "1740",
+       "cita": "1725 MHz a 1740 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.2"
+      },
+      "inferior_2_mhz": {
+       "valor": "2125",
+       "cita": "2125 MHz a 2140 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.2"
+      },
+      "superior_2_mhz": {
+       "valor": "2140",
+       "cita": "2125 MHz a 2140 MHz",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.2"
+      },
+      "mhz_declarados": {
+       "valor": "30",
+       "cita": "30 MHz de espectro radioeléctrico",
+       "pagina": 1,
+       "ubicacion": "Considerando 1.2"
+      }
+     }
+    ]
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "1053",
+    "anio": "2024",
+    "relacion": "resuelve recurso contra",
+    "cita": "en contra de la Resolución MinTIC 1053 del 3 de abril de 2024",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2625",
+    "anio": "2013",
+    "relacion": "permiso original",
+    "cita": "Mediante la Resolución MinTIC 2625 del 26 de julio de 2013... el MinTIC le otorgó a COLOMBIA TELECOMUNICACIONES S.A. E.S.P., con NIT 830.122.566-1, permiso",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "4121",
+    "anio": "2013",
+    "relacion": "modifica",
+    "cita": "modificada por la Resolución MinTIC 4121 del 25 de octubre de 2013",
+    "pagina": 1
+   },
+   {
+    "numero_acto": "2143",
+    "anio": "2022",
+    "relacion": "citado",
+    "cita": "Resolución MinTIC 2143 de 2022",
+    "pagina": 10
+   },
+   {
+    "numero_acto": "2803",
+    "anio": "2021",
+    "relacion": "citado",
+    "cita": "Resolución MinTIC 2803 de 2021",
+    "pagina": 10
+   }
+  ],
+  "obligaciones": [
+   {
+    "tipo_obligacion": {
+     "valor": "Despliegue de infraestructura",
+     "cita": "ESTACIONES BASE SUJETAS DE ACTUALIZACIÓN TECNOLÓGICA",
+     "pagina": 25,
+     "ubicacion": "Anexo III"
+    },
+    "objeto_obligacion": {
+     "valor": "Estación base",
+     "cita": "Estación Base*** (EB)",
+     "pagina": 12,
+     "ubicacion": "Análisis numeral 2.2.1"
+    },
+    "descripcion_obligacion": {
+     "valor": "Actualización tecnológica a 4G-LTE de estaciones base existentes que actualmente brindan cobertura en 2G/3G en centros poblados y tramos de carretera.",
+     "cita": "la obligación de actualización tecnológica recae sobre cuarenta y un (41) EB... no requiere desplegar nuevas infraestructuras para brindar cobertura 4G LTE en los sitios descritos",
+     "pagina": 13,
+     "ubicacion": "Análisis numeral 2.2.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "41",
+     "cita": "En conclusión, la obligación de actualización tecnológica recae sobre cuarenta y un (41) EB",
+     "pagina": 13,
+     "ubicacion": "Análisis numeral 2.2.1"
+    },
+    "unidad": {
+     "valor": "Estaciones",
+     "cita": "cuarenta y un (41) EB",
+     "pagina": 13,
+     "ubicacion": "Análisis numeral 2.2.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Durante la vigencia del permiso (2 años)",
+     "cita": "no sería viable fijar obligaciones de hacer que impliquen la prestación del servicio y sobre las que este Ministerio no tenga la facultad legal de revisar su cumplimiento una vez vencido el permiso",
+     "pagina": 23,
+     "ubicacion": "Análisis numeral 2.2.3.1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": "el Ministerio no acoge la solicitud de reconocer como obligación de hacer las obligaciones de actualización tecnológica impuestas",
+     "pagina": 13,
+     "ubicacion": "Análisis numeral 2.2.1"
+    },
+    "paginas_tabla": "25-29"
+   }
+  ],
+  "observaciones": "El acto resuelve el recurso de reposición contra la Resolución 1053/2024. Confirma la contraprestación total de $88.661.924.094 y ajusta el calendario de pagos (primer pago el 06/12/2024). Modifica el Anexo III reduciendo de 45 a 41 las estaciones base sujetas a actualización tecnológica, rechazando que dichas inversiones se descuenten de la contraprestación.",
+  "dudas": []
+ }
+}

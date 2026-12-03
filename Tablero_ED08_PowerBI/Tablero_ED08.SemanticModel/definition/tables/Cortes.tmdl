@@ -1,0 +1,49 @@
+table Cortes
+	lineageTag: d1ff9357-217c-5b10-a0c0-6b3794d9742c
+
+	column fecha
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 1a04f89b-383f-5ee2-a4e3-052b550ad2b2
+		summarizeBy: none
+		sourceColumn: fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column etiqueta
+		dataType: string
+		lineageTag: 2258760a-3a04-5017-964c-a94890f8f951
+		summarizeBy: none
+		sourceColumn: etiqueta
+		sortByColumn: orden
+
+		annotation SummarizationSetBy = Automatic
+
+	column orden
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f50c15b8-1c21-5960-95a3-bb5af28eea8f
+		summarizeBy: none
+		sourceColumn: orden
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Cortes = m
+		mode: import
+		source =
+				let
+				    Hoy = Date.From(DateTime.LocalNow()),
+				    Anios = {1994 .. Date.Year(Hoy) - 1},
+				    Cierres = List.Transform(Anios, each [fecha = #date(_, 12, 31), etiqueta = "31/12/" & Text.From(_)]),
+				    Filas = List.Combine({{[fecha = Hoy, etiqueta = "Hoy · " & Date.ToText(Hoy, "dd/MM/yyyy")]}, List.Reverse(Cierres)}),
+				    Tabla = Table.FromRecords(Filas),
+				    Orden = Table.AddIndexColumn(Tabla, "orden", 1, 1, Int64.Type),
+				    Tipos = Table.TransformColumnTypes(Orden, {{"fecha", type date}, {"etiqueta", type text}})
+				in
+				    Tipos
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,361 @@
+{
+ "archivo": "../Datos/01_1994_2009_Historicos/01_CONC_1994-2012/1900 MHz/TIGO Concesión 2003-2012/20030203 Concesion 009 - TIGO Anexos parte 1.pdf",
+ "nombre_archivo": "20030203 Concesion 009 - TIGO Anexos parte 1.pdf",
+ "md5": "adbebaab8b1a82f8075cff1139948088",
+ "paginas": 53,
+ "escaneado": true,
+ "procesado": "2026-11-24T16:47:52",
+ "version_instrucciones": "9f9a42",
+ "soportes": [],
+ "etiquetas_paginas": null,
+ "llm": {
+  "modelo": "gemini-3.5-flash",
+  "segundos": 56.7,
+  "tokens_entrada": 40035,
+  "tokens_salida": 3267,
+  "tokens_razonamiento": 8406,
+  "finish_reason": "FinishReason.STOP"
+ },
+ "reduccion": {
+  "proporcion": 1.0,
+  "completas": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53
+  ],
+  "extracto": [],
+  "omitidas": []
+ },
+ "extraccion": {
+  "acto_general_subasta": false,
+  "tipo_acto": {
+   "valor": "Contrato",
+   "cita": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A.",
+   "pagina": 8,
+   "ubicacion": "Encabezado"
+  },
+  "numero_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "fecha_acto": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "titulo_acto": {
+   "valor": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A.",
+   "cita": "CONTRATO DE CONCESIÓN PARA LA PRESTACIÓN DE SERVICIOS PCS MINISTERIO DE COMUNICACIONES - COLOMBIA MÓVIL S.A.",
+   "pagina": 8,
+   "ubicacion": "Encabezado"
+  },
+  "accion_acto": {
+   "valor": "Otorga",
+   "cita": "Licitación: Es la licitación No. 002 de 2002, que tuvo por objeto otorgar, mediante Subastas y a través de tres contratos de concesión independientes entre sí, la Concesión por diez (10) años para la prestación de los Servicios de Comunicación Personal -PCS-",
+   "pagina": 10,
+   "ubicacion": "Anexo No. 2, Licitación"
+  },
+  "aspecto_afectado": {
+   "valor": "Asignación",
+   "cita": "otorgar, mediante Subastas y a través de tres contratos de concesión independientes entre sí, la Concesión por diez (10) años para la prestación de los Servicios de Comunicación Personal -PCS- en las Areas Oriental, Occidental y Costa Atlantica.",
+   "pagina": 10,
+   "ubicacion": "Anexo No. 2, Licitación"
+  },
+  "fecha_efectos": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "referencia_cctr": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_total_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "contraprestacion_pecuniaria_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "obligaciones_hacer_cop": {
+   "valor": null,
+   "cita": null,
+   "pagina": null,
+   "ubicacion": null
+  },
+  "permisos": [
+   {
+    "expediente": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "operador": {
+     "valor": "TIGO",
+     "cita": "COLOMBIA MOVIL S A",
+     "pagina": 2,
+     "ubicacion": "Anexo No. 1"
+    },
+    "razon_social": {
+     "valor": "COLOMBIA MOVIL S.A.",
+     "cita": "COLOMBIA MOVIL S A",
+     "pagina": 2,
+     "ubicacion": "Anexo No. 1"
+    },
+    "nit": {
+     "valor": "830.114.921-1",
+     "cita": "N. I.T. : 08301149211",
+     "pagina": 2,
+     "ubicacion": "Certificado de Existencia y Representación Legal"
+    },
+    "acto_relacionado": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fecha_ejecutoria": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "inicio_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "fin_permiso": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "duracion_permiso": {
+     "valor": "10 años",
+     "cita": "Concesión por diez (10) años para la prestación de los Servicios de Comunicación Personal -PCS- en las Areas Oriental, Occidental y Costa Atlantica.",
+     "pagina": 10,
+     "ubicacion": "Anexo No. 2, Licitación"
+    },
+    "segmentos": []
+   }
+  ],
+  "actos_relacionados": [
+   {
+    "numero_acto": "002",
+    "anio": "2002",
+    "relacion": "permiso original",
+    "cita": "Licitación: Es la licitación No. 002 de 2002, que tuvo por objeto otorgar, mediante Subastas y a través de tres contratos de concesión independientes entre sí, la Concesión por diez (10) años para la prestación de los Servicios de Comunicación Personal -PCS-",
+    "pagina": 10
+   }
+  ],
+  "obligaciones": [
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Plan Minimo de Expansión, orientado a establecer las metas de expansión de cobertura de los Servicios de Comunicación Personal -PCS- por municipios",
+     "pagina": 16,
+     "ubicacion": "Anexo No. 3, numeral 1.1.a"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "metas de expansión de cobertura de los Servicios de Comunicación Personal -PCS- por municipios",
+     "pagina": 16,
+     "ubicacion": "Anexo No. 3, numeral 1.1.a"
+    },
+    "descripcion_obligacion": {
+     "valor": "Plan Mínimo de Expansión en 24 municipios del Área Costa Atlántica",
+     "cita": "Tabla No. 2.1 - Municipios y Plazos del Plan Mínimo de Expansión - Área de Concesión Costa Atlántica -",
+     "pagina": 17,
+     "ubicacion": "Anexo No. 3, numeral 2"
+    },
+    "cantidad_comprometida": {
+     "valor": "24",
+     "cita": "Tabla No. 2.1 - Municipios y Plazos del Plan Mínimo de Expansión - Área de Concesión Costa Atlántica -",
+     "pagina": 17,
+     "ubicacion": "Anexo No. 3, numeral 2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "metas de expansión de cobertura de los Servicios de Comunicación Personal -PCS- por municipios",
+     "pagina": 16,
+     "ubicacion": "Anexo No. 3, numeral 1.1.a"
+    },
+    "plazo_segun_acto": {
+     "valor": "5 años",
+     "cita": "El Plan de Expansión, en sus tres elementos, deberá ejecutarse en un término no mayor a 5 años de la fecha de suscripción del Contrato de Concesión",
+     "pagina": 16,
+     "ubicacion": "Anexo No. 3, numeral 1.2"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Plan de Cobertura de Vias, encaminado a garantizar una adecuada cobertura de los Servicios de Comunicación Personal -PCS- en los principales corredores viales del país",
+     "pagina": 16,
+     "ubicacion": "Anexo No. 3, numeral 1.1.b"
+    },
+    "objeto_obligacion": {
+     "valor": "Carretera (sin categoría indicada)",
+     "cita": "corredores viales del país",
+     "pagina": 16,
+     "ubicacion": "Anexo No. 3, numeral 1.1.b"
+    },
+    "descripcion_obligacion": {
+     "valor": "Plan de Cobertura de Vías en el Área Costa Atlántica",
+     "cita": "Kilometraje Mínimo que deberá ser cubierto para la prestación de área de Concesión Costa Atlántica: 1.058 kilómetros",
+     "pagina": 21,
+     "ubicacion": "Anexo No. 3, numeral 3.1"
+    },
+    "cantidad_comprometida": {
+     "valor": "1058",
+     "cita": "Costa Atlántica 1.058 kilómetros",
+     "pagina": 21,
+     "ubicacion": "Anexo No. 3, Tabla 3.1"
+    },
+    "unidad": {
+     "valor": "km",
+     "cita": "1.058 kilómetros",
+     "pagina": 21,
+     "ubicacion": "Anexo No. 3, Tabla 3.1"
+    },
+    "plazo_segun_acto": {
+     "valor": "Al quinto año",
+     "cita": "Al quinto año",
+     "pagina": 22,
+     "ubicacion": "Anexo No. 3, Tabla 3.2.1"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   },
+   {
+    "naturaleza": "compromiso",
+    "tipo_obligacion": {
+     "valor": "Cobertura móvil",
+     "cita": "Plan de Expansión en Condiciones Especiales, con el cual se pretende apoyar el desarrollo de los servicios de telecomunicaciones en los municipios con mayores índices de necesidades básicas insatisfechas",
+     "pagina": 16,
+     "ubicacion": "Anexo No. 3, numeral 1.1.c"
+    },
+    "objeto_obligacion": {
+     "valor": "Localidad",
+     "cita": "establecimiento de soluciones comunitarias de telefonía en una localidad rural remota",
+     "pagina": 23,
+     "ubicacion": "Anexo No. 3, numeral 4.1.b"
+    },
+    "descripcion_obligacion": {
+     "valor": "Plan de Expansión en Condiciones Especiales en 26 localidades del Área Costa Atlántica",
+     "cita": "4.7.2 Área de Concesión Costa Atlántica",
+     "pagina": 32,
+     "ubicacion": "Anexo No. 3, numeral 4.7.2"
+    },
+    "cantidad_comprometida": {
+     "valor": "26",
+     "cita": "4.7.2 Área de Concesión Costa Atlántica",
+     "pagina": 32,
+     "ubicacion": "Anexo No. 3, numeral 4.7.2"
+    },
+    "unidad": {
+     "valor": "Localidades",
+     "cita": "establecimiento de soluciones comunitarias de telefonía en una localidad rural remota",
+     "pagina": 23,
+     "ubicacion": "Anexo No. 3, numeral 4.1.b"
+    },
+    "plazo_segun_acto": {
+     "valor": "60 meses",
+     "cita": "prestar la totalidad de los servicios objeto del Plan de Expansión en Condiciones Especiales en un plazo máximo de sesenta (60) meses",
+     "pagina": 28,
+     "ubicacion": "Anexo No. 3, numeral 4.4"
+    },
+    "valor_obligacion_cop": {
+     "valor": null,
+     "cita": null,
+     "pagina": null,
+     "ubicacion": null
+    },
+    "paginas_tabla": null
+   }
+  ],
+  "observaciones": "El documento comprende los Anexos 1 a 5 del Contrato de Concesión de servicios PCS otorgado a Colombia Móvil S.A. para el Área Costa Atlántica. Establece una vigencia concesional de 10 años, define las obligaciones del Plan de Expansión (Plan Mínimo en 24 municipios, Cobertura de Vías en 1.058 km y Plan en Condiciones Especiales en 26 localidades) y fija los parámetros mínimos de calidad de servicio.",
+  "dudas": [
+   "El documento contiene únicamente los anexos 1 al 5 del contrato de concesión; el número específico del contrato y su fecha de suscripción no figuran en el texto recopilado.",
+   "No se detallan los rangos numéricos de las frecuencias asignadas (bloques en MHz) dentro de este cuerpo de anexos."
+  ]
+ }
+}
