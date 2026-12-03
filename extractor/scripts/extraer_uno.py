@@ -2,7 +2,7 @@
 
 El acto se encadena con las filas ya registradas en la matriz (id_segmento,
 fechas heredadas, cierres de estados) y se escribe en la copia de la matriz
-(MatrizCampos_ED08_v4.xlsx). El detalle queda en salidas/logs/*.csv.
+(entrega/MatrizCampos_ED08_v5.xlsx). El detalle queda en salidas/logs/*.csv.
 
 Uso:
     .venv/bin/python scripts/extraer_uno.py "../Datos/10_2024_2025_Otros/06_DEV_2025/Resolución MinTIC 03675 del 2025.pdf"

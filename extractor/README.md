@@ -1,7 +1,7 @@
 # Extractor ED08: actos administrativos IMT → Matriz de campos
 
 Herramienta semiautomática que convierte resoluciones en PDF en registros para las hojas
-`01_Ingreso` y `02_Obligaciones_Hacer` de la matriz ED08 (base actual: `MatrizCampos_ED08_v4_revisada.xlsx`).
+`01_Ingreso` y `02_Obligaciones_Hacer` de la matriz ED08 (base actual: `../matrices_base/MatrizCampos_ED08_v4_compartida_26nov.xlsx`, versión compartida de Oscar del 26/11/2026).
 
 **La IA extrae y las reglas verifican.** La IA (Gemini) lee el acto y propone cada dato con la
 cita literal del PDF y su página. Después, verificaciones automáticas comprueban cada valor.
@@ -30,11 +30,11 @@ Principio: Gemini lee e interpreta cada acto una vez; Python verifica y calcula.
 
 ## Base v4 revisada y reglas del 23/11/2026
 
-- **Base:** `../MatrizCampos_ED08_v4_revisada.xlsx` (revisión de Oscar del 23/11/2026). Solo se lee.
-- **Copia de trabajo:** `../MatrizCampos_ED08_v5.xlsx`.
+- **Base:** `../matrices_base/MatrizCampos_ED08_v4_compartida_26nov.xlsx` (versión compartida de Oscar del 26/11/2026, que incluye su revisión del 23/11). Solo se lee.
+- **Copia de trabajo:** `../entrega/MatrizCampos_ED08_v5.xlsx`.
 - **Qué está protegido** (`src/matriz.py`, `actos_protegidos`):
   - todo acto que ya venía en la v3;
-  - todo acto que Oscar corrigió: alguna fila difiere de la v4 entregada (`MatrizCampos_ED08_v4.xlsx`) o aparece en
+  - todo acto que Oscar corrigió: alguna fila difiere de la v4 entregada (`../matrices_base/MatrizCampos_ED08_v4.xlsx`) o aparece en
     la hoja `Revision_Documental`;
   - toda fila sin la marca `[Extracción automática`.
 - **Las demás filas de la base** son de la herramienta y nadie las tocó: se regeneran con las reglas nuevas
@@ -59,12 +59,12 @@ Reglas de la revisión del 23/11 (sección I de las convenciones; código en `sr
 
 **Contraste con la revisión:** `scripts/probar_revision_oscar.py` regenera, sin llamar a la IA, los actos que Oscar
 corrigió y los compara campo por campo con su revisión (`salidas/logs/contraste_revision_oscar.csv`).
-**Resumen de la entrega:** `scripts/armar_resumen_v5.py` → `../Resumen_procesamiento_ED08_v5.xlsx`.
+**Notas de la entrega:** `../entrega/Notas_entrega_ED08_v5.xlsx`.
 
 ## Base v3 y protección de lo revisado (19/11/2026, histórico)
 
-- **Base:** `../MatrizCampos_ED08_v3.xlsx` (consolidada y corregida por Oscar). Solo se lee.
-- **Copia de trabajo:** `../MatrizCampos_ED08_v4.xlsx`. La herramienta escribe solo ahí.
+- **Base:** `../matrices_base/MatrizCampos_ED08_v3.xlsx` (consolidada y corregida por Oscar). Solo se lee.
+- **Copia de trabajo de entonces:** `../matrices_base/MatrizCampos_ED08_v4.xlsx` (la v4 entregada).
 - **Todas las filas de la base están protegidas**, tengan o no la marca `[Extracción automática`:
   nunca se vacían, reemplazan ni cierran.
 - **Un acto que ya está en la base no se vuelve a escribir.** Lo que el documento aporte queda en
@@ -153,7 +153,7 @@ así se pueden ajustar sin volver a pagar la IA.
 
 ## Salidas
 
-**La copia de la matriz: `../MatrizCampos_ED08_v5.xlsx`** (base: `../MatrizCampos_ED08_v4_revisada.xlsx`). La herramienta escribe ahí.
+**La copia de la matriz: `../entrega/MatrizCampos_ED08_v5.xlsx`** (base: `../matrices_base/MatrizCampos_ED08_v4_compartida_26nov.xlsx`). La herramienta escribe ahí.
 La matriz original no se toca.
 
 - Solo se llenan **01_Ingreso** y **02_Obligaciones_Hacer**, en las filas preformateadas

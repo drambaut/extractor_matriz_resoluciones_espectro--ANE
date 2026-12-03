@@ -11,13 +11,13 @@ load_dotenv(RAIZ / ".env")
 
 PROYECTO = RAIZ.parent
 # Matriz base: la versión revisada por Oscar (v4 revisada, 23/11/2026). Solo se lee.
-MATRIZ_PATH = Path(os.getenv("MATRIZ_PATH", PROYECTO / "MatrizCampos_ED08_v4_compartida_26nov.xlsx"))  # 26/11: versión compartida de Oscar con 02, 04 y 05
+MATRIZ_PATH = Path(os.getenv("MATRIZ_PATH", PROYECTO / "matrices_base" / "MatrizCampos_ED08_v4_compartida_26nov.xlsx"))  # 26/11: versión compartida de Oscar con 02, 04 y 05
 # Versiones anteriores, solo para decidir qué filas de la base están protegidas:
 # - todo lo que venía en la v3 (consolidada por Oscar el 19/11);
 # - todo acto que Oscar corrigió en la revisión (sus filas difieren de la v4 que se le entregó).
 # Las filas de la herramienta que Oscar no tocó se regeneran con las reglas nuevas.
-MATRIZ_V3_PATH = Path(os.getenv("MATRIZ_V3_PATH", PROYECTO / "MatrizCampos_ED08_v3.xlsx"))
-MATRIZ_ENTREGADA_PATH = Path(os.getenv("MATRIZ_ENTREGADA_PATH", PROYECTO / "MatrizCampos_ED08_v4.xlsx"))
+MATRIZ_V3_PATH = Path(os.getenv("MATRIZ_V3_PATH", PROYECTO / "matrices_base" / "MatrizCampos_ED08_v3.xlsx"))
+MATRIZ_ENTREGADA_PATH = Path(os.getenv("MATRIZ_ENTREGADA_PATH", PROYECTO / "matrices_base" / "MatrizCampos_ED08_v4.xlsx"))
 # Actos que se regeneran aunque estén protegidos (solo para la prueba contra la revisión de Oscar).
 ACTOS_REGENERAR = {a.strip() for a in os.getenv("ACTOS_REGENERAR", "").split(",") if a.strip()}
 DATOS_DIR = Path(os.getenv("DATOS_DIR", PROYECTO / "Datos"))
@@ -34,7 +34,7 @@ OLLAMA_CTX = int(os.getenv("OLLAMA_CTX", "32768"))
 LOGS_DIR = SALIDAS_DIR / "logs"
 # Copia de trabajo donde escribe la herramienta. Las filas que ya trae la base quedan
 # protegidas: nunca se vacían ni se reemplazan (ver escritor_matriz.py).
-MATRIZ_COPIA_PATH = Path(os.getenv("MATRIZ_COPIA_PATH", PROYECTO / "MatrizCampos_ED08_v5.xlsx"))
+MATRIZ_COPIA_PATH = Path(os.getenv("MATRIZ_COPIA_PATH", PROYECTO / "entrega" / "MatrizCampos_ED08_v5.xlsx"))
 PROMPTS_DIR = RAIZ / "prompts"
 # Paso determinístico antes de la IA: datos detectados por reglas + texto reducido (src/preproceso.py).
 REDUCIR_TEXTO = os.getenv("REDUCIR_TEXTO", "1") == "1"

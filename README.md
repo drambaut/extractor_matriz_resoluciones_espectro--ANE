@@ -4,26 +4,26 @@ Proyecto de la ANE para registrar los actos administrativos de espectro IMT (res
 
 ## Estado al 26/11/2026
 
-- **Matriz vigente:** `MatrizCampos_ED08_v5.xlsx`.
+- **Matriz vigente:** `entrega/MatrizCampos_ED08_v5.xlsx`.
   - Contiene 421 registros, 527 obligaciones de hacer y 353 actos.
-  - Está construida sobre la versión compartida de Oscar del 26/11/2026 (`MatrizCampos_ED08_v4_compartida_26nov.xlsx`), cuyas filas quedaron intactas.
-- **Notas de la entrega:** `Notas_entrega_ED08_v5.xlsx`. Incluye:
+  - Está construida sobre la versión compartida de Oscar del 26/11/2026, cuyas filas quedaron intactas.
+- **Notas de la entrega:** `entrega/Notas_entrega_ED08_v5.xlsx`. Incluye:
   - qué se hizo;
   - la comparación con los registros de Oscar;
   - los PDF que faltan;
   - las reglas aplicadas.
-- **Avance del proyecto:** `Avance_ED08.html`. Se abre con el navegador.
 
-## Qué hay en el repositorio
+## Organización
 
-| Carpeta o archivo | Qué es |
-|---|---|
-| `extractor/` | Aplicativo en Python que lee los PDF con Gemini, verifica cada dato contra el documento y escribe la matriz. Ver `extractor/README.md` |
-| `extractor/salidas/json/` | Respuestas ya leídas por Gemini y OCR de los escaneados. Permiten reconstruir la matriz **sin gastar cuota** |
-| `Tablero_ED08_PowerBI/` | Tablero de Power BI (formato PBIP). Ver su `LEEME.md` |
-| `MatrizCampos_ED08_*.xlsx` | Versiones de la matriz: v1 piloto, v3 consolidada por Oscar, v4 entregada, v4 revisada, v4 compartida y v5 |
-| `ED08_Proyecto_y_tableros_v6.pdf` | Propuesta de Oscar (sección 5: tableros) |
-| `*.html` | Mockups del tablero y página de avance |
+```
+entrega/          Lo entregado a Oscar: la matriz v5 y sus notas
+matrices_base/    Matrices que el extractor necesita leer para no tocar las filas de Oscar
+                  (v3 consolidada, v4 entregada y v4 compartida del 26/11)
+extractor/        Aplicativo en Python (ver extractor/README.md)
+  salidas/json/   Lecturas ya hechas por Gemini y OCR: reconstruyen la v5 sin gastar cuota
+tablero/          Tablero de Power BI en formato PBIP (ver tablero/LEEME.md)
+documentos/       Propuesta de Oscar (sección 5: tableros), mockup del tablero y página de avance
+```
 
 ## Lo que no está en el repositorio
 
@@ -36,7 +36,7 @@ Proyecto de la ANE para registrar los actos administrativos de espectro IMT (res
 cd extractor
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 echo "GEMINI_API_KEY=tu_clave" > .env          # clave propia de Google AI Studio
-bash scripts/cerrar_todo.sh                    # reconstruye la v5 con las lecturas guardadas (sin gastar cuota)
+bash scripts/cerrar_todo.sh                    # reconstruye entrega/MatrizCampos_ED08_v5.xlsx con las lecturas guardadas (sin gastar cuota)
 .venv/bin/python scripts/extraer_lote.py "../Datos/<carpeta>"   # procesa PDF nuevos (gasta cuota)
 ```
 
@@ -47,4 +47,4 @@ bash scripts/cerrar_todo.sh                    # reconstruye la v5 con las lectu
 
 - **Filas protegidas:** las filas de Oscar, las de la v3 y las hechas a mano nunca se sobrescriben. Las filas del aplicativo quedan «En revisión».
 - **Validación:** solo una persona marca un registro como «Validado».
-- **Calidad de la extracción:** al regenerar los actos que Oscar corrigió, el aplicativo coincide con su revisión en 263 de 264 campos (`scripts/probar_revision_oscar.py`).
+- **Calidad de la extracción:** al regenerar los actos que Oscar corrigió, el aplicativo coincide con su revisión en 263 de 264 campos (`extractor/scripts/probar_revision_oscar.py`).

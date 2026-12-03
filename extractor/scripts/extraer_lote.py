@@ -1,6 +1,6 @@
 """Extrae todos los PDF de una carpeta (recursivo) y genera un solo Excel.
 
-Las filas se escriben en la copia de la matriz (MatrizCampos_ED08_v4.xlsx)
+Las filas se escriben en la copia de la matriz (entrega/MatrizCampos_ED08_v5.xlsx)
 y el detalle queda en salidas/logs/*.csv.
 
 Uso:

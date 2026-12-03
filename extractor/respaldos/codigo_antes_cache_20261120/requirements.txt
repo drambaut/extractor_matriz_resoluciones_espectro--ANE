@@ -1,7 +1,0 @@
-google-genai
-pymupdf
-openpyxl
-python-dotenv
-pydantic
-ocrmac; sys_platform == "darwin"
-lxml

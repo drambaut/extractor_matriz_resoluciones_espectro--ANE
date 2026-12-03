@@ -29,3 +29,6 @@ Daniel Felipe Rambaut Lemus.docx
 
 # --- Configuración local del asistente ---
 .claude/
+
+# --- Archivo local (versiones viejas, comparativos, respaldos): no se sube ---
+_archivo/
